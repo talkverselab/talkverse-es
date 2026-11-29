@@ -9,15 +9,16 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - **최신 상태**: 서버 원고 rev 9 · 커리큘럼 rev 2(서버) · 회화 녹음 62편 1,319줄(R2·D1) · 앱 = 녹음 우선 재생, Zealot 빌드 29 https://apps.talkverse.uk/CFaiv/686 (CI 다음 번호 30) · 단독 iOS 빌드 멈춤(통합 앱이 iOS).
 - **돌고 있는 작업 없음**(음성·그림·빌드·루프·크롬 모두 꺼짐 확인).
 - **다음 할 일**
-  1. 불합격 9조각(13줄) 재생성 — uk 「es 지금 시작」 뒤에만: `nohup env TTS_TRIES=6 ~/.venvs/whisper/bin/python tools/tts/run_all.py ~/tts_work/es --redo >> ~/tts_work/es/run.log 2>&1 &`(로그인 셸). 실제 PC 로는 아직 안 돌려 봄(모의 실행만).
-  2. 끝나면 백업 `~/tts_work/es/backup_20261124_qa11/`(12MB) 지울 후보.
+  1. ~~불합격 조각 재생성~~ — 11-29 uk 가 `--redo` 실행(`~/tts_work/es/redo_20261129.log`): r0_life_a2·r5_t07_life 다시 올림, 남은 불합격 약 7조각. **추가 재생성은 닫힘**(NOTICES 11-29: 미달은 가장 나은 판을 씀).
+  2. 다시 열리면 `~/talkverse/CHANGES.md`·`VI_STANDARD.md` 먼저 — 11-29 공지: 화면의 단계 이름 R→L(회화 R0~R5 → L0~L5, 절벽 R1~R5 → L0~L4, 내부 키는 그대로), 언어감각 무료 S5, 열람 기록·결제 문구 등 es 에 아직 안 함.
+  3. 지울 후보(애매해서 둠): `~/tts_work/es/backup_20261124_qa11/`(12MB)·`~/tts_work/es/old_20261110/`(12MB). `~/tts_work/es/wav`(155MB, 음성 조각 원본)는 지우지 말 것.
+- **11-29 임시 파일 정리(uk 전달)**: `android/.gradle`·`ios/Pods`·`.wrangler/`·`tools/**/__pycache__` 지움 → 약 16MB(build/·.dart_tool/ 은 이미 없었음, scratchpad 비어 있음).
 - **멈춤(사용자가 풀 때까지)**: Grok 전부(11-26), 단어 작업(베트남어 먼저, 11-25), 65편 밖 회화 그림(11-25).
 - **사용자에게 물을 것**: 폰에서 회화 녹음 재생 확인(Zealot 29) · scene 의 「매칭된」 표현도 바꿀지(12세 등급) · §3 의 오래된 결정 대기(A6 어휘 상한·빌드 전략 11건·평생 이용권 범위·외계인 캐릭터 시트).
 - **커밋 안 한 변경(일부러 둠, 디스크에 있음)**:
   - `analysis_options.yaml`·`android/gradle.properties`(Flutter 마이그레이터 자동 추가)·`ios/**`(Pods 설정, Podfile·Podfile.lock 미추적) — 빌드 도구가 바꾼 것, 커밋 여부 확인 필요.
   - `data/tts/audio_es.json` — pack.py 가 갱신한 리뷰 페이지용 목록(공개 저장소라 크기·내용 확인 뒤 커밋).
   - `data/review/grok/r0_*` 4개 수정·미추적 17개, `data/review/art/` 미추적 70폴더(완성 컷 원본, R2 에 webp 있음) — 저장소에 넣을지 사용자 결정.
-  - `.wrangler/`·`__pycache__/` — 임시, 지워도 됨.
 
 | 항목 | 상태 |
 |---|---|
