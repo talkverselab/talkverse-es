@@ -5,6 +5,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
+import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/curriculum_service.dart';
 import '../services/learner_prefs.dart';
@@ -155,8 +156,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     );
   }
 
-  /// 단계면 「1단계」, 회화 레벨이면 「R1 초보」.
-  String _levelName(String lv) => _svc.usesStages ? trf('{0}단계', [lv]) : '$lv ${tr(DialogueService.levelKo[lv] ?? '')}';
+  /// 단계면 「1단계」, 회화 레벨이면 「초보」(내부 키 R 은 화면에 쓰지 않는다).
+  String _levelName(String lv) => _svc.usesStages ? trf('{0}단계', [lv]) : tr(DialogueService.levelKo[lv] ?? lv);
 
   // ── 레벨 고르기 ──
   List<Widget> _levelPicker() {
@@ -173,7 +174,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             onTap: () => _setLevel(lv),
             selected: _st.level == lv,
             child: Row(children: [
-              _badge(lv),
+              _badge(stages ? lv : '${levels.indexOf(lv) + 1}'),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -460,6 +461,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d);
+  }
 
   @override
   void dispose() {

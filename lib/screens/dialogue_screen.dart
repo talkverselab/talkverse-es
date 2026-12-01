@@ -6,6 +6,7 @@ import '../widgets/locked_view.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
+import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
@@ -212,12 +213,14 @@ class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
 
   void _onEntitlement() {
+    Usage.dialogue(d); // 결제로 열린 순간(잠겨 있으면 기록 안 함)
     if (mounted) setState(() {});
   }
 
   @override
   void initState() {
     super.initState();
+    Usage.dialogue(d);
     Entitlement.changed.addListener(_onEntitlement);
     if (!Entitlement.dialogueLocked(d)) DialogueService.instance.setLastOpened(d.id);
   }

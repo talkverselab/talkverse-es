@@ -13,6 +13,7 @@ import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../services/learner_prefs.dart';
+import '../widgets/usage_rate_tile.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -261,6 +262,7 @@ class _AccountSection extends StatelessWidget {
                   onTap: () => Entitlement.showPaywall(context)),
               _SettingItem(icon: Icons.restore, title: tr('구매 복원'), subtitle: tr('이전에 산 이용권 다시 받기'), onTap: Purchase.restore),
             ]),
+            if (u != null) UsageRateTile(key: ValueKey(u['id'] ?? u['email'])),
           ],
         ),
       ),

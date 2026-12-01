@@ -5,6 +5,7 @@ import '../data/entitlement.dart';
 import '../widgets/locked_view.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/achievement_service.dart';
 import '../services/art_service.dart';
@@ -34,6 +35,12 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
 
   Dialogue get d => widget.dialogue;
   DialogueTurn get t => d.turns[_order[_pos]];
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d);
+  }
 
   @override
   void dispose() {

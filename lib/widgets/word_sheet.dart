@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -45,7 +46,7 @@ class WordSheet extends StatelessWidget {
           Wrap(spacing: 8, children: [
             if (w.pos != null && w.pos!.isNotEmpty) _tag(w.pos!),
             if (w.rank <= 3000) _tag(trf('빈도 {0}위', [w.rank])), // 3001~ = 회화에서 추가된 단어(순위 없음)
-            if (w.region != null && w.region!.isNotEmpty) _tag(w.region!),
+            if (w.region != null && w.region!.isNotEmpty) _tag(cliffLabel(w.region!)),
           ]),
         ]),
       ),

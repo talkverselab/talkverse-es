@@ -18,6 +18,7 @@ import 'services/content_sync.dart';
 import 'services/script_sync.dart';
 import 'services/ko_reading.dart';
 import 'services/learner_prefs.dart';
+import 'services/usage.dart';
 
 export 'core/embed_env.dart' show Embed;
 
@@ -52,6 +53,7 @@ Future<void> embedInit({bool embedded = false}) async {
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
+  Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Purchase.configure(Embed.code, plans);
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 114, 2026-11-18).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).

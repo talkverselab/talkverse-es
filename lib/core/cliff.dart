@@ -4,6 +4,13 @@ const List<int> kWordCliffs = [45, 69, 168, 570];
 const int kWordCap = 2000;
 const double kWordCapPct = 87.9;
 
+/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01). 내부 키는 R1~R5 그대로(저장·서버·열람 기록).
+const List<String> kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) {
+  final m = RegExp(r'^R([1-5])$').firstMatch(region);
+  return m == null ? region : kCliffNames[int.parse(m[1]!) - 1];
+}
+
 String regionOf(int rank) {
   for (var i = 0; i < kWordCliffs.length; i++) {
     if (rank <= kWordCliffs[i]) return 'R${i + 1}';

@@ -54,7 +54,7 @@ class CurriculumPlan {
 
   /// 무료 한도(PAYWALL_SPEC §2) — 문법 스텝 수 · 언어감각 급 수. 서버 최상위 값, 없으면 2 · 1.
   int freeSteps = 2;
-  int freeSenseLevels = 1;
+  int freeSenseLevels = 5;
   bool _ready = false;
   bool _checked = false;
 
@@ -124,7 +124,7 @@ class CurriculumPlan {
     _all = list;
     rev = (j['rev'] as num?)?.toInt() ?? 0;
     freeSteps = (j['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (j['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (j['freeSenseLevels'] as num?)?.toInt() ?? 5;
     return true;
   }
 

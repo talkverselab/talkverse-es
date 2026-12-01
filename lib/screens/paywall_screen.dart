@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../data/account.dart';
@@ -75,7 +76,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 혜택 = PAYWALL_SPEC §2 유료 목록
                     _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계부터 끝까지')),
                     _row(Icons.check_circle, tr('회화 2단계 이상 모든 편')),
-                    _row(Icons.check_circle, tr('언어감각 익히기 2급부터')),
+                    _row(Icons.check_circle, tr('언어감각 익히기 S6부터')),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     const SizedBox(height: 10),
@@ -130,6 +131,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),
+                    Text(tr(Usage.storeRefundLine), textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4)),
                     const LegalLinks(),
                   ]),
                 ),

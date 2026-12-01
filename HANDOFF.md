@@ -10,7 +10,7 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - **돌고 있는 작업 없음**(음성·그림·빌드·루프·크롬 모두 꺼짐 확인).
 - **다음 할 일**
   1. ~~불합격 조각 재생성~~ — 11-29 uk 가 `--redo` 실행(`~/tts_work/es/redo_20261129.log`): r0_life_a2·r5_t07_life 다시 올림, 남은 불합격 약 7조각. **추가 재생성은 닫힘**(NOTICES 11-29: 미달은 가장 나은 판을 씀).
-  2. 다시 열리면 `~/talkverse/CHANGES.md`·`VI_STANDARD.md` 먼저 — 11-29 공지: 화면의 단계 이름 R→L(회화 R0~R5 → L0~L5, 절벽 R1~R5 → L0~L4, 내부 키는 그대로), 언어감각 무료 S5, 열람 기록·결제 문구 등 es 에 아직 안 함.
+  2. 다시 열리면 `~/talkverse/CHANGES.md`·`VI_STANDARD.md` 먼저 — 11-29 공지: 화면의 단계 이름 R→L(회화 R0~R5 → L0~L5, 절벽 R1~R5 → L0~L4, 내부 키는 그대로), 언어감각 무료 S5, 열람 기록·결제 문구 등 **12-01 에 함(0-23)**.
   3. 지울 후보(애매해서 둠): `~/tts_work/es/backup_20261124_qa11/`(12MB)·`~/tts_work/es/old_20261110/`(12MB). `~/tts_work/es/wav`(155MB, 음성 조각 원본)는 지우지 말 것.
 - **11-29 임시 파일 정리(uk 전달)**: `android/.gradle`·`ios/Pods`·`.wrangler/`·`tools/**/__pycache__` 지움 → 약 16MB(build/·.dart_tool/ 은 이미 없었음, scratchpad 비어 있음).
 - **멈춤(사용자가 풀 때까지)**: Grok 전부(11-26), 단어 작업(베트남어 먼저, 11-25), 65편 밖 회화 그림(11-25).
@@ -55,6 +55,7 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 ## 4. 다음 할 일(순서) — 2026-11-08 세션 종료 시점
 
 0. **(2026-11-09 저녁 완료) Grok 재작성·리뷰 + 장면 컷** — 58편 전부 Grok(전문가) 재작성 → 에이전트 리뷰 반영(ccff2d9·6898d36, 검사기 0, chaos 40%). Grok 원고는 도치 어순·관사 빠짐·속어가 많아 문장 골격은 대부분 초안, 구어만 Grok 것. 긴 방에서는 초안을 그대로 베끼거나(R5 t06~10) 어순만 섞음(R3) → 새 방(`tools/grok/art_room.py --text`)에서 다시 받기. 리뷰 페이지 ef5f49d, uk 에 「REVIEW_es 갱신」 보냄. 장면 컷 312장(R0 32·R1~R3 각 40·R4·R5 각 80, `data/review/art/<id>/cutN.jpg`, 저장소에는 안 넣음) → `tools/push_scenes.sh` 로 talkversehanja `talkverse_art/scene/es/` 푸시 → uk 가 R2·D1 반영, 앱은 `https://auth.talkverse.uk/art/es/scene/manifest`(312장, `key_1168`·`key_584` webp)에서 받는다. **앞으로 R2·D1 업로드는 이 세션이 직접**(사용자 지시 2026-11-09 "스페인어는 스페인어 세션에서 해야지", uk 일괄 업로드에서 es 제외 `SELF_SCENE`): `tools/push_scenes.sh` 뒤 `ssh macmini4 'zsh -lc "cd ~/talkverse-uk && /usr/bin/python3 tools/grok_art.py scene es"' (로그인 셸이어야 npx 가 잡힘)`(webp 변환 → R2 + D1 art_scenes, 올린 것은 건너뜀). 여성판 컷(`scene_prompts.py --female`)은 아직. 남은 사용자 결정: 여성 학습자 연애 상대(지금은 상대 고정이라 여-여 구도), Marta 의 vosotros 유지, R5 어휘가 쉬운 편(상위어 85~96%).
+0-23. **(2026-12-01, 사용자 지시·uk 전달) 절벽 이름 L0A·L0B·L1·L2·L3 + VI_STANDARD 맞춤** — 화면 글자만, 내부 키 R1~R5 그대로(`cliffLabel`·`kCliffNames`, lib/core/cliff.dart). 언어감각 S1~S10(`senseLabel`), 무료 S1~S5(앱 커리큘럼 rev 4 = 서버 rev 3 과 단계 같음, freeSenseLevels 5), 열람 기록 모듈(lib/usage_log.dart 공용 복사 · lib/services/usage.dart · 「내 정보」 열람률 · 결제 화면 한 줄), 화면 목록 `tools/usage_catalog_es.py` → `tool/usage_catalog.json` 82(무료 29·유료 53) — 올리기는 uk. 회화 단계는 화면에 한국어 이름(왕초보~어휘 완주)만 나와 L 표기 해당 없음(R5 편·R0 편을 L1~L4 어디로 부를지는 사용자 확정 뒤). **안 한 것**: 회화 💡 메모 14곳의 「R1 …」(회화 단계를 가리킴, 확정 뒤 서버 원고와 함께) · 회화와 구간 어긋남 측정 · 메뉴 표를 uk 에 보내기(11-30 공지) · 평생 가격 65,000(plans 의 49,000 은 화면에 안 보임) · 맞춤 회화 작성기(메뉴 꺼짐, 해당 없음).
 0-22. **(2026-11-26, 사용자 지시·uk 전달 「모든세션전달 그록 작업 중지」) Grok 작업 전부 중지** — 다시 시작은 사용자가 말할 때만(0-20 보다 우선).
 0-21. **(2026-11-25, 사용자 지시·uk 전달) 「데이팅앱」 → 「언어교류앱」** — scene 2곳(r0_love_a1·r4_g09_love, 서버 원고 rev 9) + 안 쓰는 L1.json 1곳. 데이팅앱을 가리키는 대사 0줄. 두 scene 의 「매칭된」은 지시 밖이라 그대로. 새 앱 빌드 없음(서버 원고로 받음).
 0-20. **(2026-11-25 낮, 사용자 지시·uk 전달) Grok 은 짐프리·문법·베트남어·uk 만** — es 는 Grok 을 쓰지 않는다(크롬 9239 꺼져 있음 확인, 언어별 자리 배정도 없음). 풀리면 uk 가 알림.

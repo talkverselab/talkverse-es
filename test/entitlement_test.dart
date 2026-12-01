@@ -16,14 +16,14 @@ void main() {
   });
   tearDown(() => Entitlement.premiumOverride = null);
 
-  test('앱 안 커리큘럼은 rev 2 — 1단계만 free, 언어감각 무료 1급', () {
+  test('앱 안 커리큘럼은 rev 4 — 1단계만 free, 언어감각 무료 S1~S5', () {
     final p = CurriculumService.instance.plan;
-    expect(p.rev, 2);
+    expect(p.rev, 4);
     expect(CurriculumService.instance.stages.map((s) => s.free), [true, false, false, false, false]);
-    expect(p.freeSenseLevels, 1);
+    expect(p.freeSenseLevels, 5);
   });
 
-  test('이용권 없음: 1단계 열림 · 2단계 이상 잠김 · 1단계 편 열림 · 2단계 편 잠김 · 언어감각 1급만 열림', () {
+  test('이용권 없음: 1단계 열림 · 2단계 이상 잠김 · 1단계 편 열림 · 2단계 편 잠김 · 언어감각 S5 까지 열림', () {
     Entitlement.premiumOverride = false;
     expect(Entitlement.levelLocked('1'), isFalse);
     for (final lv in ['2', '3', '4', '5']) {
@@ -35,8 +35,8 @@ void main() {
     expect(s1, isNotEmpty);
     expect(s1.every((d) => !Entitlement.dialogueLocked(d)), isTrue);
     expect(s2.every(Entitlement.dialogueLocked), isTrue);
-    expect(Entitlement.senseLevelLocked(0), isFalse);
-    expect(Entitlement.senseLevelLocked(1), isTrue);
+    expect(Entitlement.senseLevelLocked(4), isFalse);
+    expect(Entitlement.senseLevelLocked(5), isTrue);
   });
 
   test('이용권 있음: 모두 열림', () {

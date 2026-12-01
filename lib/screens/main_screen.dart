@@ -254,7 +254,7 @@ class _LearnTabState extends State<LearnTab> {
         // AI 회화 작성(맞춤 회화) — 일본어앱과 같게, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
         if (kCustomScriptLive) _NavRow(badge: '✨', color: AppColors.rojoDeep, title: tr('맞춤 회화 만들기'), subtitle: 'AI', onTap: () => openPane(context, (_) => const CustomScriptScreen())),
         _section(tr('단어')),
-        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'R1~R5', onTap: () => openPane(context, (_) => const WordFreqScreen())),
+        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'L0A~L3', onTap: () => openPane(context, (_) => const WordFreqScreen())),
         // 주제별 단어·표현 — 저작권 정리(2026-11-02)로 비어 있어 숨김. 자체 제작으로 채우면 kTopicVocabReady = true.
         if (kTopicVocabReady) ...[
         _NavRow(badge: 'W', color: AppColors.oliva, title: tr('주제별 단어'), subtitle: 'Vocabulario', onTap: () => openPane(context, (_) => const TopicVocabScreen())),
@@ -340,7 +340,7 @@ class ExploreTab extends StatelessWidget {
   @override
   Widget build(BuildContext context) => _tabList(context, [
         _section(tr('단어')),
-        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'R1~R5', onTap: () => openPane(context, (_) => const WordFreqScreen())),
+        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'L0A~L3', onTap: () => openPane(context, (_) => const WordFreqScreen())),
         // 주제별 단어·표현 — 저작권 정리(2026-11-02)로 비어 있어 숨김. 자체 제작으로 채우면 kTopicVocabReady = true.
         if (kTopicVocabReady) ...[
         _NavRow(badge: 'W', color: AppColors.oliva, title: tr('주제별 단어'), subtitle: 'Vocabulario', onTap: () => openPane(context, (_) => const TopicVocabScreen())),

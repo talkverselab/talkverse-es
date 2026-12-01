@@ -10,6 +10,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
 import '../services/tts_service.dart';
@@ -59,7 +60,7 @@ class SenseCourse {
     await p.setStringList(_kDoneKey, s.toList());
   }
 
-  /// [flat] 순번의 회차가 몇 번째 급(0부터)인가 — 잠금용(PAYWALL_SPEC §2 언어감각 2급부터 이용권).
+  /// [flat] 순번의 회차가 몇 번째 급(0부터)인가 — 잠금용(서버 freeSenseLevels = 5 → S6 부터 이용권).
   static int levelIndexAt(Map<String, dynamic> d, int flatIndex) {
     final lv = flat(d)[flatIndex].$1;
     return (d['levels'] as List).indexOf(lv);
@@ -137,7 +138,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -204,7 +205,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      if (widget.index < all.length && !SenseCourse.lockedAt(d, widget.index)) Usage.sense('${all[widget.index].$2['id']}');
+      setState(() => _all = all);
     });
   }
 
@@ -248,7 +252,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -319,6 +323,9 @@ class _Point extends StatelessWidget {
 }
 
 /// 「5문장을 암기하세요」 회차 — 영상 → 안내 한 줄 → 문장만(조사 설명 없음).
+/// 화면 이름: 언어감각 급은 S1~S10(세션) — 커리큘럼 L 과 헷갈리지 않게(사용자 11-29). 내부 id·영상 주소는 `L<n>` 그대로.
+String senseLabel(String id) => id.replaceFirst(RegExp(r'^L'), 'S');
+
 /// 문장 표시 `{글자|번호}` = 그 급의 문법 자리. 같은 번호는 스페인어·한국어에서 같은 색 — 두 말을 견줘 보게(일본어앱 규칙).
 const _kMarkColors = [
   Color(0xFFD83A3A), Color(0xFF2F6FDB), Color(0xFF1E9E5A), Color(0xFFE08A00), Color(0xFF8E44AD),
