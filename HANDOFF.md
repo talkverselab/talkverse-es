@@ -17,7 +17,7 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - **사용자에게 물을 것**: 폰에서 회화 녹음 재생 확인(Zealot 29) · scene 의 「매칭된」 표현도 바꿀지(12세 등급) · §3 의 오래된 결정 대기(A6 어휘 상한·빌드 전략 11건·평생 이용권 범위·외계인 캐릭터 시트).
 - **커밋 안 한 변경(일부러 둠, 디스크에 있음)**:
   - `analysis_options.yaml`·`android/gradle.properties`(Flutter 마이그레이터 자동 추가)·`ios/**`(Pods 설정, Podfile·Podfile.lock 미추적) — 빌드 도구가 바꾼 것, 커밋 여부 확인 필요.
-  - `data/tts/audio_es.json` — pack.py 가 갱신한 리뷰 페이지용 목록(공개 저장소라 크기·내용 확인 뒤 커밋).
+  - ~~`data/tts/audio_es.json`~~ — 12-02 서버 매니페스트와 1,321줄 해시 일치 확인 뒤 커밋함.
   - `data/review/grok/r0_*` 4개 수정·미추적 17개, `data/review/art/` 미추적 70폴더(완성 컷 원본, R2 에 webp 있음) — 저장소에 넣을지 사용자 결정.
 
 | 항목 | 상태 |
