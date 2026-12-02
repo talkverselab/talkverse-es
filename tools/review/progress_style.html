@@ -1,0 +1,39 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 배치: 위에 「낱말 수 대 커버율」 두 줄 막대로 절벽을 보여 주고, 구간 표, 그 아래 구간별 낱말 타일 */
+:root{--bg:#f6f8f7;--card:#fff;--fg:#17211e;--mut:#5d6b66;--line:#dbe3df;
+--c0:#d9363e;--c1:#e07a1c;--c2:#b58a00;--c3:#1f8a6b;--c4:#7d8a94;--c5:#2f6fb5;--c6:#7a55b8;--rest:#cfd6d3;
+--kr:"Noto Sans KR",system-ui,sans-serif;--vi:"Inter","Noto Sans KR",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--rest:#3a4541;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--rest:#3a4541;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--kr);font-size:15px;line-height:1.65;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-size:28px;font-weight:900;margin:0;text-wrap:balance}
+h2{font-size:18px;font-weight:700;margin:0 0 10px}
+p{margin:0;max-width:62ch} .mut{color:var(--mut)}
+.c0{background:var(--c0)}.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}.c5{background:var(--c5)}.c6{background:var(--c6)}.rest{background:var(--rest)}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center}
+.bars .lab{font-size:13px;color:var(--mut);white-space:nowrap}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;min-width:0}
+.bar span{display:flex;align-items:center;justify-content:center;min-width:3px}
+.bar b{color:#fff;font-size:12px;font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+thead th{font-size:12px;color:var(--mut);font-weight:500;vertical-align:bottom;white-space:normal}
+tbody th,th:first-child{text-align:left} tbody th{font-weight:700}
+.grp{border-left:1px solid var(--line)}
+.lv{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:16px}
+summary:focus-visible{outline:2px solid var(--c3);outline-offset:3px}
+.sm{font-size:13px;color:var(--mut)}
+.tiles{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.tiles li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 8px;display:flex;flex-direction:column;min-width:0}
+.rk{font-size:10px;color:var(--mut);font-variant-numeric:tabular-nums}
+.vi{font-family:var(--vi);font-weight:600;font-size:17px;line-height:1.3}
+.rd{font-size:12px;color:var(--mut)} .ko{font-size:12px;overflow-wrap:anywhere}
+svg{width:100%;height:auto;display:block}.g{stroke:var(--line);stroke-width:1}.cut{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}.ax{fill:var(--mut);font-size:11px;font-family:var(--kr)}.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}.fig{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.tiles li.x{opacity:.55;border-style:dashed}.tiles li.x .vi{text-decoration:line-through;text-decoration-thickness:1px}</style>
+<style>.mt{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}.mt span{display:block;height:100%}.mv{font-size:12px;color:var(--mut)}td.m{white-space:nowrap;text-align:left}
+.sb{display:flex;height:12px;border-radius:3px;overflow:hidden;min-width:160px}.sb span{display:block;height:100%}td.bw{width:38%;min-width:170px}table.ep th{font-weight:500;white-space:normal;min-width:150px}.sub{display:block;font-size:11px;color:var(--mut);font-weight:400}table.ep td{font-size:12px;color:var(--mut)}td.tx{text-align:left;white-space:normal;min-width:120px}td .sub{display:block;font-size:11px;color:var(--mut)}</style>
