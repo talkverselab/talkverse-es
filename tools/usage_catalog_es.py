@@ -2,7 +2,7 @@
 """화면 열람 기록의 화면 목록을 tool/usage_catalog.json 으로 내보낸다(USAGE_LOG.md §앱 5).
   python3 tools/usage_catalog_es.py [빌드 번호]
 ID 는 lib/services/usage.dart, tier 는 lib/data/entitlement.dart 와 같은 기준:
-  회화 = 편 id, 무료 = 커리큘럼 free 단계에 든 편. 언어감각 = sense/<회 id>, 무료 = 앞 freeSenseLevels 급(내용 없는 회·급은 뺌).
+  회화 = 편 id, 무료 = 커리큘럼 free 단계에 든 편. 자주 쓰는 문장 = l0/day<일차>(20문장씩), 무료. 언어감각 = sense/<회 id>, 무료 = 앞 freeSenseLevels 급(내용 없는 회·급은 뺌).
 회화·언어감각이 늘거나 잠금 범위가 바뀌면 다시 내고 uk 에 알린다(올리기는 uk)."""
 import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,6 +21,9 @@ for lv in J(f'{R}/assets/data/grammar/sense_course.json')['levels']:
     for l in ls:
         pages.append({'page': f"sense/{l['id']}", 'tier': 'free' if i < C['freeSenseLevels'] else 'pro', 'title': f"{re.sub('^L', 'S', lv['id'])} {l.get('title', '')}".strip()})
     i += 1
+n = sum(len(s['sentences']) for s in J(f'{R}/assets/data/sentences/es_l0_sentences.json')['sets'])
+for d in range(1, -(-n // 20) + 1):
+    pages.append({'page': f'l0/day{d}', 'tier': 'free', 'title': f'자주 쓰는 문장 {d}일차'})
 assert all(re.fullmatch(r'[\w./:#-]{1,120}', p['page'], re.A) for p in pages)
 assert len({p['page'] for p in pages}) == len(pages), '겹치는 화면 ID'
 out = {'pages': pages}

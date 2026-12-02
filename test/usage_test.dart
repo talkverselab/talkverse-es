@@ -22,5 +22,6 @@ void main() {
     expect(tier['r2_s01_love'], 'pro');
     expect(tier['sense/L5-talk'], 'free');
     expect(tier['sense/L6-talk'], 'pro');
+    expect(tier['l0/day1'], 'free');
   });
 }
