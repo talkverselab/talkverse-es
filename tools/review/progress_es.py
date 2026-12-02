@@ -28,9 +28,16 @@ def levels(f):
     return [a, b, l1, l2, l3, min(l3 + L4_WORDS, len(f))]
 
 
+def levels_b(f):
+    """12-01 방식(이탈리아어 창에서 쓴 것): L0·L1 은 같고, L2·L3·L4 = L0·L1 을 뺀 나머지의 60·70·80%."""
+    a, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3, l4 = ends(f, l1, [60, 70, 80])
+    return [a, b, l1, l2, l3, l4]
+
+
 NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']; COL = ['c0', 'c1', 'c2', 'c3', 'c5', 'c6']
 CUTS = levels(FQ)                                   # 기본 안 = 전체 원형을 모집단으로
-OPTS = [('전체 원형 ' + f'{len(FQ):,}개', levels(FQ))] + [(f'상위 {n:,} 원형', levels(FQ[:n])) for n in (5000, 3000, 2000)]
+GA, NA = '30 · 60% + 1,200개', '60 · 70 · 80%'
+OPTS = [('전체 원형 ' + f'{len(FQ):,}개', GA, levels(FQ))] + [(f'상위 {n:,} 원형', GA, levels(FQ[:n])) for n in (5000, 3000)] + [('상위 2,500 원형', GA, levels(FQ[:2500])), ('상위 2,500 원형', NA, levels_b(FQ[:2500])), ('상위 2,000 원형', GA, levels(FQ[:2000]))]
 rank = {r['word']: int(r['rank']) for r in W}
 lv_of = lambda rk: next((n for n, c in zip(NAMES, CUTS) if rk <= c), '밖')
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; lvw = lambda n: 'L0' if n in ('L0A', 'L0B') else n
@@ -87,10 +94,10 @@ def bars():
 
 def otable():
     o = ''
-    for i, (name, c) in enumerate(OPTS):
-        o += f'<tr><th>{name}{"<span class=sub>이 페이지의 표·그래프·목록</span>" if i == 0 else ""}</th>' + ''.join(f'<td>{x:,}</td>' for x in c) + f'<td class="grp">{c[1]:,} · {c[2] - c[1]:,} · {c[3] - c[2]:,} · {c[4] - c[3]:,} · {c[5] - c[4]:,}</td><td>{sum(FQ[:c[5]]) / TOT * 100:.1f}%</td></tr>'
+    for i, (name, how, c) in enumerate(OPTS):
+        o += f'<tr><th>{name}{"<span class=sub>이 페이지의 표·그래프·목록</span>" if i == 0 else ""}</th><td>{how}</td>' + ''.join(f'<td>{x:,}</td>' for x in c) + f'<td class="grp">{c[1]:,} · {c[2] - c[1]:,} · {c[3] - c[2]:,} · {c[4] - c[3]:,} · {c[5] - c[4]:,}</td><td>{sum(FQ[:c[5]]) / TOT * 100:.1f}%</td></tr>'
     old = [45, 69, 168, 570, 2000]
-    o += f'<tr><th>지금 앱(옛 표 · 옛 끊는 법)<span class="sub">전체의 55·60·70·80%, 끝 2,000위</span></th><td>{old[0]}</td><td>{old[1]}</td><td>{old[2]}</td><td>{old[3]}</td><td>{old[4]:,}</td><td>—</td><td class="grp">{old[1]} · {old[2] - old[1]} · {old[3] - old[2]} · {old[4] - old[3]:,} · —</td><td>—</td></tr>'
+    o += f'<tr><th>지금 앱(옛 표 · 옛 끊는 법)<span class="sub">끝 2,000위</span></th><td>전체의 55 · 60 · 70 · 80%</td><td>{old[0]}</td><td>{old[1]}</td><td>{old[2]}</td><td>{old[3]}</td><td>{old[4]:,}</td><td>—</td><td class="grp">{old[1]} · {old[2] - old[1]} · {old[3] - old[2]} · {old[4] - old[3]:,} · —</td><td>—</td></tr>'
     return o
 
 
@@ -166,8 +173,8 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 {bars()}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {NEP}편에서 아는 낱말(누적)</th></tr></thead><tbody>{ctable()}</tbody></table></div>
 <h2 style="margin-top:22px">고를 안 — 모집단에 따라 달라지는 끝 순위</h2>
-<div class="tw"><table><thead><tr><th>모집단</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th class="grp">낱말 수 L0 · L1 · L2 · L3 · L4</th><th>L4 끝까지 덮는 몫</th></tr></thead><tbody>{otable()}</tbody></table></div>
-<p class="mut" style="margin-top:10px">끊는 법은 모두 같고, 100%로 놓는 낱말 범위만 다릅니다. 모집단을 좁히면 드문 낱말이 빠져 구간 끝이 앞으로 당겨집니다. 맨 아래 줄은 지금 앱에 들어 있는 값입니다. 옛 표는 이름과 잘못 잡힌 말까지 100%에 넣고 55 · 60 · 70 · 80%에서 끊었습니다. 새 표에서 같은 순위가 덮는 몫은 45위 {cov(45):.0f}% · 69위 {cov(69):.0f}% · 168위 {cov(168):.0f}% · 570위 {cov(570):.0f}%입니다.</p>
+<div class="tw"><table><thead><tr><th>모집단</th><th>L2 · L3 · L4 끊는 법</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th class="grp">낱말 수 L0 · L1 · L2 · L3 · L4</th><th>L4 끝까지 덮는 몫</th></tr></thead><tbody>{otable()}</tbody></table></div>
+<p class="mut" style="margin-top:10px">L0A · L0B(전체의 55 · 60%)와 L1(나머지의 55%)은 모든 줄이 같은 방법이고, 100%로 놓는 낱말 범위가 다릅니다. 모집단을 좁히면 드문 낱말이 빠져 구간 끝이 앞으로 당겨집니다. L2 · L3 · L4는 두 가지로 끊었습니다. 「30 · 60% + 1,200개」는 L0 · L1을 뺀 나머지의 30 · 60%에서 L2 · L3를 끊고 그 뒤 1,200개를 L4로 두는 베트남어 방식이고, 「60 · 70 · 80%」는 같은 나머지의 60 · 70 · 80%에서 끊는 방식입니다. 상위 2,500 원형에 「60 · 70 · 80%」를 쓴 줄이 이탈리아어(38 · 50 · 253 · 836 · 1,066 · 1,378) · 포르투갈어(32 · 45 · 260 · 863 · 1,093 · 1,405)와 같은 조건입니다. 맨 아래 줄은 지금 앱에 들어 있는 값입니다. 옛 표는 이름과 잘못 잡힌 말까지 100%에 넣고 55 · 60 · 70 · 80%에서 끊었습니다. 새 표에서 같은 순위가 덮는 몫은 45위 {cov(45):.0f}% · 69위 {cov(69):.0f}% · 168위 {cov(168):.0f}% · 570위 {cov(570):.0f}%입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 기본 안의 학습 범위는 1~{CUTS[-1]:,}위이고, 그 뒤는 학습범위 밖입니다.</p>
 <p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개. 끝 순위는 문턱을 넘기 직전 순위입니다.</p>
