@@ -33,9 +33,12 @@ class LearnerPrefs {
   static String voiceGender(String speaker) => speaker == 'A' ? gender.value : (speaker == 'C' ? 'male' : 'female');
 
   /// 본문의 `{name}` 치환. 이름이 없으면 자리표시 「○○」.
+  /// 프로필 이름이 비었을 때 쓰는 학습자 이름(사용자 12-02 「글로벌앱이야」 — 한국 이름·나라 언급 없음).
+  static String get defaultName => isFemale ? 'Stella' : 'Alex';
+
   static String fill(String text, {bool ko = false}) {
     if (!text.contains('{')) return text;
-    final n = name.value.isNotEmpty ? name.value : '○○';
+    final n = name.value.isNotEmpty ? name.value : defaultName; // 이름을 안 넣었으면 Alex(남)·Stella(여) — 전 언어 공통(12-02)
     return text.replaceAll('{name}', n).replaceAll(RegExp(r'\{(country|city|lang)\}'), '○○');
   }
 }

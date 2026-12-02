@@ -168,6 +168,14 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{''.join(wrow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">기본 안의 구간으로 센 값입니다. 「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 학습 낱말 가운데 한 번이라도 본 낱말 수입니다. 지금은 L1~L3에 놓인 회화가 없어서 L0 문장에 나온 낱말만 셌습니다. 목표는 학습 낱말의 95%이고, L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장이나 회화 {NEP}편 어디에든 나오는 낱말 수입니다.</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th>쓴 편 / 목표</th><th>리뷰 마침</th><th>앱에 넣음</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>
+<tr><th>{dot('L0')}L0 문장</th><td>{NL0} / 200 안팎</td><td>—</td><td>{NL0}</td><td class="tx">리뷰 없이 게시(사용자 12-02 「L0는 리뷰없이 바로 게시」) · 검수 안 함</td></tr>
+<tr><th>{dot('L1')}L1</th><td>0 / 40</td><td>0</td><td>0</td><td class="tx">리뷰 페이지 없음 — 초안 0편</td></tr>
+<tr><th>{dot('L2')}L2</th><td>0 / 30</td><td>0</td><td>0</td><td class="tx">리뷰 페이지 없음 — 초안 0편</td></tr>
+<tr><th>{dot('L3')}L3</th><td>0 / 40</td><td>0</td><td>0</td><td class="tx">리뷰 페이지 없음 — 초안 0편</td></tr>
+</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화는 절벽구간이 확정되고 Grok이 다시 열리면 씁니다. 리뷰 페이지가 생기면 여기에 주소를 겁니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars()}
@@ -189,5 +197,7 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 <p class="mut">기본 안의 구간으로 나눈 목록입니다. 학습 범위 안에서 가르치지 않을 낱말 {exn}개는 지우지 않고 「비속어로 제외」 · 「영어로 제외」라고 적었고, {CUTS[-1] + 1:,}위부터 {OUT_END:,}위까지는 「학습범위 밖」으로 두었습니다. 뜻이 비어 있는 낱말 {nogloss:,}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 자동으로 붙였습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
 </main>'''
+i = page.index('<main>')
+page = '<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' + page[:i] + '</head><body>\n' + page[i:] + '\n</body></html>\n'
 open('data/review/progress/es_cliff_progress.html', 'w', encoding='utf-8').write(page)
 print('끝 순위', CUTS, '옵션', OPTS, {l: WS[l] for l in LV}, '아는 낱말', [round(known(x), 1) for x in CUTS], len(page) // 1024, 'KB', '뜻 없음', nogloss)
