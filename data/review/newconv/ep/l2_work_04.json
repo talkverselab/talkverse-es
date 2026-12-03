@@ -1,0 +1,179 @@
+{
+ "id": "l2_work_04",
+ "level": "L2",
+ "theme": "work",
+ "title": "학교 대항 경기",
+ "scene": "오후, 학교 운동장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "같은 팀 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "soy capaz",
+   "def": "puedo hacerlo",
+   "ko": "할 수 있어"
+  },
+  {
+   "es": "nadie toca",
+   "def": "no dejo que nadie haga daño",
+   "ko": "아무도 못 건드려"
+  },
+  {
+   "es": "seamos realistas",
+   "def": "miremos las cosas como son",
+   "ko": "현실적으로 보자"
+  },
+  {
+   "es": "pase lo que pase",
+   "def": "no importa qué ocurra",
+   "ko": "무슨 일이 있어도"
+  },
+  {
+   "es": "vamos allá",
+   "def": "empecemos",
+   "ko": "가 보자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Preparado? El siguiente juego es contra la otra escuela.",
+   "ko": "준비됐어? 다음 경기는 다른 학교랑이야.",
+   "emotion": "excited",
+   "chunks": [
+    "¿Preparado?",
+    "El siguiente juego es contra la otra escuela."
+   ],
+   "tl_f": "¿Preparada? El siguiente juego es contra la otra escuela."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No sé si soy capaz. Son muy fuertes.",
+   "ko": "내가 할 수 있을지 모르겠어. 걔네 엄청 세.",
+   "emotion": "worried",
+   "chunks": [
+    "No sé si soy capaz.",
+    "Son muy fuertes."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nosotros tenemos menos fuerza, pero más equipo.",
+   "ko": "우린 힘은 덜하지만, 팀워크는 더 좋아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Nosotros tenemos menos fuerza,",
+    "pero más equipo."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "El año pasado nos ganaron por diez.",
+   "ko": "작년엔 10점 차로 졌잖아.",
+   "emotion": "sad",
+   "chunks": [
+    "El año pasado nos ganaron por diez."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Por eso hoy hay que luchar hasta el final.",
+   "ko": "그러니까 오늘은 끝까지 싸워야지.",
+   "emotion": "stiff",
+   "chunks": [
+    "Por eso hoy hay que luchar hasta el final."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y si recibo otro golpe en la cara?",
+   "ko": "얼굴에 또 한 대 맞으면?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y si recibo otro golpe en la cara?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Te defiendo yo. **Nadie toca** a mi amigo.",
+   "ko": "내가 지켜 줄게. 내 친구는 아무도 못 건드려.",
+   "emotion": "gentle",
+   "chunks": [
+    "Te defiendo yo.",
+    "Nadie toca a mi amigo."
+   ],
+   "tl_f": "Te defiendo yo. **Nadie toca** a mi amiga."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Gracias. Pero ganar es imposible, **seamos realistas**.",
+   "ko": "고마워. 근데 이기는 건 불가능해, 현실적으로 보자.",
+   "emotion": "sad",
+   "chunks": [
+    "Gracias.",
+    "Pero ganar es imposible,",
+    "seamos realistas."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Imposible, no. Difícil. Si lo logramos, celebramos toda la noche.",
+   "ko": "불가능은 아니야. 어려운 거지. 해내면 밤새 축하하자.",
+   "emotion": "excited",
+   "chunks": [
+    "Imposible, no. Difícil.",
+    "Si lo logramos,",
+    "celebramos toda la noche."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y si perdemos?",
+   "ko": "지면?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y si perdemos?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Celebramos igual. Hay que continuar. **Pase lo que pase**.",
+   "ko": "그래도 축하해. 계속 가야지. 무슨 일이 있어도.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Celebramos igual.",
+    "Hay que continuar.",
+    "Pase lo que pase."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Con esa actitud, **vamos allá**.",
+   "ko": "그런 마음가짐이라면, 가 보자.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Con esa actitud,",
+    "vamos allá."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

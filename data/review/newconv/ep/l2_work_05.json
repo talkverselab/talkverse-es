@@ -1,0 +1,185 @@
+{
+ "id": "l2_work_05",
+ "level": "L2",
+ "theme": "work",
+ "title": "새 회사 첫 발표",
+ "scene": "아침, 회의실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jefa"
+ },
+ "partner_note": "질문이 날카로운 팀장",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "cuando quiera",
+   "def": "en el momento que usted elija",
+   "ko": "준비되면, 원하실 때"
+  },
+  {
+   "es": "adelante",
+   "def": "empiece, siga",
+   "ko": "시작하세요"
+  },
+  {
+   "es": "me hago responsable",
+   "def": "si sale mal, la culpa es mía",
+   "ko": "제가 책임지겠습니다"
+  },
+  {
+   "es": "punto por punto",
+   "def": "una cosa después de otra, con orden",
+   "ko": "항목별로"
+  },
+  {
+   "es": "está claro",
+   "def": "¿lo ha entendido?",
+   "ko": "알겠죠?"
+  },
+  {
+   "es": "con probar me basta",
+   "def": "solo quiero intentarlo",
+   "ko": "해 보는 것만으로 충분해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Puede comenzar **cuando quiera**.",
+   "ko": "좋은 아침이에요. 준비되면 시작하세요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "Puede comenzar cuando quiera."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias. Voy a presentar una idea para la empresa.",
+   "ko": "감사합니다. 회사를 위한 아이디어를 발표하겠습니다.",
+   "emotion": "polite",
+   "chunks": [
+    "Gracias.",
+    "Voy a presentar una idea para la empresa."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Adelante. Tenemos veinte minutos.",
+   "ko": "시작하세요. 20분 있습니다.",
+   "emotion": "neutral",
+   "chunks": [
+    "Adelante.",
+    "Tenemos veinte minutos."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Quiero crear un servicio nuevo para clientes jóvenes.",
+   "ko": "젊은 고객을 위한 새 서비스를 만들고 싶습니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Quiero crear un servicio nuevo para clientes jóvenes."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Y cuánto cuesta? Porque este negocio no tiene un millón.",
+   "ko": "비용은요? 우리 사업에 백만 유로는 없으니까요.",
+   "emotion": "stiff",
+   "chunks": [
+    "¿Y cuánto cuesta?",
+    "Porque este negocio no tiene un millón."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Muy poco. Solo necesito información y dos personas.",
+   "ko": "아주 적습니다. 정보와 사람 둘만 있으면 됩니다.",
+   "emotion": "polite",
+   "chunks": [
+    "Muy poco.",
+    "Solo necesito información y dos personas."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Quién responde si sale mal?",
+   "ko": "잘못되면 누가 책임지죠?",
+   "emotion": "stiff",
+   "chunks": [
+    "¿Quién responde si sale mal?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yo. Es una decisión personal. **Me hago responsable**.",
+   "ko": "접니다. 제 개인적인 결정입니다. 제가 책임지겠습니다.",
+   "emotion": "polite",
+   "chunks": [
+    "Yo.",
+    "Es una decisión personal.",
+    "Me hago responsable."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Y la seguridad de los datos? Hay que mantenerla.",
+   "ko": "데이터 보안은요? 유지해야 합니다.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y la seguridad de los datos?",
+    "Hay que mantenerla."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Está pensado. Aquí tiene el plan, punto por punto.",
+   "ko": "생각해 뒀습니다. 여기 계획이 항목별로 있습니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Está pensado.",
+    "Aquí tiene el plan,",
+    "punto por punto."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bien. Me gusta. Pero cobra usted lo mismo, **¿está claro?**",
+   "ko": "좋아요. 마음에 드네요. 하지만 월급은 그대로예요, 알겠죠?",
+   "emotion": "amused",
+   "chunks": [
+    "Bien.",
+    "Me gusta.",
+    "Pero cobra usted lo mismo,",
+    "¿está claro?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Clarísimo. **Con probar** me basta.",
+   "ko": "아주 잘 알겠습니다. 해 볼 수 있는 것만으로 충분합니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Clarísimo.",
+    "Con probar me basta."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

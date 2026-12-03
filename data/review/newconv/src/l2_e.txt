@@ -1,0 +1,80 @@
+# l2_love_15 | L2 | love | 관계에 대한 불안 | 밤, 강가 | Marta(속마음을 꺼내는 상대) | casual
+1 B: ¿Puedo decirte algo sin que te asustes? / 놀라지 말고 들어 줄래? / shy
+2 A: Depende. Pero dime. **Te escucho**. / 들어 봐야 알지. 그래도 말해. 듣고 있어. / gentle
+3 B: A veces tengo dudas sobre nuestra relación. / 가끔 우리 관계에 확신이 안 설 때가 있어. / sad
+4 A: ¿Dudas? ¿He hecho algo que te ha hecho daño? / 확신이 안 선다고? 내가 너한테 상처 준 일이 있어? / worried
+5 B: No. Al contrario. Temo que todo vaya demasiado bien. / 아니. 그 반대야. 모든 게 너무 잘돼서 겁나. / shy
+6 A: A ver si lo entiendo. ¿Te da miedo ser feliz? / 내가 이해한 게 맞나 보자. 행복한 게 무서워? / amused
+7 B: Un poco. La última vez que confié en alguien, me abandonó. / 조금. 지난번에 누군가를 믿었을 때, 그 사람은 날 떠났어. / sad
+8 A: Yo no soy él. Y no pienso irme a ningún sitio. / 난 그 사람이 아니야. 그리고 난 어디에도 안 가. / gentle / F: Yo no soy ella. Y no pienso irme a ningún sitio.
+9 B: Lo sé. Pero es necesario decirlo, para **quitarme el peso**. / 알아. 그래도 말은 해야 했어, 마음의 짐을 덜려면. / gentle
+10 A: Has hecho bien. Prefiero esto a pelear por tonterías. / 잘했어. 사소한 걸로 싸우는 것보다 이게 훨씬 좋아. / gentle
+11 B: Entonces, ¿no odias esta situación tan seria? / 그럼, 이런 진지한 분위기 싫지 않아? / shy
+12 A: Odio el frío que hace. **Lo demás** me gusta. Ven, acércate. / 싫은 건 이 추위뿐이야. 나머진 좋아. 이리 와, 가까이. / gentle
+표현: te escucho = dime, pongo atención / 듣고 있어
+표현: a ver si lo entiendo = quiero estar seguro de que te entiendo / 내가 이해한 게 맞나 보자
+표현: quitarme el peso = sentirme mejor después de decirlo / 마음의 짐을 덜다
+표현: has hecho bien = es bueno que lo hayas dicho / 잘했어
+표현: lo demás = todo lo otro / 나머지
+받아쓰기: 6,8
+녹음: 12
+# l2_meet_02 | L2 | meet | 발코니의 담배 연기 | 저녁, 발코니 너머 | Vecino(옆집 발코니의 이웃) | polite
+1 A: Perdone, vecino. ¿Le importa si le digo una cosa? / 저기요, 이웃분. 한 말씀 드려도 될까요? / polite
+2 B: Claro que no. ¿Ocurre algo? / 그럼요. 무슨 일 있어요? / cheerful
+3 A: Es por el humo. Cuando fuma, **entra todo** en mi casa. / 연기 때문에요. 담배 피우시면 연기가 다 우리 집으로 들어와요. / polite
+4 B: Vaya, no tenía ni idea. Según mi mujer, fumo muy poquito. / 저런, 전혀 몰랐네요. 집사람 말로는 내가 아주 조금 피운다던데. / flustered
+5 A: Incluso un poquito se nota. Tengo la ropa fuera. / 조금이라도 티가 나요. 빨래를 밖에 널어 두거든요. / gentle
+6 B: Tiene razón. No es modo de tratar a un vecino. / 맞는 말이에요. 이웃한테 이러면 안 되죠. / sad
+7 A: No quiero que resulte un problema entre nosotros. / 이게 우리 사이에 문제가 되는 건 원치 않아요. / worried
+8 B: Qué va. Somos humanos, **hablando se entiende la gente**. / 무슨요. 우리도 사람인데, 말로 하면 다 통하죠. / cheerful
+9 A: Gracias. ¿Podría fumar en la otra ventana? / 감사합니다. 다른 쪽 창에서 피워 주실 수 있을까요? / polite
+10 B: Mejor aún: lo dejo. El médico me lo manda desde hace años. / 더 좋은 방법이 있어요. 끊을게요. 의사가 몇 년째 끊으라고 하거든요. / amused
+11 A: ¿De verdad? No hacía falta tanto. / 정말요? 그렇게까지는 안 하셔도 되는데. / surprised
+12 B: Sí hacía. **Me faltaba** alguien que me lo pidiera con educación. / 해야 했어요. 이렇게 정중하게 부탁하는 사람이 없었을 뿐이죠. / gentle
+표현: le importa si = ¿está bien si…? / ~해도 괜찮을까요?
+표현: entra todo = pasa todo adentro / 다 들어와요
+표현: hablando se entiende la gente = si hablamos, se arregla / 말로 하면 다 통해요
+표현: no hacía falta = no era necesario / 그럴 필요 없었는데
+표현: me faltaba = no tenía / ~가 없었어요
+받아쓰기: 2,9
+녹음: 10
+# l2_shop_04 | L2 | shop | 진료실에서 | 아침, 동네 병원 | Doctora(농담 섞는 의사) | polite
+1 B: Adelante, siéntese. ¿Qué le trae por aquí? / 들어와서 앉으세요. 어디가 불편해서 오셨어요? / polite
+2 A: Tengo un dolor aquí atrás desde hace días. / 여기 뒤쪽이 며칠째 아파요. / sad
+3 B: A ver. Abra la boca… No, es broma. **Dese la vuelta**. / 어디 봅시다. 입 벌려 보세요… 농담이에요. 돌아서 보세요. / amused
+4 A: ¿Es grave, doctora? No me deja dormir. / 심각한가요, 선생님? 잠을 못 자겠어요. / worried
+5 B: ¿Cuántas horas pasa sentado al día? / 하루에 몇 시간 앉아 계세요? / neutral / F: ¿Cuántas horas pasa sentada al día?
+6 A: Diez. A veces más. Trabajo con el ordenador. / 열 시간요. 가끔 더요. 컴퓨터로 일해서요. / flustered
+7 B: Ahí lo tiene. Tiene que caminar. Un paso hacia la salud. / 바로 그거예요. 걸으셔야 해요. 건강을 향한 한 걸음이죠. / cheerful
+8 A: ¿No me va a dar nada para el dolor? / 통증에 쓸 약은 안 주세요? / worried
+9 B: Sí. Pero si no cambia, regresa en un mes. / 드릴게요. 하지만 생활을 안 바꾸면 한 달 뒤에 또 오실 거예요. / stiff
+10 A: ¿Y el sueño? Me acuesto tarde y duermo fatal. / 잠은요? 늦게 자고 엄청 못 자요. / sad
+11 B: Tire el móvil lejos de la cama. **Se lo digo en serio**. / 핸드폰을 침대에서 멀리 던져 두세요. 진지하게 하는 말이에요. / stiff
+12 A: Eso duele más que la espalda, doctora. / 그건 허리보다 더 아프네요, 선생님. / amused
+표현: qué le trae por aquí = ¿por qué ha venido? / 어떻게 오셨어요?
+표현: dese la vuelta = mire hacia el otro lado / 돌아서 보세요
+표현: ahí lo tiene = esa es la razón / 바로 그거예요
+표현: se lo digo en serio = no es una broma / 진지하게 하는 말이에요
+표현: desde hace días = empezó hace varios días / 며칠 전부터
+받아쓰기: 4,8
+녹음: 11
+# l2_friends_09 | L2 | friends | 길 잃은 아이 돕기 | 낮, 공원 | Lucía(아이를 발견한 친구) | casual
+1 B: Mira aquel niño. Está solo y parece perdido. / 저 아이 좀 봐. 혼자 있는데 길 잃은 것 같아. / worried
+2 A: Vamos a acercarnos, pero despacio, para no asustarlo. / 다가가 보자, 근데 천천히, 놀라지 않게. / gentle
+3 B: Hola, cariño. ¿Con quién has venido? / 안녕, 얘야. 누구랑 왔어? / gentle
+4 A: Dice que con su abuela. Y que **se soltó** de su mano. / 할머니랑 왔대. 그리고 손을 놓쳤대. / worried
+5 B: Pobre ángel. ¿Adónde iba tu abuela, lo sabes? / 가엾어라. 할머니가 어디로 가셨는지 알아? / gentle
+6 A: Señala hacia la fuente. Vamos por ese camino. / 분수 쪽을 가리키네. 저 길로 가 보자. / neutral
+7 B: Espera. Si nos marchamos, quizás ella regresa y no lo encuentra. / 잠깐. 우리가 여길 떠나면, 할머니가 돌아왔을 때 애를 못 찾을 수도 있어. / worried
+8 A: Tienes razón. Tú te quedas con él. Yo pido ayuda. / 네 말이 맞아. 넌 애랑 있어. 내가 도움을 청할게. / stiff
+9 B: Date prisa. Es más alto de lo normal y **se me escapa**. / 서둘러. 얘 보기보다 크고 자꾸 도망가려고 해. / flustered
+10 A: ¡Mira! Una señora mayor viene corriendo. / 봐! 어떤 할머니가 뛰어오셔. / excited
+11 B: ¡Es ella! Menos mal. El niño ya sonríe. / 그분이야! 다행이다. 애가 벌써 웃네. / cheerful
+12 A: Todo arreglado. **Hemos hecho** un gran equipo. / 다 해결됐네. 우리 팀워크 대단했다. / cheerful
+표현: se soltó = dejó de ir de la mano / 손을 놓쳤어
+표현: vamos a acercarnos = vamos más cerca / 다가가 보자
+표현: pido ayuda = busco a alguien que nos ayude / 도움을 청할게
+표현: se me escapa = no puedo tenerlo quieto / 자꾸 빠져나가
+표현: todo arreglado = ya no hay problema / 다 해결됐어
+받아쓰기: 3,8
+녹음: 9

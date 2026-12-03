@@ -1,0 +1,121 @@
+# l2_love_14 | L2 | love | 언니 결혼식에서 | 낮, 성당 앞 | Marta(언니 결혼식의 들러리) | casual
+1 B: ¿Has visto a mi hermana? Nunca la he visto tan feliz. / 우리 언니 봤어? 저렇게 행복해하는 건 처음 봐. / excited
+2 A: Está hermosa. Y su marido no deja de mirarla. / 정말 아름다우시다. 형부가 눈을 못 떼시네. / gentle
+3 B: Llevan diez años de pareja. **Ya era hora**. / 사귄 지 10년이야. 진작 했어야지. / amused
+4 A: La iglesia también es preciosa. ¿Tú te casarías aquí? / 성당도 정말 예쁘다. 넌 여기서 결혼할 거야? / shy
+5 B: No sé. Yo no pienso tanto en el futuro. / 글쎄. 난 미래를 그렇게 많이 생각 안 해. / flustered
+6 A: Pues yo sí. Me gusta imaginar cosas. / 난 하는데. 이것저것 상상하는 게 좋아. / gentle
+7 B: ¿Qué cosas? ¿Una esposa, un bebé, un perro? / 뭘? 아내, 아기, 강아지? / teasing / F: ¿Qué cosas? ¿Un marido, un bebé, un perro?
+8 A: El perro, seguro. **Lo demás**, depende de alguien. / 강아지는 확실해. 나머지는 누군가한테 달렸지. / shy
+9 B: Recuerdo que el día que nos conocimos dijiste lo mismo. / 우리 처음 만난 날에도 똑같은 말 한 거 기억나. / gentle
+10 A: ¿Te acuerdas de eso? Ha pasado mucho tiempo. / 그걸 기억해? 꽤 오래됐는데. / surprised
+11 B: Me acuerdo de todo. **Anda**, vamos, que empieza la fiesta. / 난 다 기억해. 자, 가자, 파티 시작한다. / shy
+12 A: Voy. Pero esta conversación **no ha terminado**. / 갈게. 근데 이 얘기 아직 안 끝났어. / teasing
+표현: ya era hora = tenía que pasar hace tiempo / 진작 했어야지
+표현: lo demás = las otras cosas / 나머지
+표현: te acuerdas de = ¿lo recuerdas? / 기억해?
+표현: anda = venga, vamos / 자, 어서
+표현: no ha terminado = vamos a seguir hablando de esto / 아직 안 끝났어
+받아쓰기: 5,10
+녹음: 3
+# l2_taste_04 | L2 | taste | 왕과 전쟁이 나오는 드라마 | 밤, 집 소파 | Diego(드라마에 빠진 룸메이트) | casual
+1 A: ¿Otra vez con esa serie de reyes y guerras? / 또 그 왕이랑 전쟁 나오는 드라마야? / amused
+2 B: Calla, viene **lo mejor**. El capitán va a salvar a la reina. / 조용히 해, 이제 제일 재밌는 데야. 대장이 여왕을 구할 거야. / excited
+3 A: ¿Y ese soldado que huye? ¿Quién es? / 도망치는 저 병사는? 누구야? / neutral
+4 B: El asesino del rey. Le disparó en el primer capítulo. / 왕을 죽인 자. 1화에서 왕을 쐈어. / stiff
+5 A: Cuánta sangre. ¿No había muerte suficiente en las noticias? / 피가 엄청나네. 뉴스에 나오는 죽음으로는 모자랐어? / annoyed
+6 B: Esto es distinto. Aquí al menos ganan los buenos. / 이건 달라. 여기선 적어도 착한 쪽이 이겨. / cheerful
+7 A: ¿Seguro? El general tiene cara de malo. / 확실해? 저 장군은 악당 얼굴인데. / amused
+8 B: El general es **un santo**. El malo es el del oro. / 장군은 천사 같은 사람이야. 악당은 금을 가진 쪽이야. / stiff
+9 A: Me he perdido. ¿Y por qué arde ese pueblo? / 헷갈린다. 저 마을은 왜 불타고 있어? / surprised
+10 B: Porque alguien le ha prendido fuego. **Presta atención**. / 누가 불을 질렀으니까. 집중 좀 해. / annoyed
+11 A: Vale, vale. Solo un capítulo más y me acuesto. / 알았어, 알았어. 한 편만 더 보고 잘게. / neutral
+12 B: Eso dije yo **hace tres años**. / 나도 3년 전에 그렇게 말했지. / teasing
+표현: lo mejor = la parte más buena / 제일 재밌는 부분
+표현: un santo = una persona buenísima / 천사 같은 사람
+표현: me he perdido = ya no entiendo la historia / 헷갈린다
+표현: presta atención = mira y escucha bien / 집중해
+표현: hace tres años = tres años antes de hoy / 3년 전에
+받아쓰기: 3,11
+녹음: 12
+# l2_work_05 | L2 | work | 새 회사 첫 발표 | 아침, 회의실 | Jefa(질문이 날카로운 팀장) | polite
+1 B: Buenos días. Puede comenzar **cuando quiera**. / 좋은 아침이에요. 준비되면 시작하세요. / polite
+2 A: Gracias. Voy a presentar una idea para la empresa. / 감사합니다. 회사를 위한 아이디어를 발표하겠습니다. / polite
+3 B: Adelante. Tenemos veinte minutos. / 시작하세요. 20분 있습니다. / neutral
+4 A: Quiero crear un servicio nuevo para clientes jóvenes. / 젊은 고객을 위한 새 서비스를 만들고 싶습니다. / cheerful
+5 B: ¿Y cuánto cuesta? Porque este negocio no tiene un millón. / 비용은요? 우리 사업에 백만 유로는 없으니까요. / stiff
+6 A: Muy poco. Solo necesito información y dos personas. / 아주 적습니다. 정보와 사람 둘만 있으면 됩니다. / polite
+7 B: ¿Quién responde si sale mal? / 잘못되면 누가 책임지죠? / stiff
+8 A: Yo. Es una decisión personal. **Me hago responsable**. / 접니다. 제 개인적인 결정입니다. 제가 책임지겠습니다. / polite
+9 B: ¿Y la seguridad de los datos? Hay que mantenerla. / 데이터 보안은요? 유지해야 합니다. / worried
+10 A: Está pensado. Aquí tiene el plan, punto por punto. / 생각해 뒀습니다. 여기 계획이 항목별로 있습니다. / cheerful
+11 B: Bien. Me gusta. Pero cobra usted lo mismo, **¿está claro?** / 좋아요. 마음에 드네요. 하지만 월급은 그대로예요, 알겠죠? / amused
+12 A: Clarísimo. **Con probar** me basta. / 아주 잘 알겠습니다. 해 볼 수 있는 것만으로 충분합니다. / cheerful
+표현: cuando quiera = en el momento que usted elija / 준비되면, 원하실 때
+표현: adelante = empiece, siga / 시작하세요
+표현: me hago responsable = si sale mal, la culpa es mía / 제가 책임지겠습니다
+표현: punto por punto = una cosa después de otra, con orden / 항목별로
+표현: está claro = ¿lo ha entendido? / 알겠죠?
+표현: con probar me basta = solo quiero intentarlo / 해 보는 것만으로 충분해요
+받아쓰기: 3,6
+녹음: 11
+# l2_shop_03 | L2 | shop | 잃어버린 지갑을 찾음 | 오후, 지하철 분실물 센터 | Guardia(무뚝뚝하지만 친절한 직원) | polite
+1 A: Perdone. Esta mañana desapareció mi cartera en el metro. / 실례합니다. 오늘 아침에 지하철에서 지갑이 없어졌어요. / worried
+2 B: Quieto ahí un momento. ¿De qué color es? / 거기 잠깐 계세요. 무슨 색이죠? / stiff
+3 A: Negra. Dentro hay una foto de un perro. / 검은색요. 안에 강아지 사진이 있어요. / neutral
+4 B: A ver… Un muchacho entregó una negra hace una hora. / 어디 보자… 한 시간 전에 어떤 청년이 검은 걸 하나 맡겼어요. / neutral
+5 A: ¿En serio? ¿Me la puede mostrar? / 정말요? 보여 주실 수 있나요? / excited
+6 B: Primero tiene que decirme su nombre. **Son las normas**. / 먼저 성함을 말씀하셔야 해요. 규정입니다. / stiff
+7 A: {name}. Y el perro de la foto se llama Coco. / {name}입니다. 사진 속 강아지 이름은 코코고요. / cheerful
+8 B: Correcto. Es la suya. Firme aquí para recogerla. / 맞네요. 본인 것입니다. 찾아가시려면 여기 서명하세요. / cheerful
+9 A: No sé cómo agradecérselo. ¿Está todo el dinero? / 어떻게 감사드려야 할지 모르겠어요. 돈은 다 있나요? / gentle
+10 B: Todo. El chaval no quiso ni dejar su teléfono. / 전부요. 그 청년은 전화번호도 안 남기려 했어요. / gentle
+11 A: Qué pena. Quería darle las gracias. **Queda gente buena**. / 아쉽네요. 고맙다고 하고 싶었는데. 아직 좋은 사람들이 있네요. / gentle
+12 B: Más de la que parece. Y **tenga más cuidado** la próxima vez. / 생각보다 많아요. 그리고 다음엔 좀 더 조심하세요. / amused
+표현: son las normas = así hay que hacerlo aquí / 규정이에요
+표현: es la suya = esta cosa es de usted / 본인 것입니다
+표현: no sé cómo agradecérselo = muchísimas gracias / 어떻게 감사드려야 할지
+표현: queda gente buena = todavía hay personas buenas / 아직 좋은 사람들이 있어
+표현: tenga más cuidado = ponga más atención / 좀 더 조심하세요
+받아쓰기: 3,5
+녹음: 11
+# l2_taste_05 | L2 | taste | 연극을 보고 나서 | 밤, 극장 앞 | Marta(연극을 좋아하는 상대) | casual
+1 B: ¿Qué te ha parecido la obra? / 연극 어땠어? / cheerful
+2 A: La verdad, no he comprendido ni la mitad. / 솔직히 절반도 이해 못 했어. / flustered
+3 B: ¿No? Si era una historia real, muy sencilla. / 그래? 실화에다가 아주 단순한 얘기였는데. / surprised
+4 A: Al principio sí. Pero el resto… ¿por qué lloraba la actriz? / 처음엔 그랬지. 근데 나머지는… 그 여배우는 왜 울었어? / worried
+5 B: Porque descubre que su verdadero padre era el vecino. / 진짜 아버지가 이웃이었다는 걸 알게 되니까. / amused
+6 A: ¡Ah! Ahora todo **tiene sentido**. Yo pensaba que era su novio. / 아! 이제 다 말이 되네. 난 남자친구인 줄 알았어. / surprised
+7 B: Madre mía. Has visto una obra distinta a la mía. / 세상에. 넌 나랑 다른 연극을 봤구나. / amused
+8 A: Pero la actriz es una estrella, eso sí lo vi. / 근데 그 배우가 스타라는 건, 그건 봤어. / cheerful
+9 B: ¿Te interesa el teatro o solo has venido por mí? / 연극에 관심이 있는 거야, 아니면 나 때문에 온 거야? / teasing
+10 A: **Las dos cosas**. Bueno… más por ti. / 둘 다. 음… 너 때문인 게 더 커. / shy
+11 B: Qué lindo. La próxima vez **te lo cuento antes**. / 귀엽네. 다음엔 미리 얘기해 줄게. / gentle
+12 A: O repetimos esta, y **me la explicas** al fondo. / 아니면 이걸 한 번 더 보자, 맨 뒷자리에서 네가 설명해 주고. / teasing
+표현: qué te ha parecido = ¿te ha gustado o no? / 어땠어?
+표현: tiene sentido = ahora se entiende / 말이 돼
+표현: las dos cosas = una y también la otra / 둘 다
+표현: te lo cuento antes = te digo de qué va antes de entrar / 미리 얘기해 줄게
+표현: me la explicas = me dices qué pasa en la obra / 네가 설명해 줘
+받아쓰기: 2,9
+녹음: 7
+# l2_friends_08 | L2 | friends | 자전거 벌금 | 낮, 길에서 | Javi(방금 단속에 걸린 친구) | casual
+1 B: No te lo vas a creer. Me ha pillado un guardia. / 못 믿을걸. 나 단속 경찰한테 걸렸어. / annoyed
+2 A: ¿Por qué? ¿Qué has hecho ahora? / 왜? 이번엔 또 뭘 했는데? / amused
+3 B: Nada. Ir en bici por donde no se permite. / 아무것도. 다니면 안 되는 데서 자전거 탔을 뿐이야. / flustered
+4 A: O sea, que sí has hecho algo. **Es la ley**. / 그러니까, 뭘 하긴 했네. 법이 그래. / teasing
+5 B: ¡Pero no había ninguna señal! Tengo derecho a saberlo. / 근데 표지판이 하나도 없었어! 난 알 권리가 있다고. / annoyed
+6 A: ¿Se lo has dicho así al guardia? / 경찰한테 그렇게 말했어? / worried
+7 B: Con respeto. Pero él lo negaba todo. / 정중하게. 근데 다 아니라고 하더라. / annoyed
+8 A: ¿Y cuánto tienes que pagar? / 얼마 내야 해? / neutral
+9 B: Cien euros. Ni que fuera un asunto de cárcel. / 100유로. 무슨 감옥 갈 일도 아니고. / sad
+10 A: Tranquilo. Mi prima es abogada. **Algo se puede hacer**. / 걱정 마. 내 사촌이 변호사야. 뭔가 방법이 있을 거야. / gentle / F: Tranquila. Mi prima es abogada. **Algo se puede hacer**.
+11 B: ¿Y me va a defender ante un juez por una bici? / 자전거 하나 때문에 판사 앞에서 날 변호해 준다고? / amused
+12 A: No. Pero reconoce las multas mal hechas. **Me debes una**. / 아니. 근데 절차가 잘못된 벌금은 알아봐. 너 나한테 하나 빚졌다. / teasing
+표현: no te lo vas a creer = es increíble lo que te voy a contar / 못 믿을걸
+표현: es la ley = hay que hacerlo así, lo dice la norma / 법이 그래
+표현: tengo derecho a = nadie me lo puede negar / 난 ~할 권리가 있어
+표현: algo se puede hacer = hay alguna manera de arreglarlo / 방법이 있을 거야
+표현: me debes una = yo te ayudo hoy, tú otro día / 너 나한테 하나 빚졌어
+받아쓰기: 2,8
+녹음: 9

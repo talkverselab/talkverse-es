@@ -1,0 +1,181 @@
+{
+ "id": "l2_meet_02",
+ "level": "L2",
+ "theme": "meet",
+ "title": "발코니의 담배 연기",
+ "scene": "저녁, 발코니 너머",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vecino"
+ },
+ "partner_note": "옆집 발코니의 이웃",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "le importa si",
+   "def": "¿está bien si…?",
+   "ko": "~해도 괜찮을까요?"
+  },
+  {
+   "es": "entra todo",
+   "def": "pasa todo adentro",
+   "ko": "다 들어와요"
+  },
+  {
+   "es": "hablando se entiende la gente",
+   "def": "si hablamos, se arregla",
+   "ko": "말로 하면 다 통해요"
+  },
+  {
+   "es": "no hacía falta",
+   "def": "no era necesario",
+   "ko": "그럴 필요 없었는데"
+  },
+  {
+   "es": "me faltaba",
+   "def": "no tenía",
+   "ko": "~가 없었어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone, vecino. ¿Le importa si le digo una cosa?",
+   "ko": "저기요, 이웃분. 한 말씀 드려도 될까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Perdone, vecino.",
+    "¿Le importa si le digo una cosa?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Claro que no. ¿Ocurre algo?",
+   "ko": "그럼요. 무슨 일 있어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Claro que no.",
+    "¿Ocurre algo?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es por el humo. Cuando fuma, **entra todo** en mi casa.",
+   "ko": "연기 때문에요. 담배 피우시면 연기가 다 우리 집으로 들어와요.",
+   "emotion": "polite",
+   "chunks": [
+    "Es por el humo.",
+    "Cuando fuma,",
+    "entra todo en mi casa."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vaya, no tenía ni idea. Según mi mujer, fumo muy poquito.",
+   "ko": "저런, 전혀 몰랐네요. 집사람 말로는 내가 아주 조금 피운다던데.",
+   "emotion": "flustered",
+   "chunks": [
+    "Vaya,",
+    "no tenía ni idea.",
+    "Según mi mujer,",
+    "fumo muy poquito."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Incluso un poquito se nota. Tengo la ropa fuera.",
+   "ko": "조금이라도 티가 나요. 빨래를 밖에 널어 두거든요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Incluso un poquito se nota.",
+    "Tengo la ropa fuera."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tiene razón. No es modo de tratar a un vecino.",
+   "ko": "맞는 말이에요. 이웃한테 이러면 안 되죠.",
+   "emotion": "sad",
+   "chunks": [
+    "Tiene razón.",
+    "No es modo de tratar a un vecino."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "No quiero que resulte un problema entre nosotros.",
+   "ko": "이게 우리 사이에 문제가 되는 건 원치 않아요.",
+   "emotion": "worried",
+   "chunks": [
+    "No quiero que resulte un problema entre nosotros."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qué va. Somos humanos, **hablando se entiende la gente**.",
+   "ko": "무슨요. 우리도 사람인데, 말로 하면 다 통하죠.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Qué va.",
+    "Somos humanos,",
+    "hablando se entiende la gente."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. ¿Podría fumar en la otra ventana?",
+   "ko": "감사합니다. 다른 쪽 창에서 피워 주실 수 있을까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Gracias.",
+    "¿Podría fumar en la otra ventana?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Mejor aún: lo dejo. El médico me lo manda desde hace años.",
+   "ko": "더 좋은 방법이 있어요. 끊을게요. 의사가 몇 년째 끊으라고 하거든요.",
+   "emotion": "amused",
+   "chunks": [
+    "Mejor aún: lo dejo.",
+    "El médico me lo manda desde hace años."
+   ],
+   "hook": true
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿De verdad? No hacía falta tanto.",
+   "ko": "정말요? 그렇게까지는 안 하셔도 되는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿De verdad?",
+    "No hacía falta tanto."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sí hacía. **Me faltaba** alguien que me lo pidiera con educación.",
+   "ko": "해야 했어요. 이렇게 정중하게 부탁하는 사람이 없었을 뿐이죠.",
+   "emotion": "gentle",
+   "chunks": [
+    "Sí hacía.",
+    "Me faltaba alguien que me lo pidiera con educación."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

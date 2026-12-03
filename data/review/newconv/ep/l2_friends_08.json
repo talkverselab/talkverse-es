@@ -1,0 +1,179 @@
+{
+ "id": "l2_friends_08",
+ "level": "L2",
+ "theme": "friends",
+ "title": "자전거 벌금",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "방금 단속에 걸린 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no te lo vas a creer",
+   "def": "es increíble lo que te voy a contar",
+   "ko": "못 믿을걸"
+  },
+  {
+   "es": "es la ley",
+   "def": "hay que hacerlo así, lo dice la norma",
+   "ko": "법이 그래"
+  },
+  {
+   "es": "tengo derecho a",
+   "def": "nadie me lo puede negar",
+   "ko": "난 ~할 권리가 있어"
+  },
+  {
+   "es": "algo se puede hacer",
+   "def": "hay alguna manera de arreglarlo",
+   "ko": "방법이 있을 거야"
+  },
+  {
+   "es": "me debes una",
+   "def": "yo te ayudo hoy, tú otro día",
+   "ko": "너 나한테 하나 빚졌어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "No te lo vas a creer. Me ha pillado un guardia.",
+   "ko": "못 믿을걸. 나 단속 경찰한테 걸렸어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "No te lo vas a creer.",
+    "Me ha pillado un guardia."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Por qué? ¿Qué has hecho ahora?",
+   "ko": "왜? 이번엔 또 뭘 했는데?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Por qué?",
+    "¿Qué has hecho ahora?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nada. Ir en bici por donde no se permite.",
+   "ko": "아무것도. 다니면 안 되는 데서 자전거 탔을 뿐이야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Nada.",
+    "Ir en bici por donde no se permite."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "O sea, que sí has hecho algo. **Es la ley**.",
+   "ko": "그러니까, 뭘 하긴 했네. 법이 그래.",
+   "emotion": "teasing",
+   "chunks": [
+    "O sea,",
+    "que sí has hecho algo.",
+    "Es la ley."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¡Pero no había ninguna señal! Tengo derecho a saberlo.",
+   "ko": "근데 표지판이 하나도 없었어! 난 알 권리가 있다고.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¡Pero no había ninguna señal!",
+    "Tengo derecho a saberlo."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Se lo has dicho así al guardia?",
+   "ko": "경찰한테 그렇게 말했어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Se lo has dicho así al guardia?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Con respeto. Pero él lo negaba todo.",
+   "ko": "정중하게. 근데 다 아니라고 하더라.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Con respeto.",
+    "Pero él lo negaba todo."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y cuánto tienes que pagar?",
+   "ko": "얼마 내야 해?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y cuánto tienes que pagar?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cien euros. Ni que fuera un asunto de cárcel.",
+   "ko": "100유로. 무슨 감옥 갈 일도 아니고.",
+   "emotion": "sad",
+   "chunks": [
+    "Cien euros.",
+    "Ni que fuera un asunto de cárcel."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tranquilo. Mi prima es abogada. **Algo se puede hacer**.",
+   "ko": "걱정 마. 내 사촌이 변호사야. 뭔가 방법이 있을 거야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tranquilo.",
+    "Mi prima es abogada.",
+    "Algo se puede hacer."
+   ],
+   "tl_f": "Tranquila. Mi prima es abogada. **Algo se puede hacer**."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Y me va a defender ante un juez por una bici?",
+   "ko": "자전거 하나 때문에 판사 앞에서 날 변호해 준다고?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y me va a defender ante un juez por una bici?"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "No. Pero reconoce las multas mal hechas. **Me debes una**.",
+   "ko": "아니. 근데 절차가 잘못된 벌금은 알아봐. 너 나한테 하나 빚졌다.",
+   "emotion": "teasing",
+   "chunks": [
+    "No.",
+    "Pero reconoce las multas mal hechas.",
+    "Me debes una."
+   ]
+  }
+ ],
+ "draft": "claude"
+}
