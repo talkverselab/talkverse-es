@@ -5,7 +5,7 @@ import 'package:spanish_universe/services/curriculum_plan.dart';
 import 'package:spanish_universe/services/curriculum_service.dart';
 import 'package:spanish_universe/services/dialogue_service.dart';
 
-/// 잠금 경계(PAYWALL_SPEC §2·§5): 1단계 열림 · 2단계 잠김 · 이용권 있으면 열림.
+/// 잠금 경계(PAYWALL_SPEC §2·§5, 2026-12-03 개정): 1단계 절반 · 그 뒤 다섯 편씩 열림 · 이용권 있으면 모두 열림.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -23,18 +23,18 @@ void main() {
     expect(p.freeSenseLevels, 5);
   });
 
-  test('이용권 없음: 1단계 열림 · 2단계 이상 잠김 · 1단계 편 열림 · 2단계 편 잠김 · 언어감각 S5 까지 열림', () {
+  test('이용권 없음: 1단계 절반 · 그 뒤 단계 다섯 편씩 열림(편 파일의 free 표시) · 언어감각 S5 까지 열림', () {
     Entitlement.premiumOverride = false;
-    expect(Entitlement.levelLocked('1'), isFalse);
-    for (final lv in ['2', '3', '4', '5']) {
-      expect(Entitlement.levelLocked(lv), isTrue, reason: lv);
-    }
     final ds = DialogueService.instance;
-    final s1 = CurriculumService.instance.stages.first.dialogueIds.map(ds.byId).whereType<Dialogue>();
-    final s2 = CurriculumService.instance.stages[1].dialogueIds.map(ds.byId).whereType<Dialogue>();
-    expect(s1, isNotEmpty);
-    expect(s1.every((d) => !Entitlement.dialogueLocked(d)), isTrue);
-    expect(s2.every(Entitlement.dialogueLocked), isTrue);
+    expect(ds.hasFreeMarks, isTrue);
+    final stages = CurriculumService.instance.stages;
+    for (var i = 0; i < stages.length; i++) {
+      final eps = stages[i].dialogueIds.map(ds.byId).whereType<Dialogue>().toList();
+      final open = eps.where((d) => !Entitlement.dialogueLocked(d)).length;
+      expect(open, i == 0 ? (eps.length + 1) ~/ 2 : 5, reason: '${i + 1}단계');
+      expect(eps.any(Entitlement.dialogueLocked), isTrue, reason: '${i + 1}단계');
+      expect(Entitlement.levelLocked(stages[i].key), isFalse); // 무료 편이 있는 단계는 들어갈 수 있다
+    }
     expect(Entitlement.senseLevelLocked(4), isFalse);
     expect(Entitlement.senseLevelLocked(5), isTrue);
   });

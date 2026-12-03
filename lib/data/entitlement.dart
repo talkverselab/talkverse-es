@@ -28,16 +28,19 @@ class Entitlement {
 
   static CurriculumPlan get _plan => CurriculumService.instance.plan;
 
-  /// 커리큘럼 단계(또는 단계 JSON 이 없을 때의 회화 레벨)가 잠겼나.
+  /// 커리큘럼 단계(또는 단계 JSON 이 없을 때의 회화 레벨)가 잠겼나 — 무료 편이 하나도 없는 단계가 잠긴다.
   static bool levelLocked(String lv) {
     if (premium) return false;
     final svc = CurriculumService.instance;
+    if (DialogueService.instance.hasFreeMarks) return !svc.levelList(lv).any((d) => d.free);
     if (svc.usesStages) return !(svc.stages.where((s) => s.key == lv).firstOrNull?.free ?? false);
     return !(lv == 'R0' || lv == 'R1');
   }
 
-  /// 회화 편이 무료인가 — 무료 단계에 든 편(단계 JSON 이 없으면 R0·R1).
+  /// 회화 편이 무료인가(PAYWALL_SPEC §2, 2026-12-03 개정) — 편 파일의 `free` 표시: L0 전부 · 첫 단계 절반 · 그 뒤 단계는 다섯 편씩.
+  /// 표시가 하나도 없는 옛 원고면 무료 단계에 든 편(단계 JSON 이 없으면 R0·R1).
   static bool dialogueFree(Dialogue d) {
+    if (DialogueService.instance.hasFreeMarks) return d.free;
     final stages = CurriculumService.instance.stages;
     if (stages.isNotEmpty) return stages.any((s) => s.free && s.dialogueIds.contains(d.id));
     return d.region == 'R0' || d.region == 'R1';

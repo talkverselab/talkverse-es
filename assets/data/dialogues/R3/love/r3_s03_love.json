@@ -1,5 +1,6 @@
 {
  "id": "r3_s03_love",
+ "free": true,
  "region": "R3",
  "stage": 3,
  "source": "r1_s03_love",

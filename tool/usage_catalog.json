@@ -42,22 +42,22 @@
   },
   {
    "page": "r1_s08_culture",
-   "tier": "free",
+   "tier": "pro",
    "title": "동네 챔피언"
   },
   {
    "page": "r1_s02_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "아픈 사람 어디 있게"
   },
   {
    "page": "r1_s04_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "다 좋아한다며"
   },
   {
    "page": "r1_s10_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "어제 경기"
   },
   {
@@ -67,7 +67,7 @@
   },
   {
    "page": "r1_s07_life",
-   "tier": "free",
+   "tier": "pro",
    "title": "분홍색 하루"
   },
   {
@@ -77,27 +77,27 @@
   },
   {
    "page": "r1_s03_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "여섯 시의 손님"
   },
   {
    "page": "r1_s05_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "책 속의 편지"
   },
   {
    "page": "r1_s09_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "세 번째 옷"
   },
   {
    "page": "r1_s06_travel",
-   "tier": "free",
+   "tier": "pro",
    "title": "톨레도행 열차"
   },
   {
    "page": "r2_s04_friends",
-   "tier": "pro",
+   "tier": "free",
    "title": "오 분만"
   },
   {
@@ -112,12 +112,12 @@
   },
   {
    "page": "r2_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "「Sí, sí」의 대가"
   },
   {
    "page": "r2_s03_life",
-   "tier": "pro",
+   "tier": "free",
    "title": "파에야 2인분"
   },
   {
@@ -127,7 +127,7 @@
   },
   {
    "page": "r2_s01_love",
-   "tier": "pro",
+   "tier": "free",
    "title": "책 속의 번호"
   },
   {
@@ -142,7 +142,7 @@
   },
   {
    "page": "r2_s02_travel",
-   "tier": "pro",
+   "tier": "free",
    "title": "사진 한 장만"
   },
   {
@@ -157,17 +157,17 @@
   },
   {
    "page": "r3_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "삼 년째 한 시간 일찍"
   },
   {
    "page": "r3_s02_friends",
-   "tier": "pro",
+   "tier": "free",
    "title": "아픈 사람들 어디 있게"
   },
   {
    "page": "r3_s04_friends",
-   "tier": "pro",
+   "tier": "free",
    "title": "다 좋아한다면서요"
   },
   {
@@ -177,7 +177,7 @@
   },
   {
    "page": "r3_s01_life",
-   "tier": "pro",
+   "tier": "free",
    "title": "그 방들의 주인"
   },
   {
@@ -187,7 +187,7 @@
   },
   {
    "page": "r3_s03_love",
-   "tier": "pro",
+   "tier": "free",
    "title": "여섯 시의 손님들"
   },
   {
@@ -207,12 +207,12 @@
   },
   {
    "page": "r4_g05_culture",
-   "tier": "pro",
+   "tier": "free",
    "title": "미술관 벤치"
   },
   {
    "page": "r4_g04_friends",
-   "tier": "pro",
+   "tier": "free",
    "title": "추로스 도둑"
   },
   {
@@ -227,7 +227,7 @@
   },
   {
    "page": "r4_g01_love",
-   "tier": "pro",
+   "tier": "free",
    "title": "마지막 장"
   },
   {
@@ -247,12 +247,12 @@
   },
   {
    "page": "r4_g02_travel",
-   "tier": "pro",
+   "tier": "free",
    "title": "도착하면 문자해"
   },
   {
    "page": "r4_g03_work",
-   "tier": "pro",
+   "tier": "free",
    "title": "금요일을 청하다"
   },
   {
@@ -267,7 +267,7 @@
   },
   {
    "page": "r5_t05_friends",
-   "tier": "pro",
+   "tier": "free",
    "title": "맑음, 한때 우박"
   },
   {
@@ -277,12 +277,12 @@
   },
   {
    "page": "r5_t01_life",
-   "tier": "pro",
+   "tier": "free",
    "title": "오늘 오후 열두 팀"
   },
   {
    "page": "r5_t03_life",
-   "tier": "pro",
+   "tier": "free",
    "title": "39도의 진실"
   },
   {
@@ -292,7 +292,7 @@
   },
   {
    "page": "r5_t04_love",
-   "tier": "pro",
+   "tier": "free",
    "title": "질투 아니야"
   },
   {
@@ -307,7 +307,7 @@
   },
   {
    "page": "r5_t02_work",
-   "tier": "pro",
+   "tier": "free",
    "title": "샌드위치 백 개"
   },
   {

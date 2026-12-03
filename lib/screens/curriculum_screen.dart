@@ -345,7 +345,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final lv = _st.level!;
     final opts = _svc.pickOptions;
     if (!opts.contains(_pickCount)) _pickCount = opts[opts.length ~/ 2]; // 서버가 고를 개수를 바꾼 단계
-    final list = _svc.levelList(lv);
+    final list = _svc.levelList(lv).where((d) => !Entitlement.dialogueLocked(d)).toList(); // 이용권이 없으면 무료 편만 고른다
     final passed = _st.passedDialogues.toSet();
     final doneLevel = _svc.levelDone(lv);
     final next = _svc.nextLevel(lv);

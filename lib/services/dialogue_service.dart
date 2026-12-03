@@ -75,6 +75,9 @@ class Dialogue {
   final Map<String, String> genders; // A → male|female (데이터에 정해진 성별)
   final List<DialogueTurn> turns;
   final String? art;
+
+  /// 이용권 없이 열리는 편(편 파일의 `free` — 서버 원고로 바꿀 수 있다).
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -87,6 +90,7 @@ class Dialogue {
     required this.genders,
     required this.turns,
     this.art,
+    this.free = false,
   });
   factory Dialogue.fromJson(Map<String, dynamic> j, {bool female = false}) {
     final sp = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v'));
@@ -105,6 +109,7 @@ class Dialogue {
       genders: g,
       turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>, female: female)).toList(),
       art: j['art'] as String?,
+      free: j['free'] == true,
     );
   }
 
@@ -229,6 +234,9 @@ class DialogueService {
 
   Dialogue? byId(String id) => _byId[id];
   List<Dialogue> get all => _byId.values.toList();
+
+  /// 편 파일에 무료 표시가 하나라도 있나(없으면 옛 방식: 무료 단계의 편).
+  bool get hasFreeMarks => _byId.values.any((d) => d.free);
 
   List<Dialogue> list({String? region, String? island}) {
     final out = _byId.values.where((d) => (region == null || d.region == region) && (island == null || d.island == island)).toList();

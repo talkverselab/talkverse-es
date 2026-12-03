@@ -4,6 +4,7 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '회화·커리큘럼의 모든 편': 'All dialogue and curriculum episodes',
   '자주 쓰는 문장': 'Everyday sentences',
   '하루 20문장 · 누적 복습': '20 a day · cumulative review',
   '스페인어 화자가 정말 많이 쓰는 문장이에요. 하루 20문장, 다음 날부터는 앞의 문장을 모두 다시 말해 봐요.': 'Sentences Spanish speakers really use all the time. 20 a day; from the next day, say all the earlier ones again.',
@@ -502,6 +503,7 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '회화·커리큘럼의 모든 편': '会話・カリキュラムのすべての回',
   '자주 쓰는 문장': 'よく使う文',
   '하루 20문장 · 누적 복습': '1日20文・累積復習',
   '스페인어 화자가 정말 많이 쓰는 문장이에요. 하루 20문장, 다음 날부터는 앞의 문장을 모두 다시 말해 봐요.': 'スペイン語話者が本当によく使う文です。1日20文、翌日からは前の文をすべてもう一度言ってみます。',
@@ -989,6 +991,7 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '회화·커리큘럼의 모든 편': '全部对话与课程篇目',
   '자주 쓰는 문장': '常用句子',
   '하루 20문장 · 누적 복습': '每天20句 · 累计复习',
   '스페인어 화자가 정말 많이 쓰는 문장이에요. 하루 20문장, 다음 날부터는 앞의 문장을 모두 다시 말해 봐요.': '这些是西班牙语使用者真正常说的句子。每天20句，从第二天起把前面的句子全部再说一遍。',
