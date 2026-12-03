@@ -4,6 +4,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../widgets/locked_view.dart';
 import '../data/entitlement.dart';
 import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
@@ -84,7 +85,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !Entitlement.dialogueLocked(d)).toList();
+    if (ds.isEmpty) return Entitlement.showPaywall(context);
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -119,7 +121,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final seed = DateTime.now().millisecondsSinceEpoch;
     for (final r in due) {
       final d = DialogueService.instance.byId(r.dialogueId);
-      if (d == null) continue;
+      if (d == null || Entitlement.dialogueLocked(d)) continue; // 잠긴 편의 줄은 복습에도 나오지 않는다
       qs.addAll(buildQuestions(d, limit: 1, pool: _svc.levelList(d.region), seed: seed, onlyTurns: {r.turn}));
     }
     if (qs.isEmpty) {
@@ -510,6 +512,8 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // 잠금은 편을 여는 화면에서 — 전에 만든 코스에 지금은 잠긴 편이 들어 있어도 본문이 열리지 않는다(2026-12-03).
+    if (Entitlement.dialogueLocked(widget.dialogue)) return LockedView(title: '${widget.dialogue.emoji} ${widget.dialogue.title}');
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

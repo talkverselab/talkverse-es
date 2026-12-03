@@ -1,4 +1,9 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:spanish_universe/screens/curriculum_screen.dart';
+import 'package:spanish_universe/screens/dialogue_card_screen.dart';
+import 'package:spanish_universe/screens/dialogue_screen.dart';
+import 'package:spanish_universe/widgets/locked_view.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:spanish_universe/data/entitlement.dart';
 import 'package:spanish_universe/services/curriculum_plan.dart';
@@ -37,6 +42,16 @@ void main() {
     }
     expect(Entitlement.senseLevelLocked(4), isFalse);
     expect(Entitlement.senseLevelLocked(5), isTrue);
+  });
+
+  testWidgets('잠긴 편은 여는 화면에서 막힌다 — 회화 화면·카드·커리큘럼 연습 어느 길로 들어가도 본문 대신 자물쇠 안내', (t) async {
+    Entitlement.premiumOverride = false;
+    final d = DialogueService.instance.all.firstWhere((d) => !d.free);
+    for (final w in <Widget>[DialogueScreen(dialogue: d), DialogueCardScreen(dialogue: d), CurriculumPracticeScreen(dialogue: d)]) {
+      await t.pumpWidget(MaterialApp(home: w));
+      expect(find.byType(LockedView), findsOneWidget, reason: '${w.runtimeType}');
+      await t.pumpWidget(const SizedBox());
+    }
   });
 
   test('이용권 있음: 모두 열림', () {
