@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/embed_env.dart';
+import '../data/entitlement.dart';
 import 'curriculum_plan.dart';
 import 'dialogue_service.dart';
 
@@ -198,6 +199,7 @@ class CurriculumState {
     if (s >= passPercent) {
       c.passedAt = today;
       for (final id in c.dialogueIds) {
+        if (!openDialogueId(id)) continue; // 잠긴 편은 통과로 적지 않는다(이용권을 사면 그때 배운다)
         if (!passedDialogues.contains(id)) passedDialogues.add(id);
       }
       return true;
@@ -263,6 +265,12 @@ List<CurQuestion> buildQuestions(Dialogue d, {required int limit, List<Dialogue>
 int examPerDialogue(int dialogues) => dialogues <= 0 ? 0 : max(3, min(10, 30 ~/ dialogues));
 
 /// 추천으로 채우기: 아직 통과·선택 안 한 편에서 주제가 겹치지 않게 돌아가며.
+/// 지금 열 수 있는 편인가 — 잠긴 것으로 확인된 편만 false(목록에 없는 id 는 막지 않는다).
+bool openDialogueId(String id) {
+  final d = DialogueService.instance.byId(id);
+  return d == null || !Entitlement.dialogueLocked(d);
+}
+
 List<String> recommend(List<Dialogue> levelList, Set<String> passed, Set<String> picked, int count) {
   final left = levelList.where((d) => !passed.contains(d.id) && !picked.contains(d.id)).toList();
   final byIsland = <String, List<Dialogue>>{};
@@ -370,8 +378,9 @@ class CurriculumService {
   List<Dialogue> levelList([String? level]) {
     final lv = level ?? state.level;
     final st = _stage(lv);
-    if (st != null) return [for (final id in st.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
-    return DialogueService.instance.list(region: lv);
+    // 이용권이 없으면 열 수 있는 편만 — 고르기·추천·연습·시험·단계 완료를 모두 이 편들로 센다(2026-12-03, 이용권을 사면 전편).
+    final all = st != null ? [for (final id in st.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList() : DialogueService.instance.list(region: lv);
+    return all.where((d) => !Entitlement.dialogueLocked(d)).toList();
   }
 
   /// 레벨의 편을 모두 통과했나.

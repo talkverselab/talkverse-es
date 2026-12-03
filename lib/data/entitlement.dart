@@ -32,7 +32,7 @@ class Entitlement {
   static bool levelLocked(String lv) {
     if (premium) return false;
     final svc = CurriculumService.instance;
-    if (DialogueService.instance.hasFreeMarks) return !svc.levelList(lv).any((d) => d.free);
+    if (DialogueService.instance.hasFreeMarks) return svc.levelList(lv).isEmpty; // levelList = 열 수 있는 편
     if (svc.usesStages) return !(svc.stages.where((s) => s.key == lv).firstOrNull?.free ?? false);
     return !(lv == 'R0' || lv == 'R1');
   }

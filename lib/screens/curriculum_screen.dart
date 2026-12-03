@@ -297,7 +297,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    // 코스에 든 편 가운데 지금 열 수 있는 편만 — 시험도 이 편들을 모두 연습하면 열린다.
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !Entitlement.dialogueLocked(d)).toList();
+    final examReady = ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id));
     final lv = _st.level!;
     return [
       Row(children: [
@@ -328,9 +330,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: examReady ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPercent]) : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(examReady ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPercent]) : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
@@ -347,7 +349,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final lv = _st.level!;
     final opts = _svc.pickOptions;
     if (!opts.contains(_pickCount)) _pickCount = opts[opts.length ~/ 2]; // 서버가 고를 개수를 바꾼 단계
-    final list = _svc.levelList(lv).where((d) => !Entitlement.dialogueLocked(d)).toList(); // 이용권이 없으면 무료 편만 고른다
+    final list = _svc.levelList(lv); // 이용권이 없으면 열 수 있는 편만 들어 있다
     final passed = _st.passedDialogues.toSet();
     final doneLevel = _svc.levelDone(lv);
     final next = _svc.nextLevel(lv);
