@@ -6,7 +6,7 @@ import json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 T = ROOT.parent / '_shared/menu'
-SKIP = {'일'}  # 이 앱에서 「일」은 일요일 줄임 하나뿐(achievement_desk) — 표의 값은 work 라서 원고 번역을 둔다(uk 에 알림)
+SKIP = {'일'}  # 이 앱에서 「일」은 일요일 줄임(achievement_desk) — app/es 표에 다시 들어와도 원고 번역을 둔다
 S = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
 PH = re.compile(r'\{\d+\}'); HAN = re.compile('[가-힣]')
 total = 0
