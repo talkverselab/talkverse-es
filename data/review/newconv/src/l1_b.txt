@@ -1,0 +1,168 @@
+# l1_love_04 | L1 | love | 답이 없던 사흘 | 밤, 전화 | Marta(사흘 만에 전화를 받은 상대) | casual
+1 A: ¡Por fin! Tres días sin noticias. / 드디어! 사흘 동안 소식도 없더니. / annoyed
+2 B: Perdona. **No tenía** el móvil. / 미안. 핸드폰이 없었어. / sad
+3 A: ¿Tres días sin móvil? / 사흘 동안 핸드폰이 없었다고? / surprised
+4 B: Sí. Lo tiene mi madre. / 응. 엄마가 갖고 있어. / flustered
+5 A: ¿Tu madre? **No entiendo nada**. / 너희 엄마가? 하나도 이해가 안 돼. / surprised
+6 B: Lo dejé en su casa. / 엄마 집에 두고 왔어. / shy
+7 A: Vale. Entonces, ¿quién me escribe "hola"? / 그래. 그럼 나한테 "안녕" 보낸 건 누구야? / worried
+8 B: **Ay, no**… Es mi madre. / 아, 안 돼… 우리 엄마야. / flustered
+9 A: Pues dice que soy muy guapo. / 근데 나보고 엄청 잘생겼대. / amused / F: Pues dice que soy muy guapa.
+10 B: **¡Mamá!** / 엄마! / shout
+표현: por fin = después de esperar mucho / 드디어
+표현: no entiendo nada = no sé qué pasa / 하나도 모르겠어
+표현: ay, no = lo dices cuando pasa algo malo / 아, 안 돼
+표현: no tenía = antes no tenía / 없었어
+받아쓰기: 3,5
+녹음: 8
+# l1_love_05 | L1 | love | 질투 아닌 척하기 | 저녁, 바 테이블 | Marta(눈치 빠른 상대) | casual
+1 B: ¿Quién es esa chica? / 저 여자 누구야? / neutral / F: ¿Quién es ese chico?
+2 A: ¿Quién? Ah, es una amiga. / 누구? 아, 친구야. / neutral / F: ¿Quién? Ah, es un amigo.
+3 B: Te mira mucho. / 너를 많이 쳐다보네. / stiff
+4 A: ¿Estás celosa? / 질투해? / teasing
+5 B: ¿Yo? **Para nada**. / 내가? 전혀. / stiff
+6 A: Vale. Entonces voy a hablar con ella. / 알았어. 그럼 가서 얘기 좀 하고 올게. / teasing / F: Vale. Entonces voy a hablar con él.
+7 B: **Espera**. ¿Ahora? / 잠깐. 지금? / worried
+8 A: ¿Ves? Estás celosa. / 봐. 질투하네. / amused
+9 B: No. Solo tengo… **un poco de** frío. / 아니야. 그냥… 좀 추워서 그래. / flustered
+10 A: Claro. Yo me quedo aquí. **Contigo**. / 그렇구나. 나 여기 있을게. 너랑. / gentle
+표현: para nada = no, nada / 전혀
+표현: espera = no te vayas, un momento / 잠깐만
+표현: un poco de = no mucho / 조금
+표현: contigo = con + tú / 너랑
+받아쓰기: 3,7
+녹음: 5
+# l1_friends_03 | L1 | friends | 돈 빌려 달라는 말 | 낮, 길에서 | Javi(늘 지갑이 없는 친구) | casual
+1 B: Oye, {name}. ¿Tienes dinero? / 야, {name}. 돈 있어? / shy
+2 A: Un poco. ¿Por qué? / 조금. 왜? / worried
+3 B: **Necesito** veinte euros. / 20유로가 필요해. / flustered
+4 A: ¿Otra vez? ¿Y los de ayer? / 또? 어제 건? / annoyed
+5 B: Ya no los tengo. **Es una larga historia**. / 이제 없어. 얘기하자면 길어. / sad
+6 A: Tengo tiempo. **Cuenta**. / 시간 많아. 말해 봐. / amused
+7 B: Vale… Los perdí con tu hermano. / 그래… 네 형이랑 하다가 잃었어. / flustered
+8 A: ¿Con mi hermano? ¿A qué? / 우리 형이랑? 뭐 하다가? / surprised
+9 B: A las cartas. **Es muy bueno**. / 카드 게임. 걔 진짜 잘해. / sad
+10 A: Lo sé. A mí me debe cincuenta. / 알아. 걔 나한테 50 빚졌어. / amused
+표현: necesito = tengo que tener / 필요해
+표현: es una larga historia = hay mucho que contar / 얘기하자면 길어
+표현: cuenta = dime qué pasó / 말해 봐
+표현: es muy bueno = lo hace muy bien / 진짜 잘해
+받아쓰기: 1,3
+녹음: 4
+# l1_friends_04 | L1 | friends | 친구의 새 연인 | 저녁, 전화 | Lucía(들뜬 친구) | casual
+1 B: {name}, **tengo algo que contarte**. / {name}, 너한테 할 말 있어. / excited
+2 A: ¿Bueno o malo? / 좋은 거야, 나쁜 거야? / worried
+3 B: Muy bueno. Tengo novio. / 엄청 좋은 거. 나 남자친구 생겼어. / excited
+4 A: **¡Qué bien!** ¿Lo conozco? / 잘됐다! 내가 아는 사람이야? / cheerful
+5 B: Sí… Lo conoces muy bien. / 응… 엄청 잘 알지. / shy
+6 A: ¿Quién es? ¡Dime! / 누군데? 말해! / excited
+7 B: Es Javi. / 하비야. / shy
+8 A: ¿Javi? ¿Nuestro Javi? **No me lo creo**. / 하비? 우리 하비? 못 믿겠어. / surprised
+9 B: Pues sí. Y él **tampoco** se lo cree. / 응 맞아. 걔도 못 믿겠대. / amused
+표현: tengo algo que contarte = quiero decirte una cosa / 너한테 할 말 있어
+표현: qué bien = lo dices cuando algo te gusta / 잘됐다
+표현: no me lo creo = no puedo creerlo / 못 믿겠어
+표현: tampoco = también no / ~도 아니다
+받아쓰기: 2,5
+녹음: 8
+# l1_friends_05 | L1 | friends | 이사 도와 달라기 | 토요일 아침, 전화 | Diego(이사하는 친구) | casual
+1 B: Hola. ¿Qué haces el sábado? / 여보세요. 토요일에 뭐 해? / cheerful
+2 A: Nada. ¿Por qué? / 아무것도. 왜? / neutral
+3 B: Cambio de casa. ¿**Me ayudas**? / 나 이사해. 좀 도와줄래? / shy
+4 A: ¿Tienes muchas cosas? / 짐 많아? / worried
+5 B: No, no. **Cuatro cosas**. / 아니, 아니. 몇 개 안 돼. / cheerful
+6 A: Vale. ¿A qué hora? / 알았어. 몇 시에? / neutral
+7 B: A las siete de la mañana. / 아침 일곱 시. / neutral
+8 A: ¿A las siete? **Ni hablar**. / 일곱 시? 절대 안 돼. / surprised
+9 B: Después pago yo la comida. / 끝나고 밥은 내가 살게. / gentle
+10 A: **Hecho**. Pero como mucho, ¿eh? / 콜. 근데 나 많이 먹는다? / teasing
+표현: me ayudas = ¿puedes ayudarme? / 도와줄래?
+표현: cuatro cosas = muy pocas cosas / 몇 개 안 되는 것
+표현: ni hablar = no, de ninguna manera / 절대 안 돼
+표현: hecho = vale, de acuerdo / 콜, 그러자
+받아쓰기: 1,6
+녹음: 8
+# l1_taste_01 | L1 | taste | 산이냐 바다냐 | 저녁, 집 거실 | Diego(룸메이트) | casual
+1 B: ¿Dónde vamos este año? / 올해는 어디 가? / cheerful
+2 A: Yo quiero ir al mar. / 난 바다 가고 싶어. / cheerful
+3 B: ¿Al mar? Hay mucha gente. / 바다? 사람 너무 많아. / annoyed
+4 A: ¿Y tú qué quieres? / 그럼 넌 뭐가 좋은데? / neutral
+5 B: La montaña. No hay nadie. / 산. 아무도 없잖아. / cheerful
+6 A: Claro. Porque **no hay nada**. / 그렇지. 아무것도 없으니까. / teasing
+7 B: Hay silencio. **Me encanta**. / 고요하잖아. 난 그게 너무 좋아. / gentle
+8 A: Tú hablas todo el día, Diego. / 넌 하루 종일 떠들잖아, 디에고. / amused
+9 B: **Por eso**. Allí solo me oyes tú. / 그러니까. 거기선 너만 내 말을 듣지. / teasing
+10 A: Vale. **Me quedo con** el mar. / 됐어. 난 바다로 할래. / amused
+표현: no hay nada = no hay ninguna cosa / 아무것도 없어
+표현: me encanta = me gusta mucho / 너무 좋아
+표현: por eso = esa es la razón / 그래서, 그러니까
+표현: me quedo con = prefiero, tomo esto / ~로 할래
+받아쓰기: 2,5
+녹음: 6
+# l1_taste_02 | L1 | taste | 요즘 듣는 음악 | 낮, 버스 안 | Lucía(이어폰을 한쪽 건네는 친구) | casual
+1 B: ¿Qué escuchas? / 뭐 들어? / cheerful
+2 A: Nada. Una cosa nueva. / 아무것도. 새로 나온 거. / shy
+3 B: **A ver**… ¡Pero esto es para niños! / 어디 보자… 이거 애들 노래잖아! / surprised
+4 A: Es para aprender. Hablan muy claro. / 공부하려고. 말을 아주 또박또박 해. / flustered
+5 B: Ya, ya. **Te gusta**, ¿no? / 그래, 그래. 좋아하는 거지? / teasing
+6 A: Un poco. ¿Y qué? / 조금. 그게 뭐? / annoyed
+7 B: Nada, nada. **Está muy bien**. / 아니야, 아니야. 괜찮은데 뭐. / amused
+8 A: Mira. Esta es mi favorita. / 봐. 이게 내 최애야. / excited
+9 B: ¡Esa la canto en casa! Sola… **digo**, nunca. / 그거 나 집에서 불러! 혼자… 아니, 안 불러. / flustered
+표현: a ver = quiero ver, déjame mirar / 어디 보자
+표현: te gusta = para ti es bueno / 좋아하는구나
+표현: está muy bien = es bueno / 괜찮네
+표현: digo = perdón, quiero decir otra cosa / 아니, 그러니까
+받아쓰기: 1,4
+녹음: 3
+# l1_taste_03 | L1 | taste | 영화 고르기 | 밤, 집 소파 | Diego(룸메이트) | casual
+1 A: ¿Qué vemos hoy? / 오늘 뭐 볼까? / cheerful
+2 B: **Me da igual**. Elige tú. / 난 상관없어. 네가 골라. / neutral
+3 A: Vale. ¿Una de amor? / 그래. 로맨스 어때? / cheerful
+4 B: No, de amor no. / 아니, 로맨스는 싫어. / annoyed
+5 A: ¿Una de miedo? / 공포 영화는? / neutral
+6 B: Uf, no. Después no duermo. / 으, 싫어. 보고 나면 잠 못 자. / worried
+7 A: ¿No **te daba igual**? / 상관없다며? / teasing
+8 B: Me da igual… menos esas dos. / 상관없어… 그 두 개만 빼고. / amused
+9 A: Vale. Entonces, una de niños. / 알았어. 그럼 어린이 영화. / amused
+10 B: **Perfecto**. Esa sí me gusta. / 완벽해. 그건 좋아. / cheerful
+표현: me da igual = para mí es lo mismo / 난 상관없어
+표현: elige tú = di tú cuál quieres / 네가 골라
+표현: una de miedo = una película que da miedo / 공포 영화
+표현: perfecto = muy bien / 완벽해, 딱 좋아
+받아쓰기: 2,6
+녹음: 7
+# l1_taste_04 | L1 | taste | 운동 시작한 친구 | 아침, 공원 | Javi(오늘부터 운동하는 친구) | casual
+1 A: ¿Javi? ¿Tú aquí a las siete? / 하비? 네가 일곱 시에 여길? / surprised
+2 B: Sí. Desde hoy **hago deporte**. / 응. 오늘부터 운동해. / cheerful
+3 A: ¿Tú? ¿Por qué? / 네가? 왜? / surprised
+4 B: Por una chica. Viene aquí todos los días. / 여자 때문에. 매일 여기 오거든. / shy
+5 A: Ah, ya entiendo. ¿Y dónde está? / 아, 이제 알겠다. 그래서 어디 있어? / amused
+6 B: **No lo sé**. Hoy no viene. / 몰라. 오늘은 안 오네. / sad
+7 A: Bueno, ¿corremos un poco? / 그럼 좀 뛸까? / cheerful
+8 B: ¿Correr? No, no. Yo solo miro. / 뛰어? 아니, 아니. 난 보기만 해. / flustered
+9 A: Eso no es deporte, Javi. / 그건 운동이 아니야, 하비. / teasing
+10 B: **Poco a poco**. Mañana vengo otra vez. / 천천히 하는 거지. 내일 또 올 거야. / cheerful
+표현: hago deporte = corro, juego, muevo el cuerpo / 운동해
+표현: ya entiendo = ahora lo sé / 이제 알겠다
+표현: no lo sé = no tengo ni idea / 몰라
+표현: poco a poco = sin correr, un poco cada día / 조금씩, 천천히
+받아쓰기: 2,6
+녹음: 9
+# l1_taste_05 | L1 | taste | 요리하는 사람과 시켜 먹는 사람 | 저녁, 집 부엌 | Diego(요리 좋아하는 룸메이트) | casual
+1 B: ¿Qué quieres comer hoy? / 오늘 뭐 먹고 싶어? / cheerful
+2 A: Nada. **Pido** algo por el móvil. / 됐어. 핸드폰으로 뭐 시킬게. / neutral
+3 B: ¿Otra vez? Yo puedo hacer algo. / 또? 내가 뭐 만들어 줄 수 있는데. / worried
+4 A: No, gracias. Tú **tardas mucho**. / 아니, 괜찮아. 넌 너무 오래 걸려. / teasing
+5 B: Una hora nada más. / 한 시간밖에 안 걸려. / neutral
+6 A: En una hora yo como y duermo. / 한 시간이면 난 먹고 자. / amused
+7 B: Pero lo mío **está más rico**. / 그래도 내 게 더 맛있잖아. / annoyed
+8 A: Eso es verdad. / 그건 맞아. / gentle
+9 B: Entonces, ¿te espero? / 그럼 기다릴까? / cheerful
+10 A: Vale. Pero **mientras tanto**, pido algo. / 그래. 근데 그동안 뭐 좀 시킬게. / teasing
+표현: pido = digo qué quiero comer y lo pago / 시킬게, 주문할게
+표현: tardas mucho = necesitas mucho tiempo / 넌 오래 걸려
+표현: está más rico = es mejor para comer / 더 맛있어
+표현: mientras tanto = en ese tiempo / 그동안
+받아쓰기: 1,8
+녹음: 6

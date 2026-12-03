@@ -1,0 +1,142 @@
+{
+ "id": "l1_meet_01",
+ "level": "L1",
+ "theme": "meet",
+ "title": "계단에서 마주친 이웃",
+ "scene": "아침, 건물 계단",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "partner_note": "위층 이웃, 60대",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "mucho gusto",
+   "def": "lo dices cuando conoces a alguien",
+   "ko": "만나서 반가워요"
+  },
+  {
+   "es": "perdone",
+   "def": "lo dices para pedir perdón a un señor o una señora",
+   "ko": "죄송합니다(usted)"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué bien, no hay problema",
+   "ko": "다행이다"
+  },
+  {
+   "es": "no pasa nada",
+   "def": "no hay problema, todo está bien",
+   "ko": "괜찮아요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Tú vives aquí?",
+   "ko": "안녕하세요! 여기 살아요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Hola!",
+    "¿Tú vives aquí?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, desde ayer. Me llamo {name}.",
+   "ko": "네, 어제부터요. 저는 {name}예요.",
+   "emotion": "polite",
+   "chunks": [
+    "Sí,",
+    "desde ayer.",
+    "Me llamo {name}."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**Mucho gusto**, hijo. Yo soy Carmen.",
+   "ko": "반가워요, 총각. 난 카르멘이에요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Mucho gusto, hijo.",
+    "Yo soy Carmen."
+   ],
+   "tl_f": "**Mucho gusto**, hija. Yo soy Carmen."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Usted vive aquí también?",
+   "ko": "여기 사세요?",
+   "emotion": "polite",
+   "chunks": [
+    "¿Usted vive aquí también?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí, en el tercero. ¿Y tú?",
+   "ko": "응, 3층에. 그쪽은?",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí,",
+    "en el tercero.",
+    "¿Y tú?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "En el segundo. **Perdone**, ¿la música…?",
+   "ko": "2층이요. 죄송한데, 혹시 음악 소리가…?",
+   "emotion": "worried",
+   "chunks": [
+    "En el segundo. Perdone,",
+    "¿la música…?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Qué música? Yo no oigo nada.",
+   "ko": "무슨 음악? 난 아무것도 안 들리는데.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Qué música?",
+    "Yo no oigo nada."
+   ],
+   "dict": true,
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "**Menos mal**. Toco muy mal.",
+   "ko": "다행이네요. 저 정말 못 치거든요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Menos mal.",
+    "Toco muy mal."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "**No pasa nada**. ¡Yo canto peor!",
+   "ko": "괜찮아요. 난 노래를 더 못해!",
+   "emotion": "teasing",
+   "chunks": [
+    "No pasa nada.",
+    "¡Yo canto peor!"
+   ],
+   "dict": true
+  }
+ ],
+ "draft": "claude"
+}

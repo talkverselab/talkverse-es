@@ -1,0 +1,167 @@
+# l1_meet_01 | L1 | meet | 계단에서 마주친 이웃 | 아침, 건물 계단 | Carmen(위층 이웃, 60대) | polite
+1 B: ¡Hola! ¿Tú vives aquí? / 안녕하세요! 여기 살아요? / cheerful
+2 A: Sí, desde ayer. Me llamo {name}. / 네, 어제부터요. 저는 {name}예요. / polite
+3 B: **Mucho gusto**, hijo. Yo soy Carmen. / 반가워요, 총각. 난 카르멘이에요. / gentle / F: **Mucho gusto**, hija. Yo soy Carmen.
+4 A: ¿Usted vive aquí también? / 여기 사세요? / polite
+5 B: Sí, en el tercero. ¿Y tú? / 응, 3층에. 그쪽은? / neutral
+6 A: En el segundo. **Perdone**, ¿la música…? / 2층이요. 죄송한데, 혹시 음악 소리가…? / worried
+7 B: ¿Qué música? Yo no oigo nada. / 무슨 음악? 난 아무것도 안 들리는데. / amused
+8 A: **Menos mal**. Toco muy mal. / 다행이네요. 저 정말 못 치거든요. / flustered
+9 B: **No pasa nada**. ¡Yo canto peor! / 괜찮아요. 난 노래를 더 못해! / teasing
+표현: mucho gusto = lo dices cuando conoces a alguien / 만나서 반가워요
+표현: perdone = lo dices para pedir perdón a un señor o una señora / 죄송합니다(usted)
+표현: menos mal = qué bien, no hay problema / 다행이다
+표현: no pasa nada = no hay problema, todo está bien / 괜찮아요
+받아쓰기: 7,9
+녹음: 7
+# l1_meet_02 | L1 | meet | 언어교류 모임 첫날 | 저녁, 카페의 언어교류 모임 | Lucía(쾌활한 모임 지기) | casual
+1 B: ¡Hola! ¿Eres nuevo? / 안녕! 처음 왔어? / cheerful / F: ¡Hola! ¿Eres nueva?
+2 A: Sí. Hoy es mi primer día. / 응. 오늘이 첫날이야. / shy
+3 B: **¡Qué bien!** ¿Cómo te llamas? / 잘됐다! 이름이 뭐야? / excited
+4 A: {name}. Hablo muy poco, **lo siento**. / {name}. 말을 잘 못해, 미안. / shy
+5 B: **¡Qué va!** Hablas muy bien. / 무슨 소리야! 엄청 잘하는데. / cheerful
+6 A: Gracias. ¿Tú vienes siempre? / 고마워. 넌 매번 와? / neutral
+7 B: Siempre. Bueno… yo trabajo aquí. / 매번. 그게… 나 여기서 일해. / amused
+8 A: ¿En serio? ¿Y hablas con todos? / 진짜? 그럼 모든 사람이랑 얘기해? / surprised
+9 B: Con todos no. Solo contigo. / 다는 아니고. 너하고만. / teasing
+10 A: Entonces… vengo mañana también. / 그럼… 내일도 올게. / shy
+표현: qué bien = lo dices cuando algo te gusta / 잘됐다, 좋다
+표현: lo siento = lo dices para pedir perdón / 미안해
+표현: qué va = no, eso no es verdad / 아니야, 무슨 소리야
+표현: en serio = ¿de verdad? / 진짜?
+받아쓰기: 2,8
+녹음: 9
+# l1_meet_03 | L1 | meet | 길 묻는 관광객 | 낮, 광장 앞 길 | Señor(지도를 든 관광객, 50대) | polite
+1 B: **Perdone**, ¿dónde está la plaza? / 실례합니다, 광장이 어디죠? / polite
+2 A: ¿La plaza? Está muy cerca. / 광장요? 아주 가까워요. / polite
+3 B: ¿Por aquí o por allí? / 이쪽인가요, 저쪽인가요? / worried
+4 A: Por allí. Después, a la derecha. / 저쪽이요. 그다음에 오른쪽으로요. / neutral
+5 B: Gracias. Usted vive aquí, **¿verdad?** / 고마워요. 여기 사시는 분이죠? / cheerful
+6 A: Bueno… vivo aquí desde el lunes. / 음… 월요일부터 살긴 해요. / flustered
+7 B: ¿Desde el lunes? ¡Pero lo sabe todo! / 월요일부터요? 근데 다 아시네요! / surprised
+8 A: **La verdad**, yo también busco la plaza. / 사실은요, 저도 광장 찾는 중이에요. / amused
+9 B: ¡Pues **vamos** juntos! / 그럼 같이 갑시다! / amused
+표현: perdone = lo dices antes de preguntar algo a un señor / 실례합니다
+표현: ¿verdad? = lo dices al final para preguntar "¿sí o no?" / 그렇죠?
+표현: la verdad = lo dices antes de contar algo de verdad / 사실은
+표현: vamos = lo dices para ir con alguien / 가자, 갑시다
+받아쓰기: 1,2
+녹음: 7
+# l1_meet_04 | L1 | meet | 친구의 친구와 인사 | 저녁, 친구 집 현관 | Javi(친구 루시아의 친구, 느긋한 먹보) | casual
+1 B: Hola, soy Javi. ¿Y tú quién eres? / 안녕, 난 하비. 넌 누구야? / cheerful
+2 A: Soy {name}, amigo de Lucía. / 난 {name}, 루시아 친구야. / neutral / F: Soy {name}, amiga de Lucía.
+3 B: ¡Ah, {name}! Lucía habla mucho de ti. / 아, {name}! 루시아가 네 얘기 많이 해. / excited
+4 A: ¿De mí? ¿Y qué dice? / 내 얘기? 뭐라고 하는데? / worried
+5 B: Que comes mucho. Como yo. / 많이 먹는대. 나처럼. / teasing
+6 A: **¡Qué fuerte!** No es verdad. / 헐! 그거 아니야. / surprised
+7 B: **Tranquilo**. Aquí hay comida para todos. / 걱정 마. 여기 음식 다 같이 먹고도 남아. / amused / F: **Tranquila**. Aquí hay comida para todos.
+8 A: Bueno… **tengo hambre**, la verdad. / 음… 사실 배고프긴 해. / shy
+9 B: ¿Ves? **Ya somos amigos**. / 봐. 우리 벌써 친구네. / cheerful
+표현: qué fuerte = lo dices cuando algo te parece increíble / 헐, 대박
+표현: tranquilo = no te preocupes / 걱정 마, 진정해
+표현: tengo hambre = quiero comer / 배고파
+표현: ya somos amigos = desde ahora somos amigos / 이제 우리 친구다
+받아쓰기: 4,8
+녹음: 6
+# l1_meet_05 | L1 | meet | 몇 년 만에 마주친 옛 반 친구 | 낮, 길에서 | Diego(예전 어학원 같은 반 친구) | casual
+1 B: ¿{name}? ¿Eres tú? / {name}? 너 맞아? / surprised
+2 A: ¡Diego! **¡Cuánto tiempo!** / 디에고! 이게 얼마 만이야! / excited
+3 B: Dos años, creo. ¿**Qué tal** todo? / 2년 됐을걸. 다 잘 지내? / cheerful
+4 A: Bien, bien. Ahora vivo aquí. / 잘 지내. 나 이제 여기 살아. / cheerful
+5 B: ¿Aquí? ¿En mi calle? / 여기? 우리 동네에? / surprised
+6 A: Sí, en esa casa. / 응, 저 집에. / neutral
+7 B: **No me digas**. Yo vivo ahí también. / 설마. 나도 저기 사는데. / surprised
+8 A: ¿En serio? ¿Y nunca nos vemos? / 진짜? 근데 왜 한 번도 못 봤지? / amused
+9 B: Yo duermo de día. Trabajo de noche. / 난 낮에 자. 밤에 일하거든. / amused
+10 A: Pues **nos vemos**… ¿algún día? / 그럼 언제… 한번 보자? / teasing
+표현: cuánto tiempo = hace mucho tiempo que no te veo / 오랜만이야
+표현: qué tal = ¿cómo estás?, ¿cómo va? / 어때? 잘 지내?
+표현: no me digas = ¿de verdad? No lo puedo creer / 설마, 말도 안 돼
+표현: nos vemos = hasta otro día / 또 보자
+받아쓰기: 2,4
+녹음: 7
+# l1_love_01 | L1 | love | 커피 한잔 청하기 | 오후, 헌책방 계산대 | Marta(헌책방 알바, 차분하고 건조한 유머) | casual
+1 A: Hola. Vengo mucho por aquí. / 안녕. 나 여기 자주 와. / shy
+2 B: Lo sé. Vienes todos los días. / 알아. 매일 오잖아. / amused
+3 A: Es que… me gusta este sitio. / 그게… 이 가게가 좋아서. / flustered
+4 B: ¿El sitio? Nunca compras nada. / 가게가? 한 번도 뭘 산 적이 없는데. / teasing
+5 A: Bueno. ¿**Te apetece** un café? / 그래. 커피 한잔 할래? / shy
+6 B: ¿Ahora? Estoy trabajando. / 지금? 나 일하는 중인데. / neutral
+7 A: Claro, perdona. **Otro día**. / 그렇지, 미안. 다음에. / flustered
+8 B: Salgo a las seis. / 나 여섯 시에 끝나. / gentle
+9 A: ¿A las seis? **Aquí estaré**. / 여섯 시? 여기 있을게. / excited
+10 B: Ya lo sé. Siempre estás aquí. / 알아. 넌 항상 여기 있잖아. / teasing
+표현: es que = lo dices para explicar por qué / 그게 말이야, 왜냐면
+표현: te apetece = ¿quieres…? / ~할래? ~ 어때?
+표현: otro día = hoy no, pero después sí / 다음에
+표현: aquí estaré = voy a estar aquí / 여기 있을게
+받아쓰기: 5,8
+녹음: 8
+# l1_love_02 | L1 | love | 정중히 거절하기 | 밤, 바 앞 | Alguien(바에서 만난 또래, 끈질김) | casual
+1 B: ¿Te vas ya? **Es pronto**. / 벌써 가? 아직 이른데. / cheerful
+2 A: Sí. Mañana trabajo. / 응. 내일 일해. / neutral
+3 B: Mañana es domingo. / 내일 일요일인데. / amused
+4 A: Ya. Trabajo los domingos. / 알아. 일요일에도 일해. / stiff
+5 B: ¿Me das tu número? / 번호 줄래? / shy
+6 A: **Lo siento**, no puedo. / 미안, 안 돼. / polite
+7 B: ¿Por qué? ¿Tienes novia? / 왜? 사귀는 사람 있어? / worried / F: ¿Por qué? ¿Tienes novio?
+8 A: No. **No tengo ganas**, nada más. / 아니. 그냥 내키지 않아, 그게 다야. / neutral
+9 B: Vale, vale. **Buenas noches**. / 알았어, 알았어. 잘 가. / sad
+10 A: Buenas noches. Y gracias. / 잘 가. 그리고 고마워. / gentle
+표현: es pronto = todavía no es tarde / 아직 일러
+표현: lo siento = lo dices para pedir perdón o decir que no / 미안해
+표현: no tengo ganas = no quiero / 내키지 않아
+표현: buenas noches = lo dices por la noche para decir adiós / 좋은 밤, 잘 가
+받아쓰기: 6,8
+녹음: 3
+# l1_love_03 | L1 | love | 또 늦은 상대 | 저녁, 영화관 앞에서 전화 | Marta(늘 침착한 상대) | casual
+1 A: ¿Dónde estás? Ya es tarde. / 어디야? 벌써 늦었어. / annoyed
+2 B: **Ya voy**. Cinco minutos. / 가고 있어. 5분만. / neutral
+3 A: Siempre dices cinco minutos. / 맨날 5분이래. / annoyed
+4 B: Hoy es verdad. **Te lo juro**. / 오늘은 진짜야. 맹세해. / amused
+5 A: Vale. Te espero aquí. / 알았어. 여기서 기다릴게. / neutral
+6 B: Oye… ¿estás solo? / 저기… 혼자 있어? / shy / F: Oye… ¿estás sola?
+7 A: Claro. ¿Por qué? / 당연하지. 왜? / surprised
+8 B: Porque **te veo**. Estoy aquí. / 너 보여서. 나 여기 있어. / teasing
+9 A: ¿Qué? ¿Dónde? No te veo. / 뭐? 어디? 안 보이는데. / surprised
+10 B: **Date la vuelta**, tonto. / 뒤돌아봐, 바보야. / gentle / F: **Date la vuelta**, tonta.
+표현: ya voy = estoy en camino, llego pronto / 지금 가, 가고 있어
+표현: te lo juro = de verdad, es verdad / 맹세해, 진짜야
+표현: te veo = puedo verte / 너 보여
+표현: date la vuelta = mira para el otro lado / 뒤돌아봐
+받아쓰기: 3,5
+녹음: 10
+# l1_friends_01 | L1 | friends | 심심해서 건 전화 | 일요일 오후, 전화 | Javi(느긋한 친구) | casual
+1 A: Hola, Javi. ¿Qué haces? / 여보세요, 하비. 뭐 해? / neutral
+2 B: Nada. ¿Y tú? / 아무것도. 넌? / neutral
+3 A: Nada también. **Me aburro**. / 나도 아무것도. 심심해. / sad
+4 B: Yo también. ¿Salimos? / 나도. 나갈까? / cheerful
+5 A: **Vale**. ¿Dónde quedamos? / 좋아. 어디서 볼까? / cheerful
+6 B: En mi casa. Tengo comida. / 우리 집에서. 먹을 거 있어. / amused
+7 A: Eso no es salir, Javi. / 그건 나가는 게 아니잖아, 하비. / teasing
+8 B: Para ti sí. Tú sales de tu casa. / 넌 나가는 거지. 넌 집에서 나오잖아. / amused
+9 A: **Qué cara tienes**. Voy ahora. / 너 진짜 뻔뻔하다. 지금 갈게. / amused
+10 B: **Trae** algo de beber. / 마실 것 좀 가져와. / cheerful
+표현: me aburro = no tengo nada que hacer / 심심해
+표현: vale = sí, de acuerdo / 좋아, 알았어
+표현: qué cara tienes = lo dices a alguien que pide mucho y no da nada / 너 참 뻔뻔하다
+표현: trae = ven con una cosa en la mano / 가져와
+받아쓰기: 1,5
+녹음: 7
+# l1_friends_02 | L1 | friends | 연락 끊겼던 친구 | 밤, 전화 | Lucía(한 달 만에 전화한 친구) | casual
+1 B: ¿{name}? Soy yo, Lucía. / {name}? 나야, 루시아. / shy
+2 A: ¡Lucía! Un mes sin llamar. / 루시아! 한 달 동안 전화도 없더니. / surprised
+3 B: Lo sé. Perdona, **de verdad**. / 알아. 미안해, 진짜로. / sad
+4 A: ¿Estás bien? ¿Qué pasa? / 괜찮아? 무슨 일이야? / worried
+5 B: Nada malo. Tengo trabajo nuevo. / 나쁜 일은 아니야. 새 일을 구했어. / cheerful
+6 A: ¡Qué bien! ¿Y dónde? / 잘됐다! 어디서? / excited
+7 B: En tu calle. Empiezo mañana. / 너희 동네에서. 내일부터야. / amused
+8 A: ¿En mi calle? **¡No puede ser!** / 우리 동네? 말도 안 돼! / surprised
+9 B: Sí. Ahora **vas a verme** todos los días. / 응. 이제 나 매일 보게 될걸. / teasing
+10 A: Un mes sin ti… y ahora esto. / 한 달은 없더니… 이제는 이거네. / amused
+표현: de verdad = lo dices para decir que es verdad / 진짜로
+표현: qué pasa = ¿hay algún problema? / 무슨 일이야?
+표현: no puede ser = no lo puedo creer / 말도 안 돼
+표현: vas a verme = me vas a ver / 나를 보게 될 거야
+받아쓰기: 4,5
+녹음: 8

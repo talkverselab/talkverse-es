@@ -1,0 +1,152 @@
+{
+ "id": "l1_shop_04",
+ "level": "L1",
+ "theme": "shop",
+ "title": "주문이 잘못 나옴",
+ "scene": "낮, 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "partner_note": "정신없는 종업원",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "sin azúcar",
+   "def": "no quiero azúcar",
+   "ko": "설탕 빼고"
+  },
+  {
+   "es": "ahora mismo",
+   "def": "ya, en este momento",
+   "ko": "지금 바로"
+  },
+  {
+   "es": "se nota",
+   "def": "se puede ver",
+   "ko": "티 나요"
+  },
+  {
+   "es": "un té",
+   "def": "bebida de agua y hojas",
+   "ko": "차"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Aquí tienes. Un café solo.",
+   "ko": "여기요. 블랙커피 한 잔.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Aquí tienes.",
+    "Un café solo."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Perdona. Yo pedí un café con leche.",
+   "ko": "저기요. 저는 카페라테 시켰는데요.",
+   "emotion": "polite",
+   "chunks": [
+    "Perdona.",
+    "Yo pedí un café con leche."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Con leche? ¿Seguro?",
+   "ko": "라테요? 확실해요?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Con leche?",
+    "¿Seguro?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sí. Y **sin azúcar**.",
+   "ko": "네. 설탕 빼고요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí.",
+    "Y sin azúcar."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ay, perdona. **Ahora mismo** te lo cambio.",
+   "ko": "아, 죄송해요. 지금 바로 바꿔 드릴게요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ay, perdona.",
+    "Ahora mismo te lo cambio."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tranquila. No pasa nada.",
+   "ko": "괜찮아요. 별일 아니에요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tranquila.",
+    "No pasa nada."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Es mi primer día. **Se nota**, ¿no?",
+   "ko": "오늘이 첫날이에요. 티 나죠?",
+   "emotion": "shy",
+   "chunks": [
+    "Es mi primer día.",
+    "Se nota,",
+    "¿no?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Un poco. Pero lo haces bien.",
+   "ko": "조금요. 그래도 잘하고 있어요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Un poco.",
+    "Pero lo haces bien."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Gracias. Toma, tu café con leche.",
+   "ko": "고마워요. 여기, 카페라테요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias. Toma,",
+    "tu café con leche."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Esto… es **un té**.",
+   "ko": "이건… 차인데요.",
+   "emotion": "amused",
+   "chunks": [
+    "Esto…",
+    "es un té."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

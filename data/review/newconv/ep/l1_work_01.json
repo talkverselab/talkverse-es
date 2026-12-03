@@ -1,0 +1,147 @@
+{
+ "id": "l1_work_01",
+ "level": "L1",
+ "theme": "work",
+ "title": "시험 전날",
+ "scene": "밤, 도서관 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "같은 반 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no sé nada",
+   "def": "no sé ninguna cosa",
+   "ko": "아무것도 몰라"
+  },
+  {
+   "es": "toma",
+   "def": "aquí lo tienes",
+   "ko": "여기, 받아"
+  },
+  {
+   "es": "saqué un dos",
+   "def": "mi nota fue un dos (muy mala)",
+   "ko": "2점 받았어"
+  },
+  {
+   "es": "mejor",
+   "def": "es más bueno así",
+   "ko": "~하는 게 낫겠다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Ya lo sabes todo?",
+   "ko": "이제 다 알아?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Ya lo sabes todo?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Todo? **No sé nada**.",
+   "ko": "다? 아무것도 몰라.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Todo?",
+    "No sé nada."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tranquilo. El examen es fácil.",
+   "ko": "걱정 마. 시험 쉬워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tranquilo.",
+    "El examen es fácil."
+   ],
+   "tl_f": "Tranquila. El examen es fácil."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Cómo lo sabes?",
+   "ko": "그걸 어떻게 알아?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Cómo lo sabes?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Porque siempre es igual.",
+   "ko": "맨날 똑같으니까.",
+   "emotion": "neutral",
+   "chunks": [
+    "Porque siempre es igual."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Igual? ¿Tienes el del año pasado?",
+   "ko": "똑같아? 작년 거 갖고 있어?",
+   "emotion": "excited",
+   "chunks": [
+    "¿Igual?",
+    "¿Tienes el del año pasado?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Sí. **Toma**. Pero hay un problema.",
+   "ko": "응. 여기. 근데 문제가 하나 있어.",
+   "emotion": "amused",
+   "chunks": [
+    "Sí. Toma.",
+    "Pero hay un problema."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Qué problema?",
+   "ko": "무슨 문제?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Qué problema?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El año pasado **saqué un dos**.",
+   "ko": "나 작년에 2점 받았어.",
+   "emotion": "flustered",
+   "chunks": [
+    "El año pasado saqué un dos."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces… **mejor** no lo miro.",
+   "ko": "그럼… 안 보는 게 낫겠다.",
+   "emotion": "amused",
+   "chunks": [
+    "Entonces…",
+    "mejor no lo miro."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "l1_work_03",
+ "level": "L1",
+ "theme": "work",
+ "title": "새 동료 첫날",
+ "scene": "아침, 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "옆자리 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "encantado",
+   "def": "mucho gusto",
+   "ko": "반갑습니다"
+  },
+  {
+   "es": "al lado",
+   "def": "muy cerca, aquí mismo",
+   "ko": "바로 옆에"
+  },
+  {
+   "es": "cómo es",
+   "def": "dime cosas de esa persona",
+   "ko": "어떤 사람이야?"
+  },
+  {
+   "es": "hay alguien",
+   "def": "hay una persona",
+   "ko": "누가 있어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Tú eres el nuevo?",
+   "ko": "안녕하세요. 새로 오신 분이죠?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola.",
+    "¿Tú eres el nuevo?"
+   ],
+   "tl_f": "Hola. ¿Tú eres la nueva?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Soy {name}. **Encantado**.",
+   "ko": "네. {name}예요. 반갑습니다.",
+   "emotion": "polite",
+   "chunks": [
+    "Sí.",
+    "Soy {name}. Encantado."
+   ],
+   "tl_f": "Sí. Soy {name}. **Encantada**."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yo soy Marta. Trabajo aquí, **al lado**.",
+   "ko": "난 마르타. 여기 옆자리에서 일해요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo soy Marta.",
+    "Trabajo aquí,",
+    "al lado."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y el jefe? ¿Cómo es?",
+   "ko": "팀장님은요? 어떤 분이에요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y el jefe?",
+    "¿Cómo es?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿El jefe? Uf. Habla mucho.",
+   "ko": "팀장님? 휴. 말이 많아요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿El jefe? Uf.",
+    "Habla mucho."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Mucho?",
+   "ko": "많아요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Mucho?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mucho. Y nunca dice nada.",
+   "ko": "엄청. 근데 알맹이는 하나도 없어요.",
+   "emotion": "amused",
+   "chunks": [
+    "Mucho.",
+    "Y nunca dice nada."
+   ],
+   "dict": true,
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vale. ¿Y dónde está ahora?",
+   "ko": "그렇군요. 지금 어디 계세요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿Y dónde está ahora?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No sé. ¿Por qué?",
+   "ko": "몰라요. 왜요?",
+   "emotion": "neutral",
+   "chunks": [
+    "No sé.",
+    "¿Por qué?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Porque **hay alguien** detrás de ti.",
+   "ko": "뒤에 누가 계셔서요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Porque hay alguien detrás de ti."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

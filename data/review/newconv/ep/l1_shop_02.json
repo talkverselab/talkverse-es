@@ -1,0 +1,149 @@
+{
+ "id": "l1_shop_02",
+ "level": "L1",
+ "theme": "shop",
+ "title": "시장에서 값 깎기",
+ "scene": "아침, 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vendedor"
+ },
+ "partner_note": "능청스러운 상인",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "cuánto es",
+   "def": "¿qué dinero tengo que pagar?",
+   "ko": "얼마예요?"
+  },
+  {
+   "es": "es mucho",
+   "def": "es mucho dinero",
+   "ko": "너무 비싸요"
+  },
+  {
+   "es": "me voy",
+   "def": "salgo de aquí",
+   "ko": "갈게요"
+  },
+  {
+   "es": "ya está",
+   "def": "ya no se puede cambiar, está hecho",
+   "ko": "이미 끝났어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿**Cuánto es** esto?",
+   "ko": "안녕하세요. 이거 얼마예요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Hola.",
+    "¿Cuánto es esto?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Veinte euros. Es muy bueno.",
+   "ko": "20유로. 아주 좋은 거예요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Veinte euros.",
+    "Es muy bueno."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Veinte? **Es mucho**.",
+   "ko": "20이요? 너무 비싼데요.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Veinte?",
+    "Es mucho."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Para ti, quince.",
+   "ko": "손님한테는 15.",
+   "emotion": "gentle",
+   "chunks": [
+    "Para ti, quince."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tengo diez. Nada más.",
+   "ko": "10 있어요. 그게 다예요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Tengo diez.",
+    "Nada más."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Diez? Con diez no como hoy.",
+   "ko": "10이요? 10 받으면 나 오늘 굶어요.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Diez?",
+    "Con diez no como hoy."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bueno. Entonces **me voy**.",
+   "ko": "그래요. 그럼 갈게요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Bueno.",
+    "Entonces me voy."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¡Espera! Vale, diez.",
+   "ko": "잠깐! 알았어요, 10.",
+   "emotion": "worried",
+   "chunks": [
+    "¡Espera! Vale, diez."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. ¿Y cuánto vale de verdad?",
+   "ko": "고마워요. 근데 진짜로는 얼마짜리예요?",
+   "emotion": "amused",
+   "chunks": [
+    "Gracias.",
+    "¿Y cuánto vale de verdad?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cinco. Pero **ya está** pagado.",
+   "ko": "5. 근데 이미 계산 끝났어요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Cinco.",
+    "Pero ya está pagado."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

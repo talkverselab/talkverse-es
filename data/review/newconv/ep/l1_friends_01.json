@@ -1,0 +1,149 @@
+{
+ "id": "l1_friends_01",
+ "level": "L1",
+ "theme": "friends",
+ "title": "심심해서 건 전화",
+ "scene": "일요일 오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "느긋한 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me aburro",
+   "def": "no tengo nada que hacer",
+   "ko": "심심해"
+  },
+  {
+   "es": "vale",
+   "def": "sí, de acuerdo",
+   "ko": "좋아, 알았어"
+  },
+  {
+   "es": "qué cara tienes",
+   "def": "lo dices a alguien que pide mucho y no da nada",
+   "ko": "너 참 뻔뻔하다"
+  },
+  {
+   "es": "trae",
+   "def": "ven con una cosa en la mano",
+   "ko": "가져와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Javi. ¿Qué haces?",
+   "ko": "여보세요, 하비. 뭐 해?",
+   "emotion": "neutral",
+   "chunks": [
+    "Hola, Javi.",
+    "¿Qué haces?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nada. ¿Y tú?",
+   "ko": "아무것도. 넌?",
+   "emotion": "neutral",
+   "chunks": [
+    "Nada.",
+    "¿Y tú?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nada también. **Me aburro**.",
+   "ko": "나도 아무것도. 심심해.",
+   "emotion": "sad",
+   "chunks": [
+    "Nada también.",
+    "Me aburro."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yo también. ¿Salimos?",
+   "ko": "나도. 나갈까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo también.",
+    "¿Salimos?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "**Vale**. ¿Dónde quedamos?",
+   "ko": "좋아. 어디서 볼까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "¿Dónde quedamos?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En mi casa. Tengo comida.",
+   "ko": "우리 집에서. 먹을 거 있어.",
+   "emotion": "amused",
+   "chunks": [
+    "En mi casa.",
+    "Tengo comida."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Eso no es salir, Javi.",
+   "ko": "그건 나가는 게 아니잖아, 하비.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso no es salir, Javi."
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Para ti sí. Tú sales de tu casa.",
+   "ko": "넌 나가는 거지. 넌 집에서 나오잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "Para ti sí.",
+    "Tú sales de tu casa."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "**Qué cara tienes**. Voy ahora.",
+   "ko": "너 진짜 뻔뻔하다. 지금 갈게.",
+   "emotion": "amused",
+   "chunks": [
+    "Qué cara tienes.",
+    "Voy ahora."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Trae** algo de beber.",
+   "ko": "마실 것 좀 가져와.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Trae algo de beber."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

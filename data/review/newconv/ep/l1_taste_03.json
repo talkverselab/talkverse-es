@@ -1,0 +1,148 @@
+{
+ "id": "l1_taste_03",
+ "level": "L1",
+ "theme": "taste",
+ "title": "영화 고르기",
+ "scene": "밤, 집 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me da igual",
+   "def": "para mí es lo mismo",
+   "ko": "난 상관없어"
+  },
+  {
+   "es": "elige tú",
+   "def": "di tú cuál quieres",
+   "ko": "네가 골라"
+  },
+  {
+   "es": "una de miedo",
+   "def": "una película que da miedo",
+   "ko": "공포 영화"
+  },
+  {
+   "es": "perfecto",
+   "def": "muy bien",
+   "ko": "완벽해, 딱 좋아"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Qué vemos hoy?",
+   "ko": "오늘 뭐 볼까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Qué vemos hoy?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "**Me da igual**. Elige tú.",
+   "ko": "난 상관없어. 네가 골라.",
+   "emotion": "neutral",
+   "chunks": [
+    "Me da igual.",
+    "Elige tú."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vale. ¿Una de amor?",
+   "ko": "그래. 로맨스 어때?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "¿Una de amor?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No, de amor no.",
+   "ko": "아니, 로맨스는 싫어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "No,",
+    "de amor no."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Una de miedo?",
+   "ko": "공포 영화는?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Una de miedo?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Uf, no. Después no duermo.",
+   "ko": "으, 싫어. 보고 나면 잠 못 자.",
+   "emotion": "worried",
+   "chunks": [
+    "Uf, no.",
+    "Después no duermo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No **te daba igual**?",
+   "ko": "상관없다며?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿No te daba igual?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Me da igual… menos esas dos.",
+   "ko": "상관없어… 그 두 개만 빼고.",
+   "emotion": "amused",
+   "chunks": [
+    "Me da igual…",
+    "menos esas dos."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vale. Entonces, una de niños.",
+   "ko": "알았어. 그럼 어린이 영화.",
+   "emotion": "amused",
+   "chunks": [
+    "Vale. Entonces,",
+    "una de niños."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Perfecto**. Esa sí me gusta.",
+   "ko": "완벽해. 그건 좋아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Perfecto.",
+    "Esa sí me gusta."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

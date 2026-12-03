@@ -1,0 +1,151 @@
+{
+ "id": "l1_taste_06",
+ "level": "L1",
+ "theme": "taste",
+ "title": "강아지와 고양이",
+ "scene": "낮, 공원 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "강아지를 데리고 나온 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "se llama",
+   "def": "su nombre es",
+   "ko": "이름은 ~야"
+  },
+  {
+   "es": "prefiero",
+   "def": "me gusta más",
+   "ko": "~가 더 좋아"
+  },
+  {
+   "es": "te quiere",
+   "def": "le gustas mucho",
+   "ko": "널 좋아해"
+  },
+  {
+   "es": "como Javi",
+   "def": "igual que Javi",
+   "ko": "하비처럼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Qué bonito! ¿Es tuyo?",
+   "ko": "귀엽다! 네 강아지야?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Qué bonito!",
+    "¿Es tuyo?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. **Se llama** Coco.",
+   "ko": "응. 이름은 코코야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "Se llama Coco."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hola, Coco. ¿Cuántos años tiene?",
+   "ko": "안녕, 코코. 몇 살이야?",
+   "emotion": "gentle",
+   "chunks": [
+    "Hola, Coco.",
+    "¿Cuántos años tiene?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dos. ¿Tú tienes perro?",
+   "ko": "두 살. 넌 강아지 키워?",
+   "emotion": "neutral",
+   "chunks": [
+    "Dos.",
+    "¿Tú tienes perro?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No. **Prefiero** los gatos.",
+   "ko": "아니. 난 고양이가 더 좋아.",
+   "emotion": "neutral",
+   "chunks": [
+    "No.",
+    "Prefiero los gatos."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Los gatos? No hacen nada.",
+   "ko": "고양이? 걔넨 아무것도 안 하잖아.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Los gatos?",
+    "No hacen nada."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Por eso. Son como yo.",
+   "ko": "그러니까. 나랑 똑같아.",
+   "emotion": "amused",
+   "chunks": [
+    "Por eso.",
+    "Son como yo."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Mira, Coco **te quiere**.",
+   "ko": "봐, 코코가 널 좋아해.",
+   "emotion": "amused",
+   "chunks": [
+    "Mira,",
+    "Coco te quiere."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No. Quiere mi comida.",
+   "ko": "아니야. 내 음식을 좋아하는 거지.",
+   "emotion": "teasing",
+   "chunks": [
+    "No.",
+    "Quiere mi comida."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bueno. Entonces es **como Javi**.",
+   "ko": "그래. 그럼 하비랑 똑같네.",
+   "emotion": "teasing",
+   "chunks": [
+    "Bueno.",
+    "Entonces es como Javi."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

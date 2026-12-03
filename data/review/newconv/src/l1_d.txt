@@ -1,0 +1,153 @@
+# l1_meet_06 | L1 | meet | 언어교류 앱 첫 통화 | 밤, 언어교류 앱 음성 통화 | Lucía(앱에서 처음 연결된 상대) | casual
+1 B: ¿Hola? ¿Me oyes? / 여보세요? 내 말 들려? / worried
+2 A: Sí, te oigo. Hola. / 응, 들려. 안녕. / shy
+3 B: ¡Qué bien! Soy Lucía. ¿Y tú? / 잘됐다! 난 루시아. 넌? / cheerful
+4 A: {name}. Es mi primera llamada. / {name}. 나 통화는 이번이 처음이야. / shy
+5 B: La mía también. **Qué nervios**. / 나도 처음이야. 떨린다. / amused
+6 A: ¿Tú también? Pero hablas muy bien. / 너도? 근데 말 엄청 잘하는데. / surprised
+7 B: Claro. Es mi idioma. / 당연하지. 내 나라 말인데. / amused
+8 A: Ah… **es verdad**. Perdona. / 아… 맞다. 미안. / flustered
+9 B: **No te preocupes**. ¿Hablamos mañana otra vez? / 괜찮아. 내일 또 통화할까? / gentle
+10 A: Sí. **A la misma hora**. / 응. 같은 시간에. / cheerful
+표현: qué nervios = estoy nervioso, tengo un poco de miedo / 떨린다
+표현: es verdad = tienes razón / 맞다, 그렇네
+표현: no te preocupes = tranquilo, no pasa nada / 걱정 마
+표현: a la misma hora = a esta hora también / 같은 시간에
+받아쓰기: 1,6
+녹음: 7
+# l1_meet_07 | L1 | meet | 엘리베이터에 갇힘 | 낮, 멈춘 엘리베이터 안 | Vecino(처음 보는 이웃, 태평함) | casual
+1 A: ¿Qué pasa? No se mueve. / 무슨 일이죠? 안 움직여요. / worried
+2 B: **Otra vez**. Pasa todos los meses. / 또 이러네. 매달 이래요. / neutral
+3 A: ¿Y qué hacemos? / 그럼 어떡해요? / worried
+4 B: Esperar. Diez minutos, **más o menos**. / 기다려야죠. 10분쯤. / neutral
+5 A: ¿Diez minutos aquí? / 여기서 10분이요? / surprised
+6 B: Tranquilo. Tengo comida. ¿Quieres? / 걱정 마요. 먹을 거 있어요. 드실래요? / cheerful / F: Tranquila. Tengo comida. ¿Quieres?
+7 A: ¿Siempre llevas comida? / 항상 음식을 갖고 다녀요? / amused
+8 B: En esta casa, sí. **Por si acaso**. / 이 건물에선 그래요. 혹시 몰라서. / amused
+9 A: Gracias. Soy {name}, del segundo. / 고마워요. 2층 사는 {name}예요. / cheerful
+10 B: Ya lo sé. **Aquí nos conocemos todos** así. / 알아요. 여기선 다들 이렇게 알게 돼요. / teasing
+표현: otra vez = una vez más / 또
+표현: más o menos = no es seguro, pero casi / 대충, ~쯤
+표현: por si acaso = porque puede pasar algo / 혹시 몰라서
+표현: aquí nos conocemos todos = aquí todos sabemos quién es quién / 여기선 다들 아는 사이야
+받아쓰기: 3,7
+녹음: 2
+# l1_love_06 | L1 | love | 음성 메시지 답장 | 밤, 주고받는 음성 메시지 | Marta(음성 메시지를 싫어한다던 상대) | casual
+1 A: Hola, Marta. ¿Duermes ya? / 안녕, 마르타. 벌써 자? / gentle
+2 B: No. Estoy en la cama, pero no duermo. / 아니. 누워 있는데 안 자. / neutral
+3 A: Yo tampoco puedo dormir. / 나도 잠이 안 와. / sad
+4 B: ¿Por qué? ¿Qué te pasa? / 왜? 무슨 일 있어? / worried
+5 A: Nada. Pienso mucho. / 아니. 생각이 많아서. / shy
+6 B: ¿En qué piensas? / 무슨 생각? / gentle
+7 A: En… el trabajo. **Y eso**. / 그냥… 일. 뭐 그런 거. / flustered
+8 B: Ya. El trabajo. **Qué pena**. / 그래. 일이구나. 아쉽네. / teasing
+9 A: ¿Por qué qué pena? / 뭐가 아쉬워? / surprised
+10 B: Porque yo pensaba en ti. **Hasta mañana**. / 난 네 생각 하고 있었거든. 내일 봐. / shy
+표현: y eso = y cosas así / 뭐 그런 거
+표현: qué pena = me pone un poco triste / 아쉽다, 안됐다
+표현: hasta mañana = nos vemos mañana / 내일 봐
+표현: yo tampoco = yo no, igual que tú / 나도 (안 그래)
+받아쓰기: 3,6
+녹음: 10
+# l1_love_07 | L1 | love | 집 앞까지 바래다주기 | 밤, 집 앞 | Marta(걸음이 느려진 상대) | casual
+1 B: Bueno. Esta es mi casa. / 자. 여기가 우리 집이야. / neutral
+2 A: ¿Ya? **Qué cerca**. / 벌써? 엄청 가깝네. / sad
+3 B: Sí. Gracias por venir conmigo. / 응. 같이 와 줘서 고마워. / gentle
+4 A: De nada. Entonces… buenas noches. / 뭘. 그럼… 잘 자. / shy
+5 B: Buenas noches. / 잘 자. / neutral
+6 A: Pues eso… buenas noches. / 그러니까… 잘 자. / shy
+7 B: ¿No te vas? / 안 가? / amused
+8 A: Sí, sí. Ya me voy. / 가, 가. 이제 가. / flustered
+9 B: {name}. Tu casa está **al otro lado**. / {name}. 너희 집은 반대쪽이잖아. / teasing
+10 A: Lo sé. **Quería** estar más tiempo contigo. / 알아. 너랑 더 오래 있고 싶었어. / shy
+표현: qué cerca = está a muy pocos minutos / 엄청 가깝네
+표현: gracias por venir = gracias porque has venido / 와 줘서 고마워
+표현: al otro lado = en el lado contrario / 반대쪽에
+표현: quería = antes tenía ganas de / ~하고 싶었어
+받아쓰기: 3,8
+녹음: 9
+# l1_friends_06 | L1 | friends | 생일을 잊은 날 | 저녁, 전화 | Lucía(오늘이 생일인 친구) | casual
+1 B: Hola. ¿Sabes qué día es hoy? / 여보세요. 오늘 무슨 날인지 알아? / cheerful
+2 A: ¿Hoy? Martes, ¿no? / 오늘? 화요일 아니야? / neutral
+3 B: Sí, martes. ¿Y **qué más**? / 응, 화요일. 그리고 또? / stiff
+4 A: No sé… ¿Hay algo? / 모르겠는데… 뭐 있어? / worried
+5 B: Nada. Nada. **Déjalo**. / 아니야. 아니야. 됐어. / annoyed
+6 A: Espera… ¡Es tu cumpleaños! / 잠깐… 네 생일이잖아! / surprised
+7 B: Ah, ¿ahora sí? / 아, 이제야 생각나? / annoyed
+8 A: Perdona. **Abre la puerta**. / 미안. 문 열어 봐. / amused
+9 B: ¿La puerta? ¿Por qué? / 문? 왜? / surprised
+10 A: Porque estamos todos aquí. **¡Felicidades!** / 우리 다 여기 있거든. 생일 축하해! / excited
+표현: qué más = ¿hay otra cosa? / 그리고 또?
+표현: déjalo = no importa, no hablamos más de eso / 됐어, 그만두자
+표현: abre la puerta = quiero entrar, abre / 문 열어
+표현: felicidades = lo dices en un cumpleaños / 축하해
+받아쓰기: 1,4
+녹음: 7
+# l1_friends_07 | L1 | friends | 비 오는 날 약속 | 오후, 전화 | Javi(나가기 싫은 친구) | casual
+1 A: Javi, ¿sales ya? / 하비, 이제 나와? / cheerful
+2 B: ¿Salir? **Está lloviendo**. / 나가? 비 오잖아. / annoyed
+3 A: Un poco, nada más. / 조금 오는 거야. / neutral
+4 B: ¿Un poco? Mira por la ventana. / 조금? 창밖 좀 봐. / surprised
+5 A: Vale, mucho. Pero **quedamos**, ¿no? / 그래, 많이 오네. 그래도 만나기로 했잖아? / worried
+6 B: Sí, pero otro día. Hoy no puedo. / 응, 근데 다음에. 오늘은 안 되겠어. / sad
+7 A: **Qué pena**. Tengo tu comida favorita. / 아쉽네. 네가 제일 좋아하는 음식 있는데. / teasing
+8 B: ¿Cuál? / 뭔데? / excited
+9 A: La de mi madre. Y hay mucha. / 우리 엄마가 한 거. 엄청 많아. / amused
+10 B: **Voy para allá**. Cinco minutos. / 지금 그리로 갈게. 5분. / excited
+표현: está lloviendo = cae agua del cielo / 비가 와
+표현: quedamos = dijimos que nos vemos / 만나기로 했잖아
+표현: qué pena = me pone triste / 아쉽네
+표현: voy para allá = salgo ahora y voy donde estás tú / 지금 그리로 갈게
+받아쓰기: 4,6
+녹음: 10
+# l1_taste_06 | L1 | taste | 강아지와 고양이 | 낮, 공원 벤치 | Lucía(강아지를 데리고 나온 친구) | casual
+1 A: ¡Qué bonito! ¿Es tuyo? / 귀엽다! 네 강아지야? / excited
+2 B: Sí. **Se llama** Coco. / 응. 이름은 코코야. / cheerful
+3 A: Hola, Coco. ¿Cuántos años tiene? / 안녕, 코코. 몇 살이야? / gentle
+4 B: Dos. ¿Tú tienes perro? / 두 살. 넌 강아지 키워? / neutral
+5 A: No. **Prefiero** los gatos. / 아니. 난 고양이가 더 좋아. / neutral
+6 B: ¿Los gatos? No hacen nada. / 고양이? 걔넨 아무것도 안 하잖아. / surprised
+7 A: Por eso. Son como yo. / 그러니까. 나랑 똑같아. / amused
+8 B: Mira, Coco **te quiere**. / 봐, 코코가 널 좋아해. / amused
+9 A: No. Quiere mi comida. / 아니야. 내 음식을 좋아하는 거지. / teasing
+10 B: Bueno. Entonces es **como Javi**. / 그래. 그럼 하비랑 똑같네. / teasing
+표현: se llama = su nombre es / 이름은 ~야
+표현: prefiero = me gusta más / ~가 더 좋아
+표현: te quiere = le gustas mucho / 널 좋아해
+표현: como Javi = igual que Javi / 하비처럼
+받아쓰기: 3,5
+녹음: 6
+# l1_work_06 | L1 | work | 수업 첫날 자기소개 | 아침, 어학원 교실 | Profesora(유쾌한 선생님) | polite
+1 B: Buenos días. ¿Cómo te llamas? / 좋은 아침이에요. 이름이 뭐예요? / cheerful
+2 A: Me llamo {name}. Buenos días. / {name}입니다. 안녕하세요. / polite
+3 B: Muy bien, {name}. ¿Por qué estudias español? / 좋아요, {name}. 스페인어를 왜 공부해요? / gentle
+4 A: Porque… **me gusta mucho**. / 그게… 아주 좋아해서요. / shy
+5 B: ¿Qué te gusta? ¿La comida? ¿La música? / 뭐가 좋아요? 음식? 음악? / cheerful
+6 A: Todo. Y la gente de aquí. / 전부요. 여기 사람들도요. / cheerful
+7 B: ¿Alguien **en especial**? / 특별히 누가 있어요? / teasing
+8 A: No, no. Nadie. / 아뇨, 아뇨. 아무도요. / flustered
+9 B: Estás rojo, {name}. / 얼굴 빨개졌어요, {name}. / amused / F: Estás roja, {name}.
+10 A: Es que… **hace calor** aquí, ¿no? / 그게… 여기 좀 덥지 않아요? / flustered
+표현: me gusta mucho = para mí es muy bueno / 아주 좋아해요
+표현: en especial = una persona o cosa más que las otras / 특별히
+표현: hace calor = el día está caliente / 더워요
+표현: buenos días = lo dices por la mañana / 좋은 아침
+받아쓰기: 2,3
+녹음: 9
+# l1_shop_06 | L1 | shop | 약국에서 | 저녁, 약국 | Farmacéutica(차분한 약사) | polite
+1 A: Hola. **No me encuentro bien**. / 안녕하세요. 몸이 좀 안 좋아요. / sad
+2 B: ¿Qué te pasa? / 어디가 안 좋아요? / gentle
+3 A: Me duele la cabeza. Mucho. / 머리가 아파요. 많이요. / sad
+4 B: ¿Desde cuándo? / 언제부터요? / neutral
+5 A: Desde esta mañana. / 오늘 아침부터요. / neutral
+6 B: ¿Has dormido bien? / 잠은 잘 잤어요? / gentle
+7 A: No mucho. Dos horas. / 별로요. 두 시간요. / flustered
+8 B: ¿Y has comido algo? / 뭐 좀 먹었어요? / worried
+9 A: Tampoco. Solo tres cafés. / 그것도 아니요. 커피만 세 잔요. / shy
+10 B: Entonces no necesitas esto. **Necesitas** una cama. / 그럼 약이 필요한 게 아니네요. 침대가 필요하네요. / amused
+표현: no me encuentro bien = estoy un poco malo / 몸이 안 좋아요
+표현: me duele la cabeza = tengo dolor en la cabeza / 머리가 아파요
+표현: desde cuándo = ¿cuándo empezó? / 언제부터?
+표현: necesitas = tienes que tener / ~가 필요해요
+받아쓰기: 3,6
+녹음: 10

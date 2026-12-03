@@ -1,0 +1,151 @@
+{
+ "id": "l1_love_02",
+ "level": "L1",
+ "theme": "love",
+ "title": "정중히 거절하기",
+ "scene": "밤, 바 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Alguien"
+ },
+ "partner_note": "바에서 만난 또래, 끈질김",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "es pronto",
+   "def": "todavía no es tarde",
+   "ko": "아직 일러"
+  },
+  {
+   "es": "lo siento",
+   "def": "lo dices para pedir perdón o decir que no",
+   "ko": "미안해"
+  },
+  {
+   "es": "no tengo ganas",
+   "def": "no quiero",
+   "ko": "내키지 않아"
+  },
+  {
+   "es": "buenas noches",
+   "def": "lo dices por la noche para decir adiós",
+   "ko": "좋은 밤, 잘 가"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Te vas ya? **Es pronto**.",
+   "ko": "벌써 가? 아직 이른데.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Te vas ya?",
+    "Es pronto."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Mañana trabajo.",
+   "ko": "응. 내일 일해.",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí.",
+    "Mañana trabajo."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mañana es domingo.",
+   "ko": "내일 일요일인데.",
+   "emotion": "amused",
+   "chunks": [
+    "Mañana es domingo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ya. Trabajo los domingos.",
+   "ko": "알아. 일요일에도 일해.",
+   "emotion": "stiff",
+   "chunks": [
+    "Ya.",
+    "Trabajo los domingos."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Me das tu número?",
+   "ko": "번호 줄래?",
+   "emotion": "shy",
+   "chunks": [
+    "¿Me das tu número?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "**Lo siento**, no puedo.",
+   "ko": "미안, 안 돼.",
+   "emotion": "polite",
+   "chunks": [
+    "Lo siento,",
+    "no puedo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Por qué? ¿Tienes novia?",
+   "ko": "왜? 사귀는 사람 있어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Por qué?",
+    "¿Tienes novia?"
+   ],
+   "tl_f": "¿Por qué? ¿Tienes novio?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No. **No tengo ganas**, nada más.",
+   "ko": "아니. 그냥 내키지 않아, 그게 다야.",
+   "emotion": "neutral",
+   "chunks": [
+    "No.",
+    "No tengo ganas,",
+    "nada más."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vale, vale. **Buenas noches**.",
+   "ko": "알았어, 알았어. 잘 가.",
+   "emotion": "sad",
+   "chunks": [
+    "Vale, vale.",
+    "Buenas noches."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Buenas noches. Y gracias.",
+   "ko": "잘 가. 그리고 고마워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Buenas noches.",
+    "Y gracias."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

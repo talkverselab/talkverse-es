@@ -1,0 +1,151 @@
+{
+ "id": "l1_friends_02",
+ "level": "L1",
+ "theme": "friends",
+ "title": "연락 끊겼던 친구",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "한 달 만에 전화한 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "de verdad",
+   "def": "lo dices para decir que es verdad",
+   "ko": "진짜로"
+  },
+  {
+   "es": "qué pasa",
+   "def": "¿hay algún problema?",
+   "ko": "무슨 일이야?"
+  },
+  {
+   "es": "no puede ser",
+   "def": "no lo puedo creer",
+   "ko": "말도 안 돼"
+  },
+  {
+   "es": "vas a verme",
+   "def": "me vas a ver",
+   "ko": "나를 보게 될 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿{name}? Soy yo, Lucía.",
+   "ko": "{name}? 나야, 루시아.",
+   "emotion": "shy",
+   "chunks": [
+    "¿{name}?",
+    "Soy yo, Lucía."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¡Lucía! Un mes sin llamar.",
+   "ko": "루시아! 한 달 동안 전화도 없더니.",
+   "emotion": "surprised",
+   "chunks": [
+    "¡Lucía!",
+    "Un mes sin llamar."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lo sé. Perdona, **de verdad**.",
+   "ko": "알아. 미안해, 진짜로.",
+   "emotion": "sad",
+   "chunks": [
+    "Lo sé. Perdona,",
+    "de verdad."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Estás bien? ¿Qué pasa?",
+   "ko": "괜찮아? 무슨 일이야?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Estás bien?",
+    "¿Qué pasa?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nada malo. Tengo trabajo nuevo.",
+   "ko": "나쁜 일은 아니야. 새 일을 구했어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Nada malo.",
+    "Tengo trabajo nuevo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Qué bien! ¿Y dónde?",
+   "ko": "잘됐다! 어디서?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Qué bien!",
+    "¿Y dónde?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "En tu calle. Empiezo mañana.",
+   "ko": "너희 동네에서. 내일부터야.",
+   "emotion": "amused",
+   "chunks": [
+    "En tu calle.",
+    "Empiezo mañana."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En mi calle? **¡No puede ser!**",
+   "ko": "우리 동네? 말도 안 돼!",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En mi calle?",
+    "¡No puede ser!"
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí. Ahora **vas a verme** todos los días.",
+   "ko": "응. 이제 나 매일 보게 될걸.",
+   "emotion": "teasing",
+   "chunks": [
+    "Sí.",
+    "Ahora vas a verme todos los días."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Un mes sin ti… y ahora esto.",
+   "ko": "한 달은 없더니… 이제는 이거네.",
+   "emotion": "amused",
+   "chunks": [
+    "Un mes sin ti…",
+    "y ahora esto."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

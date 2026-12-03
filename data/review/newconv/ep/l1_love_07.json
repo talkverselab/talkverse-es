@@ -1,0 +1,149 @@
+{
+ "id": "l1_love_07",
+ "level": "L1",
+ "theme": "love",
+ "title": "집 앞까지 바래다주기",
+ "scene": "밤, 집 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "걸음이 느려진 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué cerca",
+   "def": "está a muy pocos minutos",
+   "ko": "엄청 가깝네"
+  },
+  {
+   "es": "gracias por venir",
+   "def": "gracias porque has venido",
+   "ko": "와 줘서 고마워"
+  },
+  {
+   "es": "al otro lado",
+   "def": "en el lado contrario",
+   "ko": "반대쪽에"
+  },
+  {
+   "es": "quería",
+   "def": "antes tenía ganas de",
+   "ko": "~하고 싶었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bueno. Esta es mi casa.",
+   "ko": "자. 여기가 우리 집이야.",
+   "emotion": "neutral",
+   "chunks": [
+    "Bueno.",
+    "Esta es mi casa."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Ya? **Qué cerca**.",
+   "ko": "벌써? 엄청 가깝네.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Ya?",
+    "Qué cerca."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí. Gracias por venir conmigo.",
+   "ko": "응. 같이 와 줘서 고마워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Sí.",
+    "Gracias por venir conmigo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "De nada. Entonces… buenas noches.",
+   "ko": "뭘. 그럼… 잘 자.",
+   "emotion": "shy",
+   "chunks": [
+    "De nada. Entonces…",
+    "buenas noches."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Buenas noches.",
+   "ko": "잘 자.",
+   "emotion": "neutral",
+   "chunks": [
+    "Buenas noches."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues eso… buenas noches.",
+   "ko": "그러니까… 잘 자.",
+   "emotion": "shy",
+   "chunks": [
+    "Pues eso…",
+    "buenas noches."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿No te vas?",
+   "ko": "안 가?",
+   "emotion": "amused",
+   "chunks": [
+    "¿No te vas?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sí, sí. Ya me voy.",
+   "ko": "가, 가. 이제 가.",
+   "emotion": "flustered",
+   "chunks": [
+    "Sí, sí.",
+    "Ya me voy."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "{name}. Tu casa está **al otro lado**.",
+   "ko": "{name}. 너희 집은 반대쪽이잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "{name}.",
+    "Tu casa está al otro lado."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Lo sé. **Quería** estar más tiempo contigo.",
+   "ko": "알아. 너랑 더 오래 있고 싶었어.",
+   "emotion": "shy",
+   "chunks": [
+    "Lo sé.",
+    "Quería estar más tiempo contigo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

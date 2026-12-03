@@ -1,0 +1,148 @@
+{
+ "id": "l1_shop_05",
+ "level": "L1",
+ "theme": "shop",
+ "title": "계산을 누가 하나",
+ "scene": "밤, 식당 테이블",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "지갑을 찾는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "la cuenta",
+   "def": "el papel que dice cuánto pagas",
+   "ko": "계산서"
+  },
+  {
+   "es": "de nada",
+   "def": "lo dices después de \"gracias\"",
+   "ko": "천만에"
+  },
+  {
+   "es": "qué mala suerte",
+   "def": "las cosas me salen mal",
+   "ko": "운이 없네"
+  },
+  {
+   "es": "la próxima",
+   "def": "la próxima vez",
+   "ko": "다음번에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Pedimos **la cuenta**?",
+   "ko": "계산서 달라고 할까?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Pedimos la cuenta?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Hoy pago yo.",
+   "ko": "응. 오늘은 내가 낼게.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "Hoy pago yo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Tú? ¿Seguro?",
+   "ko": "네가? 확실해?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tú?",
+    "¿Seguro?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Claro. Tú pagas siempre.",
+   "ko": "당연하지. 맨날 네가 내잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Claro.",
+    "Tú pagas siempre."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. Muchas gracias, Javi.",
+   "ko": "그래. 정말 고마워, 하비.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "Muchas gracias, Javi."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "**De nada**… Espera. No tengo el dinero.",
+   "ko": "뭘… 잠깐. 돈이 없네.",
+   "emotion": "flustered",
+   "chunks": [
+    "De nada… Espera.",
+    "No tengo el dinero."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Dónde lo tienes?",
+   "ko": "어디 뒀는데?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Dónde lo tienes?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "En casa, creo. **Qué mala suerte**.",
+   "ko": "집에 둔 것 같아. 운도 없지.",
+   "emotion": "sad",
+   "chunks": [
+    "En casa, creo.",
+    "Qué mala suerte."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ya. Siempre tienes mala suerte.",
+   "ko": "그래. 넌 맨날 운이 없더라.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ya.",
+    "Siempre tienes mala suerte."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**La próxima** pago yo. Seguro.",
+   "ko": "다음엔 내가 낼게. 꼭.",
+   "emotion": "cheerful",
+   "chunks": [
+    "La próxima pago yo. Seguro."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

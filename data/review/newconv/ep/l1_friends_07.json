@@ -1,0 +1,152 @@
+{
+ "id": "l1_friends_07",
+ "level": "L1",
+ "theme": "friends",
+ "title": "비 오는 날 약속",
+ "scene": "오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "나가기 싫은 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "está lloviendo",
+   "def": "cae agua del cielo",
+   "ko": "비가 와"
+  },
+  {
+   "es": "quedamos",
+   "def": "dijimos que nos vemos",
+   "ko": "만나기로 했잖아"
+  },
+  {
+   "es": "qué pena",
+   "def": "me pone triste",
+   "ko": "아쉽네"
+  },
+  {
+   "es": "voy para allá",
+   "def": "salgo ahora y voy donde estás tú",
+   "ko": "지금 그리로 갈게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Javi, ¿sales ya?",
+   "ko": "하비, 이제 나와?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Javi,",
+    "¿sales ya?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Salir? **Está lloviendo**.",
+   "ko": "나가? 비 오잖아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Salir?",
+    "Está lloviendo."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Un poco, nada más.",
+   "ko": "조금 오는 거야.",
+   "emotion": "neutral",
+   "chunks": [
+    "Un poco,",
+    "nada más."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Un poco? Mira por la ventana.",
+   "ko": "조금? 창밖 좀 봐.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Un poco?",
+    "Mira por la ventana."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale, mucho. Pero **quedamos**, ¿no?",
+   "ko": "그래, 많이 오네. 그래도 만나기로 했잖아?",
+   "emotion": "worried",
+   "chunks": [
+    "Vale, mucho.",
+    "Pero quedamos,",
+    "¿no?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sí, pero otro día. Hoy no puedo.",
+   "ko": "응, 근데 다음에. 오늘은 안 되겠어.",
+   "emotion": "sad",
+   "chunks": [
+    "Sí,",
+    "pero otro día.",
+    "Hoy no puedo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "**Qué pena**. Tengo tu comida favorita.",
+   "ko": "아쉽네. 네가 제일 좋아하는 음식 있는데.",
+   "emotion": "teasing",
+   "chunks": [
+    "Qué pena.",
+    "Tengo tu comida favorita."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Cuál?",
+   "ko": "뭔데?",
+   "emotion": "excited",
+   "chunks": [
+    "¿Cuál?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "La de mi madre. Y hay mucha.",
+   "ko": "우리 엄마가 한 거. 엄청 많아.",
+   "emotion": "amused",
+   "chunks": [
+    "La de mi madre.",
+    "Y hay mucha."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Voy para allá**. Cinco minutos.",
+   "ko": "지금 그리로 갈게. 5분.",
+   "emotion": "excited",
+   "chunks": [
+    "Voy para allá.",
+    "Cinco minutos."
+   ],
+   "hook": true
+  }
+ ],
+ "draft": "claude"
+}

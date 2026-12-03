@@ -1,0 +1,139 @@
+{
+ "id": "l1_friends_04",
+ "level": "L1",
+ "theme": "friends",
+ "title": "친구의 새 연인",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "들뜬 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "tengo algo que contarte",
+   "def": "quiero decirte una cosa",
+   "ko": "너한테 할 말 있어"
+  },
+  {
+   "es": "qué bien",
+   "def": "lo dices cuando algo te gusta",
+   "ko": "잘됐다"
+  },
+  {
+   "es": "no me lo creo",
+   "def": "no puedo creerlo",
+   "ko": "못 믿겠어"
+  },
+  {
+   "es": "tampoco",
+   "def": "también no",
+   "ko": "~도 아니다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, **tengo algo que contarte**.",
+   "ko": "{name}, 너한테 할 말 있어.",
+   "emotion": "excited",
+   "chunks": [
+    "{name},",
+    "tengo algo que contarte."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Bueno o malo?",
+   "ko": "좋은 거야, 나쁜 거야?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Bueno o malo?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Muy bueno. Tengo novio.",
+   "ko": "엄청 좋은 거. 나 남자친구 생겼어.",
+   "emotion": "excited",
+   "chunks": [
+    "Muy bueno.",
+    "Tengo novio."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "**¡Qué bien!** ¿Lo conozco?",
+   "ko": "잘됐다! 내가 아는 사람이야?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Qué bien!",
+    "¿Lo conozco?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí… Lo conoces muy bien.",
+   "ko": "응… 엄청 잘 알지.",
+   "emotion": "shy",
+   "chunks": [
+    "Sí…",
+    "Lo conoces muy bien."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Quién es? ¡Dime!",
+   "ko": "누군데? 말해!",
+   "emotion": "excited",
+   "chunks": [
+    "¿Quién es?",
+    "¡Dime!"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Es Javi.",
+   "ko": "하비야.",
+   "emotion": "shy",
+   "chunks": [
+    "Es Javi."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Javi? ¿Nuestro Javi? **No me lo creo**.",
+   "ko": "하비? 우리 하비? 못 믿겠어.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Javi?",
+    "¿Nuestro Javi?",
+    "No me lo creo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Pues sí. Y él **tampoco** se lo cree.",
+   "ko": "응 맞아. 걔도 못 믿겠대.",
+   "emotion": "amused",
+   "chunks": [
+    "Pues sí.",
+    "Y él tampoco se lo cree."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

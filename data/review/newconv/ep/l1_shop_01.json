@@ -1,0 +1,147 @@
+{
+ "id": "l1_shop_01",
+ "level": "L1",
+ "theme": "shop",
+ "title": "옷 바꾸러 가기",
+ "scene": "낮, 옷가게 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dependienta"
+ },
+ "partner_note": "젊은 점원",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me queda",
+   "def": "para mi cuerpo es (grande, pequeño, bien)",
+   "ko": "나한테 (크다·작다·맞다)"
+  },
+  {
+   "es": "a ver",
+   "def": "déjame mirar",
+   "ko": "어디 보자"
+  },
+  {
+   "es": "alegre",
+   "def": "con mucho color",
+   "ko": "화사한, 밝은"
+  },
+  {
+   "es": "te queda muy bien",
+   "def": "estás muy bien con eso",
+   "ko": "잘 어울려"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. Quiero cambiar esto.",
+   "ko": "안녕하세요. 이거 바꾸고 싶은데요.",
+   "emotion": "polite",
+   "chunks": [
+    "Hola.",
+    "Quiero cambiar esto."
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Claro. ¿Qué le pasa?",
+   "ko": "네. 뭐가 문제예요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Claro.",
+    "¿Qué le pasa?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "**Me queda** pequeño.",
+   "ko": "저한테 작아요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Me queda pequeño."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Quieres uno más grande?",
+   "ko": "더 큰 걸로 드릴까요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Quieres uno más grande?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sí, por favor.",
+   "ko": "네, 부탁해요.",
+   "emotion": "polite",
+   "chunks": [
+    "Sí,",
+    "por favor."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "**A ver**… No, ya no hay.",
+   "ko": "어디 보자… 아, 이제 없네요.",
+   "emotion": "sad",
+   "chunks": [
+    "A ver… No,",
+    "ya no hay."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Y en otro color?",
+   "ko": "다른 색은요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y en otro color?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Solo queda uno. Muy… **alegre**.",
+   "ko": "딱 하나 남았어요. 아주… 화사한 걸로.",
+   "emotion": "amused",
+   "chunks": [
+    "Solo queda uno. Muy… alegre."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Uf. ¿No hay nada más?",
+   "ko": "어우. 다른 건 없어요?",
+   "emotion": "worried",
+   "chunks": [
+    "Uf.",
+    "¿No hay nada más?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No. Pero **te queda muy bien**.",
+   "ko": "없어요. 근데 진짜 잘 어울려요.",
+   "emotion": "teasing",
+   "chunks": [
+    "No.",
+    "Pero te queda muy bien."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

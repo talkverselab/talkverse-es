@@ -1,0 +1,149 @@
+{
+ "id": "l1_friends_03",
+ "level": "L1",
+ "theme": "friends",
+ "title": "돈 빌려 달라는 말",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "늘 지갑이 없는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "necesito",
+   "def": "tengo que tener",
+   "ko": "필요해"
+  },
+  {
+   "es": "es una larga historia",
+   "def": "hay mucho que contar",
+   "ko": "얘기하자면 길어"
+  },
+  {
+   "es": "cuenta",
+   "def": "dime qué pasó",
+   "ko": "말해 봐"
+  },
+  {
+   "es": "es muy bueno",
+   "def": "lo hace muy bien",
+   "ko": "진짜 잘해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Oye, {name}. ¿Tienes dinero?",
+   "ko": "야, {name}. 돈 있어?",
+   "emotion": "shy",
+   "chunks": [
+    "Oye, {name}.",
+    "¿Tienes dinero?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Un poco. ¿Por qué?",
+   "ko": "조금. 왜?",
+   "emotion": "worried",
+   "chunks": [
+    "Un poco.",
+    "¿Por qué?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**Necesito** veinte euros.",
+   "ko": "20유로가 필요해.",
+   "emotion": "flustered",
+   "chunks": [
+    "Necesito veinte euros."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Otra vez? ¿Y los de ayer?",
+   "ko": "또? 어제 건?",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Otra vez?",
+    "¿Y los de ayer?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya no los tengo. **Es una larga historia**.",
+   "ko": "이제 없어. 얘기하자면 길어.",
+   "emotion": "sad",
+   "chunks": [
+    "Ya no los tengo.",
+    "Es una larga historia."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tengo tiempo. **Cuenta**.",
+   "ko": "시간 많아. 말해 봐.",
+   "emotion": "amused",
+   "chunks": [
+    "Tengo tiempo. Cuenta."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vale… Los perdí con tu hermano.",
+   "ko": "그래… 네 형이랑 하다가 잃었어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Vale…",
+    "Los perdí con tu hermano."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Con mi hermano? ¿A qué?",
+   "ko": "우리 형이랑? 뭐 하다가?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Con mi hermano?",
+    "¿A qué?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "A las cartas. **Es muy bueno**.",
+   "ko": "카드 게임. 걔 진짜 잘해.",
+   "emotion": "sad",
+   "chunks": [
+    "A las cartas.",
+    "Es muy bueno."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Lo sé. A mí me debe cincuenta.",
+   "ko": "알아. 걔 나한테 50 빚졌어.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo sé.",
+    "A mí me debe cincuenta."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

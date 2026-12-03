@@ -1,0 +1,152 @@
+{
+ "id": "l1_meet_06",
+ "level": "L1",
+ "theme": "meet",
+ "title": "언어교류 앱 첫 통화",
+ "scene": "밤, 언어교류 앱 음성 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "앱에서 처음 연결된 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué nervios",
+   "def": "estoy nervioso, tengo un poco de miedo",
+   "ko": "떨린다"
+  },
+  {
+   "es": "es verdad",
+   "def": "tienes razón",
+   "ko": "맞다, 그렇네"
+  },
+  {
+   "es": "no te preocupes",
+   "def": "tranquilo, no pasa nada",
+   "ko": "걱정 마"
+  },
+  {
+   "es": "a la misma hora",
+   "def": "a esta hora también",
+   "ko": "같은 시간에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Hola? ¿Me oyes?",
+   "ko": "여보세요? 내 말 들려?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Hola?",
+    "¿Me oyes?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, te oigo. Hola.",
+   "ko": "응, 들려. 안녕.",
+   "emotion": "shy",
+   "chunks": [
+    "Sí,",
+    "te oigo. Hola."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Qué bien! Soy Lucía. ¿Y tú?",
+   "ko": "잘됐다! 난 루시아. 넌?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Qué bien!",
+    "Soy Lucía.",
+    "¿Y tú?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. Es mi primera llamada.",
+   "ko": "{name}. 나 통화는 이번이 처음이야.",
+   "emotion": "shy",
+   "chunks": [
+    "{name}.",
+    "Es mi primera llamada."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La mía también. **Qué nervios**.",
+   "ko": "나도 처음이야. 떨린다.",
+   "emotion": "amused",
+   "chunks": [
+    "La mía también.",
+    "Qué nervios."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Tú también? Pero hablas muy bien.",
+   "ko": "너도? 근데 말 엄청 잘하는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tú también?",
+    "Pero hablas muy bien."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Claro. Es mi idioma.",
+   "ko": "당연하지. 내 나라 말인데.",
+   "emotion": "amused",
+   "chunks": [
+    "Claro.",
+    "Es mi idioma."
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ah… **es verdad**. Perdona.",
+   "ko": "아… 맞다. 미안.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ah…",
+    "es verdad. Perdona."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "**No te preocupes**. ¿Hablamos mañana otra vez?",
+   "ko": "괜찮아. 내일 또 통화할까?",
+   "emotion": "gentle",
+   "chunks": [
+    "No te preocupes.",
+    "¿Hablamos mañana otra vez?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sí. **A la misma hora**.",
+   "ko": "응. 같은 시간에.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "A la misma hora."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

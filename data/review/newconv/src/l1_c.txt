@@ -1,0 +1,170 @@
+# l1_work_01 | L1 | work | 시험 전날 | 밤, 도서관 앞 | Lucía(같은 반 친구) | casual
+1 B: ¿Ya lo sabes todo? / 이제 다 알아? / cheerful
+2 A: ¿Todo? **No sé nada**. / 다? 아무것도 몰라. / worried
+3 B: Tranquilo. El examen es fácil. / 걱정 마. 시험 쉬워. / gentle / F: Tranquila. El examen es fácil.
+4 A: ¿Cómo lo sabes? / 그걸 어떻게 알아? / surprised
+5 B: Porque siempre es igual. / 맨날 똑같으니까. / neutral
+6 A: ¿Igual? ¿Tienes el del año pasado? / 똑같아? 작년 거 갖고 있어? / excited
+7 B: Sí. **Toma**. Pero hay un problema. / 응. 여기. 근데 문제가 하나 있어. / amused
+8 A: ¿Qué problema? / 무슨 문제? / worried
+9 B: El año pasado **saqué un dos**. / 나 작년에 2점 받았어. / flustered
+10 A: Entonces… **mejor** no lo miro. / 그럼… 안 보는 게 낫겠다. / amused
+표현: no sé nada = no sé ninguna cosa / 아무것도 몰라
+표현: toma = aquí lo tienes / 여기, 받아
+표현: saqué un dos = mi nota fue un dos (muy mala) / 2점 받았어
+표현: mejor = es más bueno así / ~하는 게 낫겠다
+받아쓰기: 2,4
+녹음: 9
+# l1_work_02 | L1 | work | 발표 끝난 뒤 | 낮, 강의실 밖 | Diego(같은 수업을 듣는 친구) | casual
+1 A: ¿Qué tal? ¿Hablé muy mal? / 어땠어? 나 엄청 못했지? / worried
+2 B: ¡No! Muy bien. **De verdad**. / 아니! 엄청 잘했어. 진짜로. / cheerful
+3 A: ¿Seguro? El profesor no decía nada. / 확실해? 선생님이 아무 말도 안 하시던데. / worried
+4 B: Porque escuchaba. Eso es bueno. / 듣고 계셨으니까. 그건 좋은 거야. / gentle
+5 A: Tenía los ojos cerrados. / 눈을 감고 계셨어. / sad
+6 B: Bueno… **a lo mejor** pensaba. / 음… 생각 중이셨나 보지. / flustered
+7 A: Diego. Estaba dormido. / 디에고. 주무셨어. / stiff
+8 B: Vale, sí. Pero dormía **muy tranquilo**. / 그래, 맞아. 근데 아주 편안하게 주무시더라. / amused
+9 A: ¿Y eso es bueno? / 그게 좋은 거야? / annoyed
+10 B: Claro. Con los otros **no puede** dormir. / 당연하지. 다른 애들 땐 못 주무셔. / teasing
+표현: de verdad = es verdad, no miento / 진짜로
+표현: a lo mejor = puede ser / 어쩌면
+표현: muy tranquilo = sin problemas, en paz / 아주 편안하게
+표현: no puede = no es posible para él / 못 해
+받아쓰기: 4,9
+녹음: 7
+# l1_work_03 | L1 | work | 새 동료 첫날 | 아침, 사무실 | Marta(옆자리 동료) | casual
+1 B: Hola. ¿Tú eres el nuevo? / 안녕하세요. 새로 오신 분이죠? / cheerful / F: Hola. ¿Tú eres la nueva?
+2 A: Sí. Soy {name}. **Encantado**. / 네. {name}예요. 반갑습니다. / polite / F: Sí. Soy {name}. **Encantada**.
+3 B: Yo soy Marta. Trabajo aquí, **al lado**. / 난 마르타. 여기 옆자리에서 일해요. / cheerful
+4 A: ¿Y el jefe? ¿Cómo es? / 팀장님은요? 어떤 분이에요? / worried
+5 B: ¿El jefe? Uf. Habla mucho. / 팀장님? 휴. 말이 많아요. / annoyed
+6 A: ¿Mucho? / 많아요? / worried
+7 B: Mucho. Y nunca dice nada. / 엄청. 근데 알맹이는 하나도 없어요. / amused
+8 A: Vale. ¿Y dónde está ahora? / 그렇군요. 지금 어디 계세요? / neutral
+9 B: No sé. ¿Por qué? / 몰라요. 왜요? / neutral
+10 A: Porque **hay alguien** detrás de ti. / 뒤에 누가 계셔서요. / flustered
+표현: encantado = mucho gusto / 반갑습니다
+표현: al lado = muy cerca, aquí mismo / 바로 옆에
+표현: cómo es = dime cosas de esa persona / 어떤 사람이야?
+표현: hay alguien = hay una persona / 누가 있어
+받아쓰기: 4,7
+녹음: 7
+# l1_work_04 | L1 | work | 상사에게 휴가 말하기 | 오후, 사무실 | Jefa(바쁜 팀장) | polite
+1 A: Perdone. ¿**Tiene un momento**? / 실례합니다. 잠깐 시간 되세요? / polite
+2 B: Uno. ¿Qué pasa? / 딱 잠깐. 무슨 일이죠? / stiff
+3 A: Quiero pedir unos días. / 며칠 쉬고 싶어서요. / shy
+4 B: ¿Cuántos días? / 며칠이나요? / neutral
+5 A: Tres. El mes que viene. / 사흘이요. 다음 달에요. / polite
+6 B: ¿Y el trabajo? ¿Quién lo hace? / 일은요? 누가 하죠? / worried
+7 A: Lo dejo todo hecho. **Se lo prometo**. / 다 해 놓고 가겠습니다. 약속드려요. / polite
+8 B: Bueno. **De acuerdo**. ¿Dónde va? / 좋아요. 그렇게 해요. 어디 가요? / gentle
+9 A: A ningún sitio. **Solo quiero dormir**. / 아무 데도요. 그냥 자고 싶어서요. / flustered
+10 B: Ay… **Yo también**. / 아… 나도요. / sad
+표현: tiene un momento = ¿puede hablar conmigo ahora? / 잠깐 시간 되세요?
+표현: se lo prometo = le digo que lo voy a hacer, seguro / 약속드립니다
+표현: de acuerdo = vale, está bien / 좋아요, 알겠어요
+표현: yo también = yo igual / 나도
+받아쓰기: 3,6
+녹음: 9
+# l1_work_05 | L1 | work | 회의에 늦은 아침 | 아침, 전화 | Marta(먼저 와 있는 동료) | casual
+1 B: ¿Dónde estás? Ya empezamos. / 어디야? 벌써 시작했어. / worried
+2 A: **Ya llego**. Estoy muy cerca. / 다 왔어. 엄청 가까워. / flustered
+3 B: ¿Cerca? Oigo el mar. / 가깝다고? 바다 소리 들리는데. / amused
+4 A: No es el mar. Es… el baño. / 바다 아니야. 이건… 화장실이야. / flustered
+5 B: ¿Estás en casa? / 집이야? / surprised
+6 A: Un poco. Salgo ahora mismo. / 살짝. 지금 바로 나가. / shy
+7 B: El jefe pregunta por ti. / 팀장님이 너 찾으셔. / worried
+8 A: **Dile que** estoy con un cliente. / 고객이랑 있다고 해 줘. / worried
+9 B: Vale. Pero **me debes una**. / 알았어. 근데 너 나한테 하나 빚졌다. / teasing
+10 A: Dos. **Guárdame** un café también. / 두 개. 커피도 하나 맡아 줘. / amused
+표현: ya llego = llego en muy poco tiempo / 다 왔어, 금방 도착해
+표현: dile que = habla con él y di esto / ~라고 전해 줘
+표현: me debes una = yo te ayudo hoy, tú me ayudas otro día / 너 나한테 하나 빚졌어
+표현: guárdame = ten esto para mí / 내 것 좀 맡아 줘
+받아쓰기: 1,7
+녹음: 3
+# l1_shop_01 | L1 | shop | 옷 바꾸러 가기 | 낮, 옷가게 계산대 | Dependienta(젊은 점원) | casual
+1 A: Hola. Quiero cambiar esto. / 안녕하세요. 이거 바꾸고 싶은데요. / polite
+2 B: Claro. ¿Qué le pasa? / 네. 뭐가 문제예요? / cheerful
+3 A: **Me queda** pequeño. / 저한테 작아요. / neutral
+4 B: ¿Quieres uno más grande? / 더 큰 걸로 드릴까요? / neutral
+5 A: Sí, por favor. / 네, 부탁해요. / polite
+6 B: **A ver**… No, ya no hay. / 어디 보자… 아, 이제 없네요. / sad
+7 A: ¿Y en otro color? / 다른 색은요? / neutral
+8 B: Solo queda uno. Muy… **alegre**. / 딱 하나 남았어요. 아주… 화사한 걸로. / amused
+9 A: Uf. ¿No hay nada más? / 어우. 다른 건 없어요? / worried
+10 B: No. Pero **te queda muy bien**. / 없어요. 근데 진짜 잘 어울려요. / teasing
+표현: me queda = para mi cuerpo es (grande, pequeño, bien) / 나한테 (크다·작다·맞다)
+표현: a ver = déjame mirar / 어디 보자
+표현: alegre = con mucho color / 화사한, 밝은
+표현: te queda muy bien = estás muy bien con eso / 잘 어울려
+받아쓰기: 1,7
+녹음: 8
+# l1_shop_02 | L1 | shop | 시장에서 값 깎기 | 아침, 벼룩시장 | Vendedor(능청스러운 상인) | casual
+1 A: Hola. ¿**Cuánto es** esto? / 안녕하세요. 이거 얼마예요? / neutral
+2 B: Veinte euros. Es muy bueno. / 20유로. 아주 좋은 거예요. / cheerful
+3 A: ¿Veinte? **Es mucho**. / 20이요? 너무 비싼데요. / surprised
+4 B: Para ti, quince. / 손님한테는 15. / gentle
+5 A: Tengo diez. Nada más. / 10 있어요. 그게 다예요. / stiff
+6 B: ¿Diez? Con diez no como hoy. / 10이요? 10 받으면 나 오늘 굶어요. / sad
+7 A: Bueno. Entonces **me voy**. / 그래요. 그럼 갈게요. / neutral
+8 B: ¡Espera! Vale, diez. / 잠깐! 알았어요, 10. / worried
+9 A: Gracias. ¿Y cuánto vale de verdad? / 고마워요. 근데 진짜로는 얼마짜리예요? / amused
+10 B: Cinco. Pero **ya está** pagado. / 5. 근데 이미 계산 끝났어요. / teasing
+표현: cuánto es = ¿qué dinero tengo que pagar? / 얼마예요?
+표현: es mucho = es mucho dinero / 너무 비싸요
+표현: me voy = salgo de aquí / 갈게요
+표현: ya está = ya no se puede cambiar, está hecho / 이미 끝났어
+받아쓰기: 1,5
+녹음: 6
+# l1_shop_03 | L1 | shop | 자리 없는 식당 | 저녁, 식당 입구 | Camarero(바쁜 종업원) | casual
+1 A: Hola. ¿Hay sitio para dos? / 안녕하세요. 두 명 자리 있어요? / polite
+2 B: Ahora no. **Está todo lleno**. / 지금은 없어요. 꽉 찼어요. / neutral
+3 A: ¿Cuánto tenemos que esperar? / 얼마나 기다려야 해요? / worried
+4 B: Una hora. O más. / 한 시간. 아니면 더. / neutral
+5 A: Uf. ¿Y **en la barra**? / 휴. 바 자리는요? / neutral
+6 B: En la barra sí. Pero de pie. / 바는 돼요. 근데 서서 드셔야 해요. / neutral
+7 A: Vale. De pie **está bien**. / 좋아요. 서서도 괜찮아요. / cheerful
+8 B: Perfecto. ¿Y tu amigo? / 좋습니다. 일행분은요? / neutral
+9 A: Viene en una hora. Siempre llega tarde. / 한 시간 뒤에 와요. 맨날 늦거든요. / amused
+10 B: Entonces… **ya tienes** mesa. / 그럼… 그때면 테이블 나겠네요. / amused
+표현: está todo lleno = no hay sitio / 꽉 찼어요
+표현: en la barra = el sitio largo del bar donde se come de pie / 바 자리에서
+표현: está bien = vale, no hay problema / 괜찮아요
+표현: ya tienes = ahora sí tienes / 이제 있네요
+받아쓰기: 1,3
+녹음: 10
+# l1_shop_04 | L1 | shop | 주문이 잘못 나옴 | 낮, 카페 | Camarera(정신없는 종업원) | casual
+1 B: Aquí tienes. Un café solo. / 여기요. 블랙커피 한 잔. / cheerful
+2 A: Perdona. Yo pedí un café con leche. / 저기요. 저는 카페라테 시켰는데요. / polite
+3 B: ¿Con leche? ¿Seguro? / 라테요? 확실해요? / surprised
+4 A: Sí. Y **sin azúcar**. / 네. 설탕 빼고요. / neutral
+5 B: Ay, perdona. **Ahora mismo** te lo cambio. / 아, 죄송해요. 지금 바로 바꿔 드릴게요. / flustered
+6 A: Tranquila. No pasa nada. / 괜찮아요. 별일 아니에요. / gentle
+7 B: Es mi primer día. **Se nota**, ¿no? / 오늘이 첫날이에요. 티 나죠? / shy
+8 A: Un poco. Pero lo haces bien. / 조금요. 그래도 잘하고 있어요. / gentle
+9 B: Gracias. Toma, tu café con leche. / 고마워요. 여기, 카페라테요. / cheerful
+10 A: Esto… es **un té**. / 이건… 차인데요. / amused
+표현: sin azúcar = no quiero azúcar / 설탕 빼고
+표현: ahora mismo = ya, en este momento / 지금 바로
+표현: se nota = se puede ver / 티 나요
+표현: un té = bebida de agua y hojas / 차
+받아쓰기: 2,8
+녹음: 7
+# l1_shop_05 | L1 | shop | 계산을 누가 하나 | 밤, 식당 테이블 | Javi(지갑을 찾는 친구) | casual
+1 A: ¿Pedimos **la cuenta**? / 계산서 달라고 할까? / neutral
+2 B: Sí. Hoy pago yo. / 응. 오늘은 내가 낼게. / cheerful
+3 A: ¿Tú? ¿Seguro? / 네가? 확실해? / surprised
+4 B: Claro. Tú pagas siempre. / 당연하지. 맨날 네가 내잖아. / gentle
+5 A: Vale. Muchas gracias, Javi. / 그래. 정말 고마워, 하비. / cheerful
+6 B: **De nada**… Espera. No tengo el dinero. / 뭘… 잠깐. 돈이 없네. / flustered
+7 A: ¿Dónde lo tienes? / 어디 뒀는데? / worried
+8 B: En casa, creo. **Qué mala suerte**. / 집에 둔 것 같아. 운도 없지. / sad
+9 A: Ya. Siempre tienes mala suerte. / 그래. 넌 맨날 운이 없더라. / teasing
+10 B: **La próxima** pago yo. Seguro. / 다음엔 내가 낼게. 꼭. / cheerful
+표현: la cuenta = el papel que dice cuánto pagas / 계산서
+표현: de nada = lo dices después de "gracias" / 천만에
+표현: qué mala suerte = las cosas me salen mal / 운이 없네
+표현: la próxima = la próxima vez / 다음번에
+받아쓰기: 2,7
+녹음: 9

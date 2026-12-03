@@ -1,0 +1,148 @@
+{
+ "id": "l1_work_05",
+ "level": "L1",
+ "theme": "work",
+ "title": "회의에 늦은 아침",
+ "scene": "아침, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "먼저 와 있는 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "ya llego",
+   "def": "llego en muy poco tiempo",
+   "ko": "다 왔어, 금방 도착해"
+  },
+  {
+   "es": "dile que",
+   "def": "habla con él y di esto",
+   "ko": "~라고 전해 줘"
+  },
+  {
+   "es": "me debes una",
+   "def": "yo te ayudo hoy, tú me ayudas otro día",
+   "ko": "너 나한테 하나 빚졌어"
+  },
+  {
+   "es": "guárdame",
+   "def": "ten esto para mí",
+   "ko": "내 것 좀 맡아 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Dónde estás? Ya empezamos.",
+   "ko": "어디야? 벌써 시작했어.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Dónde estás?",
+    "Ya empezamos."
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "**Ya llego**. Estoy muy cerca.",
+   "ko": "다 왔어. 엄청 가까워.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ya llego.",
+    "Estoy muy cerca."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Cerca? Oigo el mar.",
+   "ko": "가깝다고? 바다 소리 들리는데.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Cerca?",
+    "Oigo el mar."
+   ],
+   "hook": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No es el mar. Es… el baño.",
+   "ko": "바다 아니야. 이건… 화장실이야.",
+   "emotion": "flustered",
+   "chunks": [
+    "No es el mar. Es…",
+    "el baño."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Estás en casa?",
+   "ko": "집이야?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Estás en casa?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un poco. Salgo ahora mismo.",
+   "ko": "살짝. 지금 바로 나가.",
+   "emotion": "shy",
+   "chunks": [
+    "Un poco.",
+    "Salgo ahora mismo."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "El jefe pregunta por ti.",
+   "ko": "팀장님이 너 찾으셔.",
+   "emotion": "worried",
+   "chunks": [
+    "El jefe pregunta por ti."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "**Dile que** estoy con un cliente.",
+   "ko": "고객이랑 있다고 해 줘.",
+   "emotion": "worried",
+   "chunks": [
+    "Dile que estoy con un cliente."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vale. Pero **me debes una**.",
+   "ko": "알았어. 근데 너 나한테 하나 빚졌다.",
+   "emotion": "teasing",
+   "chunks": [
+    "Vale.",
+    "Pero me debes una."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dos. **Guárdame** un café también.",
+   "ko": "두 개. 커피도 하나 맡아 줘.",
+   "emotion": "amused",
+   "chunks": [
+    "Dos.",
+    "Guárdame un café también."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

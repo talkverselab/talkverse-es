@@ -1,0 +1,147 @@
+{
+ "id": "l1_taste_05",
+ "level": "L1",
+ "theme": "taste",
+ "title": "요리하는 사람과 시켜 먹는 사람",
+ "scene": "저녁, 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "요리 좋아하는 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "pido",
+   "def": "digo qué quiero comer y lo pago",
+   "ko": "시킬게, 주문할게"
+  },
+  {
+   "es": "tardas mucho",
+   "def": "necesitas mucho tiempo",
+   "ko": "넌 오래 걸려"
+  },
+  {
+   "es": "está más rico",
+   "def": "es mejor para comer",
+   "ko": "더 맛있어"
+  },
+  {
+   "es": "mientras tanto",
+   "def": "en ese tiempo",
+   "ko": "그동안"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Qué quieres comer hoy?",
+   "ko": "오늘 뭐 먹고 싶어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Qué quieres comer hoy?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nada. **Pido** algo por el móvil.",
+   "ko": "됐어. 핸드폰으로 뭐 시킬게.",
+   "emotion": "neutral",
+   "chunks": [
+    "Nada.",
+    "Pido algo por el móvil."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Otra vez? Yo puedo hacer algo.",
+   "ko": "또? 내가 뭐 만들어 줄 수 있는데.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Otra vez?",
+    "Yo puedo hacer algo."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No, gracias. Tú **tardas mucho**.",
+   "ko": "아니, 괜찮아. 넌 너무 오래 걸려.",
+   "emotion": "teasing",
+   "chunks": [
+    "No, gracias.",
+    "Tú tardas mucho."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Una hora nada más.",
+   "ko": "한 시간밖에 안 걸려.",
+   "emotion": "neutral",
+   "chunks": [
+    "Una hora nada más."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "En una hora yo como y duermo.",
+   "ko": "한 시간이면 난 먹고 자.",
+   "emotion": "amused",
+   "chunks": [
+    "En una hora yo como y duermo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Pero lo mío **está más rico**.",
+   "ko": "그래도 내 게 더 맛있잖아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Pero lo mío está más rico."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Eso es verdad.",
+   "ko": "그건 맞아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Eso es verdad."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Entonces, ¿te espero?",
+   "ko": "그럼 기다릴까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Entonces,",
+    "¿te espero?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Pero **mientras tanto**, pido algo.",
+   "ko": "그래. 근데 그동안 뭐 좀 시킬게.",
+   "emotion": "teasing",
+   "chunks": [
+    "Vale.",
+    "Pero mientras tanto,",
+    "pido algo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

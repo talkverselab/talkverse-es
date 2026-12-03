@@ -1,0 +1,145 @@
+{
+ "id": "l1_shop_06",
+ "level": "L1",
+ "theme": "shop",
+ "title": "약국에서",
+ "scene": "저녁, 약국",
+ "speakers": {
+  "A": "{name}",
+  "B": "Farmacéutica"
+ },
+ "partner_note": "차분한 약사",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "no me encuentro bien",
+   "def": "estoy un poco malo",
+   "ko": "몸이 안 좋아요"
+  },
+  {
+   "es": "me duele la cabeza",
+   "def": "tengo dolor en la cabeza",
+   "ko": "머리가 아파요"
+  },
+  {
+   "es": "desde cuándo",
+   "def": "¿cuándo empezó?",
+   "ko": "언제부터?"
+  },
+  {
+   "es": "necesitas",
+   "def": "tienes que tener",
+   "ko": "~가 필요해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. **No me encuentro bien**.",
+   "ko": "안녕하세요. 몸이 좀 안 좋아요.",
+   "emotion": "sad",
+   "chunks": [
+    "Hola.",
+    "No me encuentro bien."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Qué te pasa?",
+   "ko": "어디가 안 좋아요?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Qué te pasa?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me duele la cabeza. Mucho.",
+   "ko": "머리가 아파요. 많이요.",
+   "emotion": "sad",
+   "chunks": [
+    "Me duele la cabeza. Mucho."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Desde cuándo?",
+   "ko": "언제부터요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Desde cuándo?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Desde esta mañana.",
+   "ko": "오늘 아침부터요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Desde esta mañana."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Has dormido bien?",
+   "ko": "잠은 잘 잤어요?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Has dormido bien?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "No mucho. Dos horas.",
+   "ko": "별로요. 두 시간요.",
+   "emotion": "flustered",
+   "chunks": [
+    "No mucho.",
+    "Dos horas."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Y has comido algo?",
+   "ko": "뭐 좀 먹었어요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y has comido algo?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tampoco. Solo tres cafés.",
+   "ko": "그것도 아니요. 커피만 세 잔요.",
+   "emotion": "shy",
+   "chunks": [
+    "Tampoco.",
+    "Solo tres cafés."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Entonces no necesitas esto. **Necesitas** una cama.",
+   "ko": "그럼 약이 필요한 게 아니네요. 침대가 필요하네요.",
+   "emotion": "amused",
+   "chunks": [
+    "Entonces no necesitas esto.",
+    "Necesitas una cama."
+   ],
+   "hook": true
+  }
+ ],
+ "draft": "claude"
+}

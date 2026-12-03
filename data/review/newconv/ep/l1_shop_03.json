@@ -1,0 +1,150 @@
+{
+ "id": "l1_shop_03",
+ "level": "L1",
+ "theme": "shop",
+ "title": "자리 없는 식당",
+ "scene": "저녁, 식당 입구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarero"
+ },
+ "partner_note": "바쁜 종업원",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "está todo lleno",
+   "def": "no hay sitio",
+   "ko": "꽉 찼어요"
+  },
+  {
+   "es": "en la barra",
+   "def": "el sitio largo del bar donde se come de pie",
+   "ko": "바 자리에서"
+  },
+  {
+   "es": "está bien",
+   "def": "vale, no hay problema",
+   "ko": "괜찮아요"
+  },
+  {
+   "es": "ya tienes",
+   "def": "ahora sí tienes",
+   "ko": "이제 있네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Hay sitio para dos?",
+   "ko": "안녕하세요. 두 명 자리 있어요?",
+   "emotion": "polite",
+   "chunks": [
+    "Hola.",
+    "¿Hay sitio para dos?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ahora no. **Está todo lleno**.",
+   "ko": "지금은 없어요. 꽉 찼어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Ahora no.",
+    "Está todo lleno."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Cuánto tenemos que esperar?",
+   "ko": "얼마나 기다려야 해요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Cuánto tenemos que esperar?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Una hora. O más.",
+   "ko": "한 시간. 아니면 더.",
+   "emotion": "neutral",
+   "chunks": [
+    "Una hora.",
+    "O más."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Uf. ¿Y **en la barra**?",
+   "ko": "휴. 바 자리는요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Uf.",
+    "¿Y en la barra?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En la barra sí. Pero de pie.",
+   "ko": "바는 돼요. 근데 서서 드셔야 해요.",
+   "emotion": "neutral",
+   "chunks": [
+    "En la barra sí.",
+    "Pero de pie."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale. De pie **está bien**.",
+   "ko": "좋아요. 서서도 괜찮아요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "De pie está bien."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perfecto. ¿Y tu amigo?",
+   "ko": "좋습니다. 일행분은요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Perfecto.",
+    "¿Y tu amigo?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Viene en una hora. Siempre llega tarde.",
+   "ko": "한 시간 뒤에 와요. 맨날 늦거든요.",
+   "emotion": "amused",
+   "chunks": [
+    "Viene en una hora.",
+    "Siempre llega tarde."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Entonces… **ya tienes** mesa.",
+   "ko": "그럼… 그때면 테이블 나겠네요.",
+   "emotion": "amused",
+   "chunks": [
+    "Entonces…",
+    "ya tienes mesa."
+   ],
+   "hook": true
+  }
+ ],
+ "draft": "claude"
+}
