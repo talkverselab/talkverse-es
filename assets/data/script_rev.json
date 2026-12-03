@@ -65,7 +65,27 @@
 "grammar/alphabet_es.json": "7fa5ce7b12d1",
 "grammar/sense_course.json": "0cbf65a93e75",
 "grammar/verbs_core.json": "7dd0c7a9d08f",
+"i18n/de.json": "321b4595ecc1",
+"i18n/en.json": "1d06ed3df208",
+"i18n/fil.json": "f63e4f4cdd0d",
+"i18n/fr.json": "ca1b3f0a272d",
+"i18n/hi.json": "0ddb7f64e1df",
+"i18n/id.json": "46a598bbc4fa",
+"i18n/it.json": "e37af4f46f42",
+"i18n/ja.json": "02557fcfe62e",
+"i18n/kk.json": "baade951f92c",
+"i18n/km.json": "071d87e971b8",
+"i18n/lo.json": "0b898184410a",
+"i18n/mn.json": "9aa4eb97c38d",
+"i18n/ms.json": "c5bef6bd0f37",
+"i18n/my.json": "ac7e86a9c1fe",
+"i18n/nl.json": "d4ae950d7a09",
+"i18n/pt.json": "5aa9a621e4e0",
+"i18n/th.json": "02c467634a51",
+"i18n/uz.json": "7592043fe9c9",
+"i18n/vi.json": "93aa57b7ab05",
+"i18n/zh-Hant.json": "000b222f0e75",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 11
+"rev": 12
 }

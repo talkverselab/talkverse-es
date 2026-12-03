@@ -19,6 +19,7 @@ import 'services/script_sync.dart';
 import 'services/ko_reading.dart';
 import 'services/learner_prefs.dart';
 import 'services/usage.dart';
+import 'screens/ui_lang_select_screen.dart';
 
 export 'core/embed_env.dart' show Embed;
 
@@ -49,7 +50,6 @@ Future<void> embedInit({bool embedded = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
@@ -60,6 +60,7 @@ Future<void> embedInit({bool embedded = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어 묶음(서버 원고가 있으면 그것)
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -130,11 +131,13 @@ class SpanishUniverseApp extends StatelessWidget {
   final void Function(double shortest)? onOrientation;
   const SpanishUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
 
+  Widget _home() => syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen();
+
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
         key: ValueKey(lang),
         title: tr('스페인어유니버스'),
@@ -151,7 +154,8 @@ class SpanishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).
+        home: UiLang.chosen ? _home() : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => _home())))),
       ),
     );
   }

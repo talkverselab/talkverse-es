@@ -1,10 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../services/dialogue_service.dart';
 import '../services/word_service.dart';
 import 'word_sheet.dart';
+import '../core/tr_text.dart';
 
 /// 문장의 내용어(레마) 칩 — 일본어앱 lemma_chips.dart 를 옮긴 것(2026-11-04). 단어장에 있는 말은 누르면 단어 시트, 없는 말은 회색.
 /// 같은 기본형은 한 번만. 단어장에 없는 레마 목록은 uk 세션이 채운다(data/review/write/missing_lemmas.csv).

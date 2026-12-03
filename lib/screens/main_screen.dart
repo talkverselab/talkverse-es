@@ -1,6 +1,6 @@
 import 'curriculum_screen.dart';
 import 'custom_script_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/pane.dart';
@@ -24,6 +24,7 @@ import 'topic_vocab_screen.dart';
 import 'verb_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
+import '../core/tr_text.dart';
 
 /// 메인 — 탭 4개: 배우기 · 복습 · 탐색 · 프로필. 일본어앱 main_screen.dart 의 틀을 옮긴 것(2026-11-02, 공통 프롬프터 §5).
 /// 넓은 화면(isWide): 앱바 아래 왼쪽 = 탭 레일 + 그 탭의 목록, 오른쪽 = 고른 내용(자기 Navigator). 폰: 하단 탭 + 내용 전체 화면.

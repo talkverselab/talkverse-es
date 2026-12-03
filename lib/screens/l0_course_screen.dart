@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/embed_env.dart';
@@ -12,6 +12,7 @@ import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
+import '../core/tr_text.dart';
 
 /// L0 「자주 쓰는 문장」 — 하루 20문장, 2일차부터 누적 복습, 달성률과 칭찬만(꾸짖는 말 없음).
 /// 베트남어앱 l0_course_screen.dart 와 같은 과정(2026-12-02 사용자 「L0는 리뷰없이 바로 게시」). 그림·영상은 없음, 소리는 기기 TTS. 무료.

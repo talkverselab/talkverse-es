@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/cliff.dart';
 import '../core/l10n.dart';
@@ -6,6 +6,7 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/tts_service.dart';
 import '../services/word_service.dart';
+import '../core/tr_text.dart';
 
 /// 단어 시트 — 문장 레마 칩을 누르면 올라온다(2026-11-04). 표제어·뜻·품사·성·빈도 순위·구간·🔊.
 Future<void> showWordSheet(BuildContext context, WordEntry word) => showModalBottomSheet(

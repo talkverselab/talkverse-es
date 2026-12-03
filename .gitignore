@@ -81,3 +81,5 @@ android/.kotlin/
 # Drift generated
 **/*.g.dart
 !lib/data/db/app_database.g.dart
+data/i18n/work/
+data/i18n/content_work/

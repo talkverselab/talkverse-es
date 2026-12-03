@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../services/learner_prefs.dart';
+import '../core/tr_text.dart';
 
 bool _askedThisRun = false;
 

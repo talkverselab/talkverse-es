@@ -1,9 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
+import '../core/tr_text.dart';
 
 /// 로그인 — Talkverse 공용 계정(한자 앱 login_screen.dart 와 같은 구성). 로그인은 선택.
 /// 버튼은 구글·네이버·카카오·애플 순서 고정, 서버 /providers 에 없는 제공자는 숨긴다(이메일 로그인은 늘 있음).

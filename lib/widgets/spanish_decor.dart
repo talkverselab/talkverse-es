@@ -1,8 +1,9 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/theme.dart';
+import '../core/tr_text.dart';
 
 /// Azulejo — 타일 배지. 짧은 라벨(1~4자) 표시. zh 의 SealStamp 대응.
 class TileBadge extends StatelessWidget {

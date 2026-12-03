@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
+import '../core/tr_text.dart';
 
 /// 이용약관·개인정보처리방침 주소(출시 점검 2026-11-09, uk 공통). 결제 화면·로그인·설정에서 같은 링크를 쓴다.
 class Legal {

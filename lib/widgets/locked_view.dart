@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../data/entitlement.dart';
+import '../core/tr_text.dart';
 
 /// 이용권이 필요한 화면 — 숨기지 않고 무엇이 잠겼는지 보여 주고 결제 화면으로(PAYWALL_SPEC §3).
 class LockedView extends StatelessWidget {

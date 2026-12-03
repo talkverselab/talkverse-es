@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../data/entitlement.dart';
@@ -14,6 +14,7 @@ import '../services/learner_prefs.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/spanish_decor.dart';
 import 'dialogue_card_screen.dart';
+import '../core/tr_text.dart';
 
 /// 회화 주제 목록 → 편 목록 → 편 화면 — 일본어앱 dialogue_screen.dart(시안 02 「만화책 읽기형」)를 옮긴 것(2026-11-02).
 /// 맞춤 회화 카드·왕초보 전환은 그 구조가 생기기 전까지 뺐다. 레벨 목록은 서비스 `regions`.

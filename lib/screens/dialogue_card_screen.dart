@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../data/entitlement.dart';
@@ -16,6 +16,7 @@ import '../services/learner_prefs.dart';
 import '../widgets/episode_play_pane.dart' show TapWords;
 import '../widgets/lemma_chips.dart';
 import '../widgets/spanish_decor.dart';
+import '../core/tr_text.dart';
 
 /// 편의 문장 플래시카드 — 일본어앱 dialogue_card_screen.dart 를 옮긴 것. 앞면 = 그림 + **한국어 뜻**(무엇을 말할지 알고 스페인어로, 2026-11-04), 탭하면 스페인어·독음·한국어.
 /// 그림 = 턴 장면 그림(`art`) → 핵심 단어 그림 → 장면 카드. 틀림/맞음 2단계, 틀린 카드는 끝에 다시.

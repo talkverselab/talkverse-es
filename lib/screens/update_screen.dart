@@ -1,11 +1,12 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../services/update_service.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 import '../core/embed_env.dart';
+import '../core/tr_text.dart';
 
 /// 앱 업데이트 — GitHub 릴리스(master 푸시마다 갱신)에서 최신 빌드를 받아 설치.
 /// 앱마다 테마가 달라 색은 Theme.of(context)에서 가져온다.

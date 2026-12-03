@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -9,6 +9,7 @@ import '../services/alphabet_es.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../core/embed_env.dart';
+import '../core/tr_text.dart';
 
 /// 글자 탭 → 발음 상세 시트(일본어앱 kana_sound_sheet 구조).
 /// 열리면 1초 뒤 자동 재생 · 다시 듣기 · IPA · 조음 위치 그림 · 모음 위치 · 예시 낱말 · 한국어와 비교.

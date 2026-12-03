@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:drift/drift.dart' show OrderingTerm;
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/cliff.dart';
@@ -11,6 +11,7 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../embed.dart' show appDb;
 import '../services/tts_service.dart';
+import '../core/tr_text.dart';
 
 /// 단어 퀴즈 복습 — 일본어앱 「외국어 단어 퀴즈」(빌드 110) 꼴을 스페인어 빈도 단어에 씀(2026-11-18).
 /// 3단계(핵심 → 중급까지 → 전체) 중 하나를 골라 10문제. 두 꼴을 번갈아 — 스페인어 → 뜻, 뜻 → 스페인어. 보기 1~4.

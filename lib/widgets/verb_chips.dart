@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -7,6 +7,7 @@ import '../screens/verb_screen.dart';
 import '../services/achievement_service.dart';
 import '../services/tts_service.dart';
 import '../services/verb_index.dart';
+import '../core/tr_text.dart';
 
 /// 캡션 아래 「동사 칩」 줄 — 시안 ES-01(사용자 통과 2026-11-03). 칩 하나 = 「● soy  ser · yo · 현재」.
 /// 누르면 그 동사의 현재·단순과거 6인칭 시트. [onOpen] 은 시트를 열기 전에 부른다(재생 일시정지용).

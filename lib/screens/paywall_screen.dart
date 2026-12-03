@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../services/usage.dart';
 import '../core/l10n.dart';
@@ -9,6 +9,7 @@ import '../core/theme.dart';
 import '../widgets/legal_links.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
 import 'login_screen.dart';
+import '../core/tr_text.dart';
 
 const _line = Color(0xFFD5DBE3);
 

@@ -1,10 +1,11 @@
 import 'package:drift/drift.dart' hide Column;
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/theme.dart';
 import '../embed.dart' show appDb;
 import '../widgets/spanish_decor.dart';
 import '../core/l10n.dart';
+import '../core/tr_text.dart';
 
 /// 진행 — 턴 학습 / 동사 / 단어 집계.
 class ProgressScreen extends StatefulWidget {

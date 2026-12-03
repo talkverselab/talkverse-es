@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -7,6 +7,7 @@ import '../services/alphabet_es.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../widgets/alphabet_sound_sheet.dart';
+import '../core/tr_text.dart';
 
 /// 알파벳과 발음 — 일본어앱 「50음도와 발음」 구조.
 /// 묶음 칩(모음·자음·겹글자·스페인 소리·강세) + 글자 격자. 탭 → 발음 상세 시트.

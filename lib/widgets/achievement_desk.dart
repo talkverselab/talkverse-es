@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart' show HapticFeedback;
 
 import '../core/l10n.dart';
@@ -7,6 +7,7 @@ import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
 import '../services/verb_index.dart';
 import '../widgets/spanish_decor.dart';
+import '../core/tr_text.dart';
 
 /// 「나」 탭 성과 데스크 — 일본어앱 achievement_desk.dart 를 옮긴 것(2026-11-02).
 /// 큰 숫자 대신 문장 + 작은 진행 막대. 경쟁·순위·포인트·스트릭 없음. 빈도 커버율·라이트너 칸은 그 엔진이 이 앱에 없어 뺐다.

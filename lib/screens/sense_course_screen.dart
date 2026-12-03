@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:video_player/video_player.dart';
@@ -15,6 +15,7 @@ import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
 import '../services/tts_service.dart';
+import '../core/tr_text.dart';
 
 /// 언어감각 익히기 — 정규과정(일본어앱 96~112 이식, 2026-11-18). L1~L10, 급마다 외울 대화 1회 + 참고.
 /// 문장 칸: tl(스페인어) · rd(한글 독음, 전역 독음 토글) · ko.

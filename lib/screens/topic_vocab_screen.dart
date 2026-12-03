@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/theme.dart';
@@ -10,6 +10,7 @@ import '../services/tts_service.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 import '../core/embed_env.dart';
+import '../core/tr_text.dart';
 
 /// 주제별 단어·표현 (chinese-universe 포팅).
 class VocabWord {

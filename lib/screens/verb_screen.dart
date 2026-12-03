@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:drift/drift.dart' hide Column;
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -10,6 +10,7 @@ import '../services/tts_service.dart';
 import '../widgets/spanish_decor.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
+import '../core/tr_text.dart';
 
 const _persons = ['yo', 'tú', 'él/ella', 'nosotros', 'vosotros', 'ellos'];
 

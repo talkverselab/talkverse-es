@@ -1,9 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../core/tr_text.dart';
 
 /// 앱 소개 — 이 앱의 뼈대인 **절벽구간**을 설명한다(사용자 지시 2026-11-07, 일본어앱과 같은 구조. 스페인어는 문자 기준 절벽이 없어 단어 기준만).
 /// 공개 저장소 규칙: 말뭉치 제공처·작품 이름은 적지 않는다. 숫자 출처 core/cliff.dart.

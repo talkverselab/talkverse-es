@@ -1,10 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/theme.dart';
 import '../embed.dart' show appDb;
 import '../widgets/spanish_decor.dart';
 import 'episode_screen.dart';
 import '../core/l10n.dart';
+import '../core/tr_text.dart';
 
 /// 회화 허브 — 레벨별 에피소드 목록 + 진행도.
 class ConversationScreen extends StatefulWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 
 import '../core/pane.dart';
 import '../services/ko_reading.dart';
@@ -14,6 +14,8 @@ import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/usage_rate_tile.dart';
+import 'ui_lang_select_screen.dart';
+import '../core/tr_text.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -88,8 +90,8 @@ class ProfileScreen extends StatelessWidget {
             _SettingItem(
                 icon: Icons.language,
                 title: tr('언어 / Language'),
-                subtitle: '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
-                onTap: AppLangPrefs.next),
+                subtitle: UiLang.nameOf(UiLang.code),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const UiLangSelectScreen()))),
           ]),
           const SizedBox(height: 8),
           ValueListenableBuilder<bool>(
