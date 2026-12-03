@@ -1,0 +1,194 @@
+{
+ "id": "l2_love_02",
+ "level": "L2",
+ "theme": "love",
+ "title": "좋아한다고 말하기 직전",
+ "scene": "밤, 강가 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "먼저 눈치챈 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me da miedo",
+   "def": "tengo miedo de",
+   "ko": "~가 겁나"
+  },
+  {
+   "es": "dilo como puedas",
+   "def": "no importa cómo, pero dilo",
+   "ko": "되는 대로 말해"
+  },
+  {
+   "es": "mal carácter",
+   "def": "una persona que se enfada mucho",
+   "ko": "성격이 나쁜"
+  },
+  {
+   "es": "depende del día",
+   "def": "unos días sí y otros no",
+   "ko": "날마다 달라"
+  },
+  {
+   "es": "eso es un sí",
+   "def": "con eso quieres decir que sí",
+   "ko": "그건 좋다는 뜻이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Estás muy callado hoy. ¿Te pasa algo?",
+   "ko": "오늘 엄청 조용하네. 무슨 일 있어?",
+   "emotion": "worried",
+   "chunks": [
+    "Estás muy callado hoy.",
+    "¿Te pasa algo?"
+   ],
+   "tl_f": "Estás muy callada hoy. ¿Te pasa algo?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No, nada. Estoy pensando en una cosa.",
+   "ko": "아니, 아무것도. 뭐 좀 생각하느라.",
+   "emotion": "shy",
+   "chunks": [
+    "No, nada.",
+    "Estoy pensando en una cosa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Es algo difícil de explicar?",
+   "ko": "설명하기 어려운 거야?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Es algo difícil de explicar?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Un poco. **Me da miedo** decirlo mal.",
+   "ko": "조금. 잘못 말할까 봐 겁나.",
+   "emotion": "flustered",
+   "chunks": [
+    "Un poco.",
+    "Me da miedo decirlo mal."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dilo como puedas. Yo te entiendo.",
+   "ko": "되는 대로 말해. 난 알아들어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Dilo como puedas.",
+    "Yo te entiendo."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. Desde hace tiempo… me gusta alguien.",
+   "ko": "그래. 얼마 전부터… 좋아하는 사람이 있어.",
+   "emotion": "shy",
+   "chunks": [
+    "Vale.",
+    "Desde hace tiempo…",
+    "me gusta alguien."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah. ¿Y la conozco?",
+   "ko": "아. 내가 아는 사람이야?",
+   "emotion": "stiff",
+   "chunks": [
+    "Ah.",
+    "¿Y la conozco?"
+   ],
+   "tl_f": "Ah. ¿Y lo conozco?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Muy bien. Trabaja con libros viejos.",
+   "ko": "엄청 잘 알지. 헌책 다루는 일을 해.",
+   "emotion": "shy",
+   "chunks": [
+    "Muy bien.",
+    "Trabaja con libros viejos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "… ¿Y tiene el pelo corto y **mal carácter**?",
+   "ko": "… 머리 짧고 성격 나쁘고?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y tiene el pelo corto y mal carácter?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "El pelo, sí. Lo del carácter **depende del día**.",
+   "ko": "머리는 맞아. 성격은 날마다 달라.",
+   "emotion": "teasing",
+   "chunks": [
+    "El pelo, sí.",
+    "Lo del carácter depende del día."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Idiota. Has tardado muchísimo en decirlo.",
+   "ko": "바보. 말하는 데 엄청 오래 걸렸네.",
+   "emotion": "gentle",
+   "chunks": [
+    "Idiota.",
+    "Has tardado muchísimo en decirlo."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces… ¿**eso es un sí**?",
+   "ko": "그럼… 그거 좋다는 뜻이야?",
+   "emotion": "excited",
+   "chunks": [
+    "Entonces…",
+    "¿eso es un sí?"
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "l3_meet_05",
+ "level": "L3",
+ "theme": "meet",
+ "title": "택시 기사와 수다",
+ "scene": "밤, 택시 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Taxista"
+ },
+ "partner_note": "말 많은 기사",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "ahora mismo",
+   "def": "ya, sin esperar",
+   "ko": "지금 바로"
+  },
+  {
+   "es": "tiene prisa",
+   "def": "¿necesita llegar rápido?",
+   "ko": "급하세요?"
+  },
+  {
+   "es": "eso se nota",
+   "def": "se puede ver",
+   "ko": "티가 나요"
+  },
+  {
+   "es": "no falla",
+   "def": "siempre funciona",
+   "ko": "틀림없어요, 직빵이에요"
+  },
+  {
+   "es": "no es mala idea",
+   "def": "puede ser bueno",
+   "ko": "나쁘지 않은 생각이네요"
+  },
+  {
+   "es": "es gratis",
+   "def": "no cuesta dinero",
+   "ko": "공짜예요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenas noches. A la calle Mayor, por favor.",
+   "ko": "안녕하세요. 마요르 거리로 가 주세요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenas noches.",
+    "A la calle Mayor,",
+    "por favor."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "**Ahora mismo**. ¿Tiene prisa o vamos con calma?",
+   "ko": "바로 갑니다. 급하세요, 아니면 천천히 갈까요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Ahora mismo.",
+    "¿Tiene prisa o vamos con calma?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Con calma. He tenido un día muy pesado.",
+   "ko": "천천히요. 오늘 하루가 너무 힘들었어요.",
+   "emotion": "sad",
+   "chunks": [
+    "Con calma.",
+    "He tenido un día muy pesado."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Eso se nota en la cara. ¿Trabajo o amor?",
+   "ko": "얼굴에 써 있네요. 일이에요, 사랑이에요?",
+   "emotion": "amused",
+   "chunks": [
+    "Eso se nota en la cara.",
+    "¿Trabajo o amor?"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Trabajo. Mi jefe cambia de opinión cada cinco minutos.",
+   "ko": "일이요. 팀장이 5분마다 말을 바꿔요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Trabajo.",
+    "Mi jefe cambia de opinión cada cinco minutos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Uy, de esos conozco varios. Yo conduje para un director así.",
+   "ko": "어이구, 그런 사람 여럿 알죠. 저도 그런 사장 차를 몰았어요.",
+   "emotion": "amused",
+   "chunks": [
+    "Uy,",
+    "de esos conozco varios.",
+    "Yo conduje para un director así."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Y cómo lo soportaba?",
+   "ko": "어떻게 견디셨어요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y cómo lo soportaba?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ponía la radio muy alta. **No falla**.",
+   "ko": "라디오를 크게 틀었죠. 그게 직빵이에요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ponía la radio muy alta.",
+    "No falla."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "En la oficina no puedo poner la radio.",
+   "ko": "사무실에선 라디오를 틀 수가 없어요.",
+   "emotion": "amused",
+   "chunks": [
+    "En la oficina no puedo poner la radio."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Entonces le doy un consejo: diga que sí a todo, y haga lo de siempre.",
+   "ko": "그럼 조언 하나 드릴게요. 뭐든 네 하고, 하던 대로 하세요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Entonces le doy un consejo: diga que sí a todo,",
+    "y haga lo de siempre."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "**No es mala idea**. ¿Cuánto le debo?",
+   "ko": "나쁘지 않은 생각이네요. 얼마죠?",
+   "emotion": "cheerful",
+   "chunks": [
+    "No es mala idea.",
+    "¿Cuánto le debo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Doce euros. El consejo **es gratis**.",
+   "ko": "12유로요. 조언은 공짜고요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Doce euros.",
+    "El consejo es gratis."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

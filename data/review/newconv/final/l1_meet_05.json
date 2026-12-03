@@ -1,0 +1,161 @@
+{
+ "id": "l1_meet_05",
+ "level": "L1",
+ "theme": "meet",
+ "title": "몇 년 만에 마주친 옛 반 친구",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "예전 어학원 같은 반 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "cuánto tiempo",
+   "def": "hace mucho tiempo que no te veo",
+   "ko": "오랜만이야"
+  },
+  {
+   "es": "qué tal",
+   "def": "¿cómo estás?, ¿cómo va?",
+   "ko": "어때? 잘 지내?"
+  },
+  {
+   "es": "no me digas",
+   "def": "¿de verdad? No lo puedo creer",
+   "ko": "설마, 말도 안 돼"
+  },
+  {
+   "es": "nos vemos",
+   "def": "hasta otro día",
+   "ko": "또 보자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿{name}? ¿Eres tú?",
+   "ko": "{name}? 너 맞아?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿{name}?",
+    "¿Eres tú?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¡Diego! **¡Cuánto tiempo!**",
+   "ko": "디에고! 이게 얼마 만이야!",
+   "emotion": "excited",
+   "chunks": [
+    "¡Diego!",
+    "¡Cuánto tiempo!"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dos años, creo. ¿**Qué tal** todo?",
+   "ko": "2년 됐을걸. 다 잘 지내?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Dos años, creo.",
+    "¿Qué tal todo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bien, bien. Ahora vivo aquí.",
+   "ko": "잘 지내. 나 이제 여기 살아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bien, bien.",
+    "Ahora vivo aquí."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Aquí? ¿En mi calle?",
+   "ko": "여기? 우리 동네에?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Aquí?",
+    "¿En mi calle?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sí, en esa casa.",
+   "ko": "응, 저 집에.",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí,",
+    "en esa casa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**No me digas**. Yo vivo ahí también.",
+   "ko": "설마. 나도 저기 사는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "No me digas.",
+    "Yo vivo ahí también."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y nunca nos vemos?",
+   "ko": "진짜? 근데 왜 한 번도 못 봤지?",
+   "emotion": "amused",
+   "chunks": [
+    "¿En serio?",
+    "¿Y nunca nos vemos?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yo duermo de día. Trabajo de noche.",
+   "ko": "난 낮에 자. 밤에 일하거든.",
+   "emotion": "amused",
+   "chunks": [
+    "Yo duermo de día.",
+    "Trabajo de noche."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Pues **nos vemos**… ¿algún día?",
+   "ko": "그럼 언제… 한번 보자?",
+   "emotion": "teasing",
+   "chunks": [
+    "Pues nos vemos…",
+    "¿algún día?"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

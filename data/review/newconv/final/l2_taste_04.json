@@ -1,0 +1,189 @@
+{
+ "id": "l2_taste_04",
+ "level": "L2",
+ "theme": "taste",
+ "title": "왕과 전쟁이 나오는 드라마",
+ "scene": "밤, 집 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "드라마에 빠진 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "lo mejor",
+   "def": "la parte más buena",
+   "ko": "제일 재밌는 부분"
+  },
+  {
+   "es": "un santo",
+   "def": "una persona buenísima",
+   "ko": "천사 같은 사람"
+  },
+  {
+   "es": "me he perdido",
+   "def": "ya no entiendo la historia",
+   "ko": "헷갈린다"
+  },
+  {
+   "es": "presta atención",
+   "def": "mira y escucha bien",
+   "ko": "집중해"
+  },
+  {
+   "es": "hace tres años",
+   "def": "tres años antes de hoy",
+   "ko": "3년 전에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Otra vez con esa serie de reyes y guerras?",
+   "ko": "또 그 왕이랑 전쟁 나오는 드라마야?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Otra vez con esa serie de reyes y guerras?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Calla, viene **lo mejor**. El capitán va a salvar a la reina.",
+   "ko": "조용히 해, 이제 제일 재밌는 데야. 대장이 여왕을 구할 거야.",
+   "emotion": "excited",
+   "chunks": [
+    "Calla,",
+    "viene lo mejor.",
+    "El capitán va a salvar a la reina."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Y ese soldado que huye? ¿Quién es?",
+   "ko": "도망치는 저 병사는? 누구야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y ese soldado que huye?",
+    "¿Quién es?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "El asesino del rey. Le disparó en el primer capítulo.",
+   "ko": "왕을 죽인 자. 1화에서 왕을 쐈어.",
+   "emotion": "stiff",
+   "chunks": [
+    "El asesino del rey.",
+    "Le disparó en el primer capítulo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Cuánta sangre. ¿No había muerte suficiente en las noticias?",
+   "ko": "피가 엄청나네. 뉴스에 나오는 죽음으로는 모자랐어?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Cuánta sangre.",
+    "¿No había muerte suficiente en las noticias?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Esto es distinto. Aquí al menos ganan los buenos.",
+   "ko": "이건 달라. 여기선 적어도 착한 쪽이 이겨.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Esto es distinto.",
+    "Aquí al menos ganan los buenos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Seguro? El general tiene cara de malo.",
+   "ko": "확실해? 저 장군은 악당 얼굴인데.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Seguro?",
+    "El general tiene cara de malo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "El general es **un santo**. El malo es el del oro.",
+   "ko": "장군은 천사 같은 사람이야. 악당은 금을 가진 쪽이야.",
+   "emotion": "stiff",
+   "chunks": [
+    "El general es un santo.",
+    "El malo es el del oro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Me he perdido. ¿Y por qué arde ese pueblo?",
+   "ko": "헷갈린다. 저 마을은 왜 불타고 있어?",
+   "emotion": "surprised",
+   "chunks": [
+    "Me he perdido.",
+    "¿Y por qué arde ese pueblo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Porque alguien le ha prendido fuego. **Presta atención**.",
+   "ko": "누가 불을 질렀으니까. 집중 좀 해.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Porque alguien le ha prendido fuego.",
+    "Presta atención."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vale, vale. Solo un capítulo más y me acuesto.",
+   "ko": "알았어, 알았어. 한 편만 더 보고 잘게.",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale, vale.",
+    "Solo un capítulo más y me acuesto."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Eso dije yo **hace tres años**.",
+   "ko": "나도 3년 전에 그렇게 말했지.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso dije yo hace tres años."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

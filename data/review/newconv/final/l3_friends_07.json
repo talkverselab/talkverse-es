@@ -1,0 +1,226 @@
+{
+ "id": "l3_friends_07",
+ "level": "L3",
+ "theme": "friends",
+ "title": "동네 축구 경기 뒤",
+ "scene": "저녁, 운동장 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "골키퍼를 본 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "casi lloro",
+   "def": "estuve muy cerca de llorar",
+   "ko": "울 뻔했어"
+  },
+  {
+   "es": "no seas modesto",
+   "def": "no digas que no fue nada",
+   "ko": "겸손 떨지 마"
+  },
+  {
+   "es": "no pudo contigo",
+   "def": "no fue capaz de ganarte",
+   "ko": "널 못 이겼어"
+  },
+  {
+   "es": "me pongo rojo",
+   "def": "me da vergüenza",
+   "ko": "얼굴 빨개진다"
+  },
+  {
+   "es": "deséame suerte",
+   "def": "espero que me vaya bien",
+   "ko": "행운을 빌어 줘"
+  },
+  {
+   "es": "es peor que",
+   "def": "da más miedo que",
+   "ko": "~보다 더해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Qué partido! Cuando paraste esa pelota, **casi lloro**.",
+   "ko": "대단한 경기였어! 네가 그 공을 막았을 때 울 뻔했어.",
+   "emotion": "excited",
+   "chunks": [
+    "¡Qué partido!",
+    "Cuando paraste esa pelota,",
+    "casi lloro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Fue pura suerte. Cerré los ojos y puse las manos.",
+   "ko": "순전히 운이었어. 눈을 감고 손을 내밀었을 뿐이야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Fue pura suerte.",
+    "Cerré los ojos y puse las manos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No seas modesto. El público entero daba gritos.",
+   "ko": "겸손 떨지 마. 관중 전체가 소리를 질렀어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No seas modesto.",
+    "El público entero daba gritos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Su ataque era muy fuerte. Nos atacaban por todos lados.",
+   "ko": "걔네 공격이 엄청 셌어. 사방에서 몰아쳤다고.",
+   "emotion": "worried",
+   "chunks": [
+    "Su ataque era muy fuerte.",
+    "Nos atacaban por todos lados."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Y el enemigo número uno, ese alto, **no pudo contigo**.",
+   "ko": "그리고 적 1호, 그 키 큰 애는 널 못 이겼지.",
+   "emotion": "teasing",
+   "chunks": [
+    "Y el enemigo número uno,",
+    "ese alto,",
+    "no pudo contigo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ese me daba miedo. Pero no quería parecer un cobarde.",
+   "ko": "걔는 무서웠어. 근데 겁쟁이처럼 보이긴 싫었어.",
+   "emotion": "shy",
+   "chunks": [
+    "Ese me daba miedo.",
+    "Pero no quería parecer un cobarde."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bravo. Hoy la gloria es tuya, Javi.",
+   "ko": "브라보. 오늘의 영광은 네 거야, 하비.",
+   "emotion": "excited",
+   "chunks": [
+    "Bravo.",
+    "Hoy la gloria es tuya, Javi."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Basta, que me pongo rojo. ¿Sabes qué me obligó a jugar bien?",
+   "ko": "그만해, 얼굴 빨개진다. 뭐 때문에 내가 잘할 수밖에 없었는지 알아?",
+   "emotion": "shy",
+   "chunks": [
+    "Basta,",
+    "que me pongo rojo.",
+    "¿Sabes qué me obligó a jugar bien?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿El honor del barrio?",
+   "ko": "동네의 명예?",
+   "emotion": "amused",
+   "chunks": [
+    "¿El honor del barrio?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No. La chica del parque estaba mirando. No podía retirarme.",
+   "ko": "아니. 공원의 그 여자애가 보고 있었어. 물러설 수가 없었지.",
+   "emotion": "shy",
+   "chunks": [
+    "No.",
+    "La chica del parque estaba mirando.",
+    "No podía retirarme."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¡Ahora lo entiendo todo! ¿Y has hablado con ella?",
+   "ko": "이제 다 이해된다! 걔랑 얘기는 해 봤어?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Ahora lo entiendo todo!",
+    "¿Y has hablado con ella?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Todavía no controlo eso. Las pelotas sí; las palabras, no.",
+   "ko": "그건 아직 내 마음대로 안 돼. 공은 되는데, 말은 안 돼.",
+   "emotion": "sad",
+   "chunks": [
+    "Todavía no controlo eso.",
+    "Las pelotas sí; las palabras, no."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Pues **atiende**: te está esperando en la salida. Ve ahora.",
+   "ko": "그럼 잘 봐. 출구에서 널 기다리고 있어. 지금 가.",
+   "emotion": "teasing",
+   "chunks": [
+    "Pues atiende:",
+    "te está esperando en la salida.",
+    "Ve ahora."
+   ],
+   "base": "Pues ve ahora. Te está esperando en la salida. **Atiende**.",
+   "src": "base_edit"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Es verdad… Deséame suerte. Esto **es peor que** el partido.",
+   "ko": "진짜네… 행운을 빌어 줘. 이건 경기보다 더 떨려.",
+   "emotion": "worried",
+   "chunks": [
+    "Es verdad…",
+    "Deséame suerte.",
+    "Esto es peor que el partido."
+   ],
+   "base": "Correcto… Deséame suerte. Esto **es peor que** el partido.",
+   "src": "base_edit"
+  }
+ ],
+ "written_by": "c"
+}

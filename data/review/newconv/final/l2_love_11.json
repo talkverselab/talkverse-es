@@ -1,0 +1,201 @@
+{
+ "id": "l2_love_11",
+ "level": "L2",
+ "theme": "love",
+ "title": "병문안",
+ "scene": "낮, 병원 병실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "다리를 다친 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me enteré",
+   "def": "lo supe, me lo dijeron",
+   "ko": "소식 들었어"
+  },
+  {
+   "es": "no es nada grave",
+   "def": "no es un problema serio",
+   "ko": "심각한 건 아니야"
+  },
+  {
+   "es": "no pude parar",
+   "def": "fue imposible parar",
+   "ko": "멈출 수 없었어"
+  },
+  {
+   "es": "qué poca vergüenza",
+   "def": "hace cosas malas y le da igual",
+   "ko": "뻔뻔하기는"
+  },
+  {
+   "es": "vale la pena",
+   "def": "lo malo se paga con lo bueno",
+   "ko": "그럴 만해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Marta! ¿Cómo estás? Me enteré anoche del accidente.",
+   "ko": "마르타! 괜찮아? 어젯밤에 사고 소식 들었어.",
+   "emotion": "worried",
+   "chunks": [
+    "¡Marta!",
+    "¿Cómo estás?",
+    "Me enteré anoche del accidente."
+   ],
+   "tl_f": "¡Mateo! ¿Cómo estás? Me enteré anoche del accidente.",
+   "ko_f": "마테오! 괜찮아? 어젯밤에 사고 소식 들었어.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tranquilo, **no es nada grave**. Me caí de la bici.",
+   "ko": "걱정 마, 심각한 건 아니야. 자전거에서 넘어졌어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tranquilo,",
+    "no es nada grave.",
+    "Me caí de la bici."
+   ],
+   "tl_f": "Tranquila, **no es nada grave**. Me caí de la bici.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Te has roto algo? ¿El brazo, la pierna?",
+   "ko": "어디 부러졌어? 팔, 다리?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Te has roto algo?",
+    "¿El brazo,",
+    "la pierna?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "La pierna. El médico dice que un mes sin caminar.",
+   "ko": "다리. 의사가 한 달은 걷지 말래.",
+   "emotion": "sad",
+   "chunks": [
+    "La pierna.",
+    "El médico dice que un mes sin caminar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Y te duele mucho?",
+   "ko": "많이 아파?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y te duele mucho?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ahora no. Al despertar sí, me dolía todo el cuerpo.",
+   "ko": "지금은 아니야. 깼을 땐 온몸이 아팠어.",
+   "emotion": "neutral",
+   "chunks": [
+    "Ahora no.",
+    "Al despertar sí,",
+    "me dolía todo el cuerpo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tenías que ir con más cuidado, mujer.",
+   "ko": "좀 더 조심했어야지.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Tenías que ir con más cuidado, mujer."
+   ],
+   "tl_f": "Tenías que ir con más cuidado, hombre.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Fue por un gato. Apareció delante y **no pude parar**.",
+   "ko": "고양이 때문이었어. 앞에 나타났는데 멈출 수가 없었어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Fue por un gato.",
+    "Apareció delante y no pude parar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y el gato? ¿Está bien?",
+   "ko": "고양이는? 괜찮아?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y el gato?",
+    "¿Está bien?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Perfectamente. Ni se movió. **Qué poca vergüenza**.",
+   "ko": "아주 멀쩡해. 꿈쩍도 안 했어. 뻔뻔하기는.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Perfectamente.",
+    "Ni se movió.",
+    "Qué poca vergüenza."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Bueno. Lo importante es tu salud. Vengo todos los días.",
+   "ko": "그래. 중요한 건 네 건강이야. 매일 올게.",
+   "emotion": "gentle",
+   "chunks": [
+    "Bueno.",
+    "Lo importante es tu salud.",
+    "Vengo todos los días."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Todos? Entonces casi **vale la pena**.",
+   "ko": "매일? 그럼 다칠 만했네.",
+   "emotion": "shy",
+   "chunks": [
+    "¿Todos?",
+    "Entonces casi vale la pena."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

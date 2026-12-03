@@ -1,0 +1,161 @@
+{
+ "id": "l1_work_06",
+ "level": "L1",
+ "theme": "work",
+ "title": "수업 첫날 자기소개",
+ "scene": "아침, 어학원 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Profesora"
+ },
+ "partner_note": "유쾌한 선생님",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "me gusta mucho",
+   "def": "para mí es muy bueno",
+   "ko": "아주 좋아해요"
+  },
+  {
+   "es": "en especial",
+   "def": "una persona o cosa más que las otras",
+   "ko": "특별히"
+  },
+  {
+   "es": "hace calor",
+   "def": "el día está caliente",
+   "ko": "더워요"
+  },
+  {
+   "es": "buenos días",
+   "def": "lo dices por la mañana",
+   "ko": "좋은 아침"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. ¿Cómo te llamas?",
+   "ko": "좋은 아침이에요. 이름이 뭐예요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Buenos días.",
+    "¿Cómo te llamas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Me llamo {name}. Buenos días.",
+   "ko": "{name}입니다. 안녕하세요.",
+   "emotion": "polite",
+   "chunks": [
+    "Me llamo {name}.",
+    "Buenos días."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Muy bien, {name}. ¿Por qué estudias español?",
+   "ko": "좋아요, {name}. 스페인어를 왜 공부해요?",
+   "emotion": "gentle",
+   "chunks": [
+    "Muy bien, {name}.",
+    "¿Por qué estudias español?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Porque… **me gusta mucho**.",
+   "ko": "그게… 아주 좋아해서요.",
+   "emotion": "shy",
+   "chunks": [
+    "Porque…",
+    "me gusta mucho."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Qué te gusta? ¿La comida? ¿La música?",
+   "ko": "뭐가 좋아요? 음식? 음악?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Qué te gusta?",
+    "¿La comida?",
+    "¿La música?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Todo. Y la gente de aquí.",
+   "ko": "전부요. 여기 사람들도요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Todo.",
+    "Y la gente de aquí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Alguien **en especial**?",
+   "ko": "특별히 누가 있어요?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Alguien en especial?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No, no. Nadie.",
+   "ko": "아뇨, 아뇨. 아무도요.",
+   "emotion": "flustered",
+   "chunks": [
+    "No, no. Nadie."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Estás rojo, {name}.",
+   "ko": "얼굴 빨개졌어요, {name}.",
+   "emotion": "amused",
+   "chunks": [
+    "Estás rojo, {name}."
+   ],
+   "tl_f": "Estás roja, {name}.",
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es que… **hace calor** aquí, ¿no?",
+   "ko": "그게… 여기 좀 덥지 않아요?",
+   "emotion": "flustered",
+   "chunks": [
+    "Es que…",
+    "hace calor aquí,",
+    "¿no?"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,215 @@
+{
+ "id": "l3_shop_04",
+ "level": "L3",
+ "theme": "shop",
+ "title": "집주인에게 고장 알리기",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Casero"
+ },
+ "partner_note": "느긋한 집주인",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "le llamo por",
+   "def": "llamo para hablar de",
+   "ko": "~ 때문에 전화드려요"
+  },
+  {
+   "es": "es un infierno",
+   "def": "es horrible",
+   "ko": "지옥이에요"
+  },
+  {
+   "es": "está de baja",
+   "def": "no trabaja porque está enfermo",
+   "ko": "병가 중이에요"
+  },
+  {
+   "es": "le paso la factura",
+   "def": "le doy el papel para que pague usted",
+   "ko": "청구서를 드릴게요"
+  },
+  {
+   "es": "se lo aseguro",
+   "def": "puede estar seguro",
+   "ko": "장담합니다"
+  },
+  {
+   "es": "perdone las molestias",
+   "def": "siento el problema",
+   "ko": "불편을 드려 죄송해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenas tardes. Le llamo por un problema en el piso.",
+   "ko": "안녕하세요. 집에 문제가 있어서 전화드렸어요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenas tardes.",
+    "Le llamo por un problema en el piso."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dígame. ¿Otra vez la puerta?",
+   "ko": "말씀하세요. 또 문인가요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Dígame.",
+    "¿Otra vez la puerta?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No, ahora es el agua caliente. Lleva tres días sin funcionar.",
+   "ko": "아뇨, 이번엔 온수예요. 사흘째 안 나와요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "No,",
+    "ahora es el agua caliente.",
+    "Lleva tres días sin funcionar."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Huy. ¿Ha mirado si la máquina tiene la luz verde?",
+   "ko": "어이쿠. 보일러에 초록 불이 들어와 있는지 보셨어요?",
+   "emotion": "worried",
+   "chunks": [
+    "Huy.",
+    "¿Ha mirado si la máquina tiene la luz verde?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Está en rojo. Y hace un ruido de mil demonios.",
+   "ko": "빨간 불이에요. 그리고 소리가 엄청 요란해요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Está en rojo.",
+    "Y hace un ruido de mil demonios."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eso no es buena señal. Le mando a alguien el lunes.",
+   "ko": "좋은 신호는 아니네요. 월요일에 사람을 보낼게요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Eso no es buena señal.",
+    "Le mando a alguien el lunes."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿El lunes? Hoy es martes. Ducharse con agua fría **es un infierno**.",
+   "ko": "월요일요? 오늘이 화요일인데요. 찬물로 씻는 건 지옥이에요.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿El lunes?",
+    "Hoy es martes.",
+    "Ducharse con agua fría es un infierno."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya, pero el técnico está de baja. No hay otro.",
+   "ko": "그렇긴 한데 기사가 병가 중이에요. 다른 사람이 없어요.",
+   "emotion": "sad",
+   "chunks": [
+    "Ya,",
+    "pero el técnico está de baja.",
+    "No hay otro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Entonces busco yo a uno y **le paso la factura**. ¿Le parece?",
+   "ko": "그럼 제가 한 명 찾아서 청구서를 드릴게요. 괜찮으세요?",
+   "emotion": "stiff",
+   "chunks": [
+    "Entonces busco yo a uno y le paso la factura.",
+    "¿Le parece?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Menudo carácter. Bueno, de acuerdo. Pero que no sea caro.",
+   "ko": "성격 한번 대단하시네. 뭐, 좋아요. 대신 비싼 데는 말고요.",
+   "emotion": "amused",
+   "chunks": [
+    "Menudo carácter. Bueno,",
+    "de acuerdo.",
+    "Pero que no sea caro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "El más barato que encuentre. **Se lo aseguro**.",
+   "ko": "찾을 수 있는 가장 싼 곳으로요. 장담합니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "El más barato que encuentre.",
+    "Se lo aseguro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vale. Y perdone las molestias. Es usted el mejor inquilino que tengo.",
+   "ko": "좋아요. 불편을 드려 죄송해요. 세입자 중에 제일 좋은 분이세요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Vale.",
+    "Y perdone las molestias.",
+    "Es usted el mejor inquilino que tengo."
+   ],
+   "tl_f": "Vale. Y perdone las molestias. Es usted la mejor inquilina que tengo.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Gracias. El mejor y **el más limpio**, cuando haya agua.",
+   "ko": "고맙습니다. 물만 나오면 제일 좋고 제일 깨끗한 세입자죠.",
+   "emotion": "teasing",
+   "chunks": [
+    "Gracias.",
+    "El mejor y el más limpio,",
+    "cuando haya agua."
+   ],
+   "tl_f": "Gracias. La mejor y **la más limpia**, cuando haya agua.",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

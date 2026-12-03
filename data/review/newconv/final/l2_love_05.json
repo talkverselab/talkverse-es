@@ -1,0 +1,189 @@
+{
+ "id": "l2_love_05",
+ "level": "L2",
+ "theme": "love",
+ "title": "멀리 떠나기 전날",
+ "scene": "밤, 공항 가는 길 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "한 달 출장을 떠나는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "se pasa rápido",
+   "def": "el tiempo corre",
+   "ko": "금방 지나가"
+  },
+  {
+   "es": "es más elegante",
+   "def": "queda mejor",
+   "ko": "그게 더 우아해"
+  },
+  {
+   "es": "casi",
+   "def": "no todo, pero cerca",
+   "ko": "거의"
+  },
+  {
+   "es": "buen viaje",
+   "def": "lo dices a alguien que se va lejos",
+   "ko": "잘 다녀와"
+  },
+  {
+   "es": "aprovecho",
+   "def": "lo hago ahora porque es buen momento",
+   "ko": "이때다 하고 한다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mañana a esta hora ya estoy en el avión.",
+   "ko": "내일 이 시간이면 벌써 비행기 안이야.",
+   "emotion": "sad",
+   "chunks": [
+    "Mañana a esta hora ya estoy en el avión."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Lo sé. Un mes es mucho tiempo.",
+   "ko": "알아. 한 달은 길다.",
+   "emotion": "sad",
+   "chunks": [
+    "Lo sé.",
+    "Un mes es mucho tiempo."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**Se pasa rápido**. Tú tienes tu trabajo y tus clases.",
+   "ko": "금방 가. 넌 일도 있고 수업도 있잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Se pasa rápido.",
+    "Tú tienes tu trabajo y tus clases."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ya. Pero la ciudad sin ti es otra cosa.",
+   "ko": "그래. 근데 너 없는 도시는 다른 거야.",
+   "emotion": "sad",
+   "chunks": [
+    "Ya.",
+    "Pero la ciudad sin ti es otra cosa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "No digas eso, que al final lloro.",
+   "ko": "그런 말 하지 마, 결국 울겠다.",
+   "emotion": "flustered",
+   "chunks": [
+    "No digas eso,",
+    "que al final lloro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Tú? Si nunca lloras.",
+   "ko": "네가? 넌 절대 안 울잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Tú?",
+    "Si nunca lloras."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lloro por dentro. **Es más elegante**.",
+   "ko": "속으로 울어. 그게 더 우아하거든.",
+   "emotion": "teasing",
+   "chunks": [
+    "Lloro por dentro.",
+    "Es más elegante."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Me vas a llamar todos los días?",
+   "ko": "매일 전화할 거야?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Me vas a llamar todos los días?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Todos no. Pero **casi** todos.",
+   "ko": "매일은 아니고. 거의 매일.",
+   "emotion": "gentle",
+   "chunks": [
+    "Todos no.",
+    "Pero casi todos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Con eso me basta. Buen viaje, cariño.",
+   "ko": "그거면 충분해. 잘 다녀와, 자기야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Con eso me basta.",
+    "Buen viaje, cariño."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Es la primera vez que me llamas así.",
+   "ko": "그렇게 부르는 거 처음이네.",
+   "emotion": "surprised",
+   "chunks": [
+    "Es la primera vez que me llamas así."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "**Aprovecho** que no me puedes ver la cara.",
+   "ko": "내 얼굴 안 보일 때를 노렸지.",
+   "emotion": "shy",
+   "chunks": [
+    "Aprovecho que no me puedes ver la cara."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "l1_love_06",
+ "level": "L1",
+ "theme": "love",
+ "title": "음성 메시지 답장",
+ "scene": "밤, 주고받는 음성 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "음성 메시지를 싫어한다던 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "y eso",
+   "def": "y cosas así",
+   "ko": "뭐 그런 거"
+  },
+  {
+   "es": "qué pena",
+   "def": "me pone un poco triste",
+   "ko": "아쉽다, 안됐다"
+  },
+  {
+   "es": "hasta mañana",
+   "def": "nos vemos mañana",
+   "ko": "내일 봐"
+  },
+  {
+   "es": "yo tampoco",
+   "def": "yo no, igual que tú",
+   "ko": "나도 (안 그래)"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Marta. ¿Duermes ya?",
+   "ko": "안녕, 마르타. 벌써 자?",
+   "emotion": "gentle",
+   "chunks": [
+    "Hola, Marta.",
+    "¿Duermes ya?"
+   ],
+   "tl_f": "Hola, Mateo. ¿Duermes ya?",
+   "ko_f": "안녕, 마테오. 벌써 자?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Estoy en la cama, pero no duermo.",
+   "ko": "아니. 누워 있는데 안 자.",
+   "emotion": "neutral",
+   "chunks": [
+    "No.",
+    "Estoy en la cama,",
+    "pero no duermo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yo tampoco puedo dormir.",
+   "ko": "나도 잠이 안 와.",
+   "emotion": "sad",
+   "chunks": [
+    "Yo tampoco puedo dormir."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Por qué? ¿Qué te pasa?",
+   "ko": "왜? 무슨 일 있어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Por qué?",
+    "¿Qué te pasa?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nada. Pienso mucho.",
+   "ko": "아니. 생각이 많아서.",
+   "emotion": "shy",
+   "chunks": [
+    "Nada.",
+    "Pienso mucho."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿En qué piensas?",
+   "ko": "무슨 생각?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿En qué piensas?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "En… el trabajo. **Y eso**.",
+   "ko": "그냥… 일. 뭐 그런 거.",
+   "emotion": "flustered",
+   "chunks": [
+    "En…",
+    "el trabajo.",
+    "Y eso."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya. El trabajo. **Qué pena**.",
+   "ko": "그래. 일이구나. 아쉽네.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ya.",
+    "El trabajo.",
+    "Qué pena."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Qué pena? ¿Por qué?",
+   "ko": "뭐가 아쉬워?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Qué pena? ¿Por qué?"
+   ],
+   "base": "¿Por qué qué pena?",
+   "src": "base_edit"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Porque yo pensaba en ti. **Hasta mañana**.",
+   "ko": "난 네 생각 하고 있었거든. 내일 봐.",
+   "emotion": "shy",
+   "chunks": [
+    "Porque yo pensaba en ti.",
+    "Hasta mañana."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

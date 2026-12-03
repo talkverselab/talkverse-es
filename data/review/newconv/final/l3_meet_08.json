@@ -1,0 +1,224 @@
+{
+ "id": "l3_meet_08",
+ "level": "L3",
+ "theme": "meet",
+ "title": "버스를 잘못 탐",
+ "scene": "저녁, 시내버스 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Conductora"
+ },
+ "partner_note": "버스 기사",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "pasa mucho",
+   "def": "ocurre muchas veces",
+   "ko": "흔한 일이에요"
+  },
+  {
+   "es": "va justo al contrario",
+   "def": "va hacia el otro lado",
+   "ko": "정반대로 가요"
+  },
+  {
+   "es": "si no ha pasado",
+   "def": "antes de que termine (ese tiempo)",
+   "ko": "~가 안 지났으면"
+  },
+  {
+   "es": "tiene prisa",
+   "def": "necesita llegar rápido",
+   "ko": "급하시면"
+  },
+  {
+   "es": "me consuela",
+   "def": "me hace sentir mejor",
+   "ko": "위로가 돼요"
+  },
+  {
+   "es": "me esperan",
+   "def": "hay gente que espera que yo llegue",
+   "ko": "약속이 있어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone. ¿Este autobús pasa por la plaza de la Cruz?",
+   "ko": "실례합니다. 이 버스 크루스 광장 지나가나요?",
+   "emotion": "polite",
+   "chunks": [
+    "Perdone.",
+    "¿Este autobús pasa por la plaza de la Cruz?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Huy, no. Este va justo al contrario. Hacia el río.",
+   "ko": "어이구, 아뇨. 이건 정반대로 가요. 강 쪽으로요.",
+   "emotion": "surprised",
+   "chunks": [
+    "Huy, no.",
+    "Este va justo al contrario.",
+    "Hacia el río."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿En serio? En la parada ponía el número doce.",
+   "ko": "정말요? 정류장에 12번이라고 쓰여 있었는데요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿En serio?",
+    "En la parada ponía el número doce."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Este es el doce B. El llamado \"doce largo\". **Pasa mucho**.",
+   "ko": "이건 12-B예요. 이른바 \"긴 12번\"이죠. 흔한 일이에요.",
+   "emotion": "amused",
+   "chunks": [
+    "Este es el doce B.",
+    "El llamado \"doce largo\".",
+    "Pasa mucho."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vaya. ¿Y ahora qué hago? Me esperan a las ocho.",
+   "ko": "저런. 이제 어떡하죠? 여덟 시에 약속이 있는데요.",
+   "emotion": "worried",
+   "chunks": [
+    "Vaya.",
+    "¿Y ahora qué hago?",
+    "Me esperan a las ocho."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Baje en la próxima y cruce la calle. Allí para el doce normal.",
+   "ko": "다음 정류장에서 내려서 길을 건너세요. 거기 일반 12번이 서요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Baje en la próxima y cruce la calle.",
+    "Allí para el doce normal."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Tengo que pagar otra vez?",
+   "ko": "요금을 또 내야 하나요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Tengo que pagar otra vez?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "No. Con el mismo billete, **si no ha pasado** una hora.",
+   "ko": "아뇨. 한 시간 안 지났으면 같은 표로 돼요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No.",
+    "Con el mismo billete,",
+    "si no ha pasado una hora."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Menos mal. ¿Cuánto tarda desde allí?",
+   "ko": "다행이네요. 거기서 얼마나 걸려요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Menos mal.",
+    "¿Cuánto tarda desde allí?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Veinte minutos. Si tiene prisa, un taxi tarda diez.",
+   "ko": "20분요. 급하시면 택시는 10분 걸려요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Veinte minutos.",
+    "Si tiene prisa,",
+    "un taxi tarda diez."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Prefiero el autobús. Hoy ya me he equivocado bastante.",
+   "ko": "버스가 좋겠어요. 오늘은 이미 실수를 충분히 했거든요.",
+   "emotion": "amused",
+   "chunks": [
+    "Prefiero el autobús.",
+    "Hoy ya me he equivocado bastante."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "No se preocupe. Yo el primer mes me perdí con el autobús lleno.",
+   "ko": "걱정 마세요. 난 첫 달에 승객을 가득 태우고 길을 잃었어요.",
+   "emotion": "teasing",
+   "chunks": [
+    "No se preocupe.",
+    "Yo el primer mes me perdí con el autobús lleno."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¿De verdad? Eso **me consuela** bastante.",
+   "ko": "정말요? 그 말 꽤 위로가 되네요.",
+   "emotion": "amused",
+   "chunks": [
+    "¿De verdad?",
+    "Eso me consuela bastante."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Para eso lo cuento. Su parada. ¡Suerte con la cita!",
+   "ko": "그러라고 하는 얘기예요. 내리실 곳이에요. 약속 잘 다녀오세요!",
+   "emotion": "cheerful",
+   "chunks": [
+    "Para eso lo cuento.",
+    "Su parada.",
+    "¡Suerte con la cita!"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

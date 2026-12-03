@@ -1,0 +1,163 @@
+{
+ "id": "l1_meet_08",
+ "level": "L1",
+ "theme": "meet",
+ "title": "이름을 잘못 들은 이웃",
+ "scene": "아침, 건물 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Don Luis"
+ },
+ "partner_note": "아래층 할아버지",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "mucho gusto",
+   "def": "lo dices cuando conoces a alguien",
+   "ko": "반갑습니다"
+  },
+  {
+   "es": "no importa",
+   "def": "da igual, no pasa nada",
+   "ko": "상관없어요"
+  },
+  {
+   "es": "como usted quiera",
+   "def": "lo que usted diga está bien",
+   "ko": "편하신 대로요"
+  },
+  {
+   "es": "ya tengo",
+   "def": "desde ahora tengo",
+   "ko": "이제 ~가 있네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Usted es el nuevo, ¿no?",
+   "ko": "좋은 아침이오. 새로 온 분이죠?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Buenos días.",
+    "Usted es el nuevo,",
+    "¿no?"
+   ],
+   "tl_f": "Buenos días. Usted es la nueva, ¿no?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, señor. Vivo en el segundo.",
+   "ko": "네, 어르신. 2층에 살아요.",
+   "emotion": "polite",
+   "chunks": [
+    "Sí, señor.",
+    "Vivo en el segundo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yo soy don Luis. ¿Y su nombre?",
+   "ko": "난 루이스요. 이름이 뭐요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Yo soy don Luis.",
+    "¿Y su nombre?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. **Mucho gusto**, don Luis.",
+   "ko": "{name}입니다. 반갑습니다, 루이스 어르신.",
+   "emotion": "polite",
+   "chunks": [
+    "{name}.",
+    "Mucho gusto,",
+    "don Luis."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Cómo? No oigo bien. ¿Elena?",
+   "ko": "뭐요? 내가 귀가 좀 어두워서. 엘레나?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Cómo?",
+    "No oigo bien.",
+    "¿Elena?"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No, no. {name}.",
+   "ko": "아뇨, 아뇨. {name}요.",
+   "emotion": "amused",
+   "chunks": [
+    "No, no. {name}."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah, Elena. Bonito nombre.",
+   "ko": "아, 엘레나. 예쁜 이름이네.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Ah, Elena.",
+    "Bonito nombre."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… **no importa**. Como usted quiera.",
+   "ko": "음… 상관없어요. 편하신 대로요.",
+   "emotion": "amused",
+   "chunks": [
+    "Bueno…",
+    "no importa.",
+    "Como usted quiera."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mi mujer va a estar encantada, Elena.",
+   "ko": "우리 집사람이 아주 좋아하겠어, 엘레나.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Mi mujer va a estar encantada, Elena."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces **ya tengo** dos nombres.",
+   "ko": "그럼 저 이제 이름이 두 개네요.",
+   "emotion": "amused",
+   "chunks": [
+    "Entonces ya tengo dos nombres."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

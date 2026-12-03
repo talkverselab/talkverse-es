@@ -1,0 +1,199 @@
+{
+ "id": "l2_love_12",
+ "level": "L2",
+ "theme": "love",
+ "title": "장난으로 한 거짓말",
+ "scene": "저녁, 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "진지해진 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no pasa nada",
+   "def": "no hay problema",
+   "ko": "괜찮아"
+  },
+  {
+   "es": "lo demás",
+   "def": "todas las otras cosas",
+   "ko": "나머지"
+  },
+  {
+   "es": "era una broma",
+   "def": "no lo decía en serio",
+   "ko": "장난이었어"
+  },
+  {
+   "es": "con el corazón no se juega",
+   "def": "no hagas bromas con el amor",
+   "ko": "마음 갖고 장난치는 거 아니야"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué suerte",
+   "ko": "다행이다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo que decirte algo. No quiero mentirte más.",
+   "ko": "너한테 할 말이 있어. 더는 거짓말하고 싶지 않아.",
+   "emotion": "stiff",
+   "chunks": [
+    "Tengo que decirte algo.",
+    "No quiero mentirte más."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Mentirme? Me estás asustando.",
+   "ko": "거짓말? 무섭게 왜 그래.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Mentirme?",
+    "Me estás asustando."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Antes de conocerte, estuve casada.",
+   "ko": "널 만나기 전에, 나 결혼했었어.",
+   "emotion": "stiff",
+   "chunks": [
+    "Antes de conocerte,",
+    "estuve casada."
+   ],
+   "tl_f": "Antes de conocerte, estuve casado.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Casada? ¿Tú? Jamás lo habría imaginado.",
+   "ko": "결혼? 네가? 상상도 못 했어.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Casada?",
+    "¿Tú?",
+    "Jamás lo habría imaginado."
+   ],
+   "tl_f": "¿Casado? ¿Tú? Jamás lo habría imaginado.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Fue un matrimonio corto. Discutíamos por todo.",
+   "ko": "짧은 결혼이었어. 뭐든 가지고 싸웠어.",
+   "emotion": "sad",
+   "chunks": [
+    "Fue un matrimonio corto.",
+    "Discutíamos por todo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bueno… **no pasa nada**. Eso ya es pasado.",
+   "ko": "음… 괜찮아. 다 지난 일이잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Bueno…",
+    "no pasa nada.",
+    "Eso ya es pasado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿De verdad no te importa?",
+   "ko": "정말 상관없어?",
+   "emotion": "shy",
+   "chunks": [
+    "¿De verdad no te importa?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Me importa que estés aquí, conmigo. **Lo demás**, no.",
+   "ko": "네가 여기 나랑 있다는 게 중요해. 나머진 아니야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Me importa que estés aquí, conmigo.",
+    "Lo demás, no."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "… Era una broma. Nunca me he casado.",
+   "ko": "… 장난이었어. 나 결혼한 적 없어.",
+   "emotion": "amused",
+   "chunks": [
+    "Era una broma.",
+    "Nunca me he casado."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Qué? ¿Me has engañado? ¡Con el corazón no se juega!",
+   "ko": "뭐? 날 속였어? 사람 마음 갖고 장난치는 거 아니야!",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Qué?",
+    "¿Me has engañado?",
+    "¡Con el corazón no se juega!"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Quería saber qué decías. Y me ha gustado mucho.",
+   "ko": "네가 뭐라고 할지 알고 싶었어. 그리고 아주 마음에 들었어.",
+   "emotion": "shy",
+   "chunks": [
+    "Quería saber qué decías.",
+    "Y me ha gustado mucho."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Estás loca. **Menos mal** que estoy enamorado. Dame un beso.",
+   "ko": "너 미쳤구나. 내가 널 사랑해서 다행인 줄 알아. 뽀뽀해 줘.",
+   "emotion": "amused",
+   "chunks": [
+    "Estás loca.",
+    "Menos mal que estoy enamorado.",
+    "Dame un beso."
+   ],
+   "tl_f": "Estás loco. **Menos mal** que estoy enamorada. Dame un beso.",
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

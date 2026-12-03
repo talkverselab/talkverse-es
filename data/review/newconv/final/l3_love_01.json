@@ -1,0 +1,224 @@
+{
+ "id": "l3_love_01",
+ "level": "L3",
+ "theme": "love",
+ "title": "밤 산책에서 꿈 이야기",
+ "scene": "밤, 달빛 아래 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "평소보다 말이 많은 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me pongo a soñar",
+   "def": "empiezo a imaginar cosas",
+   "ko": "꿈을 꾸게 돼"
+  },
+  {
+   "es": "qué te lo impide",
+   "def": "¿por qué no lo haces?",
+   "ko": "뭐가 막고 있어?"
+  },
+  {
+   "es": "para qué negarlo",
+   "def": "es verdad, no voy a decir que no",
+   "ko": "부정해 봐야 뭐 해"
+  },
+  {
+   "es": "ojalá fuera tan fácil",
+   "def": "me gustaría que fuera así de fácil",
+   "ko": "그렇게 쉬우면 좋겠다"
+  },
+  {
+   "es": "me encanta",
+   "def": "me gusta muchísimo",
+   "ko": "정말 마음에 들어"
+  },
+  {
+   "es": "no pierdas la esperanza",
+   "def": "sigue creyendo que es posible",
+   "ko": "희망을 잃지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mira qué luna. Hace noches así que **me pongo a soñar**.",
+   "ko": "달 좀 봐. 이런 밤이면 난 꿈을 꾸게 돼.",
+   "emotion": "gentle",
+   "chunks": [
+    "Mira qué luna.",
+    "Hace noches así que me pongo a soñar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Y con qué sueñas tú? Nunca me lo cuentas.",
+   "ko": "넌 무슨 꿈을 꾸는데? 한 번도 말 안 해 줬잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Y con qué sueñas tú?",
+    "Nunca me lo cuentas."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Con abrir mi propia tienda. Libros, café y un gato.",
+   "ko": "내 가게를 여는 거. 책이랑 커피, 그리고 고양이 한 마리.",
+   "emotion": "shy",
+   "chunks": [
+    "Con abrir mi propia tienda. Libros,",
+    "café y un gato."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Suena estupendo. ¿Y qué te lo impide?",
+   "ko": "멋진데. 뭐가 그걸 막고 있어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Suena estupendo.",
+    "¿Y qué te lo impide?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "El dinero. Y que dudo de mí misma, **para qué negarlo**.",
+   "ko": "돈. 그리고 내가 날 못 믿는 거, 부정해 봐야 뭐 해.",
+   "emotion": "sad",
+   "chunks": [
+    "El dinero.",
+    "Y que dudo de mí misma,",
+    "para qué negarlo."
+   ],
+   "tl_f": "El dinero. Y que dudo de mí mismo, **para qué negarlo**.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues yo tengo toda la confianza del mundo en ti.",
+   "ko": "난 세상 누구보다 널 믿어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Pues yo tengo toda la confianza del mundo en ti."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lo dices porque te has enamorado de mí. No eres objetivo.",
+   "ko": "네가 나한테 반해서 하는 말이잖아. 넌 객관적이지 않아.",
+   "emotion": "teasing",
+   "chunks": [
+    "Lo dices porque te has enamorado de mí.",
+    "No eres objetivo."
+   ],
+   "tl_f": "Lo dices porque te has enamorado de mí. No eres objetiva.",
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Es verdad. Pero también lo creo. ¿Compartimos el sueño?",
+   "ko": "맞아. 그래도 진짜 그렇게 생각해. 그 꿈, 같이 꿀까?",
+   "emotion": "shy",
+   "chunks": [
+    "Es verdad.",
+    "Pero también lo creo.",
+    "¿Compartimos el sueño?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Qué quieres decir con compartir?",
+   "ko": "같이라는 게 무슨 뜻이야?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Qué quieres decir con compartir?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tú pones los libros. Yo, el café. Y el gato lo buscamos juntos.",
+   "ko": "넌 책을 맡아. 난 커피. 고양이는 같이 찾자.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tú pones los libros. Yo,",
+    "el café.",
+    "Y el gato lo buscamos juntos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ojalá fuera tan fácil. Pero **me encanta** ese detalle del gato.",
+   "ko": "그렇게 쉬우면 좋겠다. 근데 고양이 얘기는 정말 마음에 들어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Ojalá fuera tan fácil.",
+    "Pero me encanta ese detalle del gato."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "No pierdas la esperanza. A lo mejor es nuestro destino.",
+   "ko": "희망을 잃지 마. 어쩌면 그게 우리 운명일지도 몰라.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No pierdas la esperanza.",
+    "A lo mejor es nuestro destino."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tengo que confesar una cosa: **ya tengo** el nombre de la tienda.",
+   "ko": "하나 고백할게. 가게 이름은 이미 정해 뒀어.",
+   "emotion": "shy",
+   "chunks": [
+    "Tengo que confesar una cosa: ya tengo el nombre de la tienda."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿Sí? Dímelo. Te prometo que no me río.",
+   "ko": "그래? 말해 줘. 안 웃는다고 약속할게.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Sí? Dímelo.",
+    "Te prometo que no me río."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "l1_meet_07",
+ "level": "L1",
+ "theme": "meet",
+ "title": "엘리베이터에 갇힘",
+ "scene": "낮, 멈춘 엘리베이터 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vecino"
+ },
+ "partner_note": "처음 보는 이웃, 태평함",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "otra vez",
+   "def": "una vez más",
+   "ko": "또"
+  },
+  {
+   "es": "más o menos",
+   "def": "no es seguro, pero casi",
+   "ko": "대충, ~쯤"
+  },
+  {
+   "es": "por si acaso",
+   "def": "porque puede pasar algo",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "aquí nos conocemos todos",
+   "def": "aquí todos sabemos quién es quién",
+   "ko": "여기선 다들 아는 사이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Qué pasa? No se mueve.",
+   "ko": "무슨 일이죠? 안 움직여요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Qué pasa?",
+    "No se mueve."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "**Otra vez**. Pasa todos los meses.",
+   "ko": "또 이러네. 매달 이래요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Otra vez.",
+    "Pasa todos los meses."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Y qué hacemos?",
+   "ko": "그럼 어떡해요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y qué hacemos?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Esperar. Diez minutos, **más o menos**.",
+   "ko": "기다려야죠. 10분쯤.",
+   "emotion": "neutral",
+   "chunks": [
+    "Esperar.",
+    "Diez minutos,",
+    "más o menos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Diez minutos aquí?",
+   "ko": "여기서 10분이요?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Diez minutos aquí?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tranquilo. Tengo comida. ¿Quieres?",
+   "ko": "걱정 마요. 먹을 거 있어요. 드실래요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Tranquilo.",
+    "Tengo comida.",
+    "¿Quieres?"
+   ],
+   "tl_f": "Tranquila. Tengo comida. ¿Quieres?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Siempre llevas comida?",
+   "ko": "항상 음식을 갖고 다녀요?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Siempre llevas comida?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "En esta casa, sí. **Por si acaso**.",
+   "ko": "이 건물에선 그래요. 혹시 몰라서.",
+   "emotion": "amused",
+   "chunks": [
+    "En esta casa, sí.",
+    "Por si acaso."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. Soy {name}, del segundo.",
+   "ko": "고마워요. 2층 사는 {name}예요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias.",
+    "Soy {name},",
+    "del segundo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ya lo sé. **Aquí nos conocemos todos** así.",
+   "ko": "알아요. 여기선 다들 이렇게 알게 돼요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ya lo sé.",
+    "Aquí nos conocemos todos así."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

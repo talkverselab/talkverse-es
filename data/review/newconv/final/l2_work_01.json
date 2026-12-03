@@ -1,0 +1,194 @@
+{
+ "id": "l2_work_01",
+ "level": "L2",
+ "theme": "work",
+ "title": "면접 보러 간 날",
+ "scene": "아침, 회사 로비",
+ "speakers": {
+  "A": "{name}",
+  "B": "Recepcionista"
+ },
+ "partner_note": "친절한 안내 직원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "por si acaso",
+   "def": "porque nunca se sabe",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "si quiere",
+   "def": "si usted lo desea",
+   "ko": "원하시면"
+  },
+  {
+   "es": "dígame",
+   "def": "le escucho",
+   "ko": "말씀하세요"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué suerte",
+   "ko": "다행이다"
+  },
+  {
+   "es": "por cierto",
+   "def": "ahora que lo pienso",
+   "ko": "참, 그런데"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. Tengo una entrevista a las diez.",
+   "ko": "안녕하세요. 열 시에 면접이 있는데요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "Tengo una entrevista a las diez."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Buenos días. ¿Me dice su nombre, por favor?",
+   "ko": "안녕하세요. 성함 말씀해 주시겠어요?",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "¿Me dice su nombre,",
+    "por favor?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "{name}. Vengo para el puesto de ayudante.",
+   "ko": "{name}입니다. 보조 자리 때문에 왔어요.",
+   "emotion": "polite",
+   "chunks": [
+    "{name}.",
+    "Vengo para el puesto de ayudante."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aquí está. Llega usted media hora antes.",
+   "ko": "여기 있네요. 30분 일찍 오셨어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Aquí está.",
+    "Llega usted media hora antes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sí. **Por si acaso**. Estoy un poco nervioso.",
+   "ko": "네. 혹시 몰라서요. 조금 긴장돼서요.",
+   "emotion": "shy",
+   "chunks": [
+    "Sí.",
+    "Por si acaso.",
+    "Estoy un poco nervioso."
+   ],
+   "tl_f": "Sí. **Por si acaso**. Estoy un poco nerviosa.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es normal. Siéntese ahí, **si quiere**.",
+   "ko": "당연하죠. 원하시면 저기 앉으세요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Es normal.",
+    "Siéntese ahí,",
+    "si quiere."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Gracias. ¿Puedo preguntarle algo?",
+   "ko": "감사합니다. 뭐 하나 여쭤봐도 될까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Gracias.",
+    "¿Puedo preguntarle algo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Claro. Dígame.",
+   "ko": "그럼요. 말씀하세요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Claro. Dígame."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "La directora… ¿es muy dura?",
+   "ko": "이사님이… 많이 엄하신가요?",
+   "emotion": "worried",
+   "chunks": [
+    "La directora…",
+    "¿es muy dura?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Depende. Con la gente que llega tarde, sí.",
+   "ko": "경우에 따라서요. 늦는 사람한테는 그래요.",
+   "emotion": "amused",
+   "chunks": [
+    "Depende.",
+    "Con la gente que llega tarde, sí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "**Menos mal**. Entonces voy bien.",
+   "ko": "다행이네요. 그럼 전 잘하고 있네요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Menos mal.",
+    "Entonces voy bien."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Muy bien. Por cierto, la directora **soy yo**.",
+   "ko": "아주 잘하고 계세요. 참, 이사가 저예요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Muy bien.",
+    "Por cierto,",
+    "la directora soy yo."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

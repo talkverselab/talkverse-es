@@ -1,0 +1,168 @@
+{
+ "id": "l1_love_05",
+ "level": "L1",
+ "theme": "love",
+ "title": "질투 아닌 척하기",
+ "scene": "저녁, 바 테이블",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "눈치 빠른 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "para nada",
+   "def": "no, nada",
+   "ko": "전혀"
+  },
+  {
+   "es": "espera",
+   "def": "no te vayas, un momento",
+   "ko": "잠깐만"
+  },
+  {
+   "es": "un poco de",
+   "def": "no mucho",
+   "ko": "조금"
+  },
+  {
+   "es": "contigo",
+   "def": "con + tú",
+   "ko": "너랑"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Quién es esa chica?",
+   "ko": "저 여자 누구야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Quién es esa chica?"
+   ],
+   "tl_f": "¿Quién es ese chico?",
+   "ko_f": "저 남자 누구야?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Quién? Ah, es una amiga.",
+   "ko": "누구? 아, 친구야.",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Quién? Ah,",
+    "es una amiga."
+   ],
+   "tl_f": "¿Quién? Ah, es un amigo.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Te mira mucho.",
+   "ko": "너를 많이 쳐다보네.",
+   "emotion": "stiff",
+   "chunks": [
+    "Te mira mucho."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Estás celosa?",
+   "ko": "질투해?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Estás celosa?"
+   ],
+   "tl_f": "¿Estás celoso?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Yo? **Para nada**.",
+   "ko": "내가? 전혀.",
+   "emotion": "stiff",
+   "chunks": [
+    "¿Yo?",
+    "Para nada."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. Entonces voy a hablar con ella.",
+   "ko": "알았어. 그럼 가서 얘기 좀 하고 올게.",
+   "emotion": "teasing",
+   "chunks": [
+    "Vale.",
+    "Entonces voy a hablar con ella."
+   ],
+   "tl_f": "Vale. Entonces voy a hablar con él.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**Espera**. ¿Ahora?",
+   "ko": "잠깐. 지금?",
+   "emotion": "worried",
+   "chunks": [
+    "Espera.",
+    "¿Ahora?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Ves? Estás celosa.",
+   "ko": "봐. 질투하네.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Ves?",
+    "Estás celosa."
+   ],
+   "tl_f": "¿Ves? Estás celoso.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No. Solo tengo… **un poco de** frío.",
+   "ko": "아니야. 그냥… 좀 추워서 그래.",
+   "emotion": "flustered",
+   "chunks": [
+    "No.",
+    "Solo tengo…",
+    "un poco de frío."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Claro. Yo me quedo aquí. **Contigo**.",
+   "ko": "그렇구나. 나 여기 있을게. 너랑.",
+   "emotion": "gentle",
+   "chunks": [
+    "Claro.",
+    "Yo me quedo aquí. Contigo."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

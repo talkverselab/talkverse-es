@@ -1,0 +1,188 @@
+{
+ "id": "l2_friends_03",
+ "level": "L2",
+ "theme": "friends",
+ "title": "헤어진 친구 달래기",
+ "scene": "저녁, 친구 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "막 헤어진 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "abre",
+   "def": "quita la llave de la puerta, déjame entrar",
+   "ko": "문 열어"
+  },
+  {
+   "es": "me dejó",
+   "def": "ya no quiere ser mi novia",
+   "ko": "날 떠났어"
+  },
+  {
+   "es": "un desastre",
+   "def": "alguien que lo hace todo mal",
+   "ko": "엉망진창"
+  },
+  {
+   "es": "a tu manera",
+   "def": "como eres tú, diferente",
+   "ko": "네 방식대로"
+  },
+  {
+   "es": "ya te ríes",
+   "def": "ahora estás un poco más alegre",
+   "ko": "이제 웃네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Javi, **abre**. Sé que estás ahí.",
+   "ko": "하비, 문 열어. 안에 있는 거 알아.",
+   "emotion": "worried",
+   "chunks": [
+    "Javi, abre.",
+    "Sé que estás ahí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No quiero ver a nadie.",
+   "ko": "아무도 보고 싶지 않아.",
+   "emotion": "sad",
+   "chunks": [
+    "No quiero ver a nadie."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Traigo comida. Mucha.",
+   "ko": "음식 가져왔어. 많이.",
+   "emotion": "gentle",
+   "chunks": [
+    "Traigo comida. Mucha."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "… Pasa. Pero no me preguntes nada.",
+   "ko": "… 들어와. 근데 아무것도 묻지 마.",
+   "emotion": "sad",
+   "chunks": [
+    "Pasa.",
+    "Pero no me preguntes nada."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No pregunto. ¿Cuánto llevas sin salir?",
+   "ko": "안 물어. 안 나간 지 얼마나 됐어?",
+   "emotion": "worried",
+   "chunks": [
+    "No pregunto.",
+    "¿Cuánto llevas sin salir?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tres días. Desde que me dejó.",
+   "ko": "사흘. 걔가 날 찬 뒤로.",
+   "emotion": "sad",
+   "chunks": [
+    "Tres días.",
+    "Desde que me dejó."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Lo siento mucho. ¿Quieres hablar de ella?",
+   "ko": "진짜 안됐다. 걔 얘기 하고 싶어?",
+   "emotion": "gentle",
+   "chunks": [
+    "Lo siento mucho.",
+    "¿Quieres hablar de ella?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dijo que soy **un desastre**. Y tiene razón.",
+   "ko": "내가 엉망진창이래. 맞는 말이지.",
+   "emotion": "sad",
+   "chunks": [
+    "Dijo que soy un desastre.",
+    "Y tiene razón."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No eres un desastre. Eres… **a tu manera**.",
+   "ko": "너 엉망 아니야. 넌… 네 방식대로인 거지.",
+   "emotion": "flustered",
+   "chunks": [
+    "No eres un desastre. Eres…",
+    "a tu manera."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Eso es lo mismo, pero dicho con cariño.",
+   "ko": "그게 그 말이잖아, 다정하게 말했을 뿐이지.",
+   "emotion": "amused",
+   "chunks": [
+    "Eso es lo mismo,",
+    "pero dicho con cariño."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Mira, por lo menos **ya te ríes**.",
+   "ko": "봐, 적어도 이제 웃네.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Mira,",
+    "por lo menos ya te ríes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Un poco. Pásame la comida, anda.",
+   "ko": "조금. 음식이나 줘 봐.",
+   "emotion": "gentle",
+   "chunks": [
+    "Un poco.",
+    "Pásame la comida, anda."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "l2_shop_02",
+ "level": "L2",
+ "theme": "shop",
+ "title": "바에서 타파스 고르기",
+ "scene": "밤, 동네 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "partner_note": "시원시원한 종업원",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué os pongo",
+   "def": "¿qué queréis tomar?",
+   "ko": "뭐 드릴까요?"
+  },
+  {
+   "es": "huele que alimenta",
+   "def": "huele muy, muy bien",
+   "ko": "냄새가 끝내줘요"
+  },
+  {
+   "es": "sin discutir",
+   "def": "y no se habla más",
+   "ko": "토 달지 말고"
+  },
+  {
+   "es": "para llevar",
+   "def": "para comer en otro sitio",
+   "ko": "포장으로"
+  },
+  {
+   "es": "te regalo",
+   "def": "te lo doy sin pagar",
+   "ko": "그냥 줄게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenas noches. ¿Qué os pongo?",
+   "ko": "안녕하세요. 뭐 드릴까요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Buenas noches.",
+    "¿Qué os pongo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No sé. ¿Qué nos ofreces hoy?",
+   "ko": "글쎄요. 오늘 뭐가 좋아요?",
+   "emotion": "neutral",
+   "chunks": [
+    "No sé.",
+    "¿Qué nos ofreces hoy?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tenemos tortilla recién hecha. **Huele** que alimenta.",
+   "ko": "방금 만든 토르티야 있어요. 냄새만 맡아도 배불러요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Tenemos tortilla recién hecha.",
+    "Huele que alimenta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Suena bien. ¿Lleva huevo y patata, nada más?",
+   "ko": "좋네요. 달걀이랑 감자만 들어가요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Suena bien.",
+    "¿Lleva huevo y patata,",
+    "nada más?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Y cebolla. Aquí siempre con cebolla. **Sin discutir**.",
+   "ko": "양파도요. 여긴 무조건 양파 넣어요. 토 달지 말고요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Y cebolla.",
+    "Aquí siempre con cebolla.",
+    "Sin discutir."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Acepto. ¿Cuánto cuesta la media?",
+   "ko": "좋아요. 반 접시는 얼마예요?",
+   "emotion": "amused",
+   "chunks": [
+    "Acepto.",
+    "¿Cuánto cuesta la media?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cuatro euros la mitad. La entera, siete.",
+   "ko": "반은 4유로. 한 판은 7유로.",
+   "emotion": "neutral",
+   "chunks": [
+    "Cuatro euros la mitad.",
+    "La entera, siete."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "La mitad es bastante. Y dos cañas, por favor.",
+   "ko": "반이면 충분해요. 그리고 생맥주 두 잔요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "La mitad es bastante.",
+    "Y dos cañas,",
+    "por favor."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hecho. ¿Os corto un poco de pan?",
+   "ko": "알겠어요. 빵 좀 잘라 드릴까요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hecho.",
+    "¿Os corto un poco de pan?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sí, gracias. Oye, ¿vendéis la tortilla para llevar?",
+   "ko": "네, 고마워요. 저기, 토르티야 포장도 팔아요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí, gracias. Oye,",
+    "¿vendéis la tortilla para llevar?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Pruébala primero. Si te gusta, **te regalo** un trozo.",
+   "ko": "먼저 먹어 봐요. 맛있으면 한 조각 그냥 줄게요.",
+   "emotion": "amused",
+   "chunks": [
+    "Pruébala primero.",
+    "Si te gusta,",
+    "te regalo un trozo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces **ya me gusta**.",
+   "ko": "그럼 벌써 맛있네요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Entonces ya me gusta."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

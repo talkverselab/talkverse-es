@@ -1,0 +1,195 @@
+{
+ "id": "l2_work_03",
+ "level": "L2",
+ "theme": "work",
+ "title": "서류에 실수함",
+ "scene": "오후, 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "옆자리 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "he cometido un error",
+   "def": "he hecho algo mal",
+   "ko": "실수를 했어"
+  },
+  {
+   "es": "me he equivocado",
+   "def": "lo he hecho mal sin querer",
+   "ko": "잘못했어, 틀렸어"
+  },
+  {
+   "es": "tiene arreglo",
+   "def": "se puede arreglar",
+   "ko": "해결할 수 있어"
+  },
+  {
+   "es": "se da cuenta",
+   "def": "lo nota, lo ve",
+   "ko": "눈치채다"
+  },
+  {
+   "es": "por ejemplo",
+   "def": "para que lo entiendas",
+   "ko": "예를 들면"
+  },
+  {
+   "es": "yo te ayudo",
+   "def": "lo hacemos juntos",
+   "ko": "내가 도와줄게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Marta, creo que he cometido un error muy grande.",
+   "ko": "마르타, 나 엄청 큰 실수를 한 것 같아.",
+   "emotion": "worried",
+   "chunks": [
+    "Marta,",
+    "creo que he cometido un error muy grande."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "A ver, respira. ¿Qué ha pasado?",
+   "ko": "자, 숨 쉬고. 무슨 일이야?",
+   "emotion": "gentle",
+   "chunks": [
+    "A ver, respira.",
+    "¿Qué ha pasado?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me he equivocado en los papeles del banco.",
+   "ko": "은행 서류를 잘못 썼어.",
+   "emotion": "worried",
+   "chunks": [
+    "Me he equivocado en los papeles del banco."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Los que tenía que firmar el jefe?",
+   "ko": "팀장님이 서명해야 했던 거?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Los que tenía que firmar el jefe?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Esos. Y ya los ha firmado. **Sin mirar**.",
+   "ko": "그거. 근데 벌써 서명하셨어. 보지도 않고.",
+   "emotion": "flustered",
+   "chunks": [
+    "Esos.",
+    "Y ya los ha firmado.",
+    "Sin mirar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Típico. ¿Y ya los has enviado?",
+   "ko": "딱 그분답네. 벌써 보냈어?",
+   "emotion": "amused",
+   "chunks": [
+    "Típico.",
+    "¿Y ya los has enviado?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Todavía no. Están encima de su mesa.",
+   "ko": "아직. 팀장님 책상 위에 있어.",
+   "emotion": "worried",
+   "chunks": [
+    "Todavía no.",
+    "Están encima de su mesa."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Entonces tiene arreglo. Los preparas otra vez y los cambias.",
+   "ko": "그럼 해결할 수 있어. 다시 준비해서 바꿔 놔.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Entonces tiene arreglo.",
+    "Los preparas otra vez y los cambias."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y si se da cuenta? Me grita delante del grupo.",
+   "ko": "눈치채면? 팀 전체 앞에서 나한테 소리 지를 거야.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y si se da cuenta?",
+    "Me grita delante del grupo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No se da cuenta de nada. Por ejemplo, yo salgo antes.",
+   "ko": "아무것도 눈치 못 채셔. 예를 들면, 난 일찍 퇴근해.",
+   "emotion": "teasing",
+   "chunks": [
+    "No se da cuenta de nada.",
+    "Por ejemplo,",
+    "yo salgo antes."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y funciona?",
+   "ko": "진짜? 그게 통해?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "¿Y funciona?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hasta hoy, sí. Venga, **yo te ayudo** con los papeles.",
+   "ko": "오늘까진. 자, 서류는 내가 도와줄게.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hasta hoy, sí. Venga,",
+    "yo te ayudo con los papeles."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

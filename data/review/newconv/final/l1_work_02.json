@@ -1,0 +1,160 @@
+{
+ "id": "l1_work_02",
+ "level": "L1",
+ "theme": "work",
+ "title": "발표 끝난 뒤",
+ "scene": "낮, 강의실 밖",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "같은 수업을 듣는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "de verdad",
+   "def": "es verdad, no miento",
+   "ko": "진짜로"
+  },
+  {
+   "es": "a lo mejor",
+   "def": "puede ser",
+   "ko": "어쩌면"
+  },
+  {
+   "es": "muy tranquilo",
+   "def": "sin problemas, en paz",
+   "ko": "아주 편안하게"
+  },
+  {
+   "es": "no puede",
+   "def": "no es posible para él",
+   "ko": "못 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Qué tal? ¿Hablé muy mal?",
+   "ko": "어땠어? 나 엄청 못했지?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Qué tal?",
+    "¿Hablé muy mal?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¡No! Muy bien. **De verdad**.",
+   "ko": "아니! 엄청 잘했어. 진짜로.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡No!",
+    "Muy bien.",
+    "De verdad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Seguro? El profesor no decía nada.",
+   "ko": "확실해? 선생님이 아무 말도 안 하시던데.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Seguro?",
+    "El profesor no decía nada."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Porque escuchaba. Eso es bueno.",
+   "ko": "듣고 계셨으니까. 그건 좋은 거야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Porque escuchaba.",
+    "Eso es bueno."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tenía los ojos cerrados.",
+   "ko": "눈을 감고 계셨어.",
+   "emotion": "sad",
+   "chunks": [
+    "Tenía los ojos cerrados."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bueno… **a lo mejor** pensaba.",
+   "ko": "음… 생각 중이셨나 보지.",
+   "emotion": "flustered",
+   "chunks": [
+    "Bueno…",
+    "a lo mejor pensaba."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Diego. Estaba dormido.",
+   "ko": "디에고. 주무셨어.",
+   "emotion": "stiff",
+   "chunks": [
+    "Diego.",
+    "Estaba dormido."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Vale, sí. Pero dormía **muy tranquilo**.",
+   "ko": "그래, 맞아. 근데 아주 편안하게 주무시더라.",
+   "emotion": "amused",
+   "chunks": [
+    "Vale, sí.",
+    "Pero dormía muy tranquilo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y eso es bueno?",
+   "ko": "그게 좋은 거야?",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Y eso es bueno?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Claro. Con los otros **no puede** dormir.",
+   "ko": "당연하지. 다른 애들 땐 못 주무셔.",
+   "emotion": "teasing",
+   "chunks": [
+    "Claro.",
+    "Con los otros no puede dormir."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

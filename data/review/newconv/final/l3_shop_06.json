@@ -1,0 +1,221 @@
+{
+ "id": "l3_shop_06",
+ "level": "L3",
+ "theme": "shop",
+ "title": "자전거 수리점",
+ "scene": "낮, 자전거 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mecánico"
+ },
+ "partner_note": "솔직한 수리공",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "desde cuándo",
+   "def": "¿cuándo empezó?",
+   "ko": "언제부터?"
+  },
+  {
+   "es": "la uso para todo",
+   "def": "voy con ella a todas partes",
+   "ko": "뭐든 이걸로 다녀요"
+  },
+  {
+   "es": "te dura",
+   "def": "sigue funcionando (ese tiempo)",
+   "ko": "~는 더 가요"
+  },
+  {
+   "es": "piden cambio",
+   "def": "hay que cambiarlos",
+   "ko": "갈아야 해요"
+  },
+  {
+   "es": "ya decía yo",
+   "def": "yo ya lo pensaba",
+   "ko": "내 그럴 줄 알았어"
+  },
+  {
+   "es": "hace falta",
+   "def": "¿es necesario?",
+   "ko": "꼭 필요해요?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. La bici hace un ruido raro cuando subo cuestas.",
+   "ko": "안녕하세요. 오르막을 오를 때 자전거에서 이상한 소리가 나요.",
+   "emotion": "worried",
+   "chunks": [
+    "Hola.",
+    "La bici hace un ruido raro cuando subo cuestas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Déjame verla. ¿Desde cuándo lo hace?",
+   "ko": "어디 봐요. 언제부터 그랬어요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Déjame verla.",
+    "¿Desde cuándo lo hace?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Desde que me caí la semana pasada. Fue un golpe tonto.",
+   "ko": "지난주에 넘어진 뒤로요. 별것 아닌 충격이었는데.",
+   "emotion": "flustered",
+   "chunks": [
+    "Desde que me caí la semana pasada.",
+    "Fue un golpe tonto."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aquí está. La cadena está suelta y esta pieza, torcida.",
+   "ko": "여기 있네요. 체인이 느슨하고 이 부품은 휘었어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Aquí está.",
+    "La cadena está suelta y esta pieza, torcida."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Es grave? No puedo quedarme sin ella. **La uso para todo**.",
+   "ko": "심각해요? 자전거 없이 못 지내요. 뭐든 이걸로 다니거든요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Es grave?",
+    "No puedo quedarme sin ella.",
+    "La uso para todo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Grave no. Media hora de trabajo. ¿Puedes esperar?",
+   "ko": "심각하진 않아요. 30분이면 돼요. 기다릴 수 있어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Grave no.",
+    "Media hora de trabajo.",
+    "¿Puedes esperar?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sí. ¿Cuánto me va a costar?",
+   "ko": "네. 얼마 들까요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí.",
+    "¿Cuánto me va a costar?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Veinte euros. Si cambio la pieza por una nueva, cuarenta.",
+   "ko": "20유로요. 부품을 새 걸로 바꾸면 40이고요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Veinte euros.",
+    "Si cambio la pieza por una nueva, cuarenta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Hace falta cambiarla?",
+   "ko": "꼭 바꿔야 해요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Hace falta cambiarla?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Sinceramente, no. La arreglo y **te dura** un par de años.",
+   "ko": "솔직히 아니요. 고쳐 쓰면 2년은 더 가요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Sinceramente, no.",
+    "La arreglo y te dura un par de años."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gracias por no venderme lo que no necesito.",
+   "ko": "필요 없는 걸 안 팔아 줘서 고마워요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias por no venderme lo que no necesito."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Prefiero que vuelvas. Los frenos, por ejemplo, **piden cambio** pronto.",
+   "ko": "다시 와 주는 게 더 좋으니까요. 예를 들어 브레이크는 곧 갈아야 해요.",
+   "emotion": "amused",
+   "chunks": [
+    "Prefiero que vuelvas.",
+    "Los frenos,",
+    "por ejemplo,",
+    "piden cambio pronto."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Ya decía yo que había trampa.",
+   "ko": "내 그럴 줄 알았어요, 뭔가 있다 했더니.",
+   "emotion": "amused",
+   "chunks": [
+    "Ya decía yo que había trampa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "No es trampa, es cariño. Con frenos malos **no vuelves**.",
+   "ko": "꼼수가 아니라 애정이에요. 브레이크가 나쁘면 다시 못 오잖아요.",
+   "emotion": "teasing",
+   "chunks": [
+    "No es trampa,",
+    "es cariño.",
+    "Con frenos malos no vuelves."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

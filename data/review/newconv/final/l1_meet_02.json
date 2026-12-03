@@ -1,0 +1,163 @@
+{
+ "id": "l1_meet_02",
+ "level": "L1",
+ "theme": "meet",
+ "title": "언어교류 모임 첫날",
+ "scene": "저녁, 카페의 언어교류 모임",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "쾌활한 모임 지기",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué bien",
+   "def": "lo dices cuando algo te gusta",
+   "ko": "잘됐다, 좋다"
+  },
+  {
+   "es": "lo siento",
+   "def": "lo dices para pedir perdón",
+   "ko": "미안해"
+  },
+  {
+   "es": "qué va",
+   "def": "no, eso no es verdad",
+   "ko": "아니야, 무슨 소리야"
+  },
+  {
+   "es": "en serio",
+   "def": "¿de verdad?",
+   "ko": "진짜?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Eres nuevo?",
+   "ko": "안녕! 처음 왔어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Hola!",
+    "¿Eres nuevo?"
+   ],
+   "tl_f": "¡Hola! ¿Eres nueva?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Hoy es mi primer día.",
+   "ko": "응. 오늘이 첫날이야.",
+   "emotion": "shy",
+   "chunks": [
+    "Sí.",
+    "Hoy es mi primer día."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**¡Qué bien!** ¿Cómo te llamas?",
+   "ko": "잘됐다! 이름이 뭐야?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Qué bien!",
+    "¿Cómo te llamas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. Hablo muy poco, **lo siento**.",
+   "ko": "{name}. 말을 잘 못해, 미안.",
+   "emotion": "shy",
+   "chunks": [
+    "{name}.",
+    "Hablo muy poco,",
+    "lo siento."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "**¡Qué va!** Hablas muy bien.",
+   "ko": "무슨 소리야! 엄청 잘하는데.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Qué va!",
+    "Hablas muy bien."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gracias. ¿Tú vienes siempre?",
+   "ko": "고마워. 넌 매번 와?",
+   "emotion": "neutral",
+   "chunks": [
+    "Gracias.",
+    "¿Tú vienes siempre?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Siempre. Bueno… yo trabajo aquí.",
+   "ko": "매번. 그게… 나 여기서 일해.",
+   "emotion": "amused",
+   "chunks": [
+    "Siempre. Bueno…",
+    "yo trabajo aquí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y hablas con todos?",
+   "ko": "진짜? 그럼 모든 사람이랑 얘기해?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "¿Y hablas con todos?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Con todos no. Solo contigo.",
+   "ko": "다는 아니고. 너하고만.",
+   "emotion": "teasing",
+   "chunks": [
+    "Con todos no.",
+    "Solo contigo."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces… vengo mañana también.",
+   "ko": "그럼… 내일도 올게.",
+   "emotion": "shy",
+   "chunks": [
+    "Entonces…",
+    "vengo mañana también."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

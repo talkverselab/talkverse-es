@@ -1,0 +1,194 @@
+{
+ "id": "l2_friends_06",
+ "level": "L2",
+ "theme": "friends",
+ "title": "영화 결말 스포일러",
+ "scene": "밤, 영화관 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "먼저 본 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "más te vale",
+   "def": "es mejor para ti que lo hagas así",
+   "ko": "그러는 게 좋을걸"
+  },
+  {
+   "es": "ni una palabra más",
+   "def": "no digas nada más",
+   "ko": "한마디도 더 하지 마"
+  },
+  {
+   "es": "termina mal",
+   "def": "el final es malo para él",
+   "ko": "끝이 안 좋아"
+  },
+  {
+   "es": "me callo",
+   "def": "no digo nada más",
+   "ko": "입 다물게"
+  },
+  {
+   "es": "al final",
+   "def": "en la última parte",
+   "ko": "결국"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Por fin vamos a ver esta película. Llevo meses esperando.",
+   "ko": "드디어 이 영화 본다. 몇 달을 기다렸어.",
+   "emotion": "excited",
+   "chunks": [
+    "Por fin vamos a ver esta película.",
+    "Llevo meses esperando."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Es buena. El final es una sorpresa muy grande.",
+   "ko": "괜찮아. 결말이 엄청난 반전이야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Es buena.",
+    "El final es una sorpresa muy grande."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Espera. ¿Tú ya la has visto?",
+   "ko": "잠깐. 너 벌써 봤어?",
+   "emotion": "surprised",
+   "chunks": [
+    "Espera.",
+    "¿Tú ya la has visto?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dos veces. Pero no te cuento nada, **tranquilo**.",
+   "ko": "두 번. 근데 아무 말 안 할게, 걱정 마.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Dos veces.",
+    "Pero no te cuento nada, tranquilo."
+   ],
+   "tl_f": "Dos veces. Pero no te cuento nada, **tranquila**.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Más te vale. No quiero saber quién roba el dinero.",
+   "ko": "그러는 게 좋을 거야. 누가 돈을 훔치는지 알고 싶지 않아.",
+   "emotion": "stiff",
+   "chunks": [
+    "Más te vale.",
+    "No quiero saber quién roba el dinero."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Claro. Aunque el policía está loco, ¿eh?",
+   "ko": "당연하지. 근데 그 경찰 진짜 미쳤어, 그치?",
+   "emotion": "amused",
+   "chunks": [
+    "Claro.",
+    "Aunque el policía está loco,",
+    "¿eh?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¡Javi! **Ni una palabra más**.",
+   "ko": "하비! 한마디도 더 하지 마.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¡Javi!",
+    "Ni una palabra más."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perdona. Solo digo que intenta escapar y termina mal.",
+   "ko": "미안. 그냥 도망치려다 끝이 안 좋다는 것만 말하는 거야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Perdona.",
+    "Solo digo que intenta escapar y termina mal."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Quién termina mal? ¿El policía?",
+   "ko": "누가 끝이 안 좋아? 경찰이?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Quién termina mal?",
+    "¿El policía?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No, el otro. El que se esconde en… Vale, **me callo**.",
+   "ko": "아니, 다른 사람. 거기 숨는… 알았어, 입 다물게.",
+   "emotion": "flustered",
+   "chunks": [
+    "No,",
+    "el otro.",
+    "El que se esconde en… Vale,",
+    "me callo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ya lo sé casi todo. ¡Y decías que no ibas a contar nada!",
+   "ko": "이제 거의 다 알겠다. 아무 말 안 한다며!",
+   "emotion": "annoyed",
+   "chunks": [
+    "Ya lo sé casi todo.",
+    "¡Y decías que no ibas a contar nada!"
+   ],
+   "base": "Ya lo sé casi todo. Es mentira que no cuentas nada.",
+   "src": "base_edit"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Lo importante no te lo he dicho: **al final** mueren todos.",
+   "ko": "중요한 건 말 안 했어. 결국 다 죽어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Lo importante no te lo he dicho: al final mueren todos."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

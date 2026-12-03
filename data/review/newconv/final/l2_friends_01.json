@@ -1,0 +1,190 @@
+{
+ "id": "l2_friends_01",
+ "level": "L2",
+ "theme": "friends",
+ "title": "친구가 비밀을 털어놓음",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "망설이는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "soy una tumba",
+   "def": "no se lo cuento a nadie",
+   "ko": "나 입 무거워"
+  },
+  {
+   "es": "o sea",
+   "def": "es decir",
+   "ko": "그러니까"
+  },
+  {
+   "es": "me alegro por ti",
+   "def": "estoy feliz porque a ti te va bien",
+   "ko": "잘됐다, 내가 다 기쁘다"
+  },
+  {
+   "es": "me da pena",
+   "def": "me pone triste",
+   "ko": "서운해, 슬퍼"
+  },
+  {
+   "es": "va a pedir",
+   "def": "después quiere tener",
+   "ko": "달라고 할 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo que contarte un secreto. Pero prométeme una cosa.",
+   "ko": "비밀 하나 말해 줄게. 근데 하나만 약속해.",
+   "emotion": "worried",
+   "chunks": [
+    "Tengo que contarte un secreto.",
+    "Pero prométeme una cosa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "**Soy una tumba**. Cuenta.",
+   "ko": "나 입 무거워. 말해.",
+   "emotion": "gentle",
+   "chunks": [
+    "Soy una tumba. Cuenta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Me han dado el trabajo en la otra ciudad.",
+   "ko": "다른 도시에 있는 그 일자리, 나 됐어.",
+   "emotion": "shy",
+   "chunks": [
+    "Me han dado el trabajo en la otra ciudad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¡Pero eso es una noticia increíble!",
+   "ko": "그거 엄청난 소식이잖아!",
+   "emotion": "excited",
+   "chunks": [
+    "¡Pero eso es una noticia increíble!"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí. Empiezo el mes próximo. Y me voy a vivir allí.",
+   "ko": "응. 다음 달부터야. 거기 가서 살 거고.",
+   "emotion": "sad",
+   "chunks": [
+    "Sí.",
+    "Empiezo el mes próximo.",
+    "Y me voy a vivir allí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ah. O sea, que te vas.",
+   "ko": "아. 그러니까, 떠난다는 거네.",
+   "emotion": "sad",
+   "chunks": [
+    "Ah.",
+    "O sea,",
+    "que te vas."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Por eso no sabía cómo decírtelo.",
+   "ko": "그래서 너한테 어떻게 말할지 몰랐어.",
+   "emotion": "sad",
+   "chunks": [
+    "Por eso no sabía cómo decírtelo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "**Me alegro por ti**, de verdad. Aunque me da pena.",
+   "ko": "진심으로 잘됐다. 서운하긴 하지만.",
+   "emotion": "gentle",
+   "chunks": [
+    "Me alegro por ti,",
+    "de verdad.",
+    "Aunque me da pena."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Está a dos horas en tren. No es tan lejos.",
+   "ko": "기차로 두 시간이야. 그렇게 멀진 않아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Está a dos horas en tren.",
+    "No es tan lejos."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ya. Y Javi, ¿lo sabe?",
+   "ko": "그래. 하비는 알아?",
+   "emotion": "worried",
+   "chunks": [
+    "Ya.",
+    "Y Javi,",
+    "¿lo sabe?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Aún no. Se va a poner a llorar.",
+   "ko": "아직. 걔 울 거야.",
+   "emotion": "amused",
+   "chunks": [
+    "Aún no.",
+    "Se va a poner a llorar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Seguro. Y después **va a pedir** tu habitación.",
+   "ko": "당연하지. 그러고는 네 방 달라고 할걸.",
+   "emotion": "teasing",
+   "chunks": [
+    "Seguro.",
+    "Y después va a pedir tu habitación."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

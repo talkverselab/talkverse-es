@@ -1,0 +1,197 @@
+{
+ "id": "l2_love_04",
+ "level": "L2",
+ "theme": "love",
+ "title": "그 사람의 누나를 만남",
+ "scene": "낮, 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Elena"
+ },
+ "partner_note": "마르타의 언니, 질문이 많음",
+ "register": "mixed",
+ "expressions": [
+  {
+   "es": "encantado",
+   "def": "mucho gusto",
+   "ko": "반갑습니다"
+  },
+  {
+   "es": "a qué te dedicas",
+   "def": "¿en qué trabajas?",
+   "ko": "무슨 일 해?"
+  },
+  {
+   "es": "se cuida sola",
+   "def": "no necesita ayuda de nadie",
+   "ko": "혼자서도 잘해"
+  },
+  {
+   "es": "me salió",
+   "def": "lo dije sin pensar",
+   "ko": "그냥 나왔어"
+  },
+  {
+   "es": "me caes bien",
+   "def": "me gustas como persona",
+   "ko": "너 마음에 든다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Así que tú eres {name}. Mi hermana habla mucho de ti.",
+   "ko": "그러니까 네가 {name}구나. 내 동생이 네 얘기 많이 해.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Así que tú eres {name}.",
+    "Mi hermana habla mucho de ti."
+   ],
+   "tl_f": "Así que tú eres {name}. Mi hermano habla mucho de ti.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "**Encantado**. Espero que hable bien.",
+   "ko": "반갑습니다. 좋은 얘기였으면 좋겠네요.",
+   "emotion": "polite",
+   "chunks": [
+    "Encantado.",
+    "Espero que hable bien."
+   ],
+   "tl_f": "**Encantada**. Espero que hable bien.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Depende. ¿Es verdad que cantas fatal?",
+   "ko": "글쎄. 노래 진짜 못한다는 거 사실이야?",
+   "emotion": "teasing",
+   "chunks": [
+    "Depende.",
+    "¿Es verdad que cantas fatal?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bueno… canto con mucha alegría.",
+   "ko": "음… 아주 즐겁게 부르긴 해요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Bueno…",
+    "canto con mucha alegría."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya. ¿Y a qué te dedicas?",
+   "ko": "그래. 무슨 일 해?",
+   "emotion": "neutral",
+   "chunks": [
+    "Ya.",
+    "¿Y a qué te dedicas?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Trabajo en una oficina. Y estudio por las noches.",
+   "ko": "사무실에서 일해요. 밤에는 공부하고요.",
+   "emotion": "polite",
+   "chunks": [
+    "Trabajo en una oficina.",
+    "Y estudio por las noches."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermana?",
+   "ko": "일이 많네. 내 동생 챙길 시간은 있어?",
+   "emotion": "stiff",
+   "chunks": [
+    "Mucho trabajo.",
+    "¿Tienes tiempo para cuidar a mi hermana?"
+   ],
+   "hook": true,
+   "tl_f": "Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermano?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ella **se cuida sola** muy bien. Yo solo la acompaño.",
+   "ko": "걔는 혼자서도 잘해요. 전 옆에 있어 줄 뿐이에요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Ella se cuida sola muy bien.",
+    "Yo solo la acompaño."
+   ],
+   "tl_f": "Él se cuida solo muy bien. Yo solo lo acompaño.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Buena respuesta. ¿Te la enseñó ella?",
+   "ko": "좋은 대답이네. 걔가 가르쳐 줬어?",
+   "emotion": "amused",
+   "chunks": [
+    "Buena respuesta.",
+    "¿Te la enseñó ella?"
+   ],
+   "tl_f": "Buena respuesta. ¿Te la enseñó él?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "No. **Me salió** así, de verdad.",
+   "ko": "아뇨. 그냥 그렇게 나왔어요, 진짜로요.",
+   "emotion": "shy",
+   "chunks": [
+    "No.",
+    "Me salió así,",
+    "de verdad."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vale. **Me caes bien**. Pero no se lo digas.",
+   "ko": "좋아. 마음에 든다. 근데 걔한텐 말하지 마.",
+   "emotion": "gentle",
+   "chunks": [
+    "Vale.",
+    "Me caes bien.",
+    "Pero no se lo digas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Demasiado tarde. Está detrás de usted.",
+   "ko": "너무 늦었어요. 뒤에 와 있어요.",
+   "emotion": "amused",
+   "chunks": [
+    "Demasiado tarde.",
+    "Está detrás de usted."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

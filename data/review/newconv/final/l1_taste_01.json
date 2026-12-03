@@ -1,0 +1,157 @@
+{
+ "id": "l1_taste_01",
+ "level": "L1",
+ "theme": "taste",
+ "title": "산이냐 바다냐",
+ "scene": "저녁, 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no hay nada",
+   "def": "no hay ninguna cosa",
+   "ko": "아무것도 없어"
+  },
+  {
+   "es": "me encanta",
+   "def": "me gusta mucho",
+   "ko": "너무 좋아"
+  },
+  {
+   "es": "por eso",
+   "def": "esa es la razón",
+   "ko": "그래서, 그러니까"
+  },
+  {
+   "es": "me quedo con",
+   "def": "prefiero, tomo esto",
+   "ko": "~로 할래"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Dónde vamos este año?",
+   "ko": "올해는 어디 가?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Dónde vamos este año?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yo quiero ir al mar.",
+   "ko": "난 바다 가고 싶어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo quiero ir al mar."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Al mar? Hay mucha gente.",
+   "ko": "바다? 사람 너무 많아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Al mar?",
+    "Hay mucha gente."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y tú qué quieres?",
+   "ko": "그럼 넌 뭐가 좋은데?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y tú qué quieres?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La montaña. No hay nadie.",
+   "ko": "산. 아무도 없잖아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "La montaña.",
+    "No hay nadie."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Claro. Porque **no hay nada**.",
+   "ko": "그렇지. 아무것도 없으니까.",
+   "emotion": "teasing",
+   "chunks": [
+    "Claro.",
+    "Porque no hay nada."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hay silencio. **Me encanta**.",
+   "ko": "고요하잖아. 난 그게 너무 좋아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Hay silencio.",
+    "Me encanta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tú hablas todo el día, Diego.",
+   "ko": "넌 하루 종일 떠들잖아, 디에고.",
+   "emotion": "amused",
+   "chunks": [
+    "Tú hablas todo el día, Diego."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "**Por eso**. Allí solo me oyes tú.",
+   "ko": "그러니까. 거기선 너만 내 말을 듣지.",
+   "emotion": "teasing",
+   "chunks": [
+    "Por eso.",
+    "Allí solo me oyes tú."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. **Me quedo con** el mar.",
+   "ko": "됐어. 난 바다로 할래.",
+   "emotion": "amused",
+   "chunks": [
+    "Vale.",
+    "Me quedo con el mar."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

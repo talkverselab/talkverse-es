@@ -1,0 +1,202 @@
+{
+ "id": "l2_taste_03",
+ "level": "L2",
+ "theme": "taste",
+ "title": "할아버지의 시골 마을",
+ "scene": "낮, 시골길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "시골 마을로 데려간 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué te parece",
+   "def": "¿qué piensas de esto?",
+   "ko": "어때?"
+  },
+  {
+   "es": "sin prisa",
+   "def": "con calma, sin correr",
+   "ko": "서두르지 않고"
+  },
+  {
+   "es": "ni loco",
+   "def": "de ninguna manera",
+   "ko": "절대 안 해"
+  },
+  {
+   "es": "qué maravilla",
+   "def": "es precioso",
+   "ko": "정말 멋지다"
+  },
+  {
+   "es": "te lo dije",
+   "def": "yo ya te había avisado",
+   "ko": "내가 말했잖아"
+  },
+  {
+   "es": "empiezo a echar de menos",
+   "def": "ya quiero volver a",
+   "ko": "그리워지기 시작했어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenido al pueblo de mi abuelo. ¿Qué te parece?",
+   "ko": "우리 할아버지 마을에 온 걸 환영해. 어때?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bienvenido al pueblo de mi abuelo.",
+    "¿Qué te parece?"
+   ],
+   "tl_f": "Bienvenida al pueblo de mi abuelo. ¿Qué te parece?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Precioso. El aire es diferente. Y cuánto sol.",
+   "ko": "너무 예쁘다. 공기가 달라. 햇빛도 엄청나고.",
+   "emotion": "excited",
+   "chunks": [
+    "Precioso.",
+    "El aire es diferente.",
+    "Y cuánto sol."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aquí la gente vive libre. Sin prisa, sin ruido.",
+   "ko": "여기 사람들은 자유롭게 살아. 서두르지도 않고, 시끄럽지도 않고.",
+   "emotion": "gentle",
+   "chunks": [
+    "Aquí la gente vive libre.",
+    "Sin prisa,",
+    "sin ruido."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y esos animales? ¿Son de tu abuelo?",
+   "ko": "저 동물들은? 너희 할아버지 거야?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Y esos animales?",
+    "¿Son de tu abuelo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Los caballos sí. Si quieres, puedes montar en uno.",
+   "ko": "말들은 맞아. 원하면 타 봐도 돼.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Los caballos sí.",
+    "Si quieres,",
+    "puedes montar en uno."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Yo? Ni loco. Prefiero caminar por el campo.",
+   "ko": "내가? 절대 안 타. 그냥 들판을 걷는 게 좋아.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Yo?",
+    "Ni loco.",
+    "Prefiero caminar por el campo."
+   ],
+   "tl_f": "¿Yo? Ni loca. Prefiero caminar por el campo.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vale. Bajamos hasta el río, que el agua está muy buena.",
+   "ko": "좋아. 강까지 내려가자, 물이 아주 좋아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "Bajamos hasta el río,",
+    "que el agua está muy buena."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mira cuántas flores. Y el cielo, **qué maravilla**.",
+   "ko": "꽃 좀 봐. 하늘도, 정말 멋지다.",
+   "emotion": "excited",
+   "chunks": [
+    "Mira cuántas flores.",
+    "Y el cielo,",
+    "qué maravilla."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cuidado dónde pones el pie. Esta tierra tiene sorpresas.",
+   "ko": "발 디딜 때 조심해. 이 땅엔 깜짝 선물이 있거든.",
+   "emotion": "teasing",
+   "chunks": [
+    "Cuidado dónde pones el pie.",
+    "Esta tierra tiene sorpresas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Qué sorpresas? … Ay, no. **Ya la he pisado**.",
+   "ko": "무슨 선물? … 아, 안 돼. 벌써 밟았어.",
+   "emotion": "flustered",
+   "chunks": [
+    "¿Qué sorpresas? Ay, no.",
+    "Ya la he pisado."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Te lo dije. Regalo de los caballos.",
+   "ko": "내가 말했잖아. 말들이 준 선물이야.",
+   "emotion": "amused",
+   "chunks": [
+    "Te lo dije.",
+    "Regalo de los caballos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "**Empiezo a echar de menos** la ciudad.",
+   "ko": "도시가 그리워지기 시작했어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Empiezo a echar de menos la ciudad."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

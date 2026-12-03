@@ -1,0 +1,197 @@
+{
+ "id": "l2_love_13",
+ "level": "L2",
+ "theme": "love",
+ "title": "잘못 보낸 음성 메시지",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "메시지를 받은 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me he equivocado de persona",
+   "def": "se lo he mandado a quien no era",
+   "ko": "사람을 잘못 골랐어"
+  },
+  {
+   "es": "bórralo",
+   "def": "quítalo del teléfono",
+   "ko": "지워 줘"
+  },
+  {
+   "es": "te lo puedo explicar",
+   "def": "déjame contarte por qué",
+   "ko": "설명할 수 있어"
+  },
+  {
+   "es": "me hace falta",
+   "def": "necesito",
+   "ko": "나는 ~가 필요해"
+  },
+  {
+   "es": "me gusta más",
+   "def": "es mejor para mí",
+   "ko": "더 마음에 들어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Oye, acabo de recibir un mensaje de voz tuyo.",
+   "ko": "있잖아, 방금 네 음성 메시지 받았어.",
+   "emotion": "amused",
+   "chunks": [
+    "Oye,",
+    "acabo de recibir un mensaje de voz tuyo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Mío? Yo no te he enviado nada.",
+   "ko": "내 거? 나 너한테 아무것도 안 보냈는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Mío?",
+    "Yo no te he enviado nada."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues suena tu voz. Y dices cosas muy extrañas.",
+   "ko": "근데 네 목소리가 나와. 그리고 되게 이상한 말을 해.",
+   "emotion": "teasing",
+   "chunks": [
+    "Pues suena tu voz.",
+    "Y dices cosas muy extrañas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ay, no. Era para Javi. Me he equivocado de persona.",
+   "ko": "아, 안 돼. 그거 하비한테 보낸 거야. 사람을 잘못 골랐어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ay, no.",
+    "Era para Javi.",
+    "Me he equivocado de persona."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya lo supongo. Dices: \"No sé qué regalarle a Marta\".",
+   "ko": "그런 것 같더라. \"마르타한테 뭘 선물할지 모르겠어\"라고 하던데.",
+   "emotion": "amused",
+   "chunks": [
+    "Ya lo supongo.",
+    "Dices: \"No sé qué regalarle a Marta\"."
+   ],
+   "tl_f": "Ya lo supongo. Dices: \"No sé qué regalarle a Mateo\".",
+   "ko_f": "그런 것 같더라. \"마테오한테 뭘 선물할지 모르겠어\"라고 하던데.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "**Bórralo**, por favor. No lo escuches más.",
+   "ko": "지워 줘, 제발. 더 듣지 마.",
+   "emotion": "flustered",
+   "chunks": [
+    "Bórralo,",
+    "por favor.",
+    "No lo escuches más."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Demasiado tarde. También dices: \"Cualquier cosa le parece poco\".",
+   "ko": "너무 늦었어. \"뭘 줘도 성에 안 차 한다\"는 말도 하던데.",
+   "emotion": "stiff",
+   "chunks": [
+    "Demasiado tarde.",
+    "También dices: \"Cualquier cosa le parece poco\"."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Eso no significa lo que parece. **Te lo puedo explicar**.",
+   "ko": "그건 들리는 그런 뜻이 아니야. 설명할 수 있어.",
+   "emotion": "worried",
+   "chunks": [
+    "Eso no significa lo que parece.",
+    "Te lo puedo explicar."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Realmente, me hace falta una explicación, sí.",
+   "ko": "솔직히 설명이 좀 필요하긴 해.",
+   "emotion": "stiff",
+   "chunks": [
+    "Realmente,",
+    "me hace falta una explicación, sí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Quería decir que mereces algo mejor que lo que encuentro.",
+   "ko": "내가 찾는 것보다 넌 더 좋은 걸 받을 자격이 있다는 뜻이었어.",
+   "emotion": "shy",
+   "chunks": [
+    "Quería decir que mereces algo mejor que lo que encuentro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vale. Esa forma de decirlo **me gusta más**.",
+   "ko": "그래. 그렇게 말하니까 더 마음에 드네.",
+   "emotion": "gentle",
+   "chunks": [
+    "Vale.",
+    "Esa forma de decirlo me gusta más."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces cojo el teléfono y apunto: regalo, tiempo conmigo.",
+   "ko": "그럼 핸드폰 꺼내서 적을게. 선물은 나랑 보내는 시간.",
+   "emotion": "teasing",
+   "chunks": [
+    "Entonces cojo el teléfono y apunto: regalo,",
+    "tiempo conmigo."
+   ],
+   "base": "Entonces uso el teléfono y apunto: regalo, tiempo conmigo.",
+   "src": "base_edit"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

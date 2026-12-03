@@ -1,0 +1,688 @@
+{
+"_": "새 회화 밑글 확정 때 직접 고친 줄(2026-12-03). [편, 줄, 종류, 칸, …]",
+"ops": [
+[
+"l1_love_06",
+9,
+"sub",
+"tl",
+"¿Por qué qué pena?",
+"¿Qué pena? ¿Por qué?"
+],
+[
+"l1_taste_07",
+8,
+"set",
+"ko",
+"응… 근데 길 이쪽에서."
+],
+[
+"l1_meet_01",
+4,
+"set",
+"ko",
+"아주머니도 여기 사세요?"
+],
+[
+"l2_friends_06",
+11,
+"sub",
+"tl",
+"Es mentira que no cuentas nada.",
+"¡Y decías que no ibas a contar nada!"
+],
+[
+"l2_friends_06",
+11,
+"set",
+"ko",
+"이제 거의 다 알겠다. 아무 말 안 한다며!"
+],
+[
+"l2_friends_08",
+12,
+"sub",
+"tl",
+"reconoce las multas mal hechas",
+"sabe reconocer una multa mal puesta"
+],
+[
+"l2_friends_09",
+9,
+"set",
+"ko",
+"서둘러. 얘 또래보다 크고 자꾸 도망가려고 해."
+],
+[
+"l2_love_09",
+12,
+"sub",
+"tl",
+"La llave del baño es mía por las mañanas.",
+"El baño es mío por las mañanas."
+],
+[
+"l2_love_13",
+12,
+"sub",
+"tl",
+"uso el teléfono y apunto",
+"cojo el teléfono y apunto"
+],
+[
+"l2_love_15",
+4,
+"sub",
+"tl",
+"¿He hecho algo que te ha hecho daño?",
+"¿Te he hecho daño con algo?"
+],
+[
+"l2_love_17",
+2,
+"sub",
+"tl",
+"Parto de aquí",
+"Vuelvo de aquí"
+],
+[
+"l2_love_17",
+2,
+"sub",
+"tl_f",
+"Parto de aquí",
+"Vuelvo de aquí"
+],
+[
+"l2_shop_03",
+2,
+"fsub",
+"tl_f",
+"Quieto",
+"Quieta"
+],
+[
+"l2_shop_05",
+7,
+"sub",
+"tl",
+"Somos un par con bastante hambre.",
+"Llevamos un par de horas sin comer."
+],
+[
+"l2_shop_05",
+7,
+"set",
+"ko",
+"감사합니다. 오래 걸릴까요? 저희가 두어 시간째 아무것도 못 먹어서요."
+],
+[
+"l2_taste_05",
+12,
+"sub",
+"tl",
+"al fondo",
+"al fondo de la sala"
+],
+[
+"l2_work_04",
+1,
+"sub",
+"tl",
+"El siguiente juego",
+"El siguiente partido"
+],
+[
+"l2_work_04",
+1,
+"sub",
+"tl_f",
+"El siguiente juego",
+"El siguiente partido"
+],
+[
+"l2_work_06",
+6,
+"sub",
+"tl",
+"Eso no puede ser realidad. **Hay truco**.",
+"En realidad, seguro que **hay truco**."
+],
+[
+"l2_work_06",
+6,
+"set",
+"ko",
+"진짜? 실제로는 분명 꿍꿍이가 있을걸."
+],
+[
+"l2_work_06",
+8,
+"sub",
+"tl",
+"en este estado",
+"en este país"
+],
+[
+"l3_friends_07",
+13,
+"set",
+"tl",
+"Pues **atiende**: te está esperando en la salida. Ve ahora."
+],
+[
+"l3_friends_07",
+13,
+"set",
+"chunks",
+[
+"Pues atiende:",
+"te está esperando en la salida.",
+"Ve ahora."
+]
+],
+[
+"l3_friends_07",
+13,
+"set",
+"ko",
+"그럼 잘 봐. 출구에서 널 기다리고 있어. 지금 가."
+],
+[
+"l3_friends_07",
+14,
+"sub",
+"tl",
+"Correcto…",
+"Es verdad…"
+],
+[
+"l3_friends_07",
+14,
+"set",
+"ko",
+"진짜네… 행운을 빌어 줘. 이건 경기보다 더 떨려."
+],
+[
+"l3_meet_07",
+10,
+"sub",
+"tl",
+"No tiene valor.",
+"No hay de qué."
+],
+[
+"l3_meet_09",
+8,
+"sub",
+"tl",
+"cuarenta y cinco días",
+"cuarenta euros y cinco días"
+],
+[
+"l3_shop_01",
+5,
+"sub",
+"tl",
+"cincuenta dólares",
+"cincuenta euros"
+],
+[
+"l3_shop_01",
+5,
+"sub",
+"tl",
+"cargarlo en la mano",
+"llevarlo en la mano"
+],
+[
+"l3_shop_01",
+5,
+"sub",
+"ko",
+"50달러",
+"50유로"
+],
+[
+"l3_shop_02",
+8,
+"sub",
+"tl",
+"alejo el pimiento de tu plato",
+"quito el pimiento de tu plato"
+],
+[
+"l3_taste_01",
+1,
+"sub",
+"tl",
+"Hoy vamos a actuar un cuento corto.",
+"Hoy vamos a actuar. Un cuento corto."
+],
+[
+"l3_work_01",
+9,
+"sub",
+"tl",
+"ese precio",
+"esa cantidad"
+],
+[
+"l3_work_01",
+10,
+"sub",
+"tl",
+"Es correcto.",
+"Me parece correcto."
+],
+[
+"l3_work_03",
+2,
+"sub",
+"tl",
+"el examen de habla",
+"el examen oral"
+],
+[
+"l2_friends_08",
+10,
+"del",
+"tl_f"
+],
+[
+"l3_friends_07",
+3,
+"del",
+"tl_f"
+],
+[
+"l1_love_05",
+1,
+"set",
+"ko_f",
+"저 남자 누구야?"
+],
+[
+"l1_love_05",
+4,
+"fsub",
+"tl_f",
+"celosa",
+"celoso"
+],
+[
+"l1_love_05",
+8,
+"fsub",
+"tl_f",
+"celosa",
+"celoso"
+],
+[
+"l1_love_06",
+1,
+"fsub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l1_love_06",
+1,
+"set",
+"ko_f",
+"안녕, 마테오. 벌써 자?"
+],
+[
+"l1_love_04",
+9,
+"set",
+"ko_f",
+"근데 나보고 엄청 예쁘대."
+],
+[
+"l1_love_08",
+1,
+"fsub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l1_love_08",
+1,
+"set",
+"ko_f",
+"여보세요. 마테오 있어요?"
+],
+[
+"l1_love_08",
+4,
+"sub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l1_love_08",
+4,
+"set",
+"ko_f",
+"친구? 마테오가 {name}라는 사람 얘기는 안 하던데."
+],
+[
+"l1_love_08",
+5,
+"del",
+"tl_f"
+],
+[
+"l1_love_08",
+6,
+"fsub",
+"tl_f",
+"mi hija",
+"mi hijo"
+],
+[
+"l1_love_08",
+6,
+"set",
+"ko_f",
+"그렇군. 내 아들한테 무슨 볼일이오?"
+],
+[
+"l1_love_08",
+9,
+"fsub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l1_love_08",
+9,
+"set",
+"ko_f",
+"마테오. 너희 아버지 무서워."
+],
+[
+"l1_meet_01",
+3,
+"set",
+"ko_f",
+"반가워요, 아가씨. 난 카르멘이에요."
+],
+[
+"l2_love_03",
+1,
+"fsub",
+"tl_f",
+"enfadada",
+"enfadado"
+],
+[
+"l2_love_03",
+2,
+"fsub",
+"tl_f",
+"enfadada",
+"enfadado"
+],
+[
+"l2_love_03",
+8,
+"fsub",
+"tl_f",
+"como una tonta",
+"como un tonto"
+],
+[
+"l2_love_04",
+1,
+"fsub",
+"tl_f",
+"Mi hermana",
+"Mi hermano"
+],
+[
+"l2_love_04",
+7,
+"fsub",
+"tl_f",
+"mi hermana",
+"mi hermano"
+],
+[
+"l2_love_04",
+8,
+"set",
+"tl_f",
+"Él se cuida solo muy bien. Yo solo lo acompaño."
+],
+[
+"l2_love_04",
+9,
+"fsub",
+"tl_f",
+"ella",
+"él"
+],
+[
+"l2_love_06",
+1,
+"fsub",
+"tl_f",
+"seria",
+"serio"
+],
+[
+"l2_love_06",
+4,
+"fsub",
+"tl_f",
+"sentada",
+"sentado"
+],
+[
+"l2_love_07",
+1,
+"set",
+"ko_f",
+"진짜 멋지다. 그 정장 너무 멋져."
+],
+[
+"l2_love_07",
+2,
+"set",
+"ko_f",
+"고마워. 너도 원피스 입으니까 나쁘지 않네."
+],
+[
+"l2_love_08",
+1,
+"swap"
+],
+[
+"l2_love_08",
+4,
+"swap"
+],
+[
+"l2_love_08",
+6,
+"swap"
+],
+[
+"l2_love_08",
+7,
+"swap"
+],
+[
+"l2_love_08",
+1,
+"set",
+"ko",
+"아까 너한테 인사한 여자 누구야?"
+],
+[
+"l2_love_08",
+1,
+"set",
+"ko_f",
+"아까 너한테 인사한 남자 누구야?"
+],
+[
+"l2_love_08",
+4,
+"set",
+"ko",
+"그래. 여자친구였어. 오래전에."
+],
+[
+"l2_love_08",
+4,
+"set",
+"ko_f",
+"그래. 남자친구였어. 오래전에."
+],
+[
+"l2_love_11",
+1,
+"fsub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l2_love_11",
+1,
+"set",
+"ko_f",
+"마테오! 괜찮아? 어젯밤에 사고 소식 들었어."
+],
+[
+"l2_love_11",
+7,
+"fsub",
+"tl_f",
+"mujer",
+"hombre"
+],
+[
+"l2_love_13",
+5,
+"fsub",
+"tl_f",
+"Marta",
+"Mateo"
+],
+[
+"l2_love_13",
+5,
+"set",
+"ko_f",
+"그런 것 같더라. \"마테오한테 뭘 선물할지 모르겠어\"라고 하던데."
+],
+[
+"l2_love_14",
+7,
+"set",
+"ko_f",
+"뭘? 남편, 아기, 강아지?"
+],
+[
+"l3_love_01",
+5,
+"fsub",
+"tl_f",
+"mí misma",
+"mí mismo"
+],
+[
+"l3_meet_03",
+6,
+"fsub",
+"tl_f",
+"una amiga",
+"un amigo"
+],
+[
+"l3_meet_03",
+7,
+"fsub",
+"tl_f",
+"Una amiga",
+"Un amigo"
+],
+[
+"l3_meet_03",
+7,
+"sub",
+"tl_f",
+"para una amiga",
+"para un amigo"
+],
+[
+"l3_meet_03",
+8,
+"fsub",
+"tl_f",
+"una amiga",
+"un amigo"
+],
+[
+"l3_meet_03",
+9,
+"fsub",
+"tl_f",
+"ella",
+"él"
+],
+[
+"l3_meet_03",
+9,
+"set",
+"ko_f",
+"내 그럴 줄 알았지. 그 청년은 알아요?"
+],
+[
+"l3_meet_04",
+7,
+"fsub",
+"tl_f",
+"Pablo",
+"Paula"
+],
+[
+"l3_meet_04",
+7,
+"set",
+"ko_f",
+"진짜? 근데 파울라랑 똑같이 생겼다."
+],
+[
+"l3_meet_09",
+10,
+"set",
+"ko_f",
+"효녀네요. 이 종이에 주소를 큰 글씨로 써 주세요."
+],
+[
+"l3_shop_04",
+12,
+"fsub",
+"tl_f",
+"el mejor inquilino",
+"la mejor inquilina"
+],
+[
+"l3_shop_04",
+13,
+"fsub",
+"tl_f",
+"El mejor y **el más limpio**",
+"La mejor y **la más limpia**"
+]
+]
+}

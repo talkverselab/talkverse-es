@@ -1,0 +1,162 @@
+{
+ "id": "l1_love_04",
+ "level": "L1",
+ "theme": "love",
+ "title": "답이 없던 사흘",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "사흘 만에 전화를 받은 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "por fin",
+   "def": "después de esperar mucho",
+   "ko": "드디어"
+  },
+  {
+   "es": "no entiendo nada",
+   "def": "no sé qué pasa",
+   "ko": "하나도 모르겠어"
+  },
+  {
+   "es": "ay, no",
+   "def": "lo dices cuando pasa algo malo",
+   "ko": "아, 안 돼"
+  },
+  {
+   "es": "no tenía",
+   "def": "antes no tenía",
+   "ko": "없었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Por fin! Tres días sin noticias.",
+   "ko": "드디어! 사흘 동안 소식도 없더니.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¡Por fin!",
+    "Tres días sin noticias."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Perdona. **No tenía** el móvil.",
+   "ko": "미안. 핸드폰이 없었어.",
+   "emotion": "sad",
+   "chunks": [
+    "Perdona.",
+    "No tenía el móvil."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Tres días sin móvil?",
+   "ko": "사흘 동안 핸드폰이 없었다고?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tres días sin móvil?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sí. Lo tiene mi madre.",
+   "ko": "응. 엄마가 갖고 있어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Sí.",
+    "Lo tiene mi madre."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Tu madre? **No entiendo nada**.",
+   "ko": "너희 엄마가? 하나도 이해가 안 돼.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tu madre?",
+    "No entiendo nada."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Lo dejé en su casa.",
+   "ko": "엄마 집에 두고 왔어.",
+   "emotion": "shy",
+   "chunks": [
+    "Lo dejé en su casa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale. Entonces, ¿quién me escribe \"hola\"?",
+   "ko": "그래. 그럼 나한테 \"안녕\" 보낸 건 누구야?",
+   "emotion": "worried",
+   "chunks": [
+    "Vale. Entonces,",
+    "¿quién me escribe \"hola\"?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "**Ay, no**… Es mi madre.",
+   "ko": "아, 안 돼… 우리 엄마야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ay, no…",
+    "Es mi madre."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Pues dice que soy muy guapo.",
+   "ko": "근데 나보고 엄청 잘생겼대.",
+   "emotion": "amused",
+   "chunks": [
+    "Pues dice que soy muy guapo."
+   ],
+   "tl_f": "Pues dice que soy muy guapa.",
+   "ko_f": "근데 나보고 엄청 예쁘대.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**¡Mamá!**",
+   "ko": "엄마!",
+   "emotion": "shout",
+   "chunks": [
+    "¡Mamá!"
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

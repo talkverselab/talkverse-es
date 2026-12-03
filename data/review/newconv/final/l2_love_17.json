@@ -1,0 +1,197 @@
+{
+ "id": "l2_love_17",
+ "level": "L2",
+ "theme": "love",
+ "title": "지켜 주고 싶은 마음",
+ "scene": "밤, 귀갓길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "혼자 다니는 데 익숙한 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no me fío",
+   "def": "no estoy tranquilo, no confío",
+   "ko": "마음이 안 놓여"
+  },
+  {
+   "es": "que lo sepas",
+   "def": "quiero que lo tengas claro",
+   "ko": "알아 둬"
+  },
+  {
+   "es": "no me refiero a eso",
+   "def": "no quiero decir eso",
+   "ko": "그런 뜻이 아니야"
+  },
+  {
+   "es": "eso es otra cosa",
+   "def": "así sí, es diferente",
+   "ko": "그건 다른 얘기야"
+  },
+  {
+   "es": "con razón",
+   "def": "tenía motivos para hacerlo",
+   "ko": "그럴 만했어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Te acompaño hasta tu puerta. A estas horas no me fío.",
+   "ko": "집 문 앞까지 데려다줄게. 이 시간엔 마음이 안 놓여.",
+   "emotion": "gentle",
+   "chunks": [
+    "Te acompaño hasta tu puerta.",
+    "A estas horas no me fío."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No hace falta. Vuelvo de aquí todas las noches sola.",
+   "ko": "그럴 필요 없어. 난 매일 밤 여기서 혼자 가.",
+   "emotion": "neutral",
+   "chunks": [
+    "No hace falta.",
+    "Vuelvo de aquí todas las noches sola."
+   ],
+   "tl_f": "No hace falta. Vuelvo de aquí todas las noches solo.",
+   "base": "No hace falta. Parto de aquí todas las noches sola.",
+   "src": "base_edit"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ya lo sé. Pero me quedo más tranquilo.",
+   "ko": "알아. 그래도 그래야 내 마음이 편해.",
+   "emotion": "gentle",
+   "chunks": [
+    "Ya lo sé.",
+    "Pero me quedo más tranquilo."
+   ],
+   "tl_f": "Ya lo sé. Pero me quedo más tranquila.",
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No necesito que nadie me proteja, **que lo sepas**.",
+   "ko": "난 누가 지켜 줄 필요 없어, 알아 둬.",
+   "emotion": "stiff",
+   "chunks": [
+    "No necesito que nadie me proteja,",
+    "que lo sepas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "**No me refiero a eso**. Quiero estar contigo un rato más.",
+   "ko": "그런 뜻이 아니야. 그냥 너랑 조금 더 있고 싶어서 그래.",
+   "emotion": "shy",
+   "chunks": [
+    "No me refiero a eso.",
+    "Quiero estar contigo un rato más."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ah. Eso es otra cosa. Entonces sí.",
+   "ko": "아. 그건 다른 얘기네. 그럼 좋아.",
+   "emotion": "shy",
+   "chunks": [
+    "Ah.",
+    "Eso es otra cosa.",
+    "Entonces sí."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Te ha molestado lo de antes?",
+   "ko": "아까 한 말 때문에 기분 상했어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Te ha molestado lo de antes?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Un poco. Mi ex me trataba como a una señorita de cristal.",
+   "ko": "조금. 전 애인이 날 유리 인형 취급했거든.",
+   "emotion": "sad",
+   "chunks": [
+    "Un poco.",
+    "Mi ex me trataba como a una señorita de cristal."
+   ],
+   "tl_f": "Un poco. Mi ex me trataba como a un niño de cristal.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Yo sé que eres fuerte. Me pegas cuando hago bromas malas.",
+   "ko": "네가 강한 건 알아. 내가 썰렁한 농담 하면 날 때리잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "Yo sé que eres fuerte.",
+    "Me pegas cuando hago bromas malas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Y con razón. Oye… gracias por explicarlo.",
+   "ko": "맞을 만했지. 있잖아… 설명해 줘서 고마워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Y con razón. Oye…",
+    "gracias por explicarlo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "No quiero que nada nos detenga por una tontería.",
+   "ko": "사소한 일로 우리가 멈추는 건 싫어.",
+   "emotion": "gentle",
+   "chunks": [
+    "No quiero que nada nos detenga por una tontería."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Qué alma más buena tienes. Dame la mano, la otra está ocupada.",
+   "ko": "넌 참 마음이 고와. 자, 손 줘. 다른 손은 짐 들었어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Qué alma más buena tienes.",
+    "Dame la mano,",
+    "la otra está ocupada."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

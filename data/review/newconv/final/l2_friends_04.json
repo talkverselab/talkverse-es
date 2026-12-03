@@ -1,0 +1,193 @@
+{
+ "id": "l2_friends_04",
+ "level": "L2",
+ "theme": "friends",
+ "title": "여행 계획 세우기",
+ "scene": "오후, 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "계획 짜기 좋아하는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "casi listo",
+   "def": "falta muy poco para terminar",
+   "ko": "거의 다 됐어"
+  },
+  {
+   "es": "no exageres",
+   "def": "no es para tanto",
+   "ko": "과장하지 마"
+  },
+  {
+   "es": "media mañana",
+   "def": "la mitad de la mañana",
+   "ko": "오전의 절반"
+  },
+  {
+   "es": "voy a disfrutar",
+   "def": "voy para pasarlo bien",
+   "ko": "즐기러 가"
+  },
+  {
+   "es": "me vale",
+   "def": "para mí es suficiente",
+   "ko": "난 그거면 돼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mira, tengo el viaje **casi listo**.",
+   "ko": "봐, 여행 준비 거의 다 됐어.",
+   "emotion": "excited",
+   "chunks": [
+    "Mira,",
+    "tengo el viaje casi listo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Ya? Si lo decidimos ayer.",
+   "ko": "벌써? 어제 정했는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Ya?",
+    "Si lo decidimos ayer."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Primer día: ciudad. Segundo: playa. Tercero: montaña.",
+   "ko": "첫날은 도시. 둘째 날은 바다. 셋째 날은 산.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Primer día: ciudad.",
+    "Segundo: playa.",
+    "Tercero: montaña."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y cuándo descansamos?",
+   "ko": "그럼 언제 쉬어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y cuándo descansamos?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "En el tren. Dos horas cada día.",
+   "ko": "기차에서. 매일 두 시간.",
+   "emotion": "neutral",
+   "chunks": [
+    "En el tren.",
+    "Dos horas cada día."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lucía, esto no es un viaje. Es un trabajo.",
+   "ko": "루시아, 이건 여행이 아니야. 일이지.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Lucía,",
+    "esto no es un viaje.",
+    "Es un trabajo."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**No exageres**. ¿Qué cambiarías tú?",
+   "ko": "과장하지 마. 넌 뭘 바꾸고 싶은데?",
+   "emotion": "annoyed",
+   "chunks": [
+    "No exageres.",
+    "¿Qué cambiarías tú?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Quitar la montaña. Y dormir hasta las diez.",
+   "ko": "산은 빼고. 열 시까지 자기.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Quitar la montaña.",
+    "Y dormir hasta las diez."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Hasta las diez? ¡Perdemos **media mañana**!",
+   "ko": "열 시까지? 오전 절반이 날아가잖아!",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Hasta las diez?",
+    "¡Perdemos media mañana!"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es que yo voy a disfrutar, no a correr.",
+   "ko": "난 즐기러 가는 거지, 뛰러 가는 게 아니거든.",
+   "emotion": "teasing",
+   "chunks": [
+    "Es que yo voy a disfrutar,",
+    "no a correr."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vale. Quito la montaña. Pero el hotel lo elijo yo.",
+   "ko": "알았어. 산은 뺄게. 대신 호텔은 내가 골라.",
+   "emotion": "stiff",
+   "chunks": [
+    "Vale.",
+    "Quito la montaña.",
+    "Pero el hotel lo elijo yo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "De acuerdo. Mientras tenga cama, **me vale**.",
+   "ko": "좋아. 침대만 있으면 난 돼.",
+   "emotion": "amused",
+   "chunks": [
+    "De acuerdo.",
+    "Mientras tenga cama,",
+    "me vale."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

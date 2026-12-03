@@ -1,0 +1,223 @@
+{
+ "id": "l3_taste_04",
+ "level": "L3",
+ "theme": "taste",
+ "title": "벼룩시장에서 낡은 라디오",
+ "scene": "일요일 아침, 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vendedora"
+ },
+ "partner_note": "입담 좋은 상인",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "que en paz descanse",
+   "def": "lo dices de alguien que ha muerto, con cariño",
+   "ko": "고이 잠드소서(돌아가신 분)"
+  },
+  {
+   "es": "cuánto pide por ella",
+   "def": "¿qué precio tiene?",
+   "ko": "얼마에 파세요?"
+  },
+  {
+   "es": "me parece mucho",
+   "def": "creo que es caro",
+   "ko": "좀 비싼 것 같아요"
+  },
+  {
+   "es": "es mi última oferta",
+   "def": "no voy a pagar más",
+   "ko": "마지막 제안이에요"
+  },
+  {
+   "es": "me la llevo",
+   "def": "la compro",
+   "ko": "가져갈게요"
+  },
+  {
+   "es": "sin coste",
+   "def": "gratis",
+   "ko": "공짜로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. ¿Esa radio antigua funciona?",
+   "ko": "안녕하세요. 저 오래된 라디오 작동해요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Buenos días.",
+    "¿Esa radio antigua funciona?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Como el primer día. Era de mi abuelo, **que en paz descanse**.",
+   "ko": "처음 산 날 그대로예요. 돌아가신 우리 할아버지 거였어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Como el primer día.",
+    "Era de mi abuelo,",
+    "que en paz descanse."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es preciosa. ¿Cuánto pide por ella?",
+   "ko": "정말 예쁘네요. 얼마에 파세요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Es preciosa.",
+    "¿Cuánto pide por ella?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sesenta euros. Es una pieza con mucha historia.",
+   "ko": "60유로요. 사연이 많은 물건이에요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Sesenta euros.",
+    "Es una pieza con mucha historia."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sesenta me parece mucho. Tiene un golpe en este lado.",
+   "ko": "60은 좀 비싼 것 같아요. 이쪽에 찍힌 자국이 있네요.",
+   "emotion": "worried",
+   "chunks": [
+    "Sesenta me parece mucho.",
+    "Tiene un golpe en este lado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ese golpe es de cuando mi abuelo oyó ganar a su equipo.",
+   "ko": "그 자국은 우리 할아버지가 응원하던 팀이 이긴 걸 들었을 때 생긴 거예요.",
+   "emotion": "amused",
+   "chunks": [
+    "Ese golpe es de cuando mi abuelo oyó ganar a su equipo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Buena historia. Pero el golpe sigue ahí. ¿Cuarenta?",
+   "ko": "좋은 얘기네요. 그래도 자국은 그대로잖아요. 40은요?",
+   "emotion": "teasing",
+   "chunks": [
+    "Buena historia.",
+    "Pero el golpe sigue ahí.",
+    "¿Cuarenta?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Por cuarenta te vendo la historia, pero no la radio.",
+   "ko": "40이면 사연은 팔아도 라디오는 못 팔죠.",
+   "emotion": "teasing",
+   "chunks": [
+    "Por cuarenta te vendo la historia,",
+    "pero no la radio."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Cincuenta, y me la llevo ahora mismo. **Es mi última oferta**.",
+   "ko": "50이요, 그리고 지금 바로 가져갈게요. 이게 마지막 제안이에요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Cincuenta,",
+    "y me la llevo ahora mismo.",
+    "Es mi última oferta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cincuenta y cinco, y te regalo las pilas.",
+   "ko": "55에 건전지를 그냥 줄게요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Cincuenta y cinco,",
+    "y te regalo las pilas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hecho. ¿Puedo probarla antes de pagar?",
+   "ko": "좋아요. 계산하기 전에 한번 틀어 봐도 돼요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hecho.",
+    "¿Puedo probarla antes de pagar?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Claro. Escucha… ¿Ves? Suena como una orquesta.",
+   "ko": "그럼요. 들어 봐요… 봐요. 오케스트라 같은 소리가 나죠.",
+   "emotion": "excited",
+   "chunks": [
+    "Claro. Escucha…",
+    "¿Ves?",
+    "Suena como una orquesta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Solo se oye una emisora. Y en chino.",
+   "ko": "방송이 하나밖에 안 잡혀요. 그것도 중국어로요.",
+   "emotion": "amused",
+   "chunks": [
+    "Solo se oye una emisora.",
+    "Y en chino."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mejor. Así aprendes otro idioma. **Sin coste**.",
+   "ko": "더 좋죠. 다른 언어도 배우잖아요. 공짜로.",
+   "emotion": "teasing",
+   "chunks": [
+    "Mejor.",
+    "Así aprendes otro idioma.",
+    "Sin coste."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

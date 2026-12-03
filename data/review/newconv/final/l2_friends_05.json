@@ -1,0 +1,190 @@
+{
+ "id": "l2_friends_05",
+ "level": "L2",
+ "theme": "friends",
+ "title": "빌려준 옷이 돌아오지 않음",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "시치미 떼는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "te acuerdas de",
+   "def": "¿recuerdas…?",
+   "ko": "~ 기억나?"
+  },
+  {
+   "es": "te la iba a devolver",
+   "def": "pensaba dártela otra vez",
+   "ko": "돌려주려고 했어"
+  },
+  {
+   "es": "está de viaje",
+   "def": "está lejos, de un sitio a otro",
+   "ko": "여행 중이야"
+  },
+  {
+   "es": "si no",
+   "def": "si no lo haces",
+   "ko": "안 그러면"
+  },
+  {
+   "es": "hecho",
+   "def": "vale, de acuerdo",
+   "ko": "알았어, 콜"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Oye, ¿te acuerdas de mi chaqueta negra?",
+   "ko": "있잖아, 내 검은 재킷 기억나?",
+   "emotion": "neutral",
+   "chunks": [
+    "Oye,",
+    "¿te acuerdas de mi chaqueta negra?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Cuál? ¿La que me dejaste para la boda?",
+   "ko": "어떤 거? 결혼식 때 빌려준 거?",
+   "emotion": "flustered",
+   "chunks": [
+    "¿Cuál?",
+    "¿La que me dejaste para la boda?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Esa. Hace tres meses.",
+   "ko": "그거. 석 달 전에.",
+   "emotion": "stiff",
+   "chunks": [
+    "Esa.",
+    "Hace tres meses."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ah, sí. **Te la iba a devolver** esta semana.",
+   "ko": "아, 맞다. 이번 주에 돌려주려고 했어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ah, sí.",
+    "Te la iba a devolver esta semana."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Eso dijiste el mes pasado.",
+   "ko": "지난달에도 그렇게 말했잖아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Eso dijiste el mes pasado."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es que hay un pequeño problema.",
+   "ko": "그게, 작은 문제가 있어.",
+   "emotion": "worried",
+   "chunks": [
+    "Es que hay un pequeño problema."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Qué problema? No me asustes.",
+   "ko": "무슨 문제? 겁주지 마.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Qué problema?",
+    "No me asustes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Se la presté a mi hermana. Y ella a una amiga.",
+   "ko": "내 동생한테 빌려줬어. 걔는 또 친구한테.",
+   "emotion": "shy",
+   "chunks": [
+    "Se la presté a mi hermana.",
+    "Y ella a una amiga."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "O sea, que mi chaqueta **está de viaje**.",
+   "ko": "그러니까, 내 재킷이 여행 중이네.",
+   "emotion": "annoyed",
+   "chunks": [
+    "O sea,",
+    "que mi chaqueta está de viaje."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Un poco. Pero la consigo, te lo juro.",
+   "ko": "조금. 근데 꼭 찾아올게, 맹세해.",
+   "emotion": "worried",
+   "chunks": [
+    "Un poco.",
+    "Pero la consigo,",
+    "te lo juro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tienes hasta el viernes. **Si no**, me quedo con tu bici.",
+   "ko": "금요일까지야. 안 그러면 네 자전거 내가 가진다.",
+   "emotion": "stiff",
+   "chunks": [
+    "Tienes hasta el viernes.",
+    "Si no,",
+    "me quedo con tu bici."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¡Con la bici no! **Hecho**, el viernes.",
+   "ko": "자전거는 안 돼! 알았어, 금요일.",
+   "emotion": "surprised",
+   "chunks": [
+    "¡Con la bici no! Hecho,",
+    "el viernes."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,214 @@
+{
+ "id": "l3_work_01",
+ "level": "L3",
+ "theme": "work",
+ "title": "계약서 쓰는 날",
+ "scene": "아침, 회사 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Directora"
+ },
+ "partner_note": "꼼꼼한 이사",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "llevo días",
+   "def": "hace varios días que",
+   "ko": "며칠째 ~하고 있어요"
+  },
+  {
+   "es": "le aviso",
+   "def": "se lo digo antes para que lo sepa",
+   "ko": "미리 말해 둘게요"
+  },
+  {
+   "es": "me alegra oírlo",
+   "def": "me pone contento que lo diga",
+   "ko": "그 말씀 들으니 기뻐요"
+  },
+  {
+   "es": "no me asusta",
+   "def": "no me da miedo",
+   "ko": "겁나지 않아요"
+  },
+  {
+   "es": "la verdad",
+   "def": "para ser sincero",
+   "ko": "솔직히"
+  },
+  {
+   "es": "bienvenido",
+   "def": "lo dices a alguien que llega",
+   "ko": "환영해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Pase a mi despacho, {name}. Tengo el contrato preparado.",
+   "ko": "제 사무실로 들어오세요, {name}. 계약서 준비해 뒀어요.",
+   "emotion": "polite",
+   "chunks": [
+    "Pase a mi despacho, {name}.",
+    "Tengo el contrato preparado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias, directora. **Llevo días** esperando esta cita.",
+   "ko": "감사합니다, 이사님. 이 약속을 며칠이나 기다렸어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias, directora.",
+    "Llevo días esperando esta cita."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "He revisado su informe y su experiencia. Me gusta su carrera.",
+   "ko": "보고서와 경력을 검토했어요. 걸어온 길이 마음에 드네요.",
+   "emotion": "neutral",
+   "chunks": [
+    "He revisado su informe y su experiencia.",
+    "Me gusta su carrera."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Me alegra oírlo. ¿Cuál sería mi cargo exactamente?",
+   "ko": "그 말씀 들으니 기쁩니다. 제 직책은 정확히 뭔가요?",
+   "emotion": "polite",
+   "chunks": [
+    "Me alegra oírlo.",
+    "¿Cuál sería mi cargo exactamente?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ayudante del programa nuevo. Con una lista larga de tareas, **le aviso**.",
+   "ko": "새 프로그램의 보조예요. 할 일 목록이 길다는 건 미리 말해 두죠.",
+   "emotion": "amused",
+   "chunks": [
+    "Ayudante del programa nuevo.",
+    "Con una lista larga de tareas,",
+    "le aviso."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No me asusta el trabajo. ¿Y el horario?",
+   "ko": "일은 겁나지 않습니다. 근무 시간은요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "No me asusta el trabajo.",
+    "¿Y el horario?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "De nueve a seis. Los lunes nos reunimos todos temprano.",
+   "ko": "아홉 시부터 여섯 시. 월요일엔 다 같이 일찍 모여요.",
+   "emotion": "neutral",
+   "chunks": [
+    "De nueve a seis.",
+    "Los lunes nos reunimos todos temprano."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. ¿Puedo preguntar por el sueldo?",
+   "ko": "알겠습니다. 급여를 여쭤봐도 될까요?",
+   "emotion": "shy",
+   "chunks": [
+    "Entendido.",
+    "¿Puedo preguntar por el sueldo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Está en la segunda página. La compañía no discute esa cantidad.",
+   "ko": "둘째 쪽에 있어요. 회사는 그 금액은 협상하지 않아요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Está en la segunda página.",
+    "La compañía no discute esa cantidad."
+   ],
+   "base": "Está en la segunda página. La compañía no discute ese precio.",
+   "src": "base_edit"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Me parece correcto. Más de lo que esperaba, **la verdad**.",
+   "ko": "적절하네요. 솔직히 기대한 것보다 많습니다.",
+   "emotion": "surprised",
+   "chunks": [
+    "Me parece correcto.",
+    "Más de lo que esperaba,",
+    "la verdad."
+   ],
+   "base": "Es correcto. Más de lo que esperaba, **la verdad**.",
+   "src": "base_edit"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Entonces firme aquí. Y aquí. Y en la última, también.",
+   "ko": "그럼 여기 서명하세요. 여기도. 마지막 장에도요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Entonces firme aquí.",
+    "Y aquí.",
+    "Y en la última, también."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Listo. ¿Cuándo empiezo?",
+   "ko": "됐습니다. 언제부터 시작하죠?",
+   "emotion": "excited",
+   "chunks": [
+    "Listo.",
+    "¿Cuándo empiezo?"
+   ],
+   "tl_f": "Lista. ¿Cuándo empiezo?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hace diez minutos. **Bienvenido** a la compañía.",
+   "ko": "10분 전부터요. 우리 회사에 온 걸 환영해요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Hace diez minutos.",
+    "Bienvenido a la compañía."
+   ],
+   "tl_f": "Hace diez minutos. **Bienvenida** a la compañía.",
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

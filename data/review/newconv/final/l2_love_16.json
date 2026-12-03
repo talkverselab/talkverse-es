@@ -1,0 +1,196 @@
+{
+ "id": "l2_love_16",
+ "level": "L2",
+ "theme": "love",
+ "title": "비 오는 밤, 집 앞의 고백",
+ "scene": "밤, 집 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "우산을 들고 나온 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "sin avisar",
+   "def": "sin decir antes que venía",
+   "ko": "연락도 없이"
+  },
+  {
+   "es": "pasa",
+   "def": "entra",
+   "ko": "들어와"
+  },
+  {
+   "es": "no consigo",
+   "def": "no soy capaz de",
+   "ko": "~할 수가 없어"
+  },
+  {
+   "es": "qué quieres decir",
+   "def": "explícame qué significa",
+   "ko": "무슨 말이야?"
+  },
+  {
+   "es": "ahora sí",
+   "def": "ya es el momento",
+   "ko": "이제 됐어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdona que venga sin avisar. Necesitaba verte.",
+   "ko": "연락도 없이 와서 미안. 널 봐야 했어.",
+   "emotion": "worried",
+   "chunks": [
+    "Perdona que venga sin avisar.",
+    "Necesitaba verte."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Estás empapado. **Pasa**, que te vas a poner malo.",
+   "ko": "다 젖었네. 들어와, 감기 걸리겠다.",
+   "emotion": "worried",
+   "chunks": [
+    "Estás empapado. Pasa,",
+    "que te vas a poner malo."
+   ],
+   "tl_f": "Estás empapada. **Pasa**, que te vas a poner mala.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No, espera. Si me siento ahí dentro, no lo digo.",
+   "ko": "아니, 잠깐. 안에 들어가 앉으면 말 못 해.",
+   "emotion": "flustered",
+   "chunks": [
+    "No, espera.",
+    "Si me siento ahí dentro,",
+    "no lo digo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Me estás asustando. Cálmate y dime qué pasa.",
+   "ko": "무섭게 왜 그래. 진정하고 무슨 일인지 말해.",
+   "emotion": "worried",
+   "chunks": [
+    "Me estás asustando.",
+    "Cálmate y dime qué pasa."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Llevo días con un lío enorme en la cabeza.",
+   "ko": "며칠째 머릿속이 엄청 복잡했어.",
+   "emotion": "sad",
+   "chunks": [
+    "Llevo días con un lío enorme en la cabeza."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Un lío por mí?",
+   "ko": "나 때문에?",
+   "emotion": "shy",
+   "chunks": [
+    "¿Un lío por mí?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sí. No consigo pensar en otra cosa. Ni trabajar, ni dormir.",
+   "ko": "응. 다른 생각을 할 수가 없어. 일도, 잠도 안 돼.",
+   "emotion": "shy",
+   "chunks": [
+    "Sí.",
+    "No consigo pensar en otra cosa.",
+    "Ni trabajar,",
+    "ni dormir."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "{name}… ¿Qué quieres decir?",
+   "ko": "{name}… 무슨 말을 하려는 거야?",
+   "emotion": "gentle",
+   "chunks": [
+    "{name}…",
+    "¿Qué quieres decir?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Que no eres solo una amiga, sino la persona que quiero.",
+   "ko": "넌 그냥 친구가 아니라 내가 사랑하는 사람이라는 거.",
+   "emotion": "shy",
+   "chunks": [
+    "Que no eres solo una amiga,",
+    "sino la persona que quiero."
+   ],
+   "tl_f": "Que no eres solo un amigo, sino la persona que quiero.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Has tardado. Yo lo sé desde que me agarraste la mano.",
+   "ko": "오래 걸렸네. 난 네가 내 손을 잡았을 때부터 알았어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Has tardado.",
+    "Yo lo sé desde que me agarraste la mano."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Y por qué no dijiste nada?",
+   "ko": "근데 왜 아무 말 안 했어?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Y por qué no dijiste nada?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Porque quería oírlo. **Ahora sí**, pasa. Y bésame de una vez.",
+   "ko": "듣고 싶었으니까. 이제 됐어, 들어와. 그리고 얼른 키스해 줘.",
+   "emotion": "gentle",
+   "chunks": [
+    "Porque quería oírlo.",
+    "Ahora sí, pasa.",
+    "Y bésame de una vez."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

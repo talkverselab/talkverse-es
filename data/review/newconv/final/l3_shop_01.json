@@ -1,0 +1,214 @@
+{
+ "id": "l3_shop_01",
+ "level": "L3",
+ "theme": "shop",
+ "title": "공항에서 짐이 무거움",
+ "scene": "아침, 공항 탑승 수속대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agente"
+ },
+ "partner_note": "규정대로 하는 항공사 직원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "espero que",
+   "def": "ojalá, quiero que sea así",
+   "ko": "~면 좋겠어요"
+  },
+  {
+   "es": "de más",
+   "def": "por encima de lo que se permite",
+   "ko": "초과로"
+  },
+  {
+   "es": "le hace mucha ilusión",
+   "def": "lo espera con muchas ganas",
+   "ko": "엄청 기대하고 계세요"
+  },
+  {
+   "es": "lo ha conseguido",
+   "def": "ha podido hacerlo",
+   "ko": "해내셨네요"
+  },
+  {
+   "es": "al fondo, a la derecha",
+   "def": "hasta el final y luego a la derecha",
+   "ko": "끝까지 가서 오른쪽"
+  },
+  {
+   "es": "ahí dentro",
+   "def": "en ese sitio cerrado",
+   "ko": "그 안에서"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Ponga la maleta aquí, por favor.",
+   "ko": "안녕하세요. 가방을 여기 올려 주세요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "Ponga la maleta aquí,",
+    "por favor."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Aquí tiene. **Espero que** no pese demasiado.",
+   "ko": "여기요. 너무 무겁지 않으면 좋겠네요.",
+   "emotion": "worried",
+   "chunks": [
+    "Aquí tiene.",
+    "Espero que no pese demasiado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Veintiséis kilos. El peso máximo es veintitrés.",
+   "ko": "26킬로네요. 최대 무게는 23킬로입니다.",
+   "emotion": "stiff",
+   "chunks": [
+    "Veintiséis kilos.",
+    "El peso máximo es veintitrés."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Tres kilos de más? ¿Y qué puedo hacer?",
+   "ko": "3킬로 초과요? 어떻게 해야 하죠?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Tres kilos de más?",
+    "¿Y qué puedo hacer?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pagar cincuenta euros, o sacar algo y llevarlo en la mano.",
+   "ko": "50유로를 내시거나, 뭘 꺼내서 손에 들고 타셔야 해요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Pagar cincuenta euros,",
+    "o sacar algo y llevarlo en la mano."
+   ],
+   "base": "Pagar cincuenta dólares, o sacar algo y cargarlo en la mano.",
+   "src": "base_edit"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cincuenta es mucho. A ver qué saco… Son regalos para mi familia.",
+   "ko": "50은 너무 비싸네요. 뭘 꺼낼지 봅시다… 가족 선물들이에요.",
+   "emotion": "sad",
+   "chunks": [
+    "Cincuenta es mucho.",
+    "A ver qué saco…",
+    "Son regalos para mi familia."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Lleva algo de comida? En el control no pasan ciertas cosas.",
+   "ko": "음식 있으세요? 검색대에서 통과 안 되는 것들이 있어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Lleva algo de comida?",
+    "En el control no pasan ciertas cosas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Un jamón entero. Es para mi padre. **Le hace mucha ilusión**.",
+   "ko": "하몬 한 덩이요. 아버지 드릴 거예요. 엄청 기대하고 계세요.",
+   "emotion": "shy",
+   "chunks": [
+    "Un jamón entero.",
+    "Es para mi padre.",
+    "Le hace mucha ilusión."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El jamón puede ir. Pero tres kilos son tres kilos.",
+   "ko": "하몬은 괜찮아요. 하지만 3킬로는 3킬로죠.",
+   "emotion": "stiff",
+   "chunks": [
+    "El jamón puede ir.",
+    "Pero tres kilos son tres kilos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Me pongo dos abrigos y cuelgo las botas del cuello.",
+   "ko": "알겠어요. 코트 두 벌을 입고 부츠는 목에 걸게요.",
+   "emotion": "amused",
+   "chunks": [
+    "Vale.",
+    "Me pongo dos abrigos y cuelgo las botas del cuello."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "… Veintitrés exactos. **Lo ha conseguido**. Su salida es por la línea verde.",
+   "ko": "… 정확히 23킬로. 해내셨네요. 출구는 초록색 선을 따라가세요.",
+   "emotion": "amused",
+   "chunks": [
+    "Veintitrés exactos.",
+    "Lo ha conseguido.",
+    "Su salida es por la línea verde."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Gracias. ¿La dirección de la puerta, por favor?",
+   "ko": "감사합니다. 탑승구 방향이 어디죠?",
+   "emotion": "polite",
+   "chunks": [
+    "Gracias.",
+    "¿La dirección de la puerta,",
+    "por favor?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Al fondo, a la derecha. Y suerte con el calor **ahí dentro**.",
+   "ko": "끝까지 가서 오른쪽이요. 그 차림으로 안에서 더위 조심하세요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Al fondo,",
+    "a la derecha.",
+    "Y suerte con el calor ahí dentro."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

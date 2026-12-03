@@ -1,0 +1,193 @@
+{
+ "id": "l2_friends_07",
+ "level": "L2",
+ "theme": "friends",
+ "title": "배 타고 떠나는 친구 배웅",
+ "scene": "아침, 항구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "여행 떠나는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "lo necesito",
+   "def": "para mí es muy importante",
+   "ko": "난 이게 필요해"
+  },
+  {
+   "es": "a quién llamas",
+   "def": "¿con quién hablas por teléfono?",
+   "ko": "누구한테 전화해?"
+  },
+  {
+   "es": "date prisa",
+   "def": "hazlo rápido",
+   "ko": "서둘러"
+  },
+  {
+   "es": "adiós, no; hasta luego",
+   "def": "no es el final, nos vemos pronto",
+   "ko": "안녕이 아니라 또 보자"
+  },
+  {
+   "es": "me voy",
+   "def": "salgo ya",
+   "ko": "나 간다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿De verdad vas a viajar en barco tú sola?",
+   "ko": "진짜 혼자 배 타고 여행 갈 거야?",
+   "emotion": "worried",
+   "chunks": [
+    "¿De verdad vas a viajar en barco tú sola?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Quizá es una locura, pero **lo necesito**.",
+   "ko": "응. 미친 짓일지도 모르지만, 난 이게 필요해.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "Quizá es una locura,",
+    "pero lo necesito."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿No es peligroso cruzar el mar así?",
+   "ko": "그렇게 바다를 건너는 거 위험하지 않아?",
+   "emotion": "worried",
+   "chunks": [
+    "¿No es peligroso cruzar el mar así?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No hay ningún peligro. Es un barco enorme.",
+   "ko": "위험할 거 하나도 없어. 엄청 큰 배야.",
+   "emotion": "amused",
+   "chunks": [
+    "No hay ningún peligro.",
+    "Es un barco enorme."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ya. Pero si pasa algo, **¿a quién llamas?**",
+   "ko": "그래. 근데 무슨 일 생기면 누구한테 전화할 거야?",
+   "emotion": "worried",
+   "chunks": [
+    "Ya.",
+    "Pero si pasa algo,",
+    "¿a quién llamas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "A ti, claro. Aunque no es posible hacer nada desde aquí.",
+   "ko": "당연히 너지. 여기선 아무것도 할 수 없긴 하지만.",
+   "emotion": "teasing",
+   "chunks": [
+    "A ti, claro.",
+    "Aunque no es posible hacer nada desde aquí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué graciosa. Toma, un recuerdo para el viaje.",
+   "ko": "재밌기도 하네. 자, 여행 가서 볼 기념품.",
+   "emotion": "gentle",
+   "chunks": [
+    "Qué graciosa. Toma,",
+    "un recuerdo para el viaje."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Una foto de los tres? Ay, que lloro.",
+   "ko": "우리 셋 사진? 아, 나 울겠다.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Una foto de los tres? Ay,",
+    "que lloro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No llores, que el barco sale ya. Date prisa.",
+   "ko": "울지 마, 배 곧 떠나. 서둘러.",
+   "emotion": "gentle",
+   "chunks": [
+    "No llores,",
+    "que el barco sale ya.",
+    "Date prisa."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vale. No me gusta despedirme. **Adiós, no; hasta luego**.",
+   "ko": "알았어. 난 작별 인사가 싫어. 안녕이 아니라 또 보자야.",
+   "emotion": "sad",
+   "chunks": [
+    "Vale.",
+    "No me gusta despedirme. Adiós,",
+    "no; hasta luego."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hasta luego. Y no saltes al agua para hacer fotos.",
+   "ko": "또 보자. 그리고 사진 찍겠다고 물에 뛰어들지 마.",
+   "emotion": "teasing",
+   "chunks": [
+    "Hasta luego.",
+    "Y no saltes al agua para hacer fotos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¡No prometo nada! … ¡Suelta mi mano, que **me voy**!",
+   "ko": "약속은 못 해! … 손 놔, 나 간다!",
+   "emotion": "shout",
+   "chunks": [
+    "¡No prometo nada!",
+    "¡Suelta mi mano,",
+    "que me voy!"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

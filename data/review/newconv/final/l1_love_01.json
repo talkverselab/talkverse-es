@@ -182,5 +182,8 @@
    ]
   }
  ],
- "draft": "claude"
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "cg"
 }

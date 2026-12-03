@@ -1,0 +1,192 @@
+{
+ "id": "l2_shop_04",
+ "level": "L2",
+ "theme": "shop",
+ "title": "진료실에서",
+ "scene": "아침, 동네 병원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Doctora"
+ },
+ "partner_note": "농담 섞는 의사",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "qué le trae por aquí",
+   "def": "¿por qué ha venido?",
+   "ko": "어떻게 오셨어요?"
+  },
+  {
+   "es": "dese la vuelta",
+   "def": "mire hacia el otro lado",
+   "ko": "돌아서 보세요"
+  },
+  {
+   "es": "ahí lo tiene",
+   "def": "esa es la razón",
+   "ko": "바로 그거예요"
+  },
+  {
+   "es": "se lo digo en serio",
+   "def": "no es una broma",
+   "ko": "진지하게 하는 말이에요"
+  },
+  {
+   "es": "desde hace días",
+   "def": "empezó hace varios días",
+   "ko": "며칠 전부터"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Adelante, siéntese. ¿Qué le trae por aquí?",
+   "ko": "들어와서 앉으세요. 어디가 불편해서 오셨어요?",
+   "emotion": "polite",
+   "chunks": [
+    "Adelante, siéntese.",
+    "¿Qué le trae por aquí?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tengo un dolor aquí atrás desde hace días.",
+   "ko": "여기 뒤쪽이 며칠째 아파요.",
+   "emotion": "sad",
+   "chunks": [
+    "Tengo un dolor aquí atrás desde hace días."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A ver. Abra la boca… No, es broma. **Dese la vuelta**.",
+   "ko": "어디 봅시다. 입 벌려 보세요… 농담이에요. 돌아서 보세요.",
+   "emotion": "amused",
+   "chunks": [
+    "A ver.",
+    "Abra la boca… No,",
+    "es broma.",
+    "Dese la vuelta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Es grave, doctora? No me deja dormir.",
+   "ko": "심각한가요, 선생님? 잠을 못 자겠어요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Es grave, doctora?",
+    "No me deja dormir."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Cuántas horas pasa sentado al día?",
+   "ko": "하루에 몇 시간 앉아 계세요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Cuántas horas pasa sentado al día?"
+   ],
+   "tl_f": "¿Cuántas horas pasa sentada al día?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Diez. A veces más. Trabajo con el ordenador.",
+   "ko": "열 시간요. 가끔 더요. 컴퓨터로 일해서요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Diez.",
+    "A veces más.",
+    "Trabajo con el ordenador."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ahí lo tiene. Tiene que caminar. Un paso hacia la salud.",
+   "ko": "바로 그거예요. 걸으셔야 해요. 건강을 향한 한 걸음이죠.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Ahí lo tiene.",
+    "Tiene que caminar.",
+    "Un paso hacia la salud."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿No me va a dar nada para el dolor?",
+   "ko": "통증에 쓸 약은 안 주세요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿No me va a dar nada para el dolor?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí. Pero si no cambia, regresa en un mes.",
+   "ko": "드릴게요. 하지만 생활을 안 바꾸면 한 달 뒤에 또 오실 거예요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Sí.",
+    "Pero si no cambia,",
+    "regresa en un mes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y el sueño? Me acuesto tarde y duermo fatal.",
+   "ko": "잠은요? 늦게 자고 엄청 못 자요.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Y el sueño?",
+    "Me acuesto tarde y duermo fatal."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tire el móvil lejos de la cama. **Se lo digo en serio**.",
+   "ko": "핸드폰을 침대에서 멀리 던져 두세요. 진지하게 하는 말이에요.",
+   "emotion": "stiff",
+   "chunks": [
+    "Tire el móvil lejos de la cama.",
+    "Se lo digo en serio."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eso duele más que la espalda, doctora.",
+   "ko": "그건 허리보다 더 아프네요, 선생님.",
+   "emotion": "amused",
+   "chunks": [
+    "Eso duele más que la espalda, doctora."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

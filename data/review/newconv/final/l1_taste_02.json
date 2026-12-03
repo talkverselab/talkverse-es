@@ -1,0 +1,148 @@
+{
+ "id": "l1_taste_02",
+ "level": "L1",
+ "theme": "taste",
+ "title": "요즘 듣는 음악",
+ "scene": "낮, 버스 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "이어폰을 한쪽 건네는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "a ver",
+   "def": "quiero ver, déjame mirar",
+   "ko": "어디 보자"
+  },
+  {
+   "es": "te gusta",
+   "def": "para ti es bueno",
+   "ko": "좋아하는구나"
+  },
+  {
+   "es": "está muy bien",
+   "def": "es bueno",
+   "ko": "괜찮네"
+  },
+  {
+   "es": "digo",
+   "def": "perdón, quiero decir otra cosa",
+   "ko": "아니, 그러니까"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Qué escuchas?",
+   "ko": "뭐 들어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Qué escuchas?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nada. Una cosa nueva.",
+   "ko": "아무것도. 새로 나온 거.",
+   "emotion": "shy",
+   "chunks": [
+    "Nada.",
+    "Una cosa nueva."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**A ver**… ¡Pero esto es para niños!",
+   "ko": "어디 보자… 이거 애들 노래잖아!",
+   "emotion": "surprised",
+   "chunks": [
+    "A ver…",
+    "¡Pero esto es para niños!"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es para aprender. Hablan muy claro.",
+   "ko": "공부하려고. 말을 아주 또박또박 해.",
+   "emotion": "flustered",
+   "chunks": [
+    "Es para aprender.",
+    "Hablan muy claro."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya, ya. **Te gusta**, ¿no?",
+   "ko": "그래, 그래. 좋아하는 거지?",
+   "emotion": "teasing",
+   "chunks": [
+    "Ya, ya.",
+    "Te gusta,",
+    "¿no?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un poco. ¿Y qué?",
+   "ko": "조금. 그게 뭐?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Un poco.",
+    "¿Y qué?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nada, nada. **Está muy bien**.",
+   "ko": "아니야, 아니야. 괜찮은데 뭐.",
+   "emotion": "amused",
+   "chunks": [
+    "Nada, nada.",
+    "Está muy bien."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mira. Esta es mi favorita.",
+   "ko": "봐. 이게 내 최애야.",
+   "emotion": "excited",
+   "chunks": [
+    "Mira.",
+    "Esta es mi favorita."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¡Esa la canto en casa! Sola… **digo**, nunca.",
+   "ko": "그거 나 집에서 불러! 혼자… 아니, 안 불러.",
+   "emotion": "flustered",
+   "chunks": [
+    "¡Esa la canto en casa! Sola… digo, nunca."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

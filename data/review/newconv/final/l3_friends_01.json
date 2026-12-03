@@ -1,0 +1,209 @@
+{
+ "id": "l3_friends_01",
+ "level": "L3",
+ "theme": "friends",
+ "title": "깜짝 생일 파티 준비",
+ "scene": "오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "모든 걸 지휘하는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no tiene ni idea",
+   "def": "no sabe nada",
+   "ko": "전혀 몰라"
+  },
+  {
+   "es": "te encargas de",
+   "def": "eso es tu trabajo",
+   "ko": "네가 ~를 맡아"
+  },
+  {
+   "es": "ni un minuto antes",
+   "def": "exactamente a esa hora",
+   "ko": "1분도 일찍은 안 돼"
+  },
+  {
+   "es": "mientras",
+   "def": "durante el tiempo que",
+   "ko": "~하는 동안은"
+  },
+  {
+   "es": "cruza los dedos",
+   "def": "espera que salga bien",
+   "ko": "행운을 빌어"
+  },
+  {
+   "es": "no metas la pata",
+   "def": "no digas nada que lo estropee",
+   "ko": "실수하지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "A ver, repasamos. El sábado es el cumpleaños de Javi.",
+   "ko": "자, 다시 확인하자. 토요일이 하비 생일이야.",
+   "emotion": "stiff",
+   "chunks": [
+    "A ver, repasamos.",
+    "El sábado es el cumpleaños de Javi."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Y él **no tiene ni idea** de la fiesta.",
+   "ko": "응. 걔는 파티에 대해 전혀 몰라.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "Y él no tiene ni idea de la fiesta."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Perfecto. Yo organizo la comida. Tú te encargas de traerlo.",
+   "ko": "완벽해. 음식은 내가 준비할게. 넌 걔를 데려오는 걸 맡아.",
+   "emotion": "neutral",
+   "chunks": [
+    "Perfecto.",
+    "Yo organizo la comida.",
+    "Tú te encargas de traerlo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y cómo lo convenzo? No sale de casa los sábados.",
+   "ko": "어떻게 설득해? 걔 토요일엔 집 밖에 안 나오잖아.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y cómo lo convenzo?",
+    "No sale de casa los sábados."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Invéntate algo. Dile que hay un partido en mi casa.",
+   "ko": "뭐든 지어내. 우리 집에서 경기 본다고 해.",
+   "emotion": "amused",
+   "chunks": [
+    "Invéntate algo.",
+    "Dile que hay un partido en mi casa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Eso funciona. ¿A qué hora lo llevo?",
+   "ko": "그건 통하겠다. 몇 시에 데려가?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Eso funciona.",
+    "¿A qué hora lo llevo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A las nueve en punto. **Ni un minuto antes**.",
+   "ko": "아홉 시 정각. 1분도 일찍은 안 돼.",
+   "emotion": "stiff",
+   "chunks": [
+    "A las nueve en punto.",
+    "Ni un minuto antes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. ¿Y si sospecha algo?",
+   "ko": "알았어. 걔가 눈치채면?",
+   "emotion": "worried",
+   "chunks": [
+    "Entendido.",
+    "¿Y si sospecha algo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Javi no sospecha nada **mientras** haya comida delante.",
+   "ko": "하비는 눈앞에 음식만 있으면 아무것도 의심 안 해.",
+   "emotion": "teasing",
+   "chunks": [
+    "Javi no sospecha nada mientras haya comida delante."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "También es verdad. ¿Quién compra la tarta?",
+   "ko": "그것도 맞네. 케이크는 누가 사?",
+   "emotion": "amused",
+   "chunks": [
+    "También es verdad.",
+    "¿Quién compra la tarta?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Marta. Bueno, eso dijo. **Cruza los dedos**.",
+   "ko": "마르타가. 뭐, 그렇게 말하긴 했어. 행운을 빌어.",
+   "emotion": "worried",
+   "chunks": [
+    "Marta. Bueno,",
+    "eso dijo.",
+    "Cruza los dedos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lucía… Javi me está llamando ahora mismo.",
+   "ko": "루시아… 하비가 지금 나한테 전화하고 있어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Lucía…",
+    "Javi me está llamando ahora mismo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡Cógelo! Y, por favor, **no metas la pata**.",
+   "ko": "받아! 그리고 제발, 실수하지 마.",
+   "emotion": "shout",
+   "chunks": [
+    "¡Cógelo! Y,",
+    "por favor,",
+    "no metas la pata."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

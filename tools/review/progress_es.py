@@ -135,7 +135,7 @@ def covsec():
     rows = [l.split() for l in subprocess.run([sys.executable, 'tools/newconv/coverage.py', '--show'], capture_output=True, text=True).stdout.splitlines()[1:]]
     note = {'L0': '자주 쓰는 문장으로', 'L1': '옛 회화 1편 + 새 회화 45편', 'L2': '옛 회화 20편 + 새 회화 45편', 'L3': '새 회화 40편', 'L4': '옛 회화 41편(새로 쓰지 않음)'}
     tb = ''.join(f'<tr><th><span class="dot {col[r[0]]}"></span>{r[0]}</th><td>{int(r[1]):,}</td><td>{int(r[2]):,}</td><td>{r[3]}</td><td>{"—" if r[0] == "L0" else r[4]}</td><td style="text-align:left">{note[r[0]]}</td></tr>' for r in rows)
-    return f'''<section><h2>구간별 커버률 — 새 회화 밑글까지</h2>
+    return f'''<section><h2>구간별 커버률 — 새 회화 확정 본문까지</h2>
 <div class="tw"><table><thead><tr><th>구간</th><th>배울 낱말</th><th>회화·문장에서 만남</th><th>커버률</th><th>회화 편 수</th><th style="text-align:left">무엇으로</th></tr></thead><tbody>{tb}</tbody></table></div>
 <p class="mut" style="margin-top:10px">그 구간의 낱말을 L0 문장과 그 레벨까지의 회화에서 한 번이라도 만나는 비율입니다. 새 회화 130편은 밑글이고 아직 앱에 넣지 않았습니다(바꿔 말하기와 리뷰가 남음). 옛 회화 62편은 새 구간 기준으로 21편만 L1·L2에 남기고 41편은 L4로 보았습니다. L1~L3에서 못 만난 낱말은 대부분 욕, 중남미 말, 원형이 잘못 묶인 낱말입니다.</p></section>'''
 
@@ -171,9 +171,9 @@ nogloss = sum(1 for r in W[:CUTS[-1]] if r['status'] == '학습' and r['word'] n
 cov = lambda c: sum(FQ[:c]) / TOT * 100
 covp = lambda c: sum(FQ[:c]) / PTOT * 100
 import glob, subprocess
-NV = {l: 0 for l in ('L1', 'L2', 'L3')}; FS = dict(n=0, gemma=0, gemma_edit=0, base=0)
+NV = {l: 0 for l in ('L1', 'L2', 'L3')}; NC = dict(NV); FS = dict(n=0, gemma=0, gemma_edit=0, base=0, base_edit=0)
 for f_ in glob.glob('data/review/newconv/final/*.json'):
-    ep_ = json.load(open(f_, encoding='utf-8')); NV[ep_['level']] += 1
+    ep_ = json.load(open(f_, encoding='utf-8')); NC[ep_['level']] += 1; NV[ep_['level']] += ep_.get('written_by') == 'cg'
     for t_ in ep_['turns']: FS['n'] += 1; FS[t_['src']] += 1
 pg_ = json.load(open('tool/usage_catalog.json', encoding='utf-8'))['pages']
 UC = dict(n=len(pg_), free=sum(x['tier'] == 'free' for x in pg_), pro=sum(x['tier'] == 'pro' for x in pg_))
@@ -198,14 +198,14 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{''.join(drow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 {NEP}편을 새 구간 낱말 기준으로 다시 나누면 L1 1편 · L2 20편 · L4 {NEP - 21}편입니다. 「새로 쓰는 회화 / 목표」는 새로 쓴 밑글 편 수와 목표 편 수이고, 목표 편 수는 기준일 뿐이라 조금 적거나 많아도 됩니다. L0 「자주 쓰는 문장」은 검수 없이 쓴 초안을 바로 앱에 넣은 것입니다. 구간별 낱말 수와 커버률은 아래 「절벽구간」에 있습니다.</p></section>
 <section><h2>새 회화 진행</h2>
-<div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 회화</th><th>새로 쓴 밑글</th><th>바꿔쓰기 받음</th><th>검토 마침</th><th>앱에 넣음</th></tr></thead><tbody>
-<tr><th>{dot('L0')}L0 문장</th><td>{NL0}문장</td><td>—</td><td>—</td><td>리뷰 없이 게시</td><td>{NL0}</td></tr>
-<tr><th>{dot('L1')}L1</th><td>1편</td><td>45편</td><td>{NV['L1']}</td><td>{NV['L1']}</td><td>0</td></tr>
-<tr><th>{dot('L2')}L2</th><td>20편</td><td>45편</td><td>{NV['L2']}</td><td>{NV['L2']}</td><td>0</td></tr>
-<tr><th>{dot('L3')}L3</th><td>0편</td><td>40편</td><td>{NV['L3']}</td><td>{NV['L3']}</td><td>0</td></tr>
+<div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 회화</th><th>새로 쓴 밑글</th><th>밑글 확정</th><th>그중 바꿔쓰기를 거친 편</th><th>앱에 넣음</th></tr></thead><tbody>
+<tr><th>{dot('L0')}L0 문장</th><td>{NL0}문장</td><td>—</td><td>리뷰 없이 게시</td><td>—</td><td>{NL0}</td></tr>
+<tr><th>{dot('L1')}L1</th><td>1편</td><td>45편</td><td>{NC['L1']}/45</td><td>{NV['L1']}</td><td>0</td></tr>
+<tr><th>{dot('L2')}L2</th><td>20편</td><td>45편</td><td>{NC['L2']}/45</td><td>{NV['L2']}</td><td>0</td></tr>
+<tr><th>{dot('L3')}L3</th><td>0편</td><td>40편</td><td>{NC['L3']}/40</td><td>{NV['L3']}</td><td>0</td></tr>
 <tr><th>{dot('L4')}L4</th><td>41편</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 </tbody></table></div>
-<p class="mut" style="margin-top:10px">앱에는 옛 회화 {NEP}편이 옛 다섯 단계 그대로 들어 있습니다. 위의 「앱에 든 회화」는 그 {NEP}편을 새 구간 기준으로 다시 나눈 수입니다. 새 회화 130편은 밑글을 다 썼고, 줄마다 바꿔쓰기 모델이 두 가지로 바꿔 말한 문장을 받아 검토합니다. 바꿔쓰기는 언어별 차례를 기다리는 중이라 {sum(NV.values())}편만 받았습니다. 검토한 {FS['n']}줄은 바꿔쓰기 문장 그대로 {FS['gemma']}줄, 고쳐서 쓴 것 {FS['gemma_edit']}줄, 밑글 그대로 {FS['base']}줄입니다. 사용자 리뷰 뒤에 앱과 서버에 넣습니다.</p></section>
+<p class="mut" style="margin-top:10px">앱에는 옛 회화 {NEP}편이 옛 다섯 단계 그대로 들어 있습니다. 위의 「앱에 든 회화」는 그 {NEP}편을 새 구간 기준으로 다시 나눈 수입니다. 새 회화 130편은 밑글을 본문으로 확정했습니다. 한 번 더 읽어 어색한 줄 {FS['base_edit']}줄을 직접 고쳤고, 연애 편은 여성 학습자판에서 상대 이름과 성이 드러나는 줄을 맞췄습니다. 먼저 바꿔쓰기 모델을 거친 {sum(NV.values())}편({FS['gemma'] + FS['gemma_edit']}줄)은 그대로 두었습니다. 원어민 검수는 하지 않았고, 사용자 리뷰 뒤에 앱과 서버에 넣습니다.</p></section>
 <section><h2>지금 상태</h2>
 <div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
 <tr><th style="text-align:left">무료 범위</th><td class="tx">L0 문장 전부 · 1단계 19편 중 10편 · 2~5단계 5편씩(회화 30편) · 언어감각 S5까지</td><td class="tx">화면 목록 {UC['n']}개(무료 {UC['free']} · 이용권 {UC['pro']}). 새 회화로 L1~L4를 다시 짤 때 무료 편을 다시 표시</td></tr>
@@ -219,7 +219,7 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 <tr><td>1</td><td class="tx">5단계에도 무료 다섯 편을 열어 둘지</td><td class="tx">2~5단계 네 곳에 다섯 편씩 열어 둠(서버 원고만 고치면 바뀜)</td></tr>
 <tr><td>2</td><td class="tx">홈의 L0~L4 차례·새 단어·문법 한 장·달성률 같은 화면을 지금 옛 회화 기준으로 넣을지, 새 회화 리뷰 뒤에 넣을지</td><td class="tx">아직 넣지 않음</td></tr>
 <tr><td>3</td><td class="tx">스페인어에 OPI 메뉴를 넣을지, 언제 넣을지</td><td class="tx">넣지 않음</td></tr>
-<tr><td>4</td><td class="tx">새 회화 130편 리뷰(바꿔쓰기를 다 받은 뒤)</td><td class="tx">10편 검토본 저장</td></tr>
+<tr><td>4</td><td class="tx">새 회화 130편 리뷰</td><td class="tx">130편 밑글 확정본 저장</td></tr>
 <tr><td>5</td><td class="tx">스페인(카스티야) 말씨를 그대로 둘지 — 출시국에 멕시코와 남미 9개국이 있음</td><td class="tx">스페인 말씨로 씀</td></tr>
 </tbody></table></div></section>
 <h1 style="margin-top:14px">절벽구간</h1>

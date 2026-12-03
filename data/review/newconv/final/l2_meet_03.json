@@ -1,0 +1,196 @@
+{
+ "id": "l2_meet_03",
+ "level": "L2",
+ "theme": "meet",
+ "title": "미용실에서",
+ "scene": "오후, 동네 미용실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Peluquera"
+ },
+ "partner_note": "수다스러운 미용사",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "se puede hacer",
+   "def": "es posible hacer",
+   "ko": "할 수 있어요"
+  },
+  {
+   "es": "por probar",
+   "def": "solo para ver qué pasaba",
+   "ko": "그냥 해 보려고"
+  },
+  {
+   "es": "cada uno a lo suyo",
+   "def": "cada persona debe hacer su trabajo",
+   "ko": "사람은 자기 일을 해야지"
+  },
+  {
+   "es": "haber empezado por ahí",
+   "def": "tenías que decirlo antes",
+   "ko": "진작 그 말부터 하지"
+  },
+  {
+   "es": "me basta",
+   "def": "es suficiente para mí",
+   "ko": "충분해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Siéntate aquí, querido. ¿Qué te hago hoy?",
+   "ko": "여기 앉아요. 오늘은 어떻게 해 줄까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Siéntate aquí, querido.",
+    "¿Qué te hago hoy?"
+   ],
+   "tl_f": "Siéntate aquí, querida. ¿Qué te hago hoy?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Solo arreglar un poco. Por detrás y por el frente.",
+   "ko": "조금만 다듬어 주세요. 뒤랑 앞쪽이요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Solo arreglar un poco.",
+    "Por detrás y por el frente."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Seguro? Con este pelo **se puede hacer** algo más vivo.",
+   "ko": "정말? 이 머리면 좀 더 생기 있게 할 수 있는데.",
+   "emotion": "excited",
+   "chunks": [
+    "¿Seguro?",
+    "Con este pelo se puede hacer algo más vivo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No, gracias. La última vez acabé con un pelo muy feo.",
+   "ko": "아뇨, 괜찮아요. 지난번엔 머리가 엄청 이상해졌거든요.",
+   "emotion": "worried",
+   "chunks": [
+    "No, gracias.",
+    "La última vez acabé con un pelo muy feo."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Quién te lo hizo? Porque yo no fui.",
+   "ko": "누가 그랬는데? 난 아니잖아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Quién te lo hizo?",
+    "Porque yo no fui."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un abogado amigo mío. **Por probar**.",
+   "ko": "변호사인 제 친구가요. 그냥 해 본다고.",
+   "emotion": "amused",
+   "chunks": [
+    "Un abogado amigo mío.",
+    "Por probar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Madre mía. **Cada uno a lo suyo**. Yo no defiendo a nadie.",
+   "ko": "세상에. 사람은 자기 일을 해야지. 난 누굴 변호하진 않잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "Madre mía.",
+    "Cada uno a lo suyo.",
+    "Yo no defiendo a nadie."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tiene razón. ¿Me va a doler? Agarra las tijeras con mucha fuerza.",
+   "ko": "맞아요. 아플까요? 가위를 엄청 세게 쥐시는데요.",
+   "emotion": "worried",
+   "chunks": [
+    "Tiene razón.",
+    "¿Me va a doler?",
+    "Agarra las tijeras con mucha fuerza."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tranquilo. Tengo permiso para cortar desde antes de que nacieras.",
+   "ko": "걱정 마요. 난 그쪽이 태어나기 전부터 머리 자른 사람이야.",
+   "emotion": "teasing",
+   "chunks": [
+    "Tranquilo.",
+    "Tengo permiso para cortar desde antes de que nacieras."
+   ],
+   "tl_f": "Tranquila. Tengo permiso para cortar desde antes de que nacieras.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Pero poco. Tras el corte tengo una cita.",
+   "ko": "알겠어요. 근데 조금만요. 자르고 나서 약속이 있어요.",
+   "emotion": "shy",
+   "chunks": [
+    "Vale.",
+    "Pero poco.",
+    "Tras el corte tengo una cita."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Una cita? **Haber empezado por ahí**. Te convierto en estrella.",
+   "ko": "데이트? 진작 그 말부터 하지. 스타로 만들어 줄게.",
+   "emotion": "excited",
+   "chunks": [
+    "¿Una cita?",
+    "Haber empezado por ahí.",
+    "Te convierto en estrella."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Con parecer yo mismo **me basta**.",
+   "ko": "그냥 저답게만 보이면 충분해요.",
+   "emotion": "amused",
+   "chunks": [
+    "Con parecer yo mismo me basta."
+   ],
+   "tl_f": "Con parecer yo misma **me basta**.",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

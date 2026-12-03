@@ -1,0 +1,197 @@
+{
+ "id": "l2_love_07",
+ "level": "L2",
+ "theme": "love",
+ "title": "결혼식 하객으로",
+ "scene": "낮, 결혼식 피로연",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "예쁘게 차려입은 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué guapa estás",
+   "def": "hoy estás muy bonita",
+   "ko": "오늘 진짜 예쁘다"
+  },
+  {
+   "es": "las bodas son así",
+   "def": "en todas las bodas pasa lo mismo",
+   "ko": "결혼식이 원래 그래"
+  },
+  {
+   "es": "no te separes de mí",
+   "def": "quédate a mi lado",
+   "ko": "나한테서 떨어지지 마"
+  },
+  {
+   "es": "por nada",
+   "def": "no hay ninguna razón",
+   "ko": "그냥"
+  },
+  {
+   "es": "calla",
+   "def": "no hables más",
+   "ko": "조용히 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "**Qué guapa estás**. Ese vestido es precioso.",
+   "ko": "진짜 예쁘다. 그 원피스 너무 예뻐.",
+   "emotion": "excited",
+   "chunks": [
+    "Qué guapa estás.",
+    "Ese vestido es precioso."
+   ],
+   "tl_f": "**Qué guapo estás**. Ese traje es precioso.",
+   "ko_f": "진짜 멋지다. 그 정장 너무 멋져.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Gracias. Tú tampoco estás mal con traje.",
+   "ko": "고마워. 너도 정장 입으니까 나쁘지 않네.",
+   "emotion": "shy",
+   "chunks": [
+    "Gracias.",
+    "Tú tampoco estás mal con traje."
+   ],
+   "tl_f": "Gracias. Tú tampoco estás mal con vestido.",
+   "ko_f": "고마워. 너도 원피스 입으니까 나쁘지 않네.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me aprieta un poco. No puedo ni respirar.",
+   "ko": "좀 껴. 숨도 못 쉬겠어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Me aprieta un poco.",
+    "No puedo ni respirar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aguanta. Las bodas son así.",
+   "ko": "참아. 결혼식이 원래 그래.",
+   "emotion": "amused",
+   "chunks": [
+    "Aguanta.",
+    "Las bodas son así."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Conoces a mucha gente aquí?",
+   "ko": "여기 아는 사람 많아?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Conoces a mucha gente aquí?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "A casi nadie. Solo a la novia, del colegio.",
+   "ko": "거의 없어. 신부만, 학교 때 친구야.",
+   "emotion": "neutral",
+   "chunks": [
+    "A casi nadie.",
+    "Solo a la novia,",
+    "del colegio."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Entonces **no te separes de mí**.",
+   "ko": "그럼 나한테서 떨어지지 마.",
+   "emotion": "gentle",
+   "chunks": [
+    "Entonces no te separes de mí."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tranquilo. Oye, ¿tú has pensado en casarte?",
+   "ko": "걱정 마. 있잖아, 넌 결혼 생각해 봤어?",
+   "emotion": "shy",
+   "chunks": [
+    "Tranquilo. Oye,",
+    "¿tú has pensado en casarte?"
+   ],
+   "tl_f": "Tranquila. Oye, ¿tú has pensado en casarte?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Yo? Alguna vez. ¿Por qué lo preguntas?",
+   "ko": "나? 가끔. 왜 물어?",
+   "emotion": "flustered",
+   "chunks": [
+    "¿Yo?",
+    "Alguna vez.",
+    "¿Por qué lo preguntas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Por nada**. Curiosidad.",
+   "ko": "그냥. 궁금해서.",
+   "emotion": "shy",
+   "chunks": [
+    "Por nada. Curiosidad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Estás roja.",
+   "ko": "얼굴 빨개졌어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Estás roja."
+   ],
+   "tl_f": "Estás rojo.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Es el vino. **Calla** y baila conmigo.",
+   "ko": "와인 때문이야. 조용히 하고 나랑 춤이나 춰.",
+   "emotion": "flustered",
+   "chunks": [
+    "Es el vino.",
+    "Calla y baila conmigo."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

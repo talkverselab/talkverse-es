@@ -1,0 +1,228 @@
+{
+ "id": "l3_love_04",
+ "level": "L3",
+ "theme": "love",
+ "title": "장거리 연애의 시차",
+ "scene": "밤과 아침, 영상 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "지구 반대편으로 출장 간 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "quería verte",
+   "def": "tenía ganas de verte",
+   "ko": "네가 보고 싶었어"
+  },
+  {
+   "es": "acabo de levantarme",
+   "def": "me he levantado hace un momento",
+   "ko": "방금 일어났어"
+  },
+  {
+   "es": "me puse a pensar",
+   "def": "empecé a pensar",
+   "ko": "생각이 많아졌어"
+  },
+  {
+   "es": "duran una eternidad",
+   "def": "no terminan nunca",
+   "ko": "끝도 없이 길어"
+  },
+  {
+   "es": "tacho uno",
+   "def": "quito un día de la lista",
+   "ko": "하나씩 지워"
+  },
+  {
+   "es": "en realidad",
+   "def": "la verdad es que",
+   "ko": "사실은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. ¿O son buenas noches para ti?",
+   "ko": "좋은 아침. 아니면 너한텐 좋은 밤인가?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Buenos días.",
+    "¿O son buenas noches para ti?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Las once de la noche. Estoy agotada, pero **quería verte**.",
+   "ko": "밤 열한 시. 녹초인데, 그래도 네 얼굴이 보고 싶었어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Las once de la noche.",
+    "Estoy agotada,",
+    "pero quería verte."
+   ],
+   "tl_f": "Las once de la noche. Estoy agotado, pero **quería verte**.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yo acabo de levantarme. Qué raro es esto.",
+   "ko": "난 방금 일어났어. 이거 참 이상하다.",
+   "emotion": "amused",
+   "chunks": [
+    "Yo acabo de levantarme.",
+    "Qué raro es esto."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Qué vas a desayunar? Cuéntamelo, que aquí todo es distinto.",
+   "ko": "아침은 뭐 먹을 거야? 말해 줘, 여긴 뭐든 다르거든.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Qué vas a desayunar? Cuéntamelo,",
+    "que aquí todo es distinto."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Pan con tomate. Y un café doble, porque anoche no dormí.",
+   "ko": "토마토 올린 빵. 그리고 진한 커피, 어젯밤에 못 잤거든.",
+   "emotion": "neutral",
+   "chunks": [
+    "Pan con tomate.",
+    "Y un café doble,",
+    "porque anoche no dormí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Por qué no dormiste?",
+   "ko": "왜 못 잤어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Por qué no dormiste?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Me quedé esperando tu mensaje. Y luego me puse a pensar.",
+   "ko": "네 메시지를 기다리고 있었어. 그러다 생각이 많아졌어.",
+   "emotion": "shy",
+   "chunks": [
+    "Me quedé esperando tu mensaje.",
+    "Y luego me puse a pensar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perdona. Aquí las reuniones duran una eternidad. ¿En qué pensabas?",
+   "ko": "미안. 여긴 회의가 끝도 없이 길어. 무슨 생각 했는데?",
+   "emotion": "gentle",
+   "chunks": [
+    "Perdona.",
+    "Aquí las reuniones duran una eternidad.",
+    "¿En qué pensabas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "En que faltan veinte días. Los tengo apuntados en la pared.",
+   "ko": "20일 남았다는 거. 벽에 적어 놨어.",
+   "emotion": "shy",
+   "chunks": [
+    "En que faltan veinte días.",
+    "Los tengo apuntados en la pared."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿En la pared? ¿Como en la cárcel?",
+   "ko": "벽에? 감옥처럼?",
+   "emotion": "amused",
+   "chunks": [
+    "¿En la pared?",
+    "¿Como en la cárcel?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Más o menos. Cada mañana **tacho uno**.",
+   "ko": "대충 그래. 매일 아침 하나씩 지워.",
+   "emotion": "amused",
+   "chunks": [
+    "Más o menos.",
+    "Cada mañana tacho uno."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Qué exagerado. Yo los cuento en el móvil. Diecinueve, en realidad.",
+   "ko": "호들갑은. 난 핸드폰으로 세. 사실은 19일이야.",
+   "emotion": "teasing",
+   "chunks": [
+    "Qué exagerado.",
+    "Yo los cuento en el móvil. Diecinueve,",
+    "en realidad."
+   ],
+   "tl_f": "Qué exagerada. Yo los cuento en el móvil. Diecinueve, en realidad.",
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¿Diecinueve? ¿He contado mal?",
+   "ko": "19일? 내가 잘못 셌나?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Diecinueve?",
+    "¿He contado mal?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "No. He cambiado el vuelo. Vuelvo un día antes. **Sorpresa**.",
+   "ko": "아니. 비행기를 바꿨어. 하루 일찍 돌아가. 서프라이즈.",
+   "emotion": "shy",
+   "chunks": [
+    "No.",
+    "He cambiado el vuelo.",
+    "Vuelvo un día antes. Sorpresa."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

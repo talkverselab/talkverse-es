@@ -1,0 +1,195 @@
+{
+ "id": "l2_meet_01",
+ "level": "L2",
+ "theme": "meet",
+ "title": "동네를 안내해 주는 이웃",
+ "scene": "아침, 동네 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "partner_note": "위층 이웃, 60대",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "bienvenido",
+   "def": "lo dices a alguien que acaba de llegar",
+   "ko": "환영해요"
+  },
+  {
+   "es": "dile que vas de mi parte",
+   "def": "di que te mando yo",
+   "ko": "내 소개로 왔다고 해요"
+  },
+  {
+   "es": "llama a mi puerta",
+   "def": "ven a mi casa cuando quieras",
+   "ko": "우리 집 문을 두드려요"
+  },
+  {
+   "es": "es usted muy amable",
+   "def": "usted es muy buena persona",
+   "ko": "정말 친절하시네요"
+  },
+  {
+   "es": "para lo bueno y para lo malo",
+   "def": "en todo, guste o no",
+   "ko": "좋든 나쁘든"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenido al barrio, hijo. ¿Ya lo conoces un poco?",
+   "ko": "우리 동네에 온 걸 환영해요. 좀 둘러봤어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bienvenido al barrio, hijo.",
+    "¿Ya lo conoces un poco?"
+   ],
+   "tl_f": "Bienvenida al barrio, hija. ¿Ya lo conoces un poco?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Casi nada. Solo sé dónde está el centro.",
+   "ko": "거의 못 봤어요. 시내가 어디인지만 알아요.",
+   "emotion": "shy",
+   "chunks": [
+    "Casi nada.",
+    "Solo sé dónde está el centro."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues mira. Calle arriba tienes el mercado. Abierto hasta las dos.",
+   "ko": "그럼 봐요. 길 위쪽으로 가면 시장이 있어요. 두 시까지 열어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Pues mira.",
+    "Calle arriba tienes el mercado.",
+    "Abierto hasta las dos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y calle abajo?",
+   "ko": "아래쪽은요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y calle abajo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "El bar de mi primo. **Dile que vas de mi parte**.",
+   "ko": "내 사촌이 하는 바. 내 소개로 왔다고 해요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "El bar de mi primo.",
+    "Dile que vas de mi parte."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gracias. ¿Y los vecinos? ¿Son tranquilos?",
+   "ko": "고맙습니다. 이웃들은요? 조용한 편인가요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Gracias.",
+    "¿Y los vecinos?",
+    "¿Son tranquilos?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bastante. Menos el joven del cuarto, que canta por las noches.",
+   "ko": "꽤요. 밤마다 노래하는 4층 젊은이만 빼고요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Bastante.",
+    "Menos el joven del cuarto,",
+    "que canta por las noches."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vaya. Yo vivo justo encima de él.",
+   "ko": "저런. 제가 바로 그 위층에 살아요.",
+   "emotion": "worried",
+   "chunks": [
+    "Vaya.",
+    "Yo vivo justo encima de él."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Pobre. Si no puedes dormir, **llama a mi puerta**.",
+   "ko": "딱해라. 잠이 안 오면 우리 집 문을 두드려요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Pobre.",
+    "Si no puedes dormir,",
+    "llama a mi puerta."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es usted muy amable. Aquí todo es diferente a mi ciudad.",
+   "ko": "정말 친절하시네요. 여긴 제가 살던 도시랑 다 달라요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Es usted muy amable.",
+    "Aquí todo es diferente a mi ciudad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Aquí nos conocemos todos. **Para lo bueno y para lo malo**.",
+   "ko": "여긴 다들 아는 사이예요. 좋든 나쁘든.",
+   "emotion": "amused",
+   "chunks": [
+    "Aquí nos conocemos todos.",
+    "Para lo bueno y para lo malo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Me quedo con lo bueno. Estoy muy contento de vivir aquí.",
+   "ko": "좋은 쪽만 가질게요. 여기 살게 돼서 정말 기뻐요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Me quedo con lo bueno.",
+    "Estoy muy contento de vivir aquí."
+   ],
+   "tl_f": "Me quedo con lo bueno. Estoy muy contenta de vivir aquí.",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

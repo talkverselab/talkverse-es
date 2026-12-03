@@ -1,0 +1,226 @@
+{
+ "id": "l3_taste_03",
+ "level": "L3",
+ "theme": "taste",
+ "title": "요리 수업에서",
+ "scene": "저녁, 요리 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chef"
+ },
+ "partner_note": "엄하지만 웃긴 강사",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "se supone que",
+   "def": "tenía que ser",
+   "ko": "~여야 하는데"
+  },
+  {
+   "es": "todavía no lo parece",
+   "def": "aún no tiene esa forma",
+   "ko": "아직은 그렇게 안 보여요"
+  },
+  {
+   "es": "bátelos bien",
+   "def": "muévelos rápido hasta mezclarlos",
+   "ko": "잘 풀어요"
+  },
+  {
+   "es": "con ganas",
+   "def": "con fuerza y con alegría",
+   "ko": "힘껏"
+  },
+  {
+   "es": "esta vez sí",
+   "def": "ahora va a salir bien",
+   "ko": "이번엔 될 거예요"
+  },
+  {
+   "es": "no me lo puedo creer",
+   "def": "es increíble",
+   "ko": "믿을 수가 없어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "A ver, {name}. ¿Qué es eso que tienes en la sartén?",
+   "ko": "자, {name}. 프라이팬에 있는 그게 뭐죠?",
+   "emotion": "stiff",
+   "chunks": [
+    "A ver, {name}.",
+    "¿Qué es eso que tienes en la sartén?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Se supone que es una tortilla. **Todavía no lo parece**.",
+   "ko": "토르티야여야 하는데요. 아직은 그렇게 안 보이네요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Se supone que es una tortilla.",
+    "Todavía no lo parece."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Parece una piedra. ¿Cuánto tiempo lleva en el fuego?",
+   "ko": "돌덩이 같네요. 불에 얼마나 올려 뒀어요?",
+   "emotion": "amused",
+   "chunks": [
+    "Parece una piedra.",
+    "¿Cuánto tiempo lleva en el fuego?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diez minutos. Usted dijo que no tuviéramos prisa.",
+   "ko": "10분요. 서두르지 말라고 하셨잖아요.",
+   "emotion": "worried",
+   "chunks": [
+    "Diez minutos.",
+    "Usted dijo que no tuviéramos prisa."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Prisa no, pero tampoco hay que dormirse. Apaga eso.",
+   "ko": "서두르지 말랬지, 졸라고는 안 했어요. 그거 꺼요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Prisa no,",
+    "pero tampoco hay que dormirse.",
+    "Apaga eso."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lo siento. En mi casa siempre cocinaba mi madre.",
+   "ko": "죄송합니다. 집에선 늘 엄마가 요리하셨거든요.",
+   "emotion": "shy",
+   "chunks": [
+    "Lo siento.",
+    "En mi casa siempre cocinaba mi madre."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Pues aquí vas a aprender. Otra vez. Dos huevos, y **bátelos bien**.",
+   "ko": "그럼 여기서 배우면 되죠. 다시. 달걀 두 개, 잘 풀어요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Pues aquí vas a aprender.",
+    "Otra vez.",
+    "Dos huevos,",
+    "y bátelos bien."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Así? ¿O más fuerte?",
+   "ko": "이렇게요? 아니면 더 세게요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Así?",
+    "¿O más fuerte?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Con ganas, hombre. Como si te debieran dinero.",
+   "ko": "힘껏 해요. 돈 떼인 사람처럼.",
+   "emotion": "teasing",
+   "chunks": [
+    "Con ganas, hombre.",
+    "Como si te debieran dinero."
+   ],
+   "tl_f": "Con ganas, mujer. Como si te debieran dinero.",
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Ahora la patata. ¿El fuego alto o bajo?",
+   "ko": "네. 이제 감자요. 불은 세게요, 약하게요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "Ahora la patata.",
+    "¿El fuego alto o bajo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Medio. Y no la muevas tanto. Déjala respirar.",
+   "ko": "중간. 그리고 그렇게 자꾸 뒤적이지 마요. 숨 쉬게 놔둬요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Medio.",
+    "Y no la muevas tanto.",
+    "Déjala respirar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ya huele mejor. Creo que **esta vez sí**.",
+   "ko": "벌써 냄새가 더 좋네요. 이번엔 될 것 같아요.",
+   "emotion": "excited",
+   "chunks": [
+    "Ya huele mejor.",
+    "Creo que esta vez sí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Dale la vuelta. Con valor. ¡Ahora!",
+   "ko": "뒤집어요. 과감하게. 지금!",
+   "emotion": "shout",
+   "chunks": [
+    "Dale la vuelta.",
+    "Con valor.",
+    "¡Ahora!"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¡Ha salido entera! No me lo puedo creer.",
+   "ko": "안 부서지고 뒤집혔어요! 믿을 수가 없어요.",
+   "emotion": "excited",
+   "chunks": [
+    "¡Ha salido entera!",
+    "No me lo puedo creer."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

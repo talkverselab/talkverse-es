@@ -1,0 +1,161 @@
+{
+ "id": "l1_taste_04",
+ "level": "L1",
+ "theme": "taste",
+ "title": "운동 시작한 친구",
+ "scene": "아침, 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "오늘부터 운동하는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "hago deporte",
+   "def": "corro, juego, muevo el cuerpo",
+   "ko": "운동해"
+  },
+  {
+   "es": "ya entiendo",
+   "def": "ahora lo sé",
+   "ko": "이제 알겠다"
+  },
+  {
+   "es": "no lo sé",
+   "def": "no tengo ni idea",
+   "ko": "몰라"
+  },
+  {
+   "es": "poco a poco",
+   "def": "sin correr, un poco cada día",
+   "ko": "조금씩, 천천히"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Javi? ¿Tú aquí a las siete?",
+   "ko": "하비? 네가 일곱 시에 여길?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Javi?",
+    "¿Tú aquí a las siete?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Desde hoy **hago deporte**.",
+   "ko": "응. 오늘부터 운동해.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí.",
+    "Desde hoy hago deporte."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Tú? ¿Por qué?",
+   "ko": "네가? 왜?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tú?",
+    "¿Por qué?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Por una chica. Viene aquí todos los días.",
+   "ko": "여자 때문에. 매일 여기 오거든.",
+   "emotion": "shy",
+   "chunks": [
+    "Por una chica.",
+    "Viene aquí todos los días."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ah, ya entiendo. ¿Y dónde está?",
+   "ko": "아, 이제 알겠다. 그래서 어디 있어?",
+   "emotion": "amused",
+   "chunks": [
+    "Ah,",
+    "ya entiendo.",
+    "¿Y dónde está?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "**No lo sé**. Hoy no viene.",
+   "ko": "몰라. 오늘은 안 오네.",
+   "emotion": "sad",
+   "chunks": [
+    "No lo sé.",
+    "Hoy no viene."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bueno, ¿corremos un poco?",
+   "ko": "그럼 좀 뛸까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bueno,",
+    "¿corremos un poco?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Correr? No, no. Yo solo miro.",
+   "ko": "뛰어? 아니, 아니. 난 보기만 해.",
+   "emotion": "flustered",
+   "chunks": [
+    "¿Correr? No, no.",
+    "Yo solo miro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Eso no es deporte, Javi.",
+   "ko": "그건 운동이 아니야, 하비.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso no es deporte, Javi."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Poco a poco**. Mañana vengo otra vez.",
+   "ko": "천천히 하는 거지. 내일 또 올 거야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Poco a poco.",
+    "Mañana vengo otra vez."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

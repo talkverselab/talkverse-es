@@ -1,0 +1,148 @@
+{
+ "id": "l1_meet_03",
+ "level": "L1",
+ "theme": "meet",
+ "title": "길 묻는 관광객",
+ "scene": "낮, 광장 앞 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Señor"
+ },
+ "partner_note": "지도를 든 관광객, 50대",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "perdone",
+   "def": "lo dices antes de preguntar algo a un señor",
+   "ko": "실례합니다"
+  },
+  {
+   "es": "¿verdad?",
+   "def": "lo dices al final para preguntar \"¿sí o no?\"",
+   "ko": "그렇죠?"
+  },
+  {
+   "es": "la verdad",
+   "def": "lo dices antes de contar algo de verdad",
+   "ko": "사실은"
+  },
+  {
+   "es": "vamos",
+   "def": "lo dices para ir con alguien",
+   "ko": "가자, 갑시다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "**Perdone**, ¿dónde está la plaza?",
+   "ko": "실례합니다, 광장이 어디죠?",
+   "emotion": "polite",
+   "chunks": [
+    "Perdone,",
+    "¿dónde está la plaza?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿La plaza? Está muy cerca.",
+   "ko": "광장요? 아주 가까워요.",
+   "emotion": "polite",
+   "chunks": [
+    "¿La plaza?",
+    "Está muy cerca."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Por aquí o por allí?",
+   "ko": "이쪽인가요, 저쪽인가요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Por aquí o por allí?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Por allí. Después, a la derecha.",
+   "ko": "저쪽이요. 그다음에 오른쪽으로요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Por allí. Después,",
+    "a la derecha."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gracias. Usted vive aquí, **¿verdad?**",
+   "ko": "고마워요. 여기 사시는 분이죠?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias.",
+    "Usted vive aquí,",
+    "¿verdad?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bueno… vivo aquí desde el lunes.",
+   "ko": "음… 월요일부터 살긴 해요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Bueno…",
+    "vivo aquí desde el lunes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Desde el lunes? ¡Pero lo sabe todo!",
+   "ko": "월요일부터요? 근데 다 아시네요!",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Desde el lunes?",
+    "¡Pero lo sabe todo!"
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "**La verdad**, yo también busco la plaza.",
+   "ko": "사실은요, 저도 광장 찾는 중이에요.",
+   "emotion": "amused",
+   "chunks": [
+    "La verdad,",
+    "yo también busco la plaza."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¡Pues **vamos** juntos!",
+   "ko": "그럼 같이 갑시다!",
+   "emotion": "amused",
+   "chunks": [
+    "¡Pues vamos juntos!"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

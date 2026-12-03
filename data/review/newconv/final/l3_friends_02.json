@@ -1,0 +1,207 @@
+{
+ "id": "l3_friends_02",
+ "level": "L3",
+ "theme": "friends",
+ "title": "친구에게 솔직한 조언",
+ "scene": "저녁, 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "새 사업 아이디어에 들뜬 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "va en serio",
+   "def": "no es una broma",
+   "ko": "진심이야"
+  },
+  {
+   "es": "me falta",
+   "def": "no tengo suficiente",
+   "ko": "모자라"
+  },
+  {
+   "es": "para eso estás",
+   "def": "ese es tu papel de amigo",
+   "ko": "그러라고 네가 있는 거지"
+  },
+  {
+   "es": "está todo pensado",
+   "def": "ya lo he pensado todo",
+   "ko": "다 생각해 뒀어"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "es lógico",
+   "ko": "말이 돼"
+  },
+  {
+   "es": "ahí está el problema",
+   "def": "ese es el punto difícil",
+   "ko": "그게 문제야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo una idea de negocio. **Esta vez va en serio**.",
+   "ko": "사업 아이디어가 있어. 이번엔 진짜야.",
+   "emotion": "excited",
+   "chunks": [
+    "Tengo una idea de negocio.",
+    "Esta vez va en serio."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La última vez dijiste lo mismo. ¿Cuál es?",
+   "ko": "지난번에도 똑같이 말했잖아. 뭔데?",
+   "emotion": "amused",
+   "chunks": [
+    "La última vez dijiste lo mismo.",
+    "¿Cuál es?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Un bar donde solo se sirve pan con cosas.",
+   "ko": "빵에 이것저것 얹은 것만 파는 바.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Un bar donde solo se sirve pan con cosas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Javi, eso ya existe. Hay uno en cada calle.",
+   "ko": "하비, 그거 이미 있어. 골목마다 하나씩 있어.",
+   "emotion": "neutral",
+   "chunks": [
+    "Javi,",
+    "eso ya existe.",
+    "Hay uno en cada calle."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pero el mío abre de noche. Para la gente que sale del trabajo tarde.",
+   "ko": "근데 내 건 밤에 열어. 늦게 퇴근하는 사람들을 위해서.",
+   "emotion": "excited",
+   "chunks": [
+    "Pero el mío abre de noche.",
+    "Para la gente que sale del trabajo tarde."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale, eso es distinto. ¿Y el dinero?",
+   "ko": "그래, 그건 다르네. 돈은?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale,",
+    "eso es distinto.",
+    "¿Y el dinero?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ahí está el problema. **Me falta** casi todo.",
+   "ko": "그게 문제야. 거의 다 모자라.",
+   "emotion": "sad",
+   "chunks": [
+    "Ahí está el problema.",
+    "Me falta casi todo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Quieres mi opinión de verdad, o prefieres que te anime?",
+   "ko": "진짜 내 의견을 듣고 싶어, 아니면 응원해 주길 바라?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Quieres mi opinión de verdad,",
+    "o prefieres que te anime?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "La verdad. **Para eso estás**.",
+   "ko": "진짜 의견. 그러라고 네가 있는 거지.",
+   "emotion": "stiff",
+   "chunks": [
+    "La verdad.",
+    "Para eso estás."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "La idea no es mala. Pero tú no te levantas antes de las doce.",
+   "ko": "아이디어는 나쁘지 않아. 근데 넌 열두 시 전에 못 일어나잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "La idea no es mala.",
+    "Pero tú no te levantas antes de las doce."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¡Por eso abre de noche! **Está todo pensado**.",
+   "ko": "그래서 밤에 여는 거지! 다 생각해 둔 거야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Por eso abre de noche!",
+    "Está todo pensado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tengo que reconocer que **tiene sentido**.",
+   "ko": "말이 된다는 건 인정해야겠네.",
+   "emotion": "amused",
+   "chunks": [
+    "Tengo que reconocer que tiene sentido."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¿Ves? Entonces, ¿cuánto pones tú?",
+   "ko": "봐. 그럼 넌 얼마 낼래?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Ves? Entonces,",
+    "¿cuánto pones tú?"
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

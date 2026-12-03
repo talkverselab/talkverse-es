@@ -1,0 +1,165 @@
+{
+ "id": "l1_love_03",
+ "level": "L1",
+ "theme": "love",
+ "title": "또 늦은 상대",
+ "scene": "저녁, 영화관 앞에서 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "늘 침착한 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "ya voy",
+   "def": "estoy en camino, llego pronto",
+   "ko": "지금 가, 가고 있어"
+  },
+  {
+   "es": "te lo juro",
+   "def": "de verdad, es verdad",
+   "ko": "맹세해, 진짜야"
+  },
+  {
+   "es": "te veo",
+   "def": "puedo verte",
+   "ko": "너 보여"
+  },
+  {
+   "es": "date la vuelta",
+   "def": "mira para el otro lado",
+   "ko": "뒤돌아봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Dónde estás? Ya es tarde.",
+   "ko": "어디야? 벌써 늦었어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Dónde estás?",
+    "Ya es tarde."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "**Ya voy**. Cinco minutos.",
+   "ko": "가고 있어. 5분만.",
+   "emotion": "neutral",
+   "chunks": [
+    "Ya voy.",
+    "Cinco minutos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Siempre dices cinco minutos.",
+   "ko": "맨날 5분이래.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Siempre dices cinco minutos."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hoy es verdad. **Te lo juro**.",
+   "ko": "오늘은 진짜야. 맹세해.",
+   "emotion": "amused",
+   "chunks": [
+    "Hoy es verdad.",
+    "Te lo juro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. Te espero aquí.",
+   "ko": "알았어. 여기서 기다릴게.",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "Te espero aquí."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Oye… ¿estás solo?",
+   "ko": "저기… 혼자 있어?",
+   "emotion": "shy",
+   "chunks": [
+    "Oye…",
+    "¿estás solo?"
+   ],
+   "tl_f": "Oye… ¿estás sola?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Claro. ¿Por qué?",
+   "ko": "당연하지. 왜?",
+   "emotion": "surprised",
+   "chunks": [
+    "Claro.",
+    "¿Por qué?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Porque **te veo**. Estoy aquí.",
+   "ko": "너 보여서. 나 여기 있어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Porque te veo.",
+    "Estoy aquí."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Qué? ¿Dónde? No te veo.",
+   "ko": "뭐? 어디? 안 보이는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Qué?",
+    "¿Dónde?",
+    "No te veo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Date la vuelta**, tonto.",
+   "ko": "뒤돌아봐, 바보야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Date la vuelta, tonto."
+   ],
+   "tl_f": "**Date la vuelta**, tonta.",
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

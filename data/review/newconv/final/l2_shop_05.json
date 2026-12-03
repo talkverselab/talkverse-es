@@ -1,0 +1,195 @@
+{
+ "id": "l2_shop_05",
+ "level": "L2",
+ "theme": "shop",
+ "title": "탄 음식과 식당의 사과",
+ "scene": "저녁, 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarero"
+ },
+ "partner_note": "정중한 종업원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "cuánto lo siento",
+   "def": "lo siento muchísimo",
+   "ko": "정말 죄송합니다"
+  },
+  {
+   "es": "me encargo yo",
+   "def": "lo hago yo, es cosa mía",
+   "ko": "제가 처리하겠습니다"
+  },
+  {
+   "es": "invita la casa",
+   "def": "el restaurante lo paga",
+   "ko": "가게에서 대접합니다"
+  },
+  {
+   "es": "es un placer",
+   "def": "lo hago con gusto",
+   "ko": "저희가 좋아서요"
+  },
+  {
+   "es": "volvemos seguro",
+   "def": "vamos a venir otra vez",
+   "ko": "꼭 다시 올게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone, caballero. ¿Puede venir un momento?",
+   "ko": "저기요. 잠깐 와 주시겠어요?",
+   "emotion": "polite",
+   "chunks": [
+    "Perdone, caballero.",
+    "¿Puede venir un momento?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Por supuesto. ¿Desea alguna cosa más?",
+   "ko": "물론이죠. 더 필요한 게 있으신가요?",
+   "emotion": "polite",
+   "chunks": [
+    "Por supuesto.",
+    "¿Desea alguna cosa más?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es por la carne. Está quemada por un lado.",
+   "ko": "고기 때문에요. 한쪽이 탔어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Es por la carne.",
+    "Está quemada por un lado."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vaya, **cuánto lo siento**. Ahora mismo la cambio.",
+   "ko": "저런, 정말 죄송합니다. 지금 바로 바꿔 드리겠습니다.",
+   "emotion": "worried",
+   "chunks": [
+    "Vaya,",
+    "cuánto lo siento.",
+    "Ahora mismo la cambio."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No se preocupe. Estas cosas suceden.",
+   "ko": "괜찮아요. 이런 일도 있죠.",
+   "emotion": "gentle",
+   "chunks": [
+    "No se preocupe.",
+    "Estas cosas suceden."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Aquí no deberían suceder. Me encargo yo de todo.",
+   "ko": "여기선 있으면 안 되는 일이죠. 제가 다 처리하겠습니다.",
+   "emotion": "stiff",
+   "chunks": [
+    "Aquí no deberían suceder.",
+    "Me encargo yo de todo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Gracias. ¿Tardará mucho? Llevamos un par de horas sin comer.",
+   "ko": "감사합니다. 오래 걸릴까요? 저희가 두어 시간째 아무것도 못 먹어서요.",
+   "emotion": "amused",
+   "chunks": [
+    "Gracias.",
+    "¿Tardará mucho?",
+    "Llevamos un par de horas sin comer."
+   ],
+   "base": "Gracias. ¿Tardará mucho? Somos un par con bastante hambre.",
+   "src": "base_edit"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Diez minutos. Y mientras, **invita la casa** a una copa.",
+   "ko": "10분요. 그리고 그동안 가게에서 한 잔 대접하겠습니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Diez minutos.",
+    "Y mientras,",
+    "invita la casa a una copa."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No hace falta, de verdad.",
+   "ko": "정말 안 그러셔도 돼요.",
+   "emotion": "flustered",
+   "chunks": [
+    "No hace falta,",
+    "de verdad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Es un placer. No queremos que se marchen con mal recuerdo.",
+   "ko": "저희가 좋아서요. 안 좋은 기억을 갖고 가시면 안 되니까요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Es un placer.",
+    "No queremos que se marchen con mal recuerdo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Con ese trato, **volvemos seguro**.",
+   "ko": "이렇게 대해 주시면 꼭 다시 올게요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Con ese trato,",
+    "volvemos seguro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Eso espero. Pero la próxima vez, sin quemar nada.",
+   "ko": "그러길 바랍니다. 다만 다음엔 아무것도 안 태우고요.",
+   "emotion": "amused",
+   "chunks": [
+    "Eso espero.",
+    "Pero la próxima vez,",
+    "sin quemar nada."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

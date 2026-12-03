@@ -1,0 +1,212 @@
+{
+ "id": "l3_friends_04",
+ "level": "L3",
+ "theme": "friends",
+ "title": "친구가 약속을 또 취소",
+ "scene": "낮, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "바쁜 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me ha salido",
+   "def": "ha aparecido algo que no esperaba",
+   "ko": "갑자기 생겼어"
+  },
+  {
+   "es": "a última hora",
+   "def": "justo al final, sin tiempo",
+   "ko": "막판에"
+  },
+  {
+   "es": "cómo dices eso",
+   "def": "no digas eso, no es verdad",
+   "ko": "어떻게 그런 말을 해"
+  },
+  {
+   "es": "no lo parece",
+   "def": "no se ve así",
+   "ko": "그렇게 안 보여"
+  },
+  {
+   "es": "dame diez minutos",
+   "def": "espera un poco",
+   "ko": "10분만 줘"
+  },
+  {
+   "es": "por una vez",
+   "def": "aunque sea solo hoy",
+   "ko": "한 번쯤은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, no me mates. Hoy tampoco puedo quedar.",
+   "ko": "{name}, 날 죽이진 마. 오늘도 못 만나겠어.",
+   "emotion": "worried",
+   "chunks": [
+    "{name},",
+    "no me mates.",
+    "Hoy tampoco puedo quedar."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Otra vez? Es la tercera vez este mes, Lucía.",
+   "ko": "또? 이번 달에만 세 번째야, 루시아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Otra vez?",
+    "Es la tercera vez este mes, Lucía."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lo sé, lo sé. **Me ha salido** una reunión a última hora.",
+   "ko": "알아, 알아. 막판에 회의가 생겼어.",
+   "emotion": "sad",
+   "chunks": [
+    "Lo sé,",
+    "lo sé.",
+    "Me ha salido una reunión a última hora."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Siempre te sale algo. Empiezo a pensar que me evitas.",
+   "ko": "넌 맨날 뭐가 생기더라. 날 피하는 것 같다는 생각이 들기 시작했어.",
+   "emotion": "sad",
+   "chunks": [
+    "Siempre te sale algo.",
+    "Empiezo a pensar que me evitas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "**¿Cómo dices eso?** Eres la persona que más quiero ver.",
+   "ko": "어떻게 그런 말을 해? 넌 내가 제일 보고 싶은 사람이야.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Cómo dices eso?",
+    "Eres la persona que más quiero ver."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues no lo parece. Llevo una semana con las entradas.",
+   "ko": "근데 그렇게 안 보여. 표를 일주일째 들고 있어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Pues no lo parece.",
+    "Llevo una semana con las entradas."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Qué entradas?",
+   "ko": "무슨 표?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Qué entradas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Las del teatro. Era una sorpresa. Ya no importa.",
+   "ko": "연극 표. 깜짝 선물이었어. 이젠 상관없어.",
+   "emotion": "sad",
+   "chunks": [
+    "Las del teatro.",
+    "Era una sorpresa.",
+    "Ya no importa."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Espera, espera. ¿Para hoy? ¿A qué hora?",
+   "ko": "잠깐, 잠깐. 오늘 거야? 몇 시?",
+   "emotion": "worried",
+   "chunks": [
+    "Espera, espera.",
+    "¿Para hoy?",
+    "¿A qué hora?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "A las ocho. Pero tranquila, se lo digo a Javi.",
+   "ko": "여덟 시. 근데 걱정 마, 하비한테 말할게.",
+   "emotion": "stiff",
+   "chunks": [
+    "A las ocho.",
+    "Pero tranquila,",
+    "se lo digo a Javi."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¡Ni se te ocurra! Javi se duerme en el teatro. **Dame diez minutos**.",
+   "ko": "꿈도 꾸지 마! 하비는 극장에서 자. 10분만 줘.",
+   "emotion": "shout",
+   "chunks": [
+    "¡Ni se te ocurra!",
+    "Javi se duerme en el teatro.",
+    "Dame diez minutos."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Y la reunión?",
+   "ko": "회의는?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y la reunión?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Que la haga mi jefe solo. **Por una vez**, que trabaje él.",
+   "ko": "팀장 혼자 하라 그래. 한 번쯤은 그 사람이 일해야지.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Que la haga mi jefe solo.",
+    "Por una vez,",
+    "que trabaje él."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

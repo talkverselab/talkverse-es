@@ -8,7 +8,7 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OLD = os.path.expanduser('~/freq_recount/es_texts.jsonl'); OUT = 'data/freq/es_texts_words.json'
 if '--show' not in sys.argv:
     L = [l for l in open(OLD, encoding='utf-8') if '"kind": "new"' not in l]
-    for f in sorted(glob.glob('data/review/newconv/ep/*.json')):
+    for f in sorted(glob.glob('data/review/newconv/final/*.json')):
         ep = json.load(open(f, encoding='utf-8'))
         for t in ep['turns']:
             L.append(json.dumps({'id': ep['id'], 'kind': 'new', 'region': ep['level'], 'text': t['tl'].replace('**', '').replace('{name}', 'Alex')}, ensure_ascii=False) + '\n')

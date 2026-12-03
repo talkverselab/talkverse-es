@@ -1,0 +1,215 @@
+{
+ "id": "l3_meet_03",
+ "level": "L3",
+ "theme": "meet",
+ "title": "기차 옆자리 승객",
+ "scene": "낮, 기차 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Señora"
+ },
+ "partner_note": "말 붙이기 좋아하는 승객, 70대",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "más o menos",
+   "def": "no exactamente, pero casi",
+   "ko": "~쯤"
+  },
+  {
+   "es": "a mí también me pasa",
+   "def": "yo tengo el mismo problema",
+   "ko": "저도 그래요"
+  },
+  {
+   "es": "muy especial",
+   "def": "no es como las otras",
+   "ko": "아주 특별한"
+  },
+  {
+   "es": "ya decía yo",
+   "def": "yo lo pensaba",
+   "ko": "내 그럴 줄 알았지"
+  },
+  {
+   "es": "hágame caso",
+   "def": "haga lo que le digo",
+   "ko": "내 말 들어요"
+  },
+  {
+   "es": "se lo dije yo",
+   "def": "fui yo quien habló",
+   "ko": "내가 말했어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Perdone, joven. ¿Este tren va directo o hay que cambiar?",
+   "ko": "저기, 젊은이. 이 기차는 직행인가요, 갈아타야 하나요?",
+   "emotion": "polite",
+   "chunks": [
+    "Perdone, joven.",
+    "¿Este tren va directo o hay que cambiar?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Va directo, señora. Llegamos en dos horas, **más o menos**.",
+   "ko": "직행이에요, 할머니. 두 시간쯤 걸려요.",
+   "emotion": "polite",
+   "chunks": [
+    "Va directo, señora.",
+    "Llegamos en dos horas,",
+    "más o menos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Menos mal. La última vez me perdí en la estación.",
+   "ko": "다행이네. 지난번엔 역에서 길을 잃었거든.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Menos mal.",
+    "La última vez me perdí en la estación."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "A mí también me pasa. Las estaciones grandes son terribles.",
+   "ko": "저도 그래요. 큰 역은 정말 끔찍해요.",
+   "emotion": "gentle",
+   "chunks": [
+    "A mí también me pasa.",
+    "Las estaciones grandes son terribles."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Y usted adónde va? ¿De vacaciones?",
+   "ko": "그쪽은 어디 가요? 휴가?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Y usted adónde va?",
+    "¿De vacaciones?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "A ver a una amiga. Hace meses que no nos vemos.",
+   "ko": "친구 보러요. 몇 달째 못 봤거든요.",
+   "emotion": "shy",
+   "chunks": [
+    "A ver a una amiga.",
+    "Hace meses que no nos vemos."
+   ],
+   "dict": true,
+   "tl_f": "A ver a un amigo. Hace meses que no nos vemos.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Una amiga, ¿eh? Y lleva flores para una amiga.",
+   "ko": "친구라, 응? 친구한테 줄 꽃을 들고 있고.",
+   "emotion": "teasing",
+   "chunks": [
+    "Una amiga,",
+    "¿eh?",
+    "Y lleva flores para una amiga."
+   ],
+   "tl_f": "Un amigo, ¿eh? Y lleva flores para un amigo.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… es una amiga **muy especial**.",
+   "ko": "음… 아주 특별한 친구예요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Bueno…",
+    "es una amiga muy especial."
+   ],
+   "tl_f": "Bueno… es un amigo **muy especial**.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ya decía yo. ¿Y ella lo sabe?",
+   "ko": "내 그럴 줄 알았지. 그 아가씨는 알아요?",
+   "emotion": "amused",
+   "chunks": [
+    "Ya decía yo.",
+    "¿Y ella lo sabe?"
+   ],
+   "tl_f": "Ya decía yo. ¿Y él lo sabe?",
+   "ko_f": "내 그럴 줄 알았지. 그 청년은 알아요?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Todavía no. Pensaba decírselo hoy. Si me atrevo.",
+   "ko": "아직요. 오늘 말하려고요. 용기가 나면요.",
+   "emotion": "shy",
+   "chunks": [
+    "Todavía no.",
+    "Pensaba decírselo hoy.",
+    "Si me atrevo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "**Hágame caso**: dígaselo en la estación. Antes de pensar demasiado.",
+   "ko": "내 말 들어요. 역에서 바로 말해요. 생각이 많아지기 전에.",
+   "emotion": "gentle",
+   "chunks": [
+    "Hágame caso: dígaselo en la estación.",
+    "Antes de pensar demasiado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Así se lo dijo su marido?",
+   "ko": "할아버지가 그렇게 말씀하셨어요?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Así se lo dijo su marido?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "No. **Se lo dije yo** a él. Cincuenta años ya.",
+   "ko": "아니. 내가 그이한테 말했지. 벌써 50년이네.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No.",
+    "Se lo dije yo a él.",
+    "Cincuenta años ya."
+   ],
+   "hook": true,
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

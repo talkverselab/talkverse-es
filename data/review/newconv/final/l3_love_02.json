@@ -1,0 +1,226 @@
+{
+ "id": "l3_love_02",
+ "level": "L3",
+ "theme": "love",
+ "title": "사진을 지워 달라는 부탁",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "화가 난 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me hizo gracia",
+   "def": "me pareció divertido",
+   "ko": "웃겨서 그랬어"
+  },
+  {
+   "es": "no pensé que",
+   "def": "no imaginaba que",
+   "ko": "~할 줄 몰랐어"
+  },
+  {
+   "es": "tienes toda la razón",
+   "def": "es totalmente verdad lo que dices",
+   "ko": "전적으로 네 말이 맞아"
+  },
+  {
+   "es": "no me lo puedo creer",
+   "def": "es increíble",
+   "ko": "믿을 수가 없어"
+  },
+  {
+   "es": "con razón",
+   "def": "ahora entiendo por qué",
+   "ko": "그래서 그랬구나"
+  },
+  {
+   "es": "me mira así",
+   "def": "me mira con tanto cariño",
+   "ko": "그렇게 바라봐 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿has subido tú esa foto mía durmiendo?",
+   "ko": "{name}, 내가 자는 그 사진 네가 올렸어?",
+   "emotion": "annoyed",
+   "chunks": [
+    "{name},",
+    "¿has subido tú esa foto mía durmiendo?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí… Es que salías tan tranquila. **Me hizo gracia**.",
+   "ko": "응… 네가 너무 평온해 보여서. 웃겨서 그랬어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Sí…",
+    "Es que salías tan tranquila.",
+    "Me hizo gracia."
+   ],
+   "tl_f": "Sí… Es que salías tan tranquilo. **Me hizo gracia**.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A mí ninguna. Tengo la boca abierta. Lo ha visto media ciudad.",
+   "ko": "난 하나도 안 웃겨. 입을 벌리고 있잖아. 도시의 절반이 봤어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "A mí ninguna.",
+    "Tengo la boca abierta.",
+    "Lo ha visto media ciudad."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Perdona. No pensé que te molestara tanto.",
+   "ko": "미안. 그렇게까지 싫어할 줄 몰랐어.",
+   "emotion": "worried",
+   "chunks": [
+    "Perdona.",
+    "No pensé que te molestara tanto."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ese es el problema. No pensaste. Mi imagen es mía.",
+   "ko": "그게 문제야. 생각을 안 한 거. 내 모습은 내 거야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Ese es el problema.",
+    "No pensaste.",
+    "Mi imagen es mía."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tienes toda la razón. La borro ahora mismo.",
+   "ko": "전적으로 네 말이 맞아. 지금 바로 지울게.",
+   "emotion": "sad",
+   "chunks": [
+    "Tienes toda la razón.",
+    "La borro ahora mismo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Y la próxima vez, me preguntas antes. ¿De acuerdo?",
+   "ko": "그리고 다음엔 먼저 물어봐. 알았지?",
+   "emotion": "stiff",
+   "chunks": [
+    "Y la próxima vez,",
+    "me preguntas antes.",
+    "¿De acuerdo?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Te lo prometo. Ya está borrada. ¿Me perdonas?",
+   "ko": "약속할게. 벌써 지웠어. 용서해 줄래?",
+   "emotion": "shy",
+   "chunks": [
+    "Te lo prometo.",
+    "Ya está borrada.",
+    "¿Me perdonas?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Depende. ¿Cuánta gente la había visto?",
+   "ko": "글쎄. 몇 명이나 봤는데?",
+   "emotion": "neutral",
+   "chunks": [
+    "Depende.",
+    "¿Cuánta gente la había visto?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Doce personas. Y tu madre le dio a \"me gusta\".",
+   "ko": "열두 명. 그리고 너희 어머니가 \"좋아요\"를 누르셨어.",
+   "emotion": "flustered",
+   "chunks": [
+    "Doce personas.",
+    "Y tu madre le dio a \"me gusta\"."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Mi madre? **No me lo puedo creer**. Con razón me ha llamado.",
+   "ko": "우리 엄마가? 믿을 수가 없네. 그래서 전화하셨구나.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Mi madre?",
+    "No me lo puedo creer.",
+    "Con razón me ha llamado."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Y qué te ha dicho?",
+   "ko": "뭐라고 하셨는데?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y qué te ha dicho?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Que por fin tengo a alguien que **me mira así** mientras duermo.",
+   "ko": "드디어 내가 잘 때 그렇게 바라봐 주는 사람이 생겼다고.",
+   "emotion": "shy",
+   "chunks": [
+    "Que por fin tengo a alguien que me mira así mientras duermo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tu madre me cae cada día mejor.",
+   "ko": "너희 어머니가 날이 갈수록 더 좋아진다.",
+   "emotion": "amused",
+   "chunks": [
+    "Tu madre me cae cada día mejor."
+   ],
+   "src": "base"
+  }
+ ],
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "written_by": "c"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "l2_taste_05",
+ "level": "L2",
+ "theme": "taste",
+ "title": "연극을 보고 나서",
+ "scene": "밤, 극장 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "연극을 좋아하는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué te ha parecido",
+   "def": "¿te ha gustado o no?",
+   "ko": "어땠어?"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "ahora se entiende",
+   "ko": "말이 돼"
+  },
+  {
+   "es": "las dos cosas",
+   "def": "una y también la otra",
+   "ko": "둘 다"
+  },
+  {
+   "es": "te lo cuento antes",
+   "def": "te digo de qué va antes de entrar",
+   "ko": "미리 얘기해 줄게"
+  },
+  {
+   "es": "me la explicas",
+   "def": "me dices qué pasa en la obra",
+   "ko": "네가 설명해 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Qué te ha parecido la obra?",
+   "ko": "연극 어땠어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Qué te ha parecido la obra?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La verdad, no he comprendido ni la mitad.",
+   "ko": "솔직히 절반도 이해 못 했어.",
+   "emotion": "flustered",
+   "chunks": [
+    "La verdad,",
+    "no he comprendido ni la mitad."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿No? Si era una historia real, muy sencilla.",
+   "ko": "그래? 실화에다가 아주 단순한 얘기였는데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿No?",
+    "Si era una historia real,",
+    "muy sencilla."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Al principio sí. Pero el resto… ¿por qué lloraba la actriz?",
+   "ko": "처음엔 그랬지. 근데 나머지는… 그 여배우는 왜 울었어?",
+   "emotion": "worried",
+   "chunks": [
+    "Al principio sí.",
+    "Pero el resto…",
+    "¿por qué lloraba la actriz?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Porque descubre que su verdadero padre era el vecino.",
+   "ko": "진짜 아버지가 이웃이었다는 걸 알게 되니까.",
+   "emotion": "amused",
+   "chunks": [
+    "Porque descubre que su verdadero padre era el vecino."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Ah! Ahora todo **tiene sentido**. Yo pensaba que era su novio.",
+   "ko": "아! 이제 다 말이 되네. 난 남자친구인 줄 알았어.",
+   "emotion": "surprised",
+   "chunks": [
+    "¡Ah!",
+    "Ahora todo tiene sentido.",
+    "Yo pensaba que era su novio."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Madre mía. Has visto una obra distinta a la mía.",
+   "ko": "세상에. 넌 나랑 다른 연극을 봤구나.",
+   "emotion": "amused",
+   "chunks": [
+    "Madre mía.",
+    "Has visto una obra distinta a la mía."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Pero la actriz es una estrella, eso sí lo vi.",
+   "ko": "근데 그 배우가 스타라는 건, 그건 봤어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Pero la actriz es una estrella,",
+    "eso sí lo vi."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Te interesa el teatro o solo has venido por mí?",
+   "ko": "연극에 관심이 있는 거야, 아니면 나 때문에 온 거야?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Te interesa el teatro o solo has venido por mí?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "**Las dos cosas**. Bueno… más por ti.",
+   "ko": "둘 다. 음… 너 때문인 게 더 커.",
+   "emotion": "shy",
+   "chunks": [
+    "Las dos cosas. Bueno…",
+    "más por ti."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Qué lindo. La próxima vez **te lo cuento antes**.",
+   "ko": "귀엽네. 다음엔 미리 얘기해 줄게.",
+   "emotion": "gentle",
+   "chunks": [
+    "Qué lindo.",
+    "La próxima vez te lo cuento antes."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "O repetimos esta, y **me la explicas** al fondo de la sala.",
+   "ko": "아니면 이걸 한 번 더 보자, 맨 뒷자리에서 네가 설명해 주고.",
+   "emotion": "teasing",
+   "chunks": [
+    "O repetimos esta,",
+    "y me la explicas al fondo de la sala."
+   ],
+   "base": "O repetimos esta, y **me la explicas** al fondo.",
+   "src": "base_edit"
+  }
+ ],
+ "written_by": "c"
+}

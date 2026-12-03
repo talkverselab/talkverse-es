@@ -1,0 +1,221 @@
+{
+ "id": "l3_friends_08",
+ "level": "L3",
+ "theme": "friends",
+ "title": "고향이 그리운 친구와 통화",
+ "scene": "밤, 영상 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "다른 도시로 이사 간 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "os extraño",
+   "def": "me pone triste no veros",
+   "ko": "너희가 그리워"
+  },
+  {
+   "es": "dale tiempo",
+   "def": "espera, las cosas cambian",
+   "ko": "시간을 줘 봐"
+  },
+  {
+   "es": "el nuevo",
+   "def": "la persona que acaba de llegar",
+   "ko": "새로 온 사람"
+  },
+  {
+   "es": "tengo que verlo",
+   "def": "quiero verlo sí o sí",
+   "ko": "꼭 봐야겠다"
+  },
+  {
+   "es": "ya lo verás",
+   "def": "estoy segura de que va a pasar",
+   "ko": "두고 봐"
+  },
+  {
+   "es": "vale la pena",
+   "def": "es bueno aunque cueste",
+   "ko": "그럴 만해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Lucía! Por fin te veo la cara. ¿Cómo va la vida nueva?",
+   "ko": "루시아! 드디어 얼굴 보네. 새 생활은 어때?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Lucía!",
+    "Por fin te veo la cara.",
+    "¿Cómo va la vida nueva?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bien, pero **os extraño** muchísimo a todos.",
+   "ko": "좋아, 근데 너희 모두가 너무 그리워.",
+   "emotion": "sad",
+   "chunks": [
+    "Bien,",
+    "pero os extraño muchísimo a todos."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nosotros también. La casa de Javi no es igual sin ti.",
+   "ko": "우리도 그래. 하비네 집이 너 없으니까 예전 같지 않아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Nosotros también.",
+    "La casa de Javi no es igual sin ti."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Sigue igual de sucia o alguien la ha limpiado?",
+   "ko": "여전히 더러워, 아니면 누가 치웠어?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Sigue igual de sucia o alguien la ha limpiado?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Limpia no ha estado nunca. Eso sería destruir su espíritu.",
+   "ko": "깨끗했던 적은 한 번도 없어. 그러면 그 집의 영혼이 사라지지.",
+   "emotion": "amused",
+   "chunks": [
+    "Limpia no ha estado nunca.",
+    "Eso sería destruir su espíritu."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cuánto me pesa estar tan lejos. Aquí no conozco a nadie.",
+   "ko": "이렇게 멀리 있는 게 얼마나 힘든지. 여기선 아는 사람이 없어.",
+   "emotion": "sad",
+   "chunks": [
+    "Cuánto me pesa estar tan lejos.",
+    "Aquí no conozco a nadie."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dale tiempo. Al principio todos somos **el nuevo**.",
+   "ko": "시간을 줘 봐. 처음엔 누구나 새로 온 사람이야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Dale tiempo.",
+    "Al principio todos somos el nuevo."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya. Tú lo sabes mejor que nadie. ¿Cómo lo hiciste?",
+   "ko": "그래. 그건 네가 누구보다 잘 알지. 넌 어떻게 했어?",
+   "emotion": "gentle",
+   "chunks": [
+    "Ya.",
+    "Tú lo sabes mejor que nadie.",
+    "¿Cómo lo hiciste?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dije que sí a todo. Cenas, clases, hasta un club de teatro.",
+   "ko": "뭐든 좋다고 했어. 저녁 식사, 수업, 연극 동아리까지.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Dije que sí a todo. Cenas, clases,",
+    "hasta un club de teatro."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Tú en un club de teatro? Eso **tengo que verlo**.",
+   "ko": "네가 연극 동아리에? 그건 꼭 봐야겠다.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tú en un club de teatro?",
+    "Eso tengo que verlo."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hay un vídeo. Pero no lo vas a ver nunca.",
+   "ko": "영상이 있어. 근데 넌 절대 못 볼 거야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Hay un vídeo.",
+    "Pero no lo vas a ver nunca."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Javi me lo manda en cinco minutos, **ya lo verás**.",
+   "ko": "하비가 5분 안에 보내 줄걸, 두고 봐.",
+   "emotion": "teasing",
+   "chunks": [
+    "Javi me lo manda en cinco minutos,",
+    "ya lo verás."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Traidor. Bueno, si te hace reír, **vale la pena**.",
+   "ko": "배신자. 뭐, 네가 웃을 수 있다면 그럴 만하지.",
+   "emotion": "gentle",
+   "chunks": [
+    "Traidor. Bueno,",
+    "si te hace reír,",
+    "vale la pena."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ya me río. Gracias. Me hacía mucha falta esta llamada.",
+   "ko": "벌써 웃고 있어. 고마워. 이 통화가 정말 필요했어.",
+   "emotion": "gentle",
+   "chunks": [
+    "Ya me río. Gracias.",
+    "Me hacía mucha falta esta llamada."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "l1_meet_04",
+ "level": "L1",
+ "theme": "meet",
+ "title": "친구의 친구와 인사",
+ "scene": "저녁, 친구 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "친구 루시아의 친구, 느긋한 먹보",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué fuerte",
+   "def": "lo dices cuando algo te parece increíble",
+   "ko": "헐, 대박"
+  },
+  {
+   "es": "tranquilo",
+   "def": "no te preocupes",
+   "ko": "걱정 마, 진정해"
+  },
+  {
+   "es": "tengo hambre",
+   "def": "quiero comer",
+   "ko": "배고파"
+  },
+  {
+   "es": "ya somos amigos",
+   "def": "desde ahora somos amigos",
+   "ko": "이제 우리 친구다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola, soy Javi. ¿Y tú quién eres?",
+   "ko": "안녕, 난 하비. 넌 누구야?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola,",
+    "soy Javi.",
+    "¿Y tú quién eres?"
+   ],
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Soy {name}, amigo de Lucía.",
+   "ko": "난 {name}, 루시아 친구야.",
+   "emotion": "neutral",
+   "chunks": [
+    "Soy {name},",
+    "amigo de Lucía."
+   ],
+   "tl_f": "Soy {name}, amiga de Lucía.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Ah, {name}! Lucía habla mucho de ti.",
+   "ko": "아, {name}! 루시아가 네 얘기 많이 해.",
+   "emotion": "excited",
+   "chunks": [
+    "¡Ah, {name}!",
+    "Lucía habla mucho de ti."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿De mí? ¿Y qué dice?",
+   "ko": "내 얘기? 뭐라고 하는데?",
+   "emotion": "worried",
+   "chunks": [
+    "¿De mí?",
+    "¿Y qué dice?"
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Que comes mucho. Como yo.",
+   "ko": "많이 먹는대. 나처럼.",
+   "emotion": "teasing",
+   "chunks": [
+    "Que comes mucho.",
+    "Como yo."
+   ],
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "**¡Qué fuerte!** No es verdad.",
+   "ko": "헐! 그거 아니야.",
+   "emotion": "surprised",
+   "chunks": [
+    "¡Qué fuerte!",
+    "No es verdad."
+   ],
+   "hook": true,
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**Tranquilo**. Aquí hay comida para todos.",
+   "ko": "걱정 마. 여기 음식 다 같이 먹고도 남아.",
+   "emotion": "amused",
+   "chunks": [
+    "Tranquilo.",
+    "Aquí hay comida para todos."
+   ],
+   "tl_f": "**Tranquila**. Aquí hay comida para todos.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… **tengo hambre**, la verdad.",
+   "ko": "음… 사실 배고프긴 해.",
+   "emotion": "shy",
+   "chunks": [
+    "Bueno…",
+    "tengo hambre,",
+    "la verdad."
+   ],
+   "dict": true,
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Ves? **Ya somos amigos**.",
+   "ko": "봐. 우리 벌써 친구네.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Ves?",
+    "Ya somos amigos."
+   ],
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}
