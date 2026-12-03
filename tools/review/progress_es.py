@@ -170,7 +170,7 @@ lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범
 nogloss = sum(1 for r in W[:CUTS[-1]] if r['status'] == '학습' and r['word'] not in KO); exn = sum(r['status'] != '학습' for r in W[:CUTS[-1]])
 cov = lambda c: sum(FQ[:c]) / TOT * 100
 covp = lambda c: sum(FQ[:c]) / PTOT * 100
-import glob, subprocess
+import glob, os, subprocess
 NV = {l: 0 for l in ('L1', 'L2', 'L3')}; NC = dict(NV); FS = dict(n=0, gemma=0, gemma_edit=0, base=0, base_edit=0)
 for f_ in glob.glob('data/review/newconv/final/*.json'):
     ep_ = json.load(open(f_, encoding='utf-8')); NC[ep_['level']] += 1; NV[ep_['level']] += ep_.get('written_by') == 'cg'
@@ -188,11 +188,17 @@ top_ = [r for r in csv.DictReader(open('assets/data/freq/lang_es_top.csv', encod
 AR = dict(all=len(art_), app=sum(r['word'].lower() in art_ for r in top_), learn=len(lw_), new=sum(w in art_ for w in lw_), scene=len(sc_), scene_ep=len({x['episode'] for x in sc_}))
 REV = json.load(open('assets/data/script_rev.json', encoding='utf-8'))['rev']
 BUILD = json.loads(subprocess.run(['gh', 'run', 'list', '-w', 'Release APK', '-L', '1', '--json', 'number'], capture_output=True, text=True).stdout or '[{"number":"?"}]')[0]['number']
+BD_ = [l.rstrip('\n').split('\t') for l in open(os.path.expanduser('~/talkverse/BUILD_DONE.tsv'), encoding='utf-8')] if os.path.exists(os.path.expanduser('~/talkverse/BUILD_DONE.tsv')) else []
+BD_ = [x for x in BD_ if x and x[0] == 'es']
+INAPP = len([f_ for f_ in glob.glob('assets/data/dialogues/R*/*/l[1-3]_*.json')])
+TOP2 = (f'<p><b>회화: 다 씀 {sum(NC.values())}편</b> — 새 회화 {sum(NC.values())}편 모두 확정, 앱에 {INAPP}편 넣음(옛 회화 {NEP}편과 합쳐 {NEP + INAPP}편)</p>'
+        f'<p><b>빌드: {BD_[-1][1] + " 끝" if BD_ else "아직"}</b>' + (f' — <a href="{BD_[-1][3]}">{BD_[-1][3]}</a>' if BD_ else ' — 만드는 중') + '</p>')
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 STYLE = open('tools/review/progress_style.html', encoding='utf-8').read()
 page = f'''<title>스페인어 절벽구간과 진행률</title>
 {STYLE}<main>
 <header><h1>스페인어 절벽구간과 진행률</h1>
+{TOP2}
 <p class="mut">{now} 기준입니다. 스페인어권에서 만든 영화·드라마 대사만으로 낱말 횟수를 다시 세어(대사 {TOT / 1e4:,.0f}만 낱말, 원형 {len(FQ):,}종) 절벽구간을 새로 끊었습니다. 구간은 이탈리아어와 같은 조건(상위 2,500 원형을 100%로 놓고, L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%)으로 끊었습니다. L4를 낱말 1,200개로 고정하지 않고 언어마다 자료에서 나오는 값을 씁니다. 회화는 {NEP}편, 「자주 쓰는 문장」은 {NL0}문장입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{''.join(drow(l) for l in LV)}</tbody></table></div>
@@ -200,26 +206,26 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 <section><h2>새 회화 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 회화</th><th>새로 쓴 밑글</th><th>밑글 확정</th><th>그중 바꿔쓰기를 거친 편</th><th>앱에 넣음</th></tr></thead><tbody>
 <tr><th>{dot('L0')}L0 문장</th><td>{NL0}문장</td><td>—</td><td>리뷰 없이 게시</td><td>—</td><td>{NL0}</td></tr>
-<tr><th>{dot('L1')}L1</th><td>1편</td><td>45편</td><td>{NC['L1']}/45</td><td>{NV['L1']}</td><td>0</td></tr>
-<tr><th>{dot('L2')}L2</th><td>20편</td><td>45편</td><td>{NC['L2']}/45</td><td>{NV['L2']}</td><td>0</td></tr>
-<tr><th>{dot('L3')}L3</th><td>0편</td><td>40편</td><td>{NC['L3']}/40</td><td>{NV['L3']}</td><td>0</td></tr>
+<tr><th>{dot('L1')}L1</th><td>1편</td><td>45편</td><td>{NC['L1']}/45</td><td>{NV['L1']}</td><td>45</td></tr>
+<tr><th>{dot('L2')}L2</th><td>20편</td><td>45편</td><td>{NC['L2']}/45</td><td>{NV['L2']}</td><td>45</td></tr>
+<tr><th>{dot('L3')}L3</th><td>0편</td><td>40편</td><td>{NC['L3']}/40</td><td>{NV['L3']}</td><td>40</td></tr>
 <tr><th>{dot('L4')}L4</th><td>41편</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 </tbody></table></div>
-<p class="mut" style="margin-top:10px">앱에는 옛 회화 {NEP}편이 옛 다섯 단계 그대로 들어 있습니다. 위의 「앱에 든 회화」는 그 {NEP}편을 새 구간 기준으로 다시 나눈 수입니다. 새 회화 130편은 밑글을 본문으로 확정했습니다. 한 번 더 읽어 어색한 줄 {FS['base_edit']}줄을 직접 고쳤고, 연애 편은 여성 학습자판에서 상대 이름과 성이 드러나는 줄을 맞췄습니다. 먼저 바꿔쓰기 모델을 거친 {sum(NV.values())}편({FS['gemma'] + FS['gemma_edit']}줄)은 그대로 두었습니다. 원어민 검수는 하지 않았고, 사용자 리뷰 뒤에 앱과 서버에 넣습니다.</p></section>
+<p class="mut" style="margin-top:10px">새 회화 130편은 밑글을 본문으로 확정해 앱과 서버에 넣었습니다(12-03). 한 번 더 읽어 어색한 줄 {FS['base_edit']}줄을 직접 고쳤고, 연애 편은 여성 학습자판에서 상대 이름과 성이 드러나는 줄을 맞췄습니다. 먼저 바꿔쓰기 모델을 거친 {sum(NV.values())}편({FS['gemma'] + FS['gemma_edit']}줄)은 그대로 두었습니다. 앱의 단계는 L1~L4 네 단계(46 · 65 · 40 · 41편)입니다. 새 편에는 아직 녹음·장면 그림·낱말 연결·문법 메모가 없고 기기 음성으로 읽습니다. 원어민 검수는 하지 않았습니다.</p></section>
 <section><h2>지금 상태</h2>
 <div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
-<tr><th style="text-align:left">무료 범위</th><td class="tx">L0 문장 전부 · 1단계 19편 중 10편 · 2~5단계 5편씩(회화 30편) · 언어감각 S5까지</td><td class="tx">화면 목록 {UC['n']}개(무료 {UC['free']} · 이용권 {UC['pro']}). 새 회화로 L1~L4를 다시 짤 때 무료 편을 다시 표시</td></tr>
+<tr><th style="text-align:left">무료 범위</th><td class="tx">L0 문장 전부 · 1단계 46편 중 23편 · 2~4단계 5편씩(회화 38편) · 언어감각 S5까지</td><td class="tx">화면 목록 {UC['n']}개(무료 {UC['free']} · 이용권 {UC['pro']}). 전에 무료이던 옛 회화 가운데 4단계 앞 5편만 무료로 남음</td></tr>
 <tr><th style="text-align:left">화면 언어</th><td class="tx">21개(한국어 + 번역 20개). 화면 문구 {UI['n']}개를 20개 언어로 번역해 서버에 올림. 학습 자료 뜻풀이는 영어 {UI['content']:,}문장</td><td class="tx">뜻풀이의 나머지 19개 언어는 결정 전. 번역은 기계 검사만 했고 원어민 검수는 하지 않음</td></tr>
-<tr><th style="text-align:left">음성</th><td class="tx">회화 {AU['need']:,}줄 중 {AU['have']:,}줄 녹음 있음. L0 문장 {NL0}줄과 언어감각 101줄은 기기 음성</td><td class="tx">녹음 대기 368줄(L0 문장 262 · 언어감각 95 · 회화 11). 언어감각 6줄은 원문을 고친 뒤. 녹음을 올리면 빌드 없이 나오도록 앱 연결은 끝남</td></tr>
+<tr><th style="text-align:left">음성</th><td class="tx">회화 {AU['need']:,}줄 중 {AU['have']:,}줄 녹음 있음. L0 문장 {NL0}줄과 언어감각 101줄은 기기 음성</td><td class="tx">녹음 나중에 한꺼번에 만들 줄 3,416개 표시(새 회화 3,048 · L0 문장 262 · 언어감각 95 · 옛 회화 11). 언어감각 6줄은 원문을 고친 뒤. 녹음을 올리면 빌드 없이 나오도록 앱 연결은 끝남</td></tr>
 <tr><th style="text-align:left">낱말 그림</th><td class="tx">서버 그림 {AR['all']:,}장. 앱의 절벽 단어 2,000개 중 {AR['app']:,}개에 그림 있음 · 새 구간 학습 낱말 {AR['learn']:,}개 중 {AR['new']:,}개</td><td class="tx">그림 없는 낱말 {2000 - AR['app']}개(앱 기준). 회화 장면 컷은 {AR['scene_ep']}편 {AR['scene']}장</td></tr>
-<tr><th style="text-align:left">마지막 빌드</th><td class="tx">안드로이드 앱 안 업데이트 빌드 {BUILD}. 서버 원고 rev {REV}</td><td class="tx">무선 설치 페이지용 빌드는 33에서 멈춤(빌드 기계 디스크 여유 부족). iOS는 통합 앱이 담당</td></tr>
+<tr><th style="text-align:left">마지막 빌드</th><td class="tx">빌드 {BUILD}(앱 안 업데이트와 무선 설치 페이지 같은 번호). 서버 원고 rev {REV}</td><td class="tx">화면 문구는 20개 언어 중 4개만 새 번역 원고가 있고 앱에는 아직 옛 번역. iOS는 통합 앱이 담당</td></tr>
 </tbody></table></div>
 <h2 style="margin-top:22px">사용자가 정할 것</h2>
 <div class="tw"><table><thead><tr><th>#</th><th style="text-align:left">무엇</th><th style="text-align:left">지금 해 둔 것</th></tr></thead><tbody>
 <tr><td>1</td><td class="tx">5단계에도 무료 다섯 편을 열어 둘지</td><td class="tx">2~5단계 네 곳에 다섯 편씩 열어 둠(서버 원고만 고치면 바뀜)</td></tr>
 <tr><td>2</td><td class="tx">홈의 L0~L4 차례·새 단어·문법 한 장·달성률 같은 화면을 지금 옛 회화 기준으로 넣을지, 새 회화 리뷰 뒤에 넣을지</td><td class="tx">아직 넣지 않음</td></tr>
 <tr><td>3</td><td class="tx">스페인어에 OPI 메뉴를 넣을지, 언제 넣을지</td><td class="tx">넣지 않음</td></tr>
-<tr><td>4</td><td class="tx">새 회화 130편 리뷰</td><td class="tx">130편 밑글 확정본 저장</td></tr>
+<tr><td>4</td><td class="tx">새 회화 130편을 앱에서 보고 고칠 곳 알려 주기</td><td class="tx">앱에 넣음(빌드 48)</td></tr>
 <tr><td>5</td><td class="tx">스페인(카스티야) 말씨를 그대로 둘지 — 출시국에 멕시코와 남미 9개국이 있음</td><td class="tx">스페인 말씨로 씀</td></tr>
 </tbody></table></div></section>
 <h1 style="margin-top:14px">절벽구간</h1>
