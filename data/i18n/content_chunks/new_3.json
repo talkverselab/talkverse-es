@@ -1,0 +1,3909 @@
+[
+{
+"n": 1,
+"ko": "돌덩이 같네요. 불에 얼마나 올려 뒀어요?",
+"vi": "Parece una piedra. ¿Cuánto tiempo lleva en el fuego?"
+},
+{
+"n": 2,
+"ko": "10분요. 서두르지 말라고 하셨잖아요.",
+"vi": "Diez minutos. Usted dijo que no tuviéramos prisa."
+},
+{
+"n": 3,
+"ko": "서두르지 말랬지, 졸라고는 안 했어요. 그거 꺼요.",
+"vi": "Prisa no, pero tampoco hay que dormirse. Apaga eso."
+},
+{
+"n": 4,
+"ko": "죄송합니다. 집에선 늘 엄마가 요리하셨거든요.",
+"vi": "Lo siento. En mi casa siempre cocinaba mi madre."
+},
+{
+"n": 5,
+"ko": "그럼 여기서 배우면 되죠. 다시. 달걀 두 개, 잘 풀어요.",
+"vi": "Pues aquí vas a aprender. Otra vez. Dos huevos, y bátelos bien."
+},
+{
+"n": 6,
+"ko": "이렇게요? 아니면 더 세게요?",
+"vi": "¿Así? ¿O más fuerte?"
+},
+{
+"n": 7,
+"ko": "힘껏 해요. 돈 떼인 사람처럼.",
+"vi": "Con ganas, hombre. Como si te debieran dinero."
+},
+{
+"n": 8,
+"ko": "네. 이제 감자요. 불은 세게요, 약하게요?",
+"vi": "Vale. Ahora la patata. ¿El fuego alto o bajo?"
+},
+{
+"n": 9,
+"ko": "중간. 그리고 그렇게 자꾸 뒤적이지 마요. 숨 쉬게 놔둬요.",
+"vi": "Medio. Y no la muevas tanto. Déjala respirar."
+},
+{
+"n": 10,
+"ko": "벌써 냄새가 더 좋네요. 이번엔 될 것 같아요.",
+"vi": "Ya huele mejor. Creo que esta vez sí."
+},
+{
+"n": 11,
+"ko": "뒤집어요. 과감하게. 지금!",
+"vi": "Dale la vuelta. Con valor. ¡Ahora!"
+},
+{
+"n": 12,
+"ko": "안 부서지고 뒤집혔어요! 믿을 수가 없어요.",
+"vi": "¡Ha salido entera! No me lo puedo creer."
+},
+{
+"n": 13,
+"ko": "벼룩시장에서 낡은 라디오"
+},
+{
+"n": 14,
+"ko": "일요일 아침, 벼룩시장"
+},
+{
+"n": 15,
+"ko": "고이 잠드소서(돌아가신 분)",
+"vi": "que en paz descanse"
+},
+{
+"n": 16,
+"ko": "얼마에 파세요?",
+"vi": "cuánto pide por ella"
+},
+{
+"n": 17,
+"ko": "좀 비싼 것 같아요",
+"vi": "me parece mucho"
+},
+{
+"n": 18,
+"ko": "마지막 제안이에요",
+"vi": "es mi última oferta"
+},
+{
+"n": 19,
+"ko": "가져갈게요",
+"vi": "me la llevo"
+},
+{
+"n": 20,
+"ko": "공짜로",
+"vi": "sin coste"
+},
+{
+"n": 21,
+"ko": "안녕하세요. 저 오래된 라디오 작동해요?",
+"vi": "Buenos días. ¿Esa radio antigua funciona?"
+},
+{
+"n": 22,
+"ko": "처음 산 날 그대로예요. 돌아가신 우리 할아버지 거였어요.",
+"vi": "Como el primer día. Era de mi abuelo, que en paz descanse."
+},
+{
+"n": 23,
+"ko": "정말 예쁘네요. 얼마에 파세요?",
+"vi": "Es preciosa. ¿Cuánto pide por ella?"
+},
+{
+"n": 24,
+"ko": "60유로요. 사연이 많은 물건이에요.",
+"vi": "Sesenta euros. Es una pieza con mucha historia."
+},
+{
+"n": 25,
+"ko": "60은 좀 비싼 것 같아요. 이쪽에 찍힌 자국이 있네요.",
+"vi": "Sesenta me parece mucho. Tiene un golpe en este lado."
+},
+{
+"n": 26,
+"ko": "그 자국은 우리 할아버지가 응원하던 팀이 이긴 걸 들었을 때 생긴 거예요.",
+"vi": "Ese golpe es de cuando mi abuelo oyó ganar a su equipo."
+},
+{
+"n": 27,
+"ko": "좋은 얘기네요. 그래도 자국은 그대로잖아요. 40은요?",
+"vi": "Buena historia. Pero el golpe sigue ahí. ¿Cuarenta?"
+},
+{
+"n": 28,
+"ko": "40이면 사연은 팔아도 라디오는 못 팔죠.",
+"vi": "Por cuarenta te vendo la historia, pero no la radio."
+},
+{
+"n": 29,
+"ko": "50이요, 그리고 지금 바로 가져갈게요. 이게 마지막 제안이에요.",
+"vi": "Cincuenta, y me la llevo ahora mismo. Es mi última oferta."
+},
+{
+"n": 30,
+"ko": "55에 건전지를 그냥 줄게요.",
+"vi": "Cincuenta y cinco, y te regalo las pilas."
+},
+{
+"n": 31,
+"ko": "좋아요. 계산하기 전에 한번 틀어 봐도 돼요?",
+"vi": "Hecho. ¿Puedo probarla antes de pagar?"
+},
+{
+"n": 32,
+"ko": "그럼요. 들어 봐요… 봐요. 오케스트라 같은 소리가 나죠.",
+"vi": "Claro. Escucha… ¿Ves? Suena como una orquesta."
+},
+{
+"n": 33,
+"ko": "방송이 하나밖에 안 잡혀요. 그것도 중국어로요.",
+"vi": "Solo se oye una emisora. Y en chino."
+},
+{
+"n": 34,
+"ko": "더 좋죠. 다른 언어도 배우잖아요. 공짜로.",
+"vi": "Mejor. Así aprendes otro idioma. Sin coste."
+},
+{
+"n": 35,
+"ko": "미술관에서 그림 앞"
+},
+{
+"n": 36,
+"ko": "오후, 미술관"
+},
+{
+"n": 37,
+"ko": "차분히",
+"vi": "con calma"
+},
+{
+"n": 38,
+"ko": "네가 지어낸 거야",
+"vi": "te lo has inventado"
+},
+{
+"n": 39,
+"ko": "얼마나 남았어?",
+"vi": "cuánto falta"
+},
+{
+"n": 40,
+"ko": "나한테 뭔가 말을 걸어",
+"vi": "me dice algo"
+},
+{
+"n": 41,
+"ko": "방금 이해했어",
+"vi": "acabas de entenderlo"
+},
+{
+"n": 42,
+"ko": "마음 편히",
+"vi": "con la conciencia tranquila"
+},
+{
+"n": 43,
+"ko": "이 그림 좀 봐. 정말 멋지지 않아?",
+"vi": "Mira este cuadro. ¿No te parece maravilloso?"
+},
+{
+"n": 44,
+"ko": "솔직히 내 눈엔 선 세 개랑 얼룩 하나만 보여.",
+"vi": "Sinceramente, veo tres líneas y una mancha."
+},
+{
+"n": 45,
+"ko": "차분히 봐야 해. 조금 뒤로 물러서 봐.",
+"vi": "Es que hay que mirarlo con calma. Aléjate un poco."
+},
+{
+"n": 46,
+"ko": "그래… 여기서 봐도 여전히 선 세 개야.",
+"vi": "Vale… Desde aquí siguen siendo tres líneas."
+},
+{
+"n": 47,
+"ko": "화가는 현대 생활의 공허함을 보여 주려고 했어.",
+"vi": "El artista quería mostrar el vacío de la vida moderna."
+},
+{
+"n": 48,
+"ko": "그거 어디 쓰여 있어, 아니면 네가 지어낸 거야?",
+"vi": "¿Eso lo pone en algún sitio, o te lo has inventado?"
+},
+{
+"n": 49,
+"ko": "옆에 있는 설명에 쓰여 있어. 근데 나도 그렇게 느껴져.",
+"vi": "Lo pone en la nota de al lado. Pero yo también lo siento."
+},
+{
+"n": 50,
+"ko": "난 배고픔이 느껴져. 출구까지 얼마나 남았어?",
+"vi": "Yo siento hambre. ¿Cuánto falta para la salida?"
+},
+{
+"n": 51,
+"ko": "넌 정말 감성이 없구나. 예술은 시간이 필요해.",
+"vi": "Qué poco espíritu tienes. El arte necesita tiempo."
+},
+{
+"n": 52,
+"ko": "잠깐. 저건 마음에 든다. 달 아래 강아지 그림.",
+"vi": "Espera. Ese sí me gusta. El del perro bajo la luna."
+},
+{
+"n": 53,
+"ko": "그건 이 전시실에서 제일 단순한 그림인데.",
+"vi": "Ese es el más sencillo de toda la sala."
+},
+{
+"n": 54,
+"ko": "그래서 좋아. 설명을 안 읽어도 이해돼. 나한테 뭔가 말을 걸어.",
+"vi": "Por eso. Lo entiendo sin leer la nota. Me dice algo."
+},
+{
+"n": 55,
+"ko": "그게 바로 예술이야. 넌 방금 그걸 이해한 거야.",
+"vi": "Pues eso es exactamente el arte. Acabas de entenderlo."
+},
+{
+"n": 56,
+"ko": "그래? 그럼 이제 마음 편히 밥 먹으러 가도 되겠네.",
+"vi": "¿Sí? Entonces ya puedo ir a comer con la conciencia tranquila."
+},
+{
+"n": 57,
+"ko": "깜짝 생일 파티 준비"
+},
+{
+"n": 58,
+"ko": "전혀 몰라",
+"vi": "no tiene ni idea"
+},
+{
+"n": 59,
+"ko": "네가 ~를 맡아",
+"vi": "te encargas de"
+},
+{
+"n": 60,
+"ko": "1분도 일찍은 안 돼",
+"vi": "ni un minuto antes"
+},
+{
+"n": 61,
+"ko": "~하는 동안은",
+"vi": "mientras"
+},
+{
+"n": 62,
+"ko": "행운을 빌어",
+"vi": "cruza los dedos"
+},
+{
+"n": 63,
+"ko": "실수하지 마",
+"vi": "no metas la pata"
+},
+{
+"n": 64,
+"ko": "자, 다시 확인하자. 토요일이 하비 생일이야.",
+"vi": "A ver, repasamos. El sábado es el cumpleaños de Javi."
+},
+{
+"n": 65,
+"ko": "응. 걔는 파티에 대해 전혀 몰라.",
+"vi": "Sí. Y él no tiene ni idea de la fiesta."
+},
+{
+"n": 66,
+"ko": "완벽해. 음식은 내가 준비할게. 넌 걔를 데려오는 걸 맡아.",
+"vi": "Perfecto. Yo organizo la comida. Tú te encargas de traerlo."
+},
+{
+"n": 67,
+"ko": "어떻게 설득해? 걔 토요일엔 집 밖에 안 나오잖아.",
+"vi": "¿Y cómo lo convenzo? No sale de casa los sábados."
+},
+{
+"n": 68,
+"ko": "뭐든 지어내. 우리 집에서 경기 본다고 해.",
+"vi": "Invéntate algo. Dile que hay un partido en mi casa."
+},
+{
+"n": 69,
+"ko": "그건 통하겠다. 몇 시에 데려가?",
+"vi": "Eso funciona. ¿A qué hora lo llevo?"
+},
+{
+"n": 70,
+"ko": "아홉 시 정각. 1분도 일찍은 안 돼.",
+"vi": "A las nueve en punto. Ni un minuto antes."
+},
+{
+"n": 71,
+"ko": "알았어. 걔가 눈치채면?",
+"vi": "Entendido. ¿Y si sospecha algo?"
+},
+{
+"n": 72,
+"ko": "하비는 눈앞에 음식만 있으면 아무것도 의심 안 해.",
+"vi": "Javi no sospecha nada mientras haya comida delante."
+},
+{
+"n": 73,
+"ko": "그것도 맞네. 케이크는 누가 사?",
+"vi": "También es verdad. ¿Quién compra la tarta?"
+},
+{
+"n": 74,
+"ko": "마르타가. 뭐, 그렇게 말하긴 했어. 행운을 빌어.",
+"vi": "Marta. Bueno, eso dijo. Cruza los dedos."
+},
+{
+"n": 75,
+"ko": "루시아… 하비가 지금 나한테 전화하고 있어.",
+"vi": "Lucía… Javi me está llamando ahora mismo."
+},
+{
+"n": 76,
+"ko": "받아! 그리고 제발, 실수하지 마.",
+"vi": "¡Cógelo! Y, por favor, no metas la pata."
+},
+{
+"n": 77,
+"ko": "친구에게 솔직한 조언"
+},
+{
+"n": 78,
+"ko": "저녁, 바"
+},
+{
+"n": 79,
+"ko": "진심이야",
+"vi": "va en serio"
+},
+{
+"n": 80,
+"ko": "모자라",
+"vi": "me falta"
+},
+{
+"n": 81,
+"ko": "그러라고 네가 있는 거지",
+"vi": "para eso estás"
+},
+{
+"n": 82,
+"ko": "다 생각해 뒀어",
+"vi": "está todo pensado"
+},
+{
+"n": 83,
+"ko": "그게 문제야",
+"vi": "ahí está el problema"
+},
+{
+"n": 84,
+"ko": "사업 아이디어가 있어. 이번엔 진짜야.",
+"vi": "Tengo una idea de negocio. Esta vez va en serio."
+},
+{
+"n": 85,
+"ko": "지난번에도 똑같이 말했잖아. 뭔데?",
+"vi": "La última vez dijiste lo mismo. ¿Cuál es?"
+},
+{
+"n": 86,
+"ko": "빵에 이것저것 얹은 것만 파는 바.",
+"vi": "Un bar donde solo se sirve pan con cosas."
+},
+{
+"n": 87,
+"ko": "하비, 그거 이미 있어. 골목마다 하나씩 있어.",
+"vi": "Javi, eso ya existe. Hay uno en cada calle."
+},
+{
+"n": 88,
+"ko": "근데 내 건 밤에 열어. 늦게 퇴근하는 사람들을 위해서.",
+"vi": "Pero el mío abre de noche. Para la gente que sale del trabajo tarde."
+},
+{
+"n": 89,
+"ko": "그래, 그건 다르네. 돈은?",
+"vi": "Vale, eso es distinto. ¿Y el dinero?"
+},
+{
+"n": 90,
+"ko": "그게 문제야. 거의 다 모자라.",
+"vi": "Ahí está el problema. Me falta casi todo."
+},
+{
+"n": 91,
+"ko": "진짜 내 의견을 듣고 싶어, 아니면 응원해 주길 바라?",
+"vi": "¿Quieres mi opinión de verdad, o prefieres que te anime?"
+},
+{
+"n": 92,
+"ko": "진짜 의견. 그러라고 네가 있는 거지.",
+"vi": "La verdad. Para eso estás."
+},
+{
+"n": 93,
+"ko": "아이디어는 나쁘지 않아. 근데 넌 열두 시 전에 못 일어나잖아.",
+"vi": "La idea no es mala. Pero tú no te levantas antes de las doce."
+},
+{
+"n": 94,
+"ko": "그래서 밤에 여는 거지! 다 생각해 둔 거야.",
+"vi": "¡Por eso abre de noche! Está todo pensado."
+},
+{
+"n": 95,
+"ko": "말이 된다는 건 인정해야겠네.",
+"vi": "Tengo que reconocer que tiene sentido."
+},
+{
+"n": 96,
+"ko": "봐. 그럼 넌 얼마 낼래?",
+"vi": "¿Ves? Entonces, ¿cuánto pones tú?"
+},
+{
+"n": 97,
+"ko": "귀신이 나온다는 집"
+},
+{
+"n": 98,
+"ko": "밤, 셰어하우스 거실"
+},
+{
+"n": 99,
+"ko": "다시 가서 자",
+"vi": "vuelve a la cama"
+},
+{
+"n": 100,
+"ko": "진지하게 말하는 거야",
+"vi": "te lo digo en serio"
+},
+{
+"n": 101,
+"ko": "안 웃겨",
+"vi": "no tiene gracia"
+},
+{
+"n": 102,
+"ko": "너한텐 아무 짓도 못 해",
+"vi": "no te pueden hacer nada"
+},
+{
+"n": 103,
+"ko": "수수께끼 해결",
+"vi": "misterio resuelto"
+},
+{
+"n": 104,
+"ko": "바람이겠지",
+"vi": "será el viento"
+},
+{
+"n": 105,
+"ko": "{name}, 깨어 있어? 복도에서 무슨 소리가 났어.",
+"vi": "{name}, ¿estás despierto? He oído algo en el pasillo."
+},
+{
+"n": 106,
+"ko": "바람이겠지. 다시 가서 자.",
+"vi": "Será el viento. Vuelve a la cama."
+},
+{
+"n": 107,
+"ko": "바람은 문을 안 열어. 진지하게 말하는 거야.",
+"vi": "El viento no abre puertas. Te lo digo en serio."
+},
+{
+"n": 108,
+"ko": "디에고, 오래된 집이잖아. 뭐든 소리가 나.",
+"vi": "Diego, es una casa antigua. Todo hace ruido."
+},
+{
+"n": 109,
+"ko": "옆집 아주머니가 그러는데 여기 살던 선생님이 사라졌대.",
+"vi": "La vecina dice que aquí vivía un maestro que desapareció."
+},
+{
+"n": 110,
+"ko": "그 아주머니는 네가 노래 잘한다고도 하시잖아.",
+"vi": "La vecina también dice que tú cantas bien."
+},
+{
+"n": 111,
+"ko": "안 웃겨. 들어 봐… 들려?",
+"vi": "No tiene gracia. Escucha… ¿Lo oyes?"
+},
+{
+"n": 112,
+"ko": "… 그래. 그건 나도 들었어. 부엌에서 나는 소리야.",
+"vi": "… Vale. Eso sí lo he oído. Viene de la cocina."
+},
+{
+"n": 113,
+"ko": "같이 갈까? 내가 불 들게. 네가 앞장서.",
+"vi": "¿Vamos juntos? Yo llevo la luz. Tú vas delante."
+},
+{
+"n": 114,
+"ko": "왜 내가 앞장서?",
+"vi": "¿Y por qué voy yo delante?"
+},
+{
+"n": 115,
+"ko": "넌 귀신 안 믿잖아. 너한텐 아무 짓도 못 해.",
+"vi": "Porque tú no crees en fantasmas. No te pueden hacer nada."
+},
+{
+"n": 116,
+"ko": "무슨 논리가 그래… 잠깐. 저것 좀 봐.",
+"vi": "Qué lógica más rara… Espera. Mira eso."
+},
+{
+"n": 117,
+"ko": "옆집 고양이잖아! 내 저녁을 먹고 있어!",
+"vi": "¡El gato de la vecina! ¡Se está comiendo mi cena!"
+},
+{
+"n": 118,
+"ko": "수수께끼 해결. 잘 자, 디에고.",
+"vi": "Misterio resuelto. Buenas noches, Diego."
+},
+{
+"n": 119,
+"ko": "친구가 약속을 또 취소"
+},
+{
+"n": 120,
+"ko": "갑자기 생겼어",
+"vi": "me ha salido"
+},
+{
+"n": 121,
+"ko": "막판에",
+"vi": "a última hora"
+},
+{
+"n": 122,
+"ko": "어떻게 그런 말을 해",
+"vi": "cómo dices eso"
+},
+{
+"n": 123,
+"ko": "그렇게 안 보여",
+"vi": "no lo parece"
+},
+{
+"n": 124,
+"ko": "10분만 줘",
+"vi": "dame diez minutos"
+},
+{
+"n": 125,
+"ko": "한 번쯤은",
+"vi": "por una vez"
+},
+{
+"n": 126,
+"ko": "{name}, 날 죽이진 마. 오늘도 못 만나겠어.",
+"vi": "{name}, no me mates. Hoy tampoco puedo quedar."
+},
+{
+"n": 127,
+"ko": "또? 이번 달에만 세 번째야, 루시아.",
+"vi": "¿Otra vez? Es la tercera vez este mes, Lucía."
+},
+{
+"n": 128,
+"ko": "알아, 알아. 막판에 회의가 생겼어.",
+"vi": "Lo sé, lo sé. Me ha salido una reunión a última hora."
+},
+{
+"n": 129,
+"ko": "넌 맨날 뭐가 생기더라. 날 피하는 것 같다는 생각이 들기 시작했어.",
+"vi": "Siempre te sale algo. Empiezo a pensar que me evitas."
+},
+{
+"n": 130,
+"ko": "어떻게 그런 말을 해? 넌 내가 제일 보고 싶은 사람이야.",
+"vi": "¿Cómo dices eso? Eres la persona que más quiero ver."
+},
+{
+"n": 131,
+"ko": "근데 그렇게 안 보여. 표를 일주일째 들고 있어.",
+"vi": "Pues no lo parece. Llevo una semana con las entradas."
+},
+{
+"n": 132,
+"ko": "무슨 표?",
+"vi": "¿Qué entradas?"
+},
+{
+"n": 133,
+"ko": "연극 표. 깜짝 선물이었어. 이젠 상관없어.",
+"vi": "Las del teatro. Era una sorpresa. Ya no importa."
+},
+{
+"n": 134,
+"ko": "잠깐, 잠깐. 오늘 거야? 몇 시?",
+"vi": "Espera, espera. ¿Para hoy? ¿A qué hora?"
+},
+{
+"n": 135,
+"ko": "여덟 시. 근데 걱정 마, 하비한테 말할게.",
+"vi": "A las ocho. Pero tranquila, se lo digo a Javi."
+},
+{
+"n": 136,
+"ko": "꿈도 꾸지 마! 하비는 극장에서 자. 10분만 줘.",
+"vi": "¡Ni se te ocurra! Javi se duerme en el teatro. Dame diez minutos."
+},
+{
+"n": 137,
+"ko": "회의는?",
+"vi": "¿Y la reunión?"
+},
+{
+"n": 138,
+"ko": "팀장 혼자 하라 그래. 한 번쯤은 그 사람이 일해야지.",
+"vi": "Que la haga mi jefe solo. Por una vez, que trabaje él."
+},
+{
+"n": 139,
+"ko": "고향 음식이 그리운 날"
+},
+{
+"n": 140,
+"ko": "~가 그리워",
+"vi": "echo de menos"
+},
+{
+"n": 141,
+"ko": "네가 시켜",
+"vi": "tú mandas"
+},
+{
+"n": 142,
+"ko": "좋아하실 거야",
+"vi": "le hace ilusión"
+},
+{
+"n": 143,
+"ko": "대충 해 보자",
+"vi": "improvisamos"
+},
+{
+"n": 144,
+"ko": "벌써 기분이 나아졌어",
+"vi": "ya me siento mejor"
+},
+{
+"n": 145,
+"ko": "그러라고 있는 거야",
+"vi": "para eso están"
+},
+{
+"n": 146,
+"ko": "표정이 왜 그래. 안 좋은 소식 들었어?",
+"vi": "Qué cara. ¿Te han dado una mala noticia?"
+},
+{
+"n": 147,
+"ko": "아니. 그냥 오늘은 집이 그립네.",
+"vi": "No. Es que hoy echo de menos mi casa."
+},
+{
+"n": 148,
+"ko": "당연하지. 뭐가 제일 그리워?",
+"vi": "Es normal. ¿Qué es lo que más extrañas?"
+},
+{
+"n": 149,
+"ko": "엄마 음식. 그리고 다 같이 저녁 먹던 거.",
+"vi": "La comida de mi madre. Y cenar todos juntos."
+},
+{
+"n": 150,
+"ko": "저녁은 우리가 어떻게 해 볼 수 있지. 어머니가 뭘 해 주셨는데?",
+"vi": "Pues la cena la podemos arreglar. ¿Qué cocinaba tu madre?"
+},
+{
+"n": 151,
+"ko": "고기랑 채소가 들어간 국. 몇 시간씩 걸렸어.",
+"vi": "Una sopa con carne y verduras. Tardaba horas."
+},
+{
+"n": 152,
+"ko": "고기도 있고 시간도 있어. 네가 시켜, 내가 썰게.",
+"vi": "Tengo carne y tengo tiempo. Tú mandas, yo corto."
+},
+{
+"n": 153,
+"ko": "진짜? 어떻게 만드는지 잘 기억이 안 나.",
+"vi": "¿En serio? No me acuerdo bien de cómo se hace."
+},
+{
+"n": 154,
+"ko": "어머니한테 전화해. 분명 좋아하실 거야.",
+"vi": "Llama a tu madre. Seguro que le hace ilusión."
+},
+{
+"n": 155,
+"ko": "거긴 지금 새벽 세 시야.",
+"vi": "Son las tres de la mañana allí."
+},
+{
+"n": 156,
+"ko": "저런. 그럼 대충 해 보자. 내 밥보다 맛없게 나올 순 없어.",
+"vi": "Vaya. Entonces improvisamos. Peor que mi arroz no puede salir."
+},
+{
+"n": 157,
+"ko": "그건 맞아. 고마워, 디에고. 벌써 기분이 나아졌어.",
+"vi": "Eso es verdad. Gracias, Diego. Ya me siento mejor."
+},
+{
+"n": 158,
+"ko": "룸메이트가 그러라고 있는 거지. 칼 좀 줘.",
+"vi": "Para eso están los compañeros de piso. Pásame el cuchillo."
+},
+{
+"n": 159,
+"ko": "대청소하는 날"
+},
+{
+"n": 160,
+"ko": "토요일 아침, 셰어하우스"
+},
+{
+"n": 161,
+"ko": "꼴이 말이 아니야",
+"vi": "da pena"
+},
+{
+"n": 162,
+"ko": "인정할게",
+"vi": "lo reconozco"
+},
+{
+"n": 163,
+"ko": "그걸로 퉁치자",
+"vi": "estamos en paz"
+},
+{
+"n": 164,
+"ko": "불공평해",
+"vi": "no es justo"
+},
+{
+"n": 165,
+"ko": "내가 살게",
+"vi": "invito yo"
+},
+{
+"n": 166,
+"ko": "오늘은 ~하는 날이야",
+"vi": "hoy toca"
+},
+{
+"n": 167,
+"ko": "디에고, 오늘 청소하는 날이야. 거실 꼴이 말이 아니야.",
+"vi": "Diego, hoy toca limpiar. La sala da pena."
+},
+{
+"n": 168,
+"ko": "오늘? 하루 종일 소파에 있으려고 했는데.",
+"vi": "¿Hoy? Pensaba pasar el día entero en el sofá."
+},
+{
+"n": 169,
+"ko": "바닥에 네 옷이 산더미야.",
+"vi": "Hay un montón de ropa tuya en el suelo."
+},
+{
+"n": 170,
+"ko": "산더미가 아니야. 체계지. 뭐가 어디 있는지 다 알아.",
+"vi": "No es un montón. Es un sistema. Sé dónde está cada cosa."
+},
+{
+"n": 171,
+"ko": "그래. 그럼 초록색 뭔가로 가득한 커피 머신은?",
+"vi": "Ya. ¿Y la máquina de café, llena de algo verde?"
+},
+{
+"n": 172,
+"ko": "그건 나도 좀 역겹긴 해, 인정할게.",
+"vi": "Eso sí me da un poco de asco, lo reconozco."
+},
+{
+"n": 173,
+"ko": "자, 난 부엌을 정리할게. 넌 거실이랑 욕실.",
+"vi": "Mira, yo ordeno la cocina. Tú, la sala y el baño."
+},
+{
+"n": 174,
+"ko": "욕실도? 불공평해. 뜨거운 물은 네가 다 쓰잖아.",
+"vi": "¿El baño también? No es justo. El agua caliente la gastas tú."
+},
+{
+"n": 175,
+"ko": "넌 밤새 불을 켜 놓잖아. 그걸로 퉁치자.",
+"vi": "Y tú dejas la luz encendida toda la noche. Estamos en paz."
+},
+{
+"n": 176,
+"ko": "알았어, 알았어. 음악 끄고 시작할게. 이건 어디에 걸어?",
+"vi": "Vale, vale. Apago la música y empiezo. ¿Dónde cuelgo esto?"
+},
+{
+"n": 177,
+"ko": "네 옷장에. 네 방에 있는 그 텅 빈 가구 말이야.",
+"vi": "En tu armario. Ese mueble vacío que tienes en la habitación."
+},
+{
+"n": 178,
+"ko": "재밌기도 하네. 두 시 전에 끝내면 점심은 내가 살게.",
+"vi": "Qué gracioso. Si terminamos antes de las dos, invito yo a comer."
+},
+{
+"n": 179,
+"ko": "콜. 네가 이렇게 빨리 움직이는 건 처음 본다.",
+"vi": "Trato hecho. Nunca te he visto arrancar tan rápido."
+},
+{
+"n": 180,
+"ko": "동네 축구 경기 뒤"
+},
+{
+"n": 181,
+"ko": "저녁, 운동장 벤치"
+},
+{
+"n": 182,
+"ko": "울 뻔했어",
+"vi": "casi lloro"
+},
+{
+"n": 183,
+"ko": "겸손 떨지 마",
+"vi": "no seas modesto"
+},
+{
+"n": 184,
+"ko": "널 못 이겼어",
+"vi": "no pudo contigo"
+},
+{
+"n": 185,
+"ko": "얼굴 빨개진다",
+"vi": "me pongo rojo"
+},
+{
+"n": 186,
+"ko": "행운을 빌어 줘",
+"vi": "deséame suerte"
+},
+{
+"n": 187,
+"ko": "~보다 더해",
+"vi": "es peor que"
+},
+{
+"n": 188,
+"ko": "대단한 경기였어! 네가 그 공을 막았을 때 울 뻔했어.",
+"vi": "¡Qué partido! Cuando paraste esa pelota, casi lloro."
+},
+{
+"n": 189,
+"ko": "순전히 운이었어. 눈을 감고 손을 내밀었을 뿐이야.",
+"vi": "Fue pura suerte. Cerré los ojos y puse las manos."
+},
+{
+"n": 190,
+"ko": "겸손 떨지 마. 관중 전체가 소리를 질렀어.",
+"vi": "No seas modesto. El público entero daba gritos."
+},
+{
+"n": 191,
+"ko": "걔네 공격이 엄청 셌어. 사방에서 몰아쳤다고.",
+"vi": "Su ataque era muy fuerte. Nos atacaban por todos lados."
+},
+{
+"n": 192,
+"ko": "그리고 적 1호, 그 키 큰 애는 널 못 이겼지.",
+"vi": "Y el enemigo número uno, ese alto, no pudo contigo."
+},
+{
+"n": 193,
+"ko": "걔는 무서웠어. 근데 겁쟁이처럼 보이긴 싫었어.",
+"vi": "Ese me daba miedo. Pero no quería parecer un cobarde."
+},
+{
+"n": 194,
+"ko": "브라보. 오늘의 영광은 네 거야, 하비.",
+"vi": "Bravo. Hoy la gloria es tuya, Javi."
+},
+{
+"n": 195,
+"ko": "그만해, 얼굴 빨개진다. 뭐 때문에 내가 잘할 수밖에 없었는지 알아?",
+"vi": "Basta, que me pongo rojo. ¿Sabes qué me obligó a jugar bien?"
+},
+{
+"n": 196,
+"ko": "동네의 명예?",
+"vi": "¿El honor del barrio?"
+},
+{
+"n": 197,
+"ko": "아니. 공원의 그 여자애가 보고 있었어. 물러설 수가 없었지.",
+"vi": "No. La chica del parque estaba mirando. No podía retirarme."
+},
+{
+"n": 198,
+"ko": "이제 다 이해된다! 걔랑 얘기는 해 봤어?",
+"vi": "¡Ahora lo entiendo todo! ¿Y has hablado con ella?"
+},
+{
+"n": 199,
+"ko": "그건 아직 내 마음대로 안 돼. 공은 되는데, 말은 안 돼.",
+"vi": "Todavía no controlo eso. Las pelotas sí; las palabras, no."
+},
+{
+"n": 200,
+"ko": "그럼 잘 봐. 출구에서 널 기다리고 있어. 지금 가.",
+"vi": "Pues atiende: te está esperando en la salida. Ve ahora."
+},
+{
+"n": 201,
+"ko": "진짜네… 행운을 빌어 줘. 이건 경기보다 더 떨려.",
+"vi": "Es verdad… Deséame suerte. Esto es peor que el partido."
+},
+{
+"n": 202,
+"ko": "고향이 그리운 친구와 통화"
+},
+{
+"n": 203,
+"ko": "밤, 영상 통화"
+},
+{
+"n": 204,
+"ko": "너희가 그리워",
+"vi": "os extraño"
+},
+{
+"n": 205,
+"ko": "시간을 줘 봐",
+"vi": "dale tiempo"
+},
+{
+"n": 206,
+"ko": "새로 온 사람",
+"vi": "el nuevo"
+},
+{
+"n": 207,
+"ko": "꼭 봐야겠다",
+"vi": "tengo que verlo"
+},
+{
+"n": 208,
+"ko": "두고 봐",
+"vi": "ya lo verás"
+},
+{
+"n": 209,
+"ko": "루시아! 드디어 얼굴 보네. 새 생활은 어때?",
+"vi": "¡Lucía! Por fin te veo la cara. ¿Cómo va la vida nueva?"
+},
+{
+"n": 210,
+"ko": "좋아, 근데 너희 모두가 너무 그리워.",
+"vi": "Bien, pero os extraño muchísimo a todos."
+},
+{
+"n": 211,
+"ko": "우리도 그래. 하비네 집이 너 없으니까 예전 같지 않아.",
+"vi": "Nosotros también. La casa de Javi no es igual sin ti."
+},
+{
+"n": 212,
+"ko": "여전히 더러워, 아니면 누가 치웠어?",
+"vi": "¿Sigue igual de sucia o alguien la ha limpiado?"
+},
+{
+"n": 213,
+"ko": "깨끗했던 적은 한 번도 없어. 그러면 그 집의 영혼이 사라지지.",
+"vi": "Limpia no ha estado nunca. Eso sería destruir su espíritu."
+},
+{
+"n": 214,
+"ko": "이렇게 멀리 있는 게 얼마나 힘든지. 여기선 아는 사람이 없어.",
+"vi": "Cuánto me pesa estar tan lejos. Aquí no conozco a nadie."
+},
+{
+"n": 215,
+"ko": "시간을 줘 봐. 처음엔 누구나 새로 온 사람이야.",
+"vi": "Dale tiempo. Al principio todos somos el nuevo."
+},
+{
+"n": 216,
+"ko": "그래. 그건 네가 누구보다 잘 알지. 넌 어떻게 했어?",
+"vi": "Ya. Tú lo sabes mejor que nadie. ¿Cómo lo hiciste?"
+},
+{
+"n": 217,
+"ko": "뭐든 좋다고 했어. 저녁 식사, 수업, 연극 동아리까지.",
+"vi": "Dije que sí a todo. Cenas, clases, hasta un club de teatro."
+},
+{
+"n": 218,
+"ko": "네가 연극 동아리에? 그건 꼭 봐야겠다.",
+"vi": "¿Tú en un club de teatro? Eso tengo que verlo."
+},
+{
+"n": 219,
+"ko": "영상이 있어. 근데 넌 절대 못 볼 거야.",
+"vi": "Hay un vídeo. Pero no lo vas a ver nunca."
+},
+{
+"n": 220,
+"ko": "하비가 5분 안에 보내 줄걸, 두고 봐.",
+"vi": "Javi me lo manda en cinco minutos, ya lo verás."
+},
+{
+"n": 221,
+"ko": "배신자. 뭐, 네가 웃을 수 있다면 그럴 만하지.",
+"vi": "Traidor. Bueno, si te hace reír, vale la pena."
+},
+{
+"n": 222,
+"ko": "벌써 웃고 있어. 고마워. 이 통화가 정말 필요했어.",
+"vi": "Ya me río. Gracias. Me hacía mucha falta esta llamada."
+},
+{
+"n": 223,
+"ko": "군대 이야기하는 삼촌"
+},
+{
+"n": 224,
+"ko": "낮, 친구네 집 식탁"
+},
+{
+"n": 225,
+"ko": "조금 들었어요",
+"vi": "algo me dijo"
+},
+{
+"n": 226,
+"ko": "더 큰소리쳤어",
+"vi": "mandaba más"
+},
+{
+"n": 227,
+"ko": "어떻게 가능해요?",
+"vi": "cómo es posible"
+},
+{
+"n": 228,
+"ko": "말이 돼요",
+"vi": "tiene sentido"
+},
+{
+"n": 229,
+"ko": "잠잠해졌어",
+"vi": "se le pasó"
+},
+{
+"n": 230,
+"ko": "크게 될 거야",
+"vi": "llegará lejos"
+},
+{
+"n": 231,
+"ko": "앉아요. 하비가 내가 군대에 있었다는 얘기 했어요?",
+"vi": "Siéntate, hombre. ¿Javi te ha contado que estuve en el ejército?"
+},
+{
+"n": 232,
+"ko": "조금 들었어요. 장교셨다면서요?",
+"vi": "Algo me dijo. Que era usted oficial, ¿no?"
+},
+{
+"n": 233,
+"ko": "무슨. 취사병이었지. 그래도 대령보다 내가 더 큰소리쳤어요.",
+"vi": "Qué va. Cocinero. Pero mandaba más que el coronel."
+},
+{
+"n": 234,
+"ko": "정말요? 그게 어떻게 가능해요?",
+"vi": "¿En serio? ¿Y eso cómo es posible?"
+},
+{
+"n": 235,
+"ko": "아주 쉽지. 밥을 쥔 사람이 평화를 쥐는 거야.",
+"vi": "Muy fácil. El que controla la comida, controla la paz."
+},
+{
+"n": 236,
+"ko": "말이 되네요. 가장 어려웠던 임무는 뭐였어요?",
+"vi": "Tiene sentido. ¿Y cuál fue su misión más difícil?"
+},
+{
+"n": 237,
+"ko": "달걀 백 개로 이백 명을 먹이는 거.",
+"vi": "Dar de comer a doscientos hombres con cien huevos."
+},
+{
+"n": 238,
+"ko": "해내셨어요?",
+"vi": "¿Y lo consiguió?"
+},
+{
+"n": 239,
+"ko": "수프를 끓였지. 물 많이, 용기 많이, 그리고 운 조금.",
+"vi": "Hice una sopa. Mucha agua, mucho valor y un poco de suerte."
+},
+{
+"n": 240,
+"ko": "아무도 불평 안 했어요?",
+"vi": "¿Y nadie se quejó?"
+},
+{
+"n": 241,
+"ko": "한 명. 한 달 동안 감자 껍질을 벗기게 했지. 그러니까 잠잠해지더군.",
+"vi": "Uno. Lo puse a pelar patatas un mes. Se le pasó."
+},
+{
+"n": 242,
+"ko": "삼촌 음식에 절대 불평하지 말라고 저한테 일깨워 주세요.",
+"vi": "Recuérdeme que nunca me queje de su comida."
+},
+{
+"n": 243,
+"ko": "똑똑한 친구네. 하비, 네 친구는 크게 될 거야.",
+"vi": "Chico listo. Javi, este amigo tuyo llegará lejos."
+},
+{
+"n": 244,
+"ko": "고민을 들어 주는 밤"
+},
+{
+"n": 245,
+"ko": "밤, 옥상"
+},
+{
+"n": 246,
+"ko": "계속 고민 중이야",
+"vi": "dándole vueltas"
+},
+{
+"n": 247,
+"ko": "일어날 수 있는 최악",
+"vi": "lo peor que puede pasar"
+},
+{
+"n": 248,
+"ko": "그래도 괜찮아",
+"vi": "y no pasa nada"
+},
+{
+"n": 249,
+"ko": "생각이 너무 많아",
+"vi": "pienso demasiado"
+},
+{
+"n": 250,
+"ko": "나 잊지 마",
+"vi": "acuérdate de mí"
+},
+{
+"n": 251,
+"ko": "그럴지도",
+"vi": "puede ser"
+},
+{
+"n": 252,
+"ko": "얘기 하나 해도 돼? 며칠째 계속 고민 중이야.",
+"vi": "¿Puedo contarte algo? Llevo días dándole vueltas."
+},
+{
+"n": 253,
+"ko": "당연하지. 그러려고 여기 올라온 거잖아. 말해.",
+"vi": "Claro. Para eso hemos subido aquí. Cuenta."
+},
+{
+"n": 254,
+"ko": "팀을 이끌라는 제안을 받았어. 근데 내가 준비가 안 됐을까 봐 겁나.",
+"vi": "Me han ofrecido dirigir un equipo. Y me da miedo no estar preparada."
+},
+{
+"n": 255,
+"ko": "네가? 넌 우리 휴가도 분 단위로 짜잖아.",
+"vi": "¿Tú? Si organizas hasta nuestras vacaciones minuto a minuto."
+},
+{
+"n": 256,
+"ko": "그건 달라. 여긴 나한테 기대는 사람들이 생기는 거야.",
+"vi": "Eso es distinto. Aquí habría gente que depende de mí."
+},
+{
+"n": 257,
+"ko": "일어날 수 있는 최악이 뭔데?",
+"vi": "¿Y qué es lo peor que puede pasar?"
+},
+{
+"n": 258,
+"ko": "내가 실수하고 그걸 다들 보는 거.",
+"vi": "Que me equivoque y todos lo vean."
+},
+{
+"n": 259,
+"ko": "실수는 할 거야, 분명히. 누구나 그렇듯이. 그래도 괜찮아.",
+"vi": "Te vas a equivocar, seguro. Como todo el mundo. Y no pasa nada."
+},
+{
+"n": 260,
+"ko": "위로하는 방식 한번 독특하다.",
+"vi": "Qué manera de animar tienes."
+},
+{
+"n": 261,
+"ko": "사실이니까. 중요한 건 그다음에 어떻게 수습하느냐야.",
+"vi": "Es que es verdad. Lo importante es cómo lo arreglas después."
+},
+{
+"n": 262,
+"ko": "그럴지도. 우리 엄마는 내가 생각이 너무 많대.",
+"vi": "Puede ser. Mi madre dice que pienso demasiado."
+},
+{
+"n": 263,
+"ko": "너희 어머니는 현명하셔. 언제까지 답해야 해?",
+"vi": "Tu madre es sabia. ¿Cuándo tienes que contestar?"
+},
+{
+"n": 264,
+"ko": "월요일. 하겠다고 말할 것 같아.",
+"vi": "El lunes. Creo que voy a decir que sí."
+},
+{
+"n": 265,
+"ko": "그럴 줄 알았어. 그리고 팀장 되면 나 잊지 마.",
+"vi": "Lo sabía. Y cuando seas jefa, acuérdate de mí."
+},
+{
+"n": 266,
+"ko": "새 집 보러 가기"
+},
+{
+"n": 267,
+"ko": "오후, 셰어하우스 현관"
+},
+{
+"n": 268,
+"ko": "너무 마음에 들어",
+"vi": "me encanta"
+},
+{
+"n": 269,
+"ko": "솔직히",
+"vi": "la verdad"
+},
+{
+"n": 270,
+"ko": "나름 매력 있어",
+"vi": "tiene su gracia"
+},
+{
+"n": 271,
+"ko": "다 포함해서",
+"vi": "con todo incluido"
+},
+{
+"n": 272,
+"ko": "열한 시까지만",
+"vi": "solo hasta las once"
+},
+{
+"n": 273,
+"ko": "내가 할게",
+"vi": "me lo quedo"
+},
+{
+"n": 274,
+"ko": "안녕, 네가 {name}지? 들어와. 집 보여 줄게.",
+"vi": "Hola, tú eres {name}, ¿no? Pasa, pasa. Te enseño el piso."
+},
+{
+"n": 275,
+"ko": "고마워. 동네가 너무 마음에 들어. 뭐든 가깝네.",
+"vi": "Gracias. La zona me encanta. Está todo muy cerca."
+},
+{
+"n": 276,
+"ko": "응, 지하철이 두 블록 거리야. 여기가 방이야.",
+"vi": "Sí, el metro está a dos calles. Esta es la habitación."
+},
+{
+"n": 277,
+"ko": "솔직히 사진보다 작네.",
+"vi": "Es más pequeña que en las fotos, la verdad."
+},
+{
+"n": 278,
+"ko": "사진은 집주인이 찍었어. 상상력이 풍부하시지.",
+"vi": "Las fotos las hizo el dueño. Tiene mucha imaginación."
+},
+{
+"n": 279,
+"ko": "그렇구나. 저 초록색 벽은 뭐야?",
+"vi": "Ya veo. ¿Y esa pared de color verde?"
+},
+{
+"n": 280,
+"ko": "내 아이디어. 마음에 안 들면 칠해도 돼.",
+"vi": "Idea mía. Si no te gusta, se puede pintar."
+},
+{
+"n": 281,
+"ko": "아니, 아니. 나름 매력 있어. 한 달에 얼마야?",
+"vi": "No, no. Tiene su gracia. ¿Cuánto es al mes?"
+},
+{
+"n": 282,
+"ko": "400, 다 포함해서. 전기, 물, 그리고 내 노래까지.",
+"vi": "Cuatrocientos, con todo incluido. Luz, agua y mis canciones."
+},
+{
+"n": 283,
+"ko": "네 노래? 기타 쳐?",
+"vi": "¿Tus canciones? ¿Tocas la guitarra?"
+},
+{
+"n": 284,
+"ko": "매일 밤. 근데 열한 시까지만이야, 약속해.",
+"vi": "Todas las noches. Pero solo hasta las once, lo prometo."
+},
+{
+"n": 285,
+"ko": "그래. 잘 치면 계약할게. 못 쳐도 할 거고.",
+"vi": "Bueno. Si tocas bien, me lo quedo. Si no, también."
+},
+{
+"n": 286,
+"ko": "이웃의 소음 항의"
+},
+{
+"n": 287,
+"ko": "밤, 현관문 앞"
+},
+{
+"n": 288,
+"ko": "실례가 많습니다",
+"vi": "perdone que le moleste"
+},
+{
+"n": 289,
+"ko": "누군지 알겠어요",
+"vi": "ya sé quién es"
+},
+{
+"n": 290,
+"ko": "전적으로 맞는 말씀이에요",
+"vi": "tiene usted toda la razón"
+},
+{
+"n": 291,
+"ko": "감사드려요",
+"vi": "se lo agradezco"
+},
+{
+"n": 292,
+"ko": "개인적인 감정은 아니에요",
+"vi": "no es nada personal"
+},
+{
+"n": 293,
+"ko": "기꺼이 받아들일게요",
+"vi": "acepto encantado"
+},
+{
+"n": 294,
+"ko": "안녕하세요. 이 시간에 실례가 많아요.",
+"vi": "Buenas noches. Perdone que le moleste a estas horas."
+},
+{
+"n": 295,
+"ko": "괜찮습니다, 카르멘 아주머니. 무슨 일 있으세요?",
+"vi": "No se preocupe, Carmen. ¿Ha pasado algo?"
+},
+{
+"n": 296,
+"ko": "음악 때문에요. 우리 거실에서 엄청 크게 들려요.",
+"vi": "Es por la música. Se oye muchísimo desde mi salón."
+},
+{
+"n": 297,
+"ko": "음악요? 저 아무것도 안 틀어 놨는데요.",
+"vi": "¿La música? Pero si yo no tengo nada puesto."
+},
+{
+"n": 298,
+"ko": "그런데 누가 기타를 치고 있어요. 노래도 하고요. 꽤 못 불러요.",
+"vi": "Pues alguien está tocando la guitarra. Y cantando. Bastante mal."
+},
+{
+"n": 299,
+"ko": "아… 누군지 알겠네요. 제 룸메이트예요.",
+"vi": "Ah… Ya sé quién es. Es mi compañero de piso."
+},
+{
+"n": 300,
+"ko": "밤에는 남들처럼 잠 좀 잘 수 없대요?",
+"vi": "¿Y no puede dedicar las noches a dormir, como todo el mundo?"
+},
+{
+"n": 301,
+"ko": "전적으로 맞는 말씀이세요. 지금 바로 얘기할게요.",
+"vi": "Tiene usted toda la razón. Ahora mismo hablo con él."
+},
+{
+"n": 302,
+"ko": "고마워요. 개인적인 감정은 아니에요, 알죠?",
+"vi": "Se lo agradezco. No es nada personal, ¿eh?"
+},
+{
+"n": 303,
+"ko": "알아요. 사실 저도 못 참겠어요.",
+"vi": "Lo sé. De hecho, yo tampoco lo soporto."
+},
+{
+"n": 304,
+"ko": "딱해라. 괜찮으면 우리 집에 올라와요. 케이크 있어요.",
+"vi": "Pobre. Si quiere, suba a mi casa. Tengo bizcocho."
+},
+{
+"n": 305,
+"ko": "기꺼이 갈게요. 그리고 걔한테는 아무 말 안 하는 걸로요.",
+"vi": "Acepto encantado. Y a él no le decimos nada."
+},
+{
+"n": 306,
+"ko": "기차 옆자리 승객"
+},
+{
+"n": 307,
+"ko": "낮, 기차 안"
+},
+{
+"n": 308,
+"ko": "~쯤",
+"vi": "más o menos"
+},
+{
+"n": 309,
+"ko": "저도 그래요",
+"vi": "a mí también me pasa"
+},
+{
+"n": 310,
+"ko": "아주 특별한",
+"vi": "muy especial"
+},
+{
+"n": 311,
+"ko": "내 그럴 줄 알았지",
+"vi": "ya decía yo"
+},
+{
+"n": 312,
+"ko": "내가 말했어요",
+"vi": "se lo dije yo"
+},
+{
+"n": 313,
+"ko": "저기, 젊은이. 이 기차는 직행인가요, 갈아타야 하나요?",
+"vi": "Perdone, joven. ¿Este tren va directo o hay que cambiar?"
+},
+{
+"n": 314,
+"ko": "직행이에요, 할머니. 두 시간쯤 걸려요.",
+"vi": "Va directo, señora. Llegamos en dos horas, más o menos."
+},
+{
+"n": 315,
+"ko": "다행이네. 지난번엔 역에서 길을 잃었거든.",
+"vi": "Menos mal. La última vez me perdí en la estación."
+},
+{
+"n": 316,
+"ko": "저도 그래요. 큰 역은 정말 끔찍해요.",
+"vi": "A mí también me pasa. Las estaciones grandes son terribles."
+},
+{
+"n": 317,
+"ko": "그쪽은 어디 가요? 휴가?",
+"vi": "¿Y usted adónde va? ¿De vacaciones?"
+},
+{
+"n": 318,
+"ko": "친구 보러요. 몇 달째 못 봤거든요.",
+"vi": "A ver a una amiga. Hace meses que no nos vemos."
+},
+{
+"n": 319,
+"ko": "친구라, 응? 친구한테 줄 꽃을 들고 있고.",
+"vi": "Una amiga, ¿eh? Y lleva flores para una amiga."
+},
+{
+"n": 320,
+"ko": "음… 아주 특별한 친구예요.",
+"vi": "Bueno… es una amiga muy especial."
+},
+{
+"n": 321,
+"ko": "내 그럴 줄 알았지. 그 아가씨는 알아요?",
+"vi": "Ya decía yo. ¿Y ella lo sabe?"
+},
+{
+"n": 322,
+"ko": "내 그럴 줄 알았지. 그 청년은 알아요?",
+"vi": "Ya decía yo. ¿Y ella lo sabe?"
+},
+{
+"n": 323,
+"ko": "아직요. 오늘 말하려고요. 용기가 나면요.",
+"vi": "Todavía no. Pensaba decírselo hoy. Si me atrevo."
+},
+{
+"n": 324,
+"ko": "내 말 들어요. 역에서 바로 말해요. 생각이 많아지기 전에.",
+"vi": "Hágame caso: dígaselo en la estación. Antes de pensar demasiado."
+},
+{
+"n": 325,
+"ko": "할아버지가 그렇게 말씀하셨어요?",
+"vi": "¿Así se lo dijo su marido?"
+},
+{
+"n": 326,
+"ko": "아니. 내가 그이한테 말했지. 벌써 50년이네.",
+"vi": "No. Se lo dije yo a él. Cincuenta años ya."
+},
+{
+"n": 327,
+"ko": "파티에서 아는 척하는 사람"
+},
+{
+"n": 328,
+"ko": "밤, 친구 집 파티"
+},
+{
+"n": 329,
+"ko": "우리 아는 사이야?",
+"vi": "nos conocemos"
+},
+{
+"n": 330,
+"ko": "날 다른 사람이랑 헷갈렸어",
+"vi": "me confundes con otra persona"
+},
+{
+"n": 331,
+"ko": "난 기억력이 좋아",
+"vi": "tengo muy buena memoria"
+},
+{
+"n": 332,
+"ko": "실망시켜서 미안",
+"vi": "siento decepcionarte"
+},
+{
+"n": 333,
+"ko": "이왕 이렇게 된 거",
+"vi": "ya que estamos"
+},
+{
+"n": 334,
+"ko": "이야! 오랜만이다! 다 잘 지내?",
+"vi": "¡Hombre! ¡Cuánto tiempo! ¿Cómo va todo?"
+},
+{
+"n": 335,
+"ko": "잘 지내… 미안한데, 우리 아는 사이야?",
+"vi": "Bien, bien… Perdona, ¿nos conocemos?"
+},
+{
+"n": 336,
+"ko": "당연하지! 학교에서. 넌 뒤에 앉았잖아, 긴 머리로.",
+"vi": "¡Claro! Del colegio. Tú te sentabas al fondo, con el pelo largo."
+},
+{
+"n": 337,
+"ko": "날 다른 사람이랑 헷갈린 것 같은데.",
+"vi": "Creo que me confundes con otra persona."
+},
+{
+"n": 338,
+"ko": "아니야. 난 얼굴은 진짜 잘 기억해.",
+"vi": "Qué va. Tengo muy buena memoria para las caras."
+},
+{
+"n": 339,
+"ko": "그게, 난 여기서 학교를 안 다녔어. 이 나라에서 자라지도 않았고.",
+"vi": "Es que yo no fui al colegio aquí. Ni siquiera crecí en este país."
+},
+{
+"n": 340,
+"ko": "진짜? 근데 파블로랑 똑같이 생겼다.",
+"vi": "¿En serio? Pues eres igual que Pablo."
+},
+{
+"n": 341,
+"ko": "진짜? 근데 파울라랑 똑같이 생겼다.",
+"vi": "¿En serio? Pues eres igual que Pablo."
+},
+{
+"n": 342,
+"ko": "난 {name}야. 실망시켜서 미안.",
+"vi": "Me llamo {name}. Siento decepcionarte."
+},
+{
+"n": 343,
+"ko": "창피하다. 5분 동안 내 인생 얘기를 늘어놨네.",
+"vi": "Qué vergüenza. Llevo cinco minutos contándote mi vida."
+},
+{
+"n": 344,
+"ko": "괜찮아. 재미있는 얘기였어. 특히 강아지 얘기.",
+"vi": "Tranquilo. Era una historia interesante. Sobre todo lo del perro."
+},
+{
+"n": 345,
+"ko": "뭐, 이왕 이렇게 된 거… 반가워, {name}. 난 루벤이야.",
+"vi": "Bueno, ya que estamos… encantado, {name}. Soy Rubén."
+},
+{
+"n": 346,
+"ko": "반가워, 루벤. 그래서 강아지는 결국 어떻게 됐어?",
+"vi": "Encantado, Rubén. ¿Y qué pasó al final con el perro?"
+},
+{
+"n": 347,
+"ko": "택시 기사와 수다"
+},
+{
+"n": 348,
+"ko": "밤, 택시 안"
+},
+{
+"n": 349,
+"ko": "급하세요?",
+"vi": "tiene prisa"
+},
+{
+"n": 350,
+"ko": "티가 나요",
+"vi": "eso se nota"
+},
+{
+"n": 351,
+"ko": "틀림없어요, 직빵이에요",
+"vi": "no falla"
+},
+{
+"n": 352,
+"ko": "나쁘지 않은 생각이네요",
+"vi": "no es mala idea"
+},
+{
+"n": 353,
+"ko": "공짜예요",
+"vi": "es gratis"
+},
+{
+"n": 354,
+"ko": "안녕하세요. 마요르 거리로 가 주세요.",
+"vi": "Buenas noches. A la calle Mayor, por favor."
+},
+{
+"n": 355,
+"ko": "바로 갑니다. 급하세요, 아니면 천천히 갈까요?",
+"vi": "Ahora mismo. ¿Tiene prisa o vamos con calma?"
+},
+{
+"n": 356,
+"ko": "천천히요. 오늘 하루가 너무 힘들었어요.",
+"vi": "Con calma. He tenido un día muy pesado."
+},
+{
+"n": 357,
+"ko": "얼굴에 써 있네요. 일이에요, 사랑이에요?",
+"vi": "Eso se nota en la cara. ¿Trabajo o amor?"
+},
+{
+"n": 358,
+"ko": "일이요. 팀장이 5분마다 말을 바꿔요.",
+"vi": "Trabajo. Mi jefe cambia de opinión cada cinco minutos."
+},
+{
+"n": 359,
+"ko": "어이구, 그런 사람 여럿 알죠. 저도 그런 사장 차를 몰았어요.",
+"vi": "Uy, de esos conozco varios. Yo conduje para un director así."
+},
+{
+"n": 360,
+"ko": "어떻게 견디셨어요?",
+"vi": "¿Y cómo lo soportaba?"
+},
+{
+"n": 361,
+"ko": "라디오를 크게 틀었죠. 그게 직빵이에요.",
+"vi": "Ponía la radio muy alta. No falla."
+},
+{
+"n": 362,
+"ko": "사무실에선 라디오를 틀 수가 없어요.",
+"vi": "En la oficina no puedo poner la radio."
+},
+{
+"n": 363,
+"ko": "그럼 조언 하나 드릴게요. 뭐든 네 하고, 하던 대로 하세요.",
+"vi": "Entonces le doy un consejo: diga que sí a todo, y haga lo de siempre."
+},
+{
+"n": 364,
+"ko": "나쁘지 않은 생각이네요. 얼마죠?",
+"vi": "No es mala idea. ¿Cuánto le debo?"
+},
+{
+"n": 365,
+"ko": "12유로요. 조언은 공짜고요.",
+"vi": "Doce euros. El consejo es gratis."
+},
+{
+"n": 366,
+"ko": "친구 가족의 일요일 점심"
+},
+{
+"n": 367,
+"ko": "낮, 친구 부모님 집"
+},
+{
+"n": 368,
+"ko": "축하해야 해요",
+"vi": "hay que celebrarlo"
+},
+{
+"n": 369,
+"ko": "축하드려요",
+"vi": "enhorabuena"
+},
+{
+"n": 370,
+"ko": "사과드릴게요",
+"vi": "le pido disculpas"
+},
+{
+"n": 371,
+"ko": "그 사람을 대신해서",
+"vi": "en su nombre"
+},
+{
+"n": 372,
+"ko": "끝나요",
+"vi": "se acaba"
+},
+{
+"n": 373,
+"ko": "잘 적어 둬",
+"vi": "toma nota"
+},
+{
+"n": 374,
+"ko": "들어와요. 손님은 이 집에서 언제나 반가워요.",
+"vi": "Pasa, pasa. Una visita siempre es un honor en esta casa."
+},
+{
+"n": 375,
+"ko": "초대해 주셔서 감사합니다. 죄송해요, 조금 일찍 왔네요.",
+"vi": "Muchas gracias por invitarme. Perdone, he llegado un poco temprano."
+},
+{
+"n": 376,
+"ko": "더 좋지. 날 좀 도와줘요. 오늘은 동네 신부님까지 오세요.",
+"vi": "Mejor. Así me ayudas. Hoy viene hasta el cura del pueblo."
+},
+{
+"n": 377,
+"ko": "가족 식사가 아주 큰가요?",
+"vi": "¿Es una comida familiar muy grande?"
+},
+{
+"n": 378,
+"ko": "열다섯 명. 큰딸이 임신해서 축하해야 하거든.",
+"vi": "Quince. Mi hija mayor está embarazada y hay que celebrarlo."
+},
+{
+"n": 379,
+"ko": "축하드려요! 몰랐어요. 루시아가 아무 말도 안 했어요.",
+"vi": "¡Enhorabuena! No lo sabía. Lucía no me dijo nada."
+},
+{
+"n": 380,
+"ko": "루시아는 맨날 바쁘지. 엄마한테 전화할 시간도 없대요.",
+"vi": "Lucía está siempre ocupada. No tiene tiempo ni de llamar a su madre."
+},
+{
+"n": 381,
+"ko": "제가 대신 사과드릴게요. 걔가 일을 너무 많이 해요.",
+"vi": "Le pido disculpas en su nombre. Trabaja demasiado."
+},
+{
+"n": 382,
+"ko": "예의도 바르지. 부모님이 어른 공경하는 법을 잘 가르치셨네.",
+"vi": "Qué educado. Tus padres te han enseñado a respetar a los mayores."
+},
+{
+"n": 383,
+"ko": "노력은 하셨죠. 식사는 보통 얼마나 걸려요?",
+"vi": "Lo intentan. ¿Cuánto suele durar la comida?"
+},
+{
+"n": 384,
+"ko": "저녁때까지. 여기선 자유가 문 앞에서 끝나요.",
+"vi": "Hasta la cena. Aquí la libertad se acaba en la puerta."
+},
+{
+"n": 385,
+"ko": "그럼 아침을 안 먹고 오길 잘했네요.",
+"vi": "Entonces he hecho bien en no desayunar."
+},
+{
+"n": 386,
+"ko": "똑똑하네. 잘 적어 둬요. 두 그릇 안 먹는 사람은 다시 못 와요.",
+"vi": "Chico listo. Toma nota: el que no repite, no vuelve."
+},
+{
+"n": 387,
+"ko": "프랑스어 쓰는 관광객 돕기"
+},
+{
+"n": 388,
+"ko": "낮, 시내 광장"
+},
+{
+"n": 389,
+"ko": "서로 통해요",
+"vi": "nos entendemos"
+},
+{
+"n": 390,
+"ko": "걱정 마세요",
+"vi": "no se preocupe"
+},
+{
+"n": 391,
+"ko": "별거 아니에요",
+"vi": "no tiene valor"
+},
+{
+"n": 392,
+"ko": "희망이 돼요",
+"vi": "me da esperanza"
+},
+{
+"n": 393,
+"ko": "이건 해결돼요",
+"vi": "esto se resuelve"
+},
+{
+"n": 394,
+"ko": "조금씩",
+"vi": "poco a poco"
+},
+{
+"n": 395,
+"ko": "실례합니다. 프랑스어 하세요? 제 스페인어가 아주 서툴러서요.",
+"vi": "Perdone. ¿Habla usted francés? Mi español es muy malo."
+},
+{
+"n": 396,
+"ko": "프랑스어는 못 해요. 그래도 걱정 마세요, 천천히 하면 통해요.",
+"vi": "Francés no. Pero tranquilo, nos entendemos despacio."
+},
+{
+"n": 397,
+"ko": "고맙습니다. 중국 식당을 찾고 있어요. \"붉은 돌\"이라는 곳이에요.",
+"vi": "Gracias. Busco un restaurante chino. Se llama \"La Piedra Roja\"."
+},
+{
+"n": 398,
+"ko": "거기 알아요. 근데 한 달 전부터 닫았어요.",
+"vi": "Lo conozco. Pero está cerrado desde hace un mes."
+},
+{
+"n": 399,
+"ko": "안 돼! 일행이랑 연락이 끊겼어요. 거기서 모이기로 했는데.",
+"vi": "¡No! He perdido el contacto con mi grupo. Íbamos a reunirnos allí."
+},
+{
+"n": 400,
+"ko": "걱정 마세요. 누구 전화번호 있으세요?",
+"vi": "No se preocupe. ¿Tiene el número de alguien?"
+},
+{
+"n": 401,
+"ko": "제 전화기가 여기선 안 돼요. 너무 걱정이에요.",
+"vi": "Mi teléfono no funciona aquí. Estoy muy preocupado."
+},
+{
+"n": 402,
+"ko": "제 걸 쓰세요. 아니면 더 좋은 방법이 있어요. 저기 경찰관이 있어요. 도와줄 거예요.",
+"vi": "Use el mío. O mejor: ahí hay un agente. Él puede ayudar."
+},
+{
+"n": 403,
+"ko": "정말 친절하시네요. 어떻게 감사해야 할지 모르겠어요.",
+"vi": "Es usted muy amable. No sé cómo darle las gracias."
+},
+{
+"n": 404,
+"ko": "별거 아니에요. 저도 여기서 도움을 많이 받았거든요.",
+"vi": "No hay de qué. A mí también me han ayudado aquí muchas veces."
+},
+{
+"n": 405,
+"ko": "당신도 여기 분이 아니에요? 말을 완벽하게 하시는데요.",
+"vi": "¿Usted tampoco es de aquí? Habla perfectamente."
+},
+{
+"n": 406,
+"ko": "아니에요. 1년 전엔 택시 부르는 법도 몰랐어요.",
+"vi": "Qué va. Hace un año no sabía ni pedir un taxi."
+},
+{
+"n": 407,
+"ko": "그럼 기적이네요. 아니면 사명이든가. 저한테 희망이 되네요.",
+"vi": "Entonces es un milagro. O una misión. Me da esperanza."
+},
+{
+"n": 408,
+"ko": "조금씩 하면 돼요. 자, 같이 가요. 이건 금방 해결돼요.",
+"vi": "Poco a poco. Venga, vamos juntos. Esto se resuelve enseguida."
+},
+{
+"n": 409,
+"ko": "버스를 잘못 탐"
+},
+{
+"n": 410,
+"ko": "저녁, 시내버스 안"
+},
+{
+"n": 411,
+"ko": "흔한 일이에요",
+"vi": "pasa mucho"
+},
+{
+"n": 412,
+"ko": "정반대로 가요",
+"vi": "va justo al contrario"
+},
+{
+"n": 413,
+"ko": "~가 안 지났으면",
+"vi": "si no ha pasado"
+},
+{
+"n": 414,
+"ko": "급하시면",
+"vi": "tiene prisa"
+},
+{
+"n": 415,
+"ko": "위로가 돼요",
+"vi": "me consuela"
+},
+{
+"n": 416,
+"ko": "약속이 있어요",
+"vi": "me esperan"
+},
+{
+"n": 417,
+"ko": "실례합니다. 이 버스 크루스 광장 지나가나요?",
+"vi": "Perdone. ¿Este autobús pasa por la plaza de la Cruz?"
+},
+{
+"n": 418,
+"ko": "어이구, 아뇨. 이건 정반대로 가요. 강 쪽으로요.",
+"vi": "Huy, no. Este va justo al contrario. Hacia el río."
+},
+{
+"n": 419,
+"ko": "정말요? 정류장에 12번이라고 쓰여 있었는데요.",
+"vi": "¿En serio? En la parada ponía el número doce."
+},
+{
+"n": 420,
+"ko": "이건 12-B예요. 이른바 \"긴 12번\"이죠. 흔한 일이에요.",
+"vi": "Este es el doce B. El llamado \"doce largo\". Pasa mucho."
+},
+{
+"n": 421,
+"ko": "저런. 이제 어떡하죠? 여덟 시에 약속이 있는데요.",
+"vi": "Vaya. ¿Y ahora qué hago? Me esperan a las ocho."
+},
+{
+"n": 422,
+"ko": "다음 정류장에서 내려서 길을 건너세요. 거기 일반 12번이 서요.",
+"vi": "Baje en la próxima y cruce la calle. Allí para el doce normal."
+},
+{
+"n": 423,
+"ko": "요금을 또 내야 하나요?",
+"vi": "¿Tengo que pagar otra vez?"
+},
+{
+"n": 424,
+"ko": "아뇨. 한 시간 안 지났으면 같은 표로 돼요.",
+"vi": "No. Con el mismo billete, si no ha pasado una hora."
+},
+{
+"n": 425,
+"ko": "다행이네요. 거기서 얼마나 걸려요?",
+"vi": "Menos mal. ¿Cuánto tarda desde allí?"
+},
+{
+"n": 426,
+"ko": "20분요. 급하시면 택시는 10분 걸려요.",
+"vi": "Veinte minutos. Si tiene prisa, un taxi tarda diez."
+},
+{
+"n": 427,
+"ko": "버스가 좋겠어요. 오늘은 이미 실수를 충분히 했거든요.",
+"vi": "Prefiero el autobús. Hoy ya me he equivocado bastante."
+},
+{
+"n": 428,
+"ko": "걱정 마세요. 난 첫 달에 승객을 가득 태우고 길을 잃었어요.",
+"vi": "No se preocupe. Yo el primer mes me perdí con el autobús lleno."
+},
+{
+"n": 429,
+"ko": "정말요? 그 말 꽤 위로가 되네요.",
+"vi": "¿De verdad? Eso me consuela bastante."
+},
+{
+"n": 430,
+"ko": "그러라고 하는 얘기예요. 내리실 곳이에요. 약속 잘 다녀오세요!",
+"vi": "Para eso lo cuento. Su parada. ¡Suerte con la cita!"
+},
+{
+"n": 431,
+"ko": "우체국에서 소포 보내기"
+},
+{
+"n": 432,
+"ko": "아침, 우체국 창구"
+},
+{
+"n": 433,
+"ko": "안에 뭐가 들었죠?",
+"vi": "qué lleva dentro"
+},
+{
+"n": 434,
+"ko": "잘 확인했어요",
+"vi": "lo he mirado bien"
+},
+{
+"n": 435,
+"ko": "한 달 남았어요",
+"vi": "queda un mes"
+},
+{
+"n": 436,
+"ko": "혹시 모르니",
+"vi": "por si acaso"
+},
+{
+"n": 437,
+"ko": "두고 보세요",
+"vi": "ya lo verá"
+},
+{
+"n": 438,
+"ko": "보내고 싶은데요",
+"vi": "quería mandar"
+},
+{
+"n": 439,
+"ko": "안녕하세요. 이 소포를 제 나라로 보내고 싶은데요.",
+"vi": "Buenos días. Quería mandar este paquete a mi país."
+},
+{
+"n": 440,
+"ko": "좋습니다. 여기 올려 주세요. 안에 뭐가 들었죠?",
+"vi": "Muy bien. Póngalo aquí. ¿Qué lleva dentro?"
+},
+{
+"n": 441,
+"ko": "옷, 책, 그리고 부모님 드릴 과자 조금요.",
+"vi": "Ropa, libros y unos dulces para mis padres."
+},
+{
+"n": 442,
+"ko": "과자에 신선 재료가 들어가나요? 우유, 달걀…",
+"vi": "Los dulces, ¿llevan algo fresco? Leche, huevo…"
+},
+{
+"n": 443,
+"ko": "아뇨, 몇 달씩 가는 거예요. 잘 확인했어요.",
+"vi": "No, son de los que duran meses. Lo he mirado bien."
+},
+{
+"n": 444,
+"ko": "그럼 보낼 수 있어요. 2킬로네요. 일반이요, 빠른우편이요?",
+"vi": "Entonces pueden ir. Pesa dos kilos. ¿Normal o urgente?"
+},
+{
+"n": 445,
+"ko": "가격 차이가 얼마나 나요?",
+"vi": "¿Cuál es la diferencia de precio?"
+},
+{
+"n": 446,
+"ko": "일반은 20유로에 3주. 빠른우편은 40유로에 닷새요.",
+"vi": "Normal, veinte euros y tres semanas. Urgente, cuarenta euros y cinco días."
+},
+{
+"n": 447,
+"ko": "일반으로요. 엄마 생신인데 한 달 남았어요.",
+"vi": "Normal. Es el cumpleaños de mi madre, pero queda un mes."
+},
+{
+"n": 448,
+"ko": "효자네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+"vi": "Buen hijo. Rellene esta nota con la dirección, en letras grandes."
+},
+{
+"n": 449,
+"ko": "효녀네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+"vi": "Buen hijo. Rellene esta nota con la dirección, en letras grandes."
+},
+{
+"n": 450,
+"ko": "제 나라 말로요, 스페인어로요?",
+"vi": "¿En mi idioma o en español?"
+},
+{
+"n": 451,
+"ko": "혹시 모르니 둘 다요. 그래야 가는 길에 안 잃어버려요.",
+"vi": "En los dos, por si acaso. Así no se pierde por el camino."
+},
+{
+"n": 452,
+"ko": "다 됐어요. 무사히 도착하면 좋겠네요.",
+"vi": "Listo. Ojalá llegue entero."
+},
+{
+"n": 453,
+"ko": "도착할 거예요. 어머니가 우실걸요, 두고 보세요.",
+"vi": "Llegará. Y su madre va a llorar, ya lo verá."
+},
+{
+"n": 454,
+"ko": "도서관 회원증 만들기"
+},
+{
+"n": 455,
+"ko": "오후, 동네 도서관"
+},
+{
+"n": 456,
+"ko": "한 번에",
+"vi": "a la vez"
+},
+{
+"n": 457,
+"ko": "연장할 수 있어요",
+"vi": "se puede renovar"
+},
+{
+"n": 458,
+"ko": "저한테 딱 좋아요",
+"vi": "me viene muy bien"
+},
+{
+"n": 459,
+"ko": "작게 말해야 해요",
+"vi": "hay que hablar bajo"
+},
+{
+"n": 460,
+"ko": "미리 걱정하지 마세요",
+"vi": "no se preocupe antes de tiempo"
+},
+{
+"n": 461,
+"ko": "소리 내서",
+"vi": "en voz alta"
+},
+{
+"n": 462,
+"ko": "안녕하세요. 책을 빌리려면 뭐가 필요해요?",
+"vi": "Hola. ¿Qué necesito para sacar libros?"
+},
+{
+"n": 463,
+"ko": "신분증이랑 시내 주소만 있으면 돼요.",
+"vi": "Solamente un documento y una dirección en la ciudad."
+},
+{
+"n": 464,
+"ko": "여기요. 한 번에 몇 권 가져갈 수 있어요?",
+"vi": "Aquí tiene. ¿Cuántos libros puedo llevarme a la vez?"
+},
+{
+"n": 465,
+"ko": "다섯 권, 3주 동안요. 다 못 읽으셨으면 연장할 수 있어요.",
+"vi": "Cinco, durante tres semanas. Si no ha terminado, se puede renovar."
+},
+{
+"n": 466,
+"ko": "좋네요. 스페인어를 배우는 중인데, 쉬운 책 있어요?",
+"vi": "Perfecto. Estoy aprendiendo español. ¿Tienen libros fáciles?"
+},
+{
+"n": 467,
+"ko": "방 하나가 통째로 있어요. 짧은 읽을거리, 동화, 녹음까지 포함해서요.",
+"vi": "Una sala entera. Lecturas cortas, cuentos, y con la grabación incluida."
+},
+{
+"n": 468,
+"ko": "녹음까지요? 소리 내서 따라 하기에 딱 좋겠네요.",
+"vi": "¿Con grabación? Eso me viene muy bien para repetir en voz alta."
+},
+{
+"n": 469,
+"ko": "그러라고 따로 방이 있어요. 여기선 작게 말해야 하거든요.",
+"vi": "Para eso tenemos una habitación aparte. Aquí hay que hablar bajo."
+},
+{
+"n": 470,
+"ko": "죄송해요. 신이 나서 목소리가 커졌네요.",
+"vi": "Perdón. Me he puesto contento y he subido la voz."
+},
+{
+"n": 471,
+"ko": "괜찮아요. 이렇게 의욕 넘치는 사람을 보니 좋네요.",
+"vi": "No pasa nada. Es bonito ver a alguien con tantas ganas."
+},
+{
+"n": 472,
+"ko": "책을 잃어버리면요?",
+"vi": "¿Y si pierdo un libro?"
+},
+{
+"n": 473,
+"ko": "변상하거나 같은 책을 가져오시면 돼요. 근데 미리 걱정하진 마세요.",
+"vi": "Lo paga o trae otro igual. Pero no se preocupe antes de tiempo."
+},
+{
+"n": 474,
+"ko": "맞아요. 처음엔 뭘 추천하세요?",
+"vi": "Tiene razón. ¿Cuál me recomienda para empezar?"
+},
+{
+"n": 475,
+"ko": "이거요. 한 아이와 강아지, 그리고 눈물 나는 결말.",
+"vi": "Este. Un niño, su perro y un final que hace llorar."
+},
+{
+"n": 476,
+"ko": "공항에서 짐이 무거움"
+},
+{
+"n": 477,
+"ko": "아침, 공항 탑승 수속대"
+},
+{
+"n": 478,
+"ko": "~면 좋겠어요",
+"vi": "espero que"
+},
+{
+"n": 479,
+"ko": "초과로",
+"vi": "de más"
+},
+{
+"n": 480,
+"ko": "엄청 기대하고 계세요",
+"vi": "le hace mucha ilusión"
+},
+{
+"n": 481,
+"ko": "해내셨네요",
+"vi": "lo ha conseguido"
+},
+{
+"n": 482,
+"ko": "끝까지 가서 오른쪽",
+"vi": "al fondo, a la derecha"
+},
+{
+"n": 483,
+"ko": "그 안에서",
+"vi": "ahí dentro"
+},
+{
+"n": 484,
+"ko": "안녕하세요. 가방을 여기 올려 주세요.",
+"vi": "Buenos días. Ponga la maleta aquí, por favor."
+},
+{
+"n": 485,
+"ko": "여기요. 너무 무겁지 않으면 좋겠네요.",
+"vi": "Aquí tiene. Espero que no pese demasiado."
+},
+{
+"n": 486,
+"ko": "26킬로네요. 최대 무게는 23킬로입니다.",
+"vi": "Veintiséis kilos. El peso máximo es veintitrés."
+},
+{
+"n": 487,
+"ko": "3킬로 초과요? 어떻게 해야 하죠?",
+"vi": "¿Tres kilos de más? ¿Y qué puedo hacer?"
+},
+{
+"n": 488,
+"ko": "50유로를 내시거나, 뭘 꺼내서 손에 들고 타셔야 해요.",
+"vi": "Pagar cincuenta euros, o sacar algo y llevarlo en la mano."
+},
+{
+"n": 489,
+"ko": "50은 너무 비싸네요. 뭘 꺼낼지 봅시다… 가족 선물들이에요.",
+"vi": "Cincuenta es mucho. A ver qué saco… Son regalos para mi familia."
+},
+{
+"n": 490,
+"ko": "음식 있으세요? 검색대에서 통과 안 되는 것들이 있어요.",
+"vi": "¿Lleva algo de comida? En el control no pasan ciertas cosas."
+},
+{
+"n": 491,
+"ko": "하몬 한 덩이요. 아버지 드릴 거예요. 엄청 기대하고 계세요.",
+"vi": "Un jamón entero. Es para mi padre. Le hace mucha ilusión."
+},
+{
+"n": 492,
+"ko": "하몬은 괜찮아요. 하지만 3킬로는 3킬로죠.",
+"vi": "El jamón puede ir. Pero tres kilos son tres kilos."
+},
+{
+"n": 493,
+"ko": "알겠어요. 코트 두 벌을 입고 부츠는 목에 걸게요.",
+"vi": "Vale. Me pongo dos abrigos y cuelgo las botas del cuello."
+},
+{
+"n": 494,
+"ko": "… 정확히 23킬로. 해내셨네요. 출구는 초록색 선을 따라가세요.",
+"vi": "… Veintitrés exactos. Lo ha conseguido. Su salida es por la línea verde."
+},
+{
+"n": 495,
+"ko": "감사합니다. 탑승구 방향이 어디죠?",
+"vi": "Gracias. ¿La dirección de la puerta, por favor?"
+},
+{
+"n": 496,
+"ko": "끝까지 가서 오른쪽이요. 그 차림으로 안에서 더위 조심하세요.",
+"vi": "Al fondo, a la derecha. Y suerte con el calor ahí dentro."
+},
+{
+"n": 497,
+"ko": "식당에서 메뉴 묻기"
+},
+{
+"n": 498,
+"ko": "밤, 작은 식당"
+},
+{
+"n": 499,
+"ko": "괜찮아요?",
+"vi": "te vale"
+},
+{
+"n": 500,
+"ko": "처음이에요",
+"vi": "es mi primera vez"
+},
+{
+"n": 501,
+"ko": "이 집 최고 메뉴",
+"vi": "lo mejor de la casa"
+},
+{
+"n": 502,
+"ko": "나한테 잘 안 맞아요",
+"vi": "me sienta fatal"
+},
+{
+"n": 503,
+"ko": "별로예요",
+"vi": "no vale mucho"
+},
+{
+"n": 504,
+"ko": "불쾌하게 나가다",
+"vi": "sale con asco"
+},
+{
+"n": 505,
+"ko": "안녕하세요. 안에 자리 있어요? 밖은 꽤 춥네요.",
+"vi": "Hola. ¿Tenéis mesa adentro? Afuera hace bastante frío."
+},
+{
+"n": 506,
+"ko": "저 안쪽 부엌 옆자리뿐이에요. 괜찮아요?",
+"vi": "Solamente esa del fondo, cerca de la cocina. ¿Te vale?"
+},
+{
+"n": 507,
+"ko": "딱 좋아요. 뭘 추천해요? 여긴 처음이라서요.",
+"vi": "Perfecta. ¿Qué me recomiendas? Es mi primera vez aquí."
+},
+{
+"n": 508,
+"ko": "돼지고기 파스타가 우리 집 최고 메뉴예요.",
+"vi": "La pasta con cerdo es lo mejor de la casa."
+},
+{
+"n": 509,
+"ko": "돼지고기는 숙성한 거예요, 생고기예요?",
+"vi": "¿El cerdo es curado o fresco?"
+},
+{
+"n": 510,
+"ko": "숙성한 거요. 아주 얇게 썰어서 써요. 특별한 부위죠.",
+"vi": "Curado. Lo utilizamos cortado muy fino. Un corte especial."
+},
+{
+"n": 511,
+"ko": "좋네요. 매운 게 들어가요? 전 매운 게 잘 안 받아서요.",
+"vi": "Suena bien. ¿Y lleva algo picante? Me sienta fatal."
+},
+{
+"n": 512,
+"ko": "전혀요. 원하면 고추는 접시에서 뺄게요.",
+"vi": "Nada. Si quieres, quito el pimiento de tu plato."
+},
+{
+"n": 513,
+"ko": "신경 써 줘서 고마워요. 디저트는요?",
+"vi": "Gracias por el trato. ¿Y de postre?"
+},
+{
+"n": 514,
+"ko": "솔직히 오늘 디저트는 별로예요. 커피가 낫죠.",
+"vi": "Sinceramente, el postre de hoy no vale mucho. Mejor un café."
+},
+{
+"n": 515,
+"ko": "정말 솔직하시네요. 식당에서 그런 말 듣기 쉽지 않은데.",
+"vi": "Qué honesta. No es normal oír eso en un restaurante."
+},
+{
+"n": 516,
+"ko": "불쾌하게 나가는 손님보다 다시 오는 손님이 더 좋거든요.",
+"vi": "Prefiero un cliente que vuelve a uno que sale con asco."
+},
+{
+"n": 517,
+"ko": "그럼 다시 올 손님 하나 생겼네요. 파스타로 할게요.",
+"vi": "Pues ya tienes uno que vuelve. La pasta, entonces."
+},
+{
+"n": 518,
+"ko": "은행 계좌 만들기"
+},
+{
+"n": 519,
+"ko": "아침, 은행 창구"
+},
+{
+"n": 520,
+"ko": "필요할까 봐",
+"vi": "por si hace falta"
+},
+{
+"n": 521,
+"ko": "됐습니다",
+"vi": "ya está"
+},
+{
+"n": 522,
+"ko": "처음 만드는 계좌예요",
+"vi": "es mi primera cuenta"
+},
+{
+"n": 523,
+"ko": "마음의 짐",
+"vi": "un peso de encima"
+},
+{
+"n": 524,
+"ko": "계좌를 만들고 싶어요",
+"vi": "quería abrir una cuenta"
+},
+{
+"n": 525,
+"ko": "안녕하세요. 계좌를 하나 만들고 싶은데요.",
+"vi": "Buenos días. Quería abrir una cuenta, por favor."
+},
+{
+"n": 526,
+"ko": "좋습니다. 공식 신분증 있으세요?",
+"vi": "Muy bien. ¿Tiene algún documento oficial?"
+},
+{
+"n": 527,
+"ko": "네, 여기요. 필요할까 봐 근로 계약서도 가져왔어요.",
+"vi": "Sí, aquí tiene. Y mi contrato de trabajo, por si hace falta."
+},
+{
+"n": 528,
+"ko": "완벽하네요. 현재 주소가 어떻게 되세요?",
+"vi": "Perfecto. ¿Cuál es su dirección actual?"
+},
+{
+"n": 529,
+"ko": "리오 거리 12번지 2층이요. 거기 산 지 얼마 안 됐어요.",
+"vi": "Calle del Río, doce, segundo. Vivo allí desde hace poco."
+},
+{
+"n": 530,
+"ko": "연락 가능한 전화번호는요?",
+"vi": "¿Y un teléfono de contacto?"
+},
+{
+"n": 531,
+"ko": "계약서에 있는 번호랑 같아요. 계좌에 비용이 드나요?",
+"vi": "El mismo que sale en el contrato. ¿Tiene algún coste la cuenta?"
+},
+{
+"n": 532,
+"ko": "급여를 여기로 받으시면 없어요. 아니면 한 달에 3유로입니다.",
+"vi": "Ninguno si recibe aquí su sueldo. Si no, tres euros al mes."
+},
+{
+"n": 533,
+"ko": "다행이네요. 카드는요? 오는 데 얼마나 걸려요?",
+"vi": "Menos mal. ¿Y la tarjeta? ¿Cuánto tarda en llegar?"
+},
+{
+"n": 534,
+"ko": "일주일요. 댁으로 보내 드려요. 여기 서명해 주세요.",
+"vi": "Una semana. Se la mandamos a casa. Firme aquí, por favor."
+},
+{
+"n": 535,
+"ko": "됐습니다. 죄송해요, 이 나라에서 처음 만드는 계좌라서요.",
+"vi": "Ya está. Perdone, es que es mi primera cuenta en este país."
+},
+{
+"n": 536,
+"ko": "여기 사람들 대부분보다 잘하셨어요. 우리가 오히려 더 헤매요.",
+"vi": "Pues lo ha hecho mejor que mucha gente de aquí. Nosotros nos liamos más."
+},
+{
+"n": 537,
+"ko": "감사합니다. 덕분에 마음이 한결 가벼워졌어요.",
+"vi": "Gracias. Me quita usted un peso de encima."
+},
+{
+"n": 538,
+"ko": "집주인에게 고장 알리기"
+},
+{
+"n": 539,
+"ko": "~ 때문에 전화드려요",
+"vi": "le llamo por"
+},
+{
+"n": 540,
+"ko": "지옥이에요",
+"vi": "es un infierno"
+},
+{
+"n": 541,
+"ko": "병가 중이에요",
+"vi": "está de baja"
+},
+{
+"n": 542,
+"ko": "청구서를 드릴게요",
+"vi": "le paso la factura"
+},
+{
+"n": 543,
+"ko": "장담합니다",
+"vi": "se lo aseguro"
+},
+{
+"n": 544,
+"ko": "불편을 드려 죄송해요",
+"vi": "perdone las molestias"
+},
+{
+"n": 545,
+"ko": "안녕하세요. 집에 문제가 있어서 전화드렸어요.",
+"vi": "Buenas tardes. Le llamo por un problema en el piso."
+},
+{
+"n": 546,
+"ko": "말씀하세요. 또 문인가요?",
+"vi": "Dígame. ¿Otra vez la puerta?"
+},
+{
+"n": 547,
+"ko": "아뇨, 이번엔 온수예요. 사흘째 안 나와요.",
+"vi": "No, ahora es el agua caliente. Lleva tres días sin funcionar."
+},
+{
+"n": 548,
+"ko": "어이쿠. 보일러에 초록 불이 들어와 있는지 보셨어요?",
+"vi": "Huy. ¿Ha mirado si la máquina tiene la luz verde?"
+},
+{
+"n": 549,
+"ko": "빨간 불이에요. 그리고 소리가 엄청 요란해요.",
+"vi": "Está en rojo. Y hace un ruido de mil demonios."
+},
+{
+"n": 550,
+"ko": "좋은 신호는 아니네요. 월요일에 사람을 보낼게요.",
+"vi": "Eso no es buena señal. Le mando a alguien el lunes."
+},
+{
+"n": 551,
+"ko": "월요일요? 오늘이 화요일인데요. 찬물로 씻는 건 지옥이에요.",
+"vi": "¿El lunes? Hoy es martes. Ducharse con agua fría es un infierno."
+},
+{
+"n": 552,
+"ko": "그렇긴 한데 기사가 병가 중이에요. 다른 사람이 없어요.",
+"vi": "Ya, pero el técnico está de baja. No hay otro."
+},
+{
+"n": 553,
+"ko": "그럼 제가 한 명 찾아서 청구서를 드릴게요. 괜찮으세요?",
+"vi": "Entonces busco yo a uno y le paso la factura. ¿Le parece?"
+},
+{
+"n": 554,
+"ko": "성격 한번 대단하시네. 뭐, 좋아요. 대신 비싼 데는 말고요.",
+"vi": "Menudo carácter. Bueno, de acuerdo. Pero que no sea caro."
+},
+{
+"n": 555,
+"ko": "찾을 수 있는 가장 싼 곳으로요. 장담합니다.",
+"vi": "El más barato que encuentre. Se lo aseguro."
+},
+{
+"n": 556,
+"ko": "좋아요. 불편을 드려 죄송해요. 세입자 중에 제일 좋은 분이세요.",
+"vi": "Vale. Y perdone las molestias. Es usted el mejor inquilino que tengo."
+},
+{
+"n": 557,
+"ko": "고맙습니다. 물만 나오면 제일 좋고 제일 깨끗한 세입자죠.",
+"vi": "Gracias. El mejor y el más limpio, cuando haya agua."
+},
+{
+"n": 558,
+"ko": "온라인 주문 반품"
+},
+{
+"n": 559,
+"ko": "낮, 고객센터 전화"
+},
+{
+"n": 560,
+"ko": "무엇을 도와드릴까요?",
+"vi": "en qué puedo ayudarle"
+},
+{
+"n": 561,
+"ko": "오늘 바로",
+"vi": "hoy mismo"
+},
+{
+"n": 562,
+"ko": "비용 없이",
+"vi": "sin coste"
+},
+{
+"n": 563,
+"ko": "편하실 때",
+"vi": "cuando le venga bien"
+},
+{
+"n": 564,
+"ko": "둘 다 가지세요",
+"vi": "se queda con los dos"
+},
+{
+"n": 565,
+"ko": "우리한테 잘된 일이에요",
+"vi": "nos sale bien"
+},
+{
+"n": 566,
+"ko": "고객센터입니다, 안녕하세요. 무엇을 도와드릴까요?",
+"vi": "Atención al cliente, buenos días. ¿En qué puedo ayudarle?"
+},
+{
+"n": 567,
+"ko": "안녕하세요. 신발을 주문했는데 다른 게 왔어요.",
+"vi": "Buenos días. Pedí unos zapatos y me han llegado otros."
+},
+{
+"n": 568,
+"ko": "저런, 죄송합니다. 주문 번호 말씀해 주시겠어요?",
+"vi": "Vaya, lo siento. ¿Me dice el número del pedido?"
+},
+{
+"n": 569,
+"ko": "4, 7, 2, 1요. 제 건 검은색이었어요. 이건 초록색이고요.",
+"vi": "Cuatro, siete, dos, uno. Los míos eran negros. Estos son verdes."
+},
+{
+"n": 570,
+"ko": "확인됩니다. 창고에서 착오가 있었네요.",
+"vi": "Lo veo. Ha habido un error en el almacén."
+},
+{
+"n": 571,
+"ko": "어떻게 해결하죠? 토요일에 필요한데요.",
+"vi": "¿Y cómo lo arreglamos? Los necesito para el sábado."
+},
+{
+"n": 572,
+"ko": "오늘 바로 검은색을 보내 드리겠습니다. 물론 비용 없이요.",
+"vi": "Le mandamos los negros hoy mismo. Sin coste, claro."
+},
+{
+"n": 573,
+"ko": "초록색은요? 어디로 가져다줘야 하나요?",
+"vi": "¿Y los verdes? ¿Tengo que llevarlos a algún sitio?"
+},
+{
+"n": 574,
+"ko": "그러실 필요 없어요. 편하실 때 택배 기사가 가지러 갑니다.",
+"vi": "No hace falta. Pasa un mensajero a recogerlos cuando le venga bien."
+},
+{
+"n": 575,
+"ko": "오후 여섯 시 이후로요. 그 전엔 아무도 없어요.",
+"vi": "Por la tarde, a partir de las seis. Antes no hay nadie."
+},
+{
+"n": 576,
+"ko": "적어 뒀습니다. 더 도와드릴 일 있을까요?",
+"vi": "Apuntado. ¿Puedo ayudarle en algo más?"
+},
+{
+"n": 577,
+"ko": "하나만요. 초록색은 얼마예요? 마음에 들기 시작해서요.",
+"vi": "Una pregunta. Los verdes, ¿cuánto cuestan? Me empiezan a gustar."
+},
+{
+"n": 578,
+"ko": "같은 가격이에요. 원하시면 둘 다 가지시고 할인해 드릴게요.",
+"vi": "Lo mismo. Si quiere, se queda con los dos y le hago un descuento."
+},
+{
+"n": 579,
+"ko": "좋아요. 그럼 그 착오가 우리 둘 다한테 잘된 일이네요.",
+"vi": "Trato hecho. Así el error nos sale bien a los dos."
+},
+{
+"n": 580,
+"ko": "자전거 수리점"
+},
+{
+"n": 581,
+"ko": "낮, 자전거 가게"
+},
+{
+"n": 582,
+"ko": "뭐든 이걸로 다녀요",
+"vi": "la uso para todo"
+},
+{
+"n": 583,
+"ko": "~는 더 가요",
+"vi": "te dura"
+},
+{
+"n": 584,
+"ko": "갈아야 해요",
+"vi": "piden cambio"
+},
+{
+"n": 585,
+"ko": "내 그럴 줄 알았어",
+"vi": "ya decía yo"
+},
+{
+"n": 586,
+"ko": "꼭 필요해요?",
+"vi": "hace falta"
+},
+{
+"n": 587,
+"ko": "안녕하세요. 오르막을 오를 때 자전거에서 이상한 소리가 나요.",
+"vi": "Hola. La bici hace un ruido raro cuando subo cuestas."
+},
+{
+"n": 588,
+"ko": "어디 봐요. 언제부터 그랬어요?",
+"vi": "Déjame verla. ¿Desde cuándo lo hace?"
+},
+{
+"n": 589,
+"ko": "지난주에 넘어진 뒤로요. 별것 아닌 충격이었는데.",
+"vi": "Desde que me caí la semana pasada. Fue un golpe tonto."
+},
+{
+"n": 590,
+"ko": "여기 있네요. 체인이 느슨하고 이 부품은 휘었어요.",
+"vi": "Aquí está. La cadena está suelta y esta pieza, torcida."
+},
+{
+"n": 591,
+"ko": "심각해요? 자전거 없이 못 지내요. 뭐든 이걸로 다니거든요.",
+"vi": "¿Es grave? No puedo quedarme sin ella. La uso para todo."
+},
+{
+"n": 592,
+"ko": "심각하진 않아요. 30분이면 돼요. 기다릴 수 있어요?",
+"vi": "Grave no. Media hora de trabajo. ¿Puedes esperar?"
+},
+{
+"n": 593,
+"ko": "네. 얼마 들까요?",
+"vi": "Sí. ¿Cuánto me va a costar?"
+},
+{
+"n": 594,
+"ko": "20유로요. 부품을 새 걸로 바꾸면 40이고요.",
+"vi": "Veinte euros. Si cambio la pieza por una nueva, cuarenta."
+},
+{
+"n": 595,
+"ko": "꼭 바꿔야 해요?",
+"vi": "¿Hace falta cambiarla?"
+},
+{
+"n": 596,
+"ko": "솔직히 아니요. 고쳐 쓰면 2년은 더 가요.",
+"vi": "Sinceramente, no. La arreglo y te dura un par de años."
+},
+{
+"n": 597,
+"ko": "필요 없는 걸 안 팔아 줘서 고마워요.",
+"vi": "Gracias por no venderme lo que no necesito."
+},
+{
+"n": 598,
+"ko": "다시 와 주는 게 더 좋으니까요. 예를 들어 브레이크는 곧 갈아야 해요.",
+"vi": "Prefiero que vuelvas. Los frenos, por ejemplo, piden cambio pronto."
+},
+{
+"n": 599,
+"ko": "내 그럴 줄 알았어요, 뭔가 있다 했더니.",
+"vi": "Ya decía yo que había trampa."
+},
+{
+"n": 600,
+"ko": "꼼수가 아니라 애정이에요. 브레이크가 나쁘면 다시 못 오잖아요.",
+"vi": "No es trampa, es cariño. Con frenos malos no vuelves."
+},
+{
+"n": 601,
+"ko": "밤 산책에서 꿈 이야기"
+},
+{
+"n": 602,
+"ko": "밤, 달빛 아래 공원"
+},
+{
+"n": 603,
+"ko": "꿈을 꾸게 돼",
+"vi": "me pongo a soñar"
+},
+{
+"n": 604,
+"ko": "뭐가 막고 있어?",
+"vi": "qué te lo impide"
+},
+{
+"n": 605,
+"ko": "부정해 봐야 뭐 해",
+"vi": "para qué negarlo"
+},
+{
+"n": 606,
+"ko": "그렇게 쉬우면 좋겠다",
+"vi": "ojalá fuera tan fácil"
+},
+{
+"n": 607,
+"ko": "정말 마음에 들어",
+"vi": "me encanta"
+},
+{
+"n": 608,
+"ko": "희망을 잃지 마",
+"vi": "no pierdas la esperanza"
+},
+{
+"n": 609,
+"ko": "달 좀 봐. 이런 밤이면 난 꿈을 꾸게 돼.",
+"vi": "Mira qué luna. Hace noches así que me pongo a soñar."
+},
+{
+"n": 610,
+"ko": "넌 무슨 꿈을 꾸는데? 한 번도 말 안 해 줬잖아.",
+"vi": "¿Y con qué sueñas tú? Nunca me lo cuentas."
+},
+{
+"n": 611,
+"ko": "내 가게를 여는 거. 책이랑 커피, 그리고 고양이 한 마리.",
+"vi": "Con abrir mi propia tienda. Libros, café y un gato."
+},
+{
+"n": 612,
+"ko": "멋진데. 뭐가 그걸 막고 있어?",
+"vi": "Suena estupendo. ¿Y qué te lo impide?"
+},
+{
+"n": 613,
+"ko": "돈. 그리고 내가 날 못 믿는 거, 부정해 봐야 뭐 해.",
+"vi": "El dinero. Y que dudo de mí misma, para qué negarlo."
+},
+{
+"n": 614,
+"ko": "난 세상 누구보다 널 믿어.",
+"vi": "Pues yo tengo toda la confianza del mundo en ti."
+},
+{
+"n": 615,
+"ko": "네가 나한테 반해서 하는 말이잖아. 넌 객관적이지 않아.",
+"vi": "Lo dices porque te has enamorado de mí. No eres objetivo."
+},
+{
+"n": 616,
+"ko": "맞아. 그래도 진짜 그렇게 생각해. 그 꿈, 같이 꿀까?",
+"vi": "Es verdad. Pero también lo creo. ¿Compartimos el sueño?"
+},
+{
+"n": 617,
+"ko": "같이라는 게 무슨 뜻이야?",
+"vi": "¿Qué quieres decir con compartir?"
+},
+{
+"n": 618,
+"ko": "넌 책을 맡아. 난 커피. 고양이는 같이 찾자.",
+"vi": "Tú pones los libros. Yo, el café. Y el gato lo buscamos juntos."
+},
+{
+"n": 619,
+"ko": "그렇게 쉬우면 좋겠다. 근데 고양이 얘기는 정말 마음에 들어.",
+"vi": "Ojalá fuera tan fácil. Pero me encanta ese detalle del gato."
+},
+{
+"n": 620,
+"ko": "희망을 잃지 마. 어쩌면 그게 우리 운명일지도 몰라.",
+"vi": "No pierdas la esperanza. A lo mejor es nuestro destino."
+},
+{
+"n": 621,
+"ko": "하나 고백할게. 가게 이름은 이미 정해 뒀어.",
+"vi": "Tengo que confesar una cosa: ya tengo el nombre de la tienda."
+},
+{
+"n": 622,
+"ko": "그래? 말해 줘. 안 웃는다고 약속할게.",
+"vi": "¿Sí? Dímelo. Te prometo que no me río."
+},
+{
+"n": 623,
+"ko": "사진을 지워 달라는 부탁"
+},
+{
+"n": 624,
+"ko": "웃겨서 그랬어",
+"vi": "me hizo gracia"
+},
+{
+"n": 625,
+"ko": "~할 줄 몰랐어",
+"vi": "no pensé que"
+},
+{
+"n": 626,
+"ko": "전적으로 네 말이 맞아",
+"vi": "tienes toda la razón"
+},
+{
+"n": 627,
+"ko": "믿을 수가 없어",
+"vi": "no me lo puedo creer"
+},
+{
+"n": 628,
+"ko": "그래서 그랬구나",
+"vi": "con razón"
+},
+{
+"n": 629,
+"ko": "그렇게 바라봐 줘",
+"vi": "me mira así"
+},
+{
+"n": 630,
+"ko": "{name}, 내가 자는 그 사진 네가 올렸어?",
+"vi": "{name}, ¿has subido tú esa foto mía durmiendo?"
+},
+{
+"n": 631,
+"ko": "응… 네가 너무 평온해 보여서. 웃겨서 그랬어.",
+"vi": "Sí… Es que salías tan tranquila. Me hizo gracia."
+},
+{
+"n": 632,
+"ko": "난 하나도 안 웃겨. 입을 벌리고 있잖아. 도시의 절반이 봤어.",
+"vi": "A mí ninguna. Tengo la boca abierta. Lo ha visto media ciudad."
+},
+{
+"n": 633,
+"ko": "미안. 그렇게까지 싫어할 줄 몰랐어.",
+"vi": "Perdona. No pensé que te molestara tanto."
+},
+{
+"n": 634,
+"ko": "그게 문제야. 생각을 안 한 거. 내 모습은 내 거야.",
+"vi": "Ese es el problema. No pensaste. Mi imagen es mía."
+},
+{
+"n": 635,
+"ko": "전적으로 네 말이 맞아. 지금 바로 지울게.",
+"vi": "Tienes toda la razón. La borro ahora mismo."
+},
+{
+"n": 636,
+"ko": "그리고 다음엔 먼저 물어봐. 알았지?",
+"vi": "Y la próxima vez, me preguntas antes. ¿De acuerdo?"
+},
+{
+"n": 637,
+"ko": "약속할게. 벌써 지웠어. 용서해 줄래?",
+"vi": "Te lo prometo. Ya está borrada. ¿Me perdonas?"
+},
+{
+"n": 638,
+"ko": "글쎄. 몇 명이나 봤는데?",
+"vi": "Depende. ¿Cuánta gente la había visto?"
+},
+{
+"n": 639,
+"ko": "열두 명. 그리고 너희 어머니가 \"좋아요\"를 누르셨어.",
+"vi": "Doce personas. Y tu madre le dio a \"me gusta\"."
+},
+{
+"n": 640,
+"ko": "우리 엄마가? 믿을 수가 없네. 그래서 전화하셨구나.",
+"vi": "¿Mi madre? No me lo puedo creer. Con razón me ha llamado."
+},
+{
+"n": 641,
+"ko": "뭐라고 하셨는데?",
+"vi": "¿Y qué te ha dicho?"
+},
+{
+"n": 642,
+"ko": "드디어 내가 잘 때 그렇게 바라봐 주는 사람이 생겼다고.",
+"vi": "Que por fin tengo a alguien que me mira así mientras duermo."
+},
+{
+"n": 643,
+"ko": "너희 어머니가 날이 갈수록 더 좋아진다.",
+"vi": "Tu madre me cae cada día mejor."
+},
+{
+"n": 644,
+"ko": "요리를 망친 기념일 저녁"
+},
+{
+"n": 645,
+"ko": "밤, 집 부엌"
+},
+{
+"n": 646,
+"ko": "다 내 통제 아래 있어",
+"vi": "tengo todo bajo control"
+},
+{
+"n": 647,
+"ko": "탄 냄새가 나",
+"vi": "huele a quemado"
+},
+{
+"n": 648,
+"ko": "중요한 건 그 마음이야",
+"vi": "lo que vale es el detalle"
+},
+{
+"n": 649,
+"ko": "살아남았어",
+"vi": "se ha salvado"
+},
+{
+"n": 650,
+"ko": "그건 해결할 수 있어",
+"vi": "eso tiene arreglo"
+},
+{
+"n": 651,
+"ko": "계단에서부터 탄 냄새가 나. 다 괜찮은 거야?",
+"vi": "Huele a quemado desde la escalera. ¿Va todo bien?"
+},
+{
+"n": 652,
+"ko": "아직 들어오지 마. 다 내 통제 아래 있어. 대충은.",
+"vi": "No entres todavía. Tengo todo bajo control. Más o menos."
+},
+{
+"n": 653,
+"ko": "문 아래로 연기가 나오는데.",
+"vi": "Hay humo saliendo por debajo de la puerta."
+},
+{
+"n": 654,
+"ko": "알았어, 들어와. 근데 부엌 쪽은 보지 마.",
+"vi": "Vale, entra. Pero no mires hacia la cocina."
+},
+{
+"n": 655,
+"ko": "저 까만 건 타기 전에 뭐였어?",
+"vi": "¿Qué era eso negro antes de quemarse?"
+},
+{
+"n": 656,
+"ko": "오븐에 구운 고기. 레시피엔 한 시간이라고 돼 있었어. 난 혹시 몰라서 두 시간 했고.",
+"vi": "Una carne al horno. La receta decía una hora. Yo le di dos, por si acaso."
+},
+{
+"n": 657,
+"ko": "아이고, {name}. 이게 다 우리 기념일 때문이야?",
+"vi": "Ay, {name}. ¿Y todo esto es por nuestro aniversario?"
+},
+{
+"n": 658,
+"ko": "내 손으로 직접 너한테 특별한 걸 해 주고 싶었어.",
+"vi": "Quería hacerte algo especial con mis propias manos."
+},
+{
+"n": 659,
+"ko": "해 줬잖아. 날 위해 부엌을 초토화한 사람은 아무도 없었어.",
+"vi": "Y lo has hecho. Nadie había destruido una cocina por mí."
+},
+{
+"n": 660,
+"ko": "웃지 마. 나 나한테 엄청 화났어.",
+"vi": "No te rías. Estoy muy enfadado conmigo."
+},
+{
+"n": 661,
+"ko": "이리 와. 중요한 건 그 마음이야. 그리고 샐러드는 살아남았네.",
+"vi": "Ven aquí. Lo que vale es el detalle. Y la ensalada se ha salvado."
+},
+{
+"n": 662,
+"ko": "샐러드는 다 된 걸 사 온 거야.",
+"vi": "La ensalada la compré hecha."
+},
+{
+"n": 663,
+"ko": "그럼 완벽하네. 피자 시켜서 촛불 켜고 먹자.",
+"vi": "Pues está perfecta. Pedimos una pizza y cenamos a la luz de las velas."
+},
+{
+"n": 664,
+"ko": "초도 떨어뜨렸어. 근데 그건 해결할 수 있어.",
+"vi": "Las velas también se me han caído. Pero eso tiene arreglo."
+},
+{
+"n": 665,
+"ko": "장거리 연애의 시차"
+},
+{
+"n": 666,
+"ko": "밤과 아침, 영상 통화"
+},
+{
+"n": 667,
+"ko": "네가 보고 싶었어",
+"vi": "quería verte"
+},
+{
+"n": 668,
+"ko": "방금 일어났어",
+"vi": "acabo de levantarme"
+},
+{
+"n": 669,
+"ko": "생각이 많아졌어",
+"vi": "me puse a pensar"
+},
+{
+"n": 670,
+"ko": "끝도 없이 길어",
+"vi": "duran una eternidad"
+},
+{
+"n": 671,
+"ko": "하나씩 지워",
+"vi": "tacho uno"
+},
+{
+"n": 672,
+"ko": "좋은 아침. 아니면 너한텐 좋은 밤인가?",
+"vi": "Buenos días. ¿O son buenas noches para ti?"
+},
+{
+"n": 673,
+"ko": "밤 열한 시. 녹초인데, 그래도 네 얼굴이 보고 싶었어.",
+"vi": "Las once de la noche. Estoy agotada, pero quería verte."
+},
+{
+"n": 674,
+"ko": "난 방금 일어났어. 이거 참 이상하다.",
+"vi": "Yo acabo de levantarme. Qué raro es esto."
+},
+{
+"n": 675,
+"ko": "아침은 뭐 먹을 거야? 말해 줘, 여긴 뭐든 다르거든.",
+"vi": "¿Qué vas a desayunar? Cuéntamelo, que aquí todo es distinto."
+},
+{
+"n": 676,
+"ko": "토마토 올린 빵. 그리고 진한 커피, 어젯밤에 못 잤거든.",
+"vi": "Pan con tomate. Y un café doble, porque anoche no dormí."
+},
+{
+"n": 677,
+"ko": "왜 못 잤어?",
+"vi": "¿Por qué no dormiste?"
+},
+{
+"n": 678,
+"ko": "네 메시지를 기다리고 있었어. 그러다 생각이 많아졌어.",
+"vi": "Me quedé esperando tu mensaje. Y luego me puse a pensar."
+},
+{
+"n": 679,
+"ko": "미안. 여긴 회의가 끝도 없이 길어. 무슨 생각 했는데?",
+"vi": "Perdona. Aquí las reuniones duran una eternidad. ¿En qué pensabas?"
+},
+{
+"n": 680,
+"ko": "20일 남았다는 거. 벽에 적어 놨어.",
+"vi": "En que faltan veinte días. Los tengo apuntados en la pared."
+},
+{
+"n": 681,
+"ko": "벽에? 감옥처럼?",
+"vi": "¿En la pared? ¿Como en la cárcel?"
+},
+{
+"n": 682,
+"ko": "대충 그래. 매일 아침 하나씩 지워.",
+"vi": "Más o menos. Cada mañana tacho uno."
+},
+{
+"n": 683,
+"ko": "호들갑은. 난 핸드폰으로 세. 사실은 19일이야.",
+"vi": "Qué exagerado. Yo los cuento en el móvil. Diecinueve, en realidad."
+},
+{
+"n": 684,
+"ko": "19일? 내가 잘못 셌나?",
+"vi": "¿Diecinueve? ¿He contado mal?"
+},
+{
+"n": 685,
+"ko": "아니. 비행기를 바꿨어. 하루 일찍 돌아가. 서프라이즈.",
+"vi": "No. He cambiado el vuelo. Vuelvo un día antes. Sorpresa."
+},
+{
+"n": 686,
+"ko": "계약서 쓰는 날"
+},
+{
+"n": 687,
+"ko": "아침, 회사 사무실"
+},
+{
+"n": 688,
+"ko": "며칠째 ~하고 있어요",
+"vi": "llevo días"
+},
+{
+"n": 689,
+"ko": "미리 말해 둘게요",
+"vi": "le aviso"
+},
+{
+"n": 690,
+"ko": "그 말씀 들으니 기뻐요",
+"vi": "me alegra oírlo"
+},
+{
+"n": 691,
+"ko": "겁나지 않아요",
+"vi": "no me asusta"
+},
+{
+"n": 692,
+"ko": "제 사무실로 들어오세요, {name}. 계약서 준비해 뒀어요.",
+"vi": "Pase a mi despacho, {name}. Tengo el contrato preparado."
+},
+{
+"n": 693,
+"ko": "감사합니다, 이사님. 이 약속을 며칠이나 기다렸어요.",
+"vi": "Gracias, directora. Llevo días esperando esta cita."
+},
+{
+"n": 694,
+"ko": "보고서와 경력을 검토했어요. 걸어온 길이 마음에 드네요.",
+"vi": "He revisado su informe y su experiencia. Me gusta su carrera."
+},
+{
+"n": 695,
+"ko": "그 말씀 들으니 기쁩니다. 제 직책은 정확히 뭔가요?",
+"vi": "Me alegra oírlo. ¿Cuál sería mi cargo exactamente?"
+},
+{
+"n": 696,
+"ko": "새 프로그램의 보조예요. 할 일 목록이 길다는 건 미리 말해 두죠.",
+"vi": "Ayudante del programa nuevo. Con una lista larga de tareas, le aviso."
+},
+{
+"n": 697,
+"ko": "일은 겁나지 않습니다. 근무 시간은요?",
+"vi": "No me asusta el trabajo. ¿Y el horario?"
+},
+{
+"n": 698,
+"ko": "아홉 시부터 여섯 시. 월요일엔 다 같이 일찍 모여요.",
+"vi": "De nueve a seis. Los lunes nos reunimos todos temprano."
+},
+{
+"n": 699,
+"ko": "알겠습니다. 급여를 여쭤봐도 될까요?",
+"vi": "Entendido. ¿Puedo preguntar por el sueldo?"
+},
+{
+"n": 700,
+"ko": "둘째 쪽에 있어요. 회사는 그 금액은 협상하지 않아요.",
+"vi": "Está en la segunda página. La compañía no discute esa cantidad."
+},
+{
+"n": 701,
+"ko": "적절하네요. 솔직히 기대한 것보다 많습니다.",
+"vi": "Me parece correcto. Más de lo que esperaba, la verdad."
+},
+{
+"n": 702,
+"ko": "그럼 여기 서명하세요. 여기도. 마지막 장에도요.",
+"vi": "Entonces firme aquí. Y aquí. Y en la última, también."
+},
+{
+"n": 703,
+"ko": "됐습니다. 언제부터 시작하죠?",
+"vi": "Listo. ¿Cuándo empiezo?"
+},
+{
+"n": 704,
+"ko": "10분 전부터요. 우리 회사에 온 걸 환영해요.",
+"vi": "Hace diez minutos. Bienvenido a la compañía."
+},
+{
+"n": 705,
+"ko": "사무실 간식 도둑 찾기"
+},
+{
+"n": 706,
+"ko": "낮, 회사 탕비실"
+},
+{
+"n": 707,
+"ko": "날 보지 마",
+"vi": "a mí no me mires"
+},
+{
+"n": 708,
+"ko": "문제는 ~야",
+"vi": "la cuestión es"
+},
+{
+"n": 709,
+"ko": "예상 못 했어",
+"vi": "no me lo esperaba"
+},
+{
+"n": 710,
+"ko": "분명히 말해 두는데",
+"vi": "que conste"
+},
+{
+"n": 711,
+"ko": "똑같이 즐기네",
+"vi": "disfrutas igual"
+},
+{
+"n": 712,
+"ko": "사건 해결",
+"vi": "caso resuelto"
+},
+{
+"n": 713,
+"ko": "누가 내 케이크를 먹었어. 누군지 꼭 알아낼 거야.",
+"vi": "Alguien se ha comido mi tarta. Y pienso averiguar quién ha sido."
+},
+{
+"n": 714,
+"ko": "또? 이번 주 들어 세 번째 범죄네.",
+"vi": "¿Otra vez? Es el tercer crimen de la semana."
+},
+{
+"n": 715,
+"ko": "명단이 있어. 범인은 이 사무실 안에 있어.",
+"vi": "Tengo una lista. El culpable está en esta oficina."
+},
+{
+"n": 716,
+"ko": "날 보지 마. 난 결백해. 단 거 안 좋아해.",
+"vi": "A mí no me mires. Soy inocente. No me gusta lo dulce."
+},
+{
+"n": 717,
+"ko": "그건 거짓말이야. 월요일에 아이스크림 먹는 거 봤어.",
+"vi": "Eso es falso. Te vi con un helado el lunes."
+},
+{
+"n": 718,
+"ko": "그래, 근데 케이크는 아니야. 내 동기가 뭔데?",
+"vi": "Vale, pero la tarta no. ¿Cuál sería mi motivo?"
+},
+{
+"n": 719,
+"ko": "배고픔. 문제는 두 시에서 세 시 사이에 누가 여기 있었느냐야.",
+"vi": "El hambre. La cuestión es quién estuvo aquí entre las dos y las tres."
+},
+{
+"n": 720,
+"ko": "팀장님. 손에 뭘 들고 나가는 걸 봤어.",
+"vi": "El jefe. Lo vi salir con algo en la mano."
+},
+{
+"n": 721,
+"ko": "팀장님? 예상 못 했는데. 냉철한 분이시네.",
+"vi": "¿El jefe? No me lo esperaba. Tiene una mente fría."
+},
+{
+"n": 722,
+"ko": "어쩔 건데? 팀장님한테 정의를 요구할 순 없잖아.",
+"vi": "¿Y qué vas a hacer? No puedes pedir justicia al jefe."
+},
+{
+"n": 723,
+"ko": "지켜볼 거야. 내일 케이크를 하나 더 둘 거야. 소금 잔뜩 넣어서.",
+"vi": "Lo voy a vigilar. Mañana dejo otra tarta. Con mucha sal."
+},
+{
+"n": 724,
+"ko": "넌 무서운 애야. 난 기꺼이 도울게, 분명히 말해 두는데.",
+"vi": "Eres terrible. Estoy dispuesto a ayudarte, que conste."
+},
+{
+"n": 725,
+"ko": "그럴 줄 알았어. 넌 피해자도 아니면서 똑같이 즐기는구나.",
+"vi": "Lo sabía. Tú no eres la víctima, pero disfrutas igual."
+},
+{
+"n": 726,
+"ko": "사건 해결. 뭐, 거의.",
+"vi": "Caso resuelto. O casi."
+},
+{
+"n": 727,
+"ko": "말하기 시험 전 대기실"
+},
+{
+"n": 728,
+"ko": "아침, 어학 시험장 복도"
+},
+{
+"n": 729,
+"ko": "더 부담돼",
+"vi": "me pesa más"
+},
+{
+"n": 730,
+"ko": "오히려",
+"vi": "al contrario"
+},
+{
+"n": 731,
+"ko": "더 쳐줘",
+"vi": "vale más"
+},
+{
+"n": 732,
+"ko": "여기 온 것",
+"vi": "venir aquí"
+},
+{
+"n": 733,
+"ko": "친구한테 하듯이 말해",
+"vi": "cuéntalo como a un amigo"
+},
+{
+"n": 734,
+"ko": "간다",
+"vi": "allá voy"
+},
+{
+"n": 735,
+"ko": "긴장돼? 얼굴이 하얘.",
+"vi": "¿Nervioso? Tienes la cara blanca."
+},
+{
+"n": 736,
+"ko": "조금. 필기보다 말하기 시험이 더 부담돼.",
+"vi": "Un poco. Me pesa más el examen oral que el escrito."
+},
+{
+"n": 737,
+"ko": "넌 하루 종일 말하잖아. 우리랑 있을 땐 입을 안 다물면서.",
+"vi": "Pero si hablas todo el día. Con nosotros no te callas."
+},
+{
+"n": 738,
+"ko": "너희랑은 다르지. 저 안엔 선생님 두 분이 지켜보고 계셔.",
+"vi": "Con vosotros es distinto. Ahí dentro hay dos profesores mirando."
+},
+{
+"n": 739,
+"ko": "이웃 두 명이라고 생각해. 한 명이 묻고, 넌 대답하고.",
+"vi": "Piensa que son dos vecinos. Uno pregunta, tú contestas."
+},
+{
+"n": 740,
+"ko": "질문을 못 알아들으면?",
+"vi": "¿Y si no entiendo la pregunta?"
+},
+{
+"n": 741,
+"ko": "다시 말해 달라고 해. 그건 감점이 아니야. 오히려 좋아.",
+"vi": "Pides que la repitan. Eso no baja la nota. Al contrario."
+},
+{
+"n": 742,
+"ko": "확실해? 우리 나라에선 그러면 큰일 나.",
+"vi": "¿Seguro? En mi país eso estaría fatal."
+},
+{
+"n": 743,
+"ko": "여기선 가만히 있는 것보다 틀리더라도 말하는 게 더 쳐줘.",
+"vi": "Aquí vale más hablar con errores que quedarse callado."
+},
+{
+"n": 744,
+"ko": "네 말이 맞아. 오늘 주제가 뭐였지?",
+"vi": "Tienes razón. ¿Cuál era el tema de hoy?"
+},
+{
+"n": 745,
+"ko": "널 바꿔 놓은 여행. 너한텐 아주 좋은 게 있잖아. 여기 온 것.",
+"vi": "Un viaje que te cambió. Tú tienes uno buenísimo: venir aquí."
+},
+{
+"n": 746,
+"ko": "맞아. 그건 생각 안 하고도 말할 수 있어.",
+"vi": "Es verdad. Eso sí lo puedo contar sin pensar."
+},
+{
+"n": 747,
+"ko": "그럼 됐네. 너 부른다. 들어가서 친구한테 하듯이 말해.",
+"vi": "Pues ya está. Te llaman. Entra y cuéntalo como a un amigo."
+},
+{
+"n": 748,
+"ko": "간다. 살아서 나오면 아침은 내가 살게.",
+"vi": "Allá voy. Si salgo vivo, pago yo el desayuno."
+},
+{
+"n": 749,
+"ko": "동료와 업무 분담"
+},
+{
+"n": 750,
+"ko": "오후, 회의실"
+},
+{
+"n": 751,
+"ko": "어떻게 나눌까?",
+"vi": "cómo lo repartimos"
+},
+{
+"n": 752,
+"ko": "그건 내가 잘해",
+"vi": "se me da bien"
+},
+{
+"n": 753,
+"ko": "나도 똑같이 당했어",
+"vi": "a mí me pasó lo mismo"
+},
+{
+"n": 754,
+"ko": "꼭",
+"vi": "sin falta"
+},
+{
+"n": 755,
+"ko": "막판의",
+"vi": "de última hora"
+},
+{
+"n": 756,
+"ko": "말이 늘어져",
+"vi": "nos enrollamos"
+},
+{
+"n": 757,
+"ko": "금요일에 보고서를 내야 해. 어떻게 나눌까?",
+"vi": "Tenemos que entregar el informe el viernes. ¿Cómo lo repartimos?"
+},
+{
+"n": 758,
+"ko": "숫자 부분은 내가 할 수 있어. 그건 내가 잘해.",
+"vi": "Yo puedo hacer la parte de los números. Se me da bien."
+},
+{
+"n": 759,
+"ko": "잘됐다, 난 숫자가 싫거든. 글은 내가 쓸게.",
+"vi": "Perfecto, porque yo los odio. Yo escribo el texto."
+},
+{
+"n": 760,
+"ko": "그림 자료는? 누가 찾아야 하는데.",
+"vi": "¿Y las imágenes? Alguien tiene que buscarlas."
+},
+{
+"n": 761,
+"ko": "그건 새로 온 사람한테 부탁하자. 그래야 배우지.",
+"vi": "Eso se lo pedimos al nuevo. Así aprende."
+},
+{
+"n": 762,
+"ko": "불쌍해. 온 지 이틀 됐는데 벌써 일을 떠넘기네.",
+"vi": "Pobre. Lleva dos días y ya le cargamos trabajo."
+},
+{
+"n": 763,
+"ko": "나도 똑같이 당했어. 이 사무실 전통이야.",
+"vi": "A mí me pasó lo mismo. Es una tradición de la oficina."
+},
+{
+"n": 764,
+"ko": "알았어. 다 합치려면 언제 모일까?",
+"vi": "Vale. ¿Cuándo nos reunimos para juntarlo todo?"
+},
+{
+"n": 765,
+"ko": "목요일 오후. 꼭이야. 막판에 깜짝 놀랄 일은 싫어.",
+"vi": "El jueves por la tarde. Sin falta. No quiero sorpresas de última hora."
+},
+{
+"n": 766,
+"ko": "좋아. 이사님 앞에서 발표는 누가 해?",
+"vi": "De acuerdo. ¿Y quién lo presenta ante el director?"
+},
+{
+"n": 767,
+"ko": "네가. 사람들 앞에선 네가 나보다 말을 잘해.",
+"vi": "Tú. Hablas mejor en público que yo."
+},
+{
+"n": 768,
+"ko": "내가? 나한텐 외국어인데.",
+"vi": "¿Yo? Pero si es mi segundo idioma."
+},
+{
+"n": 769,
+"ko": "그래서야. 넌 분명하고 짧게 말해. 우리는 말이 늘어져.",
+"vi": "Por eso. Hablas claro y corto. Nosotros nos enrollamos."
+},
+{
+"n": 770,
+"ko": "그렇게 생각해 본 적 없는데. 좋아, 내가 발표할게.",
+"vi": "Nunca lo había visto así. Vale, lo presento yo."
+},
+{
+"n": 771,
+"ko": "아르바이트 첫날 실수"
+},
+{
+"n": 772,
+"ko": "저녁, 카페 계산대"
+},
+{
+"n": 773,
+"ko": "사고 쳤어요",
+"vi": "la he liado"
+},
+{
+"n": 774,
+"ko": "더 받았어, 덜 받았어?",
+"vi": "de más o de menos"
+},
+{
+"n": 775,
+"ko": "돌려드리자",
+"vi": "se lo devolvemos"
+},
+{
+"n": 776,
+"ko": "뭐든 지나가게 돼 있어",
+"vi": "de todo se sale"
+},
+{
+"n": 777,
+"ko": "그게 금보다 귀해",
+"vi": "eso vale oro"
+},
+{
+"n": 778,
+"ko": "~인 줄 알았어요",
+"vi": "pensaba que"
+},
+{
+"n": 779,
+"ko": "사장님, 제가 사고 친 것 같아요. 손님한테 계산을 잘못했어요.",
+"vi": "Jefe, creo que la he liado. Le he cobrado mal a un cliente."
+},
+{
+"n": 780,
+"ko": "자, 진정해. 더 받았어, 덜 받았어?",
+"vi": "A ver, tranquilo. ¿De más o de menos?"
+},
+{
+"n": 781,
+"ko": "더 받았어요. 커피 두 잔 값을 받았는데 한 잔만 마셨어요.",
+"vi": "De más. Le cobré dos cafés y solo tomó uno."
+},
+{
+"n": 782,
+"ko": "벌써 갔어?",
+"vi": "¿Y se ha ido ya?"
+},
+{
+"n": 783,
+"ko": "5분 전에요. 흰 강아지를 데리고 온 할아버지였어요.",
+"vi": "Hace cinco minutos. Era un señor mayor con un perro blanco."
+},
+{
+"n": 784,
+"ko": "아, 안토니오 어르신. 매일 아침 오셔. 내일 돌려드리면 돼.",
+"vi": "Ah, don Antonio. Viene cada mañana. Mañana se lo devolvemos."
+},
+{
+"n": 785,
+"ko": "저한테 화 안 나셨어요?",
+"vi": "¿No está enfadado conmigo?"
+},
+{
+"n": 786,
+"ko": "2유로 때문에? 난 첫날 결혼식 손님들 위로 쟁반을 통째로 엎었어.",
+"vi": "¿Por dos euros? El primer día yo tiré una bandeja entera encima de una boda."
+},
+{
+"n": 787,
+"ko": "정말요? 그래서 어떻게 됐어요?",
+"vi": "¿En serio? ¿Y qué pasó?"
+},
+{
+"n": 788,
+"ko": "신부가 웃었고 난 팁을 받았지. 뭐든 지나가게 돼 있어.",
+"vi": "Que la novia se rió y me dieron propina. De todo se sale."
+},
+{
+"n": 789,
+"ko": "감사합니다. 저 잘리는 줄 알았어요.",
+"vi": "Gracias. Pensaba que me iba a despedir."
+},
+{
+"n": 790,
+"ko": "자른다고? 네가 먼저 와서 말했잖아. 그게 금보다 귀한 거야.",
+"vi": "¿Despedirte? Si has venido a decírmelo tú. Eso vale oro."
+},
+{
+"n": 791,
+"ko": "내일 안토니오 어르신 커피는 제가 살게요.",
+"vi": "Mañana le invito yo al café a don Antonio."
+},
+{
+"n": 792,
+"ko": "좋은 생각이야. 대신 이번엔 계산 똑바로 해, 알았지?",
+"vi": "Buena idea. Pero cóbrate bien esta vez, ¿eh?"
+},
+{
+"n": 793,
+"ko": "짧은 대화로 말문 트기 — 인사·약속·가게"
+},
+{
+"n": 794,
+"ko": "친구를 사귀는 긴 대화 — 연애·여행·일"
+},
+{
+"n": 795,
+"ko": "일상 회화 — 장면이 있는 긴 대화"
+},
+{
+"n": 796,
+"ko": "원하는 분야의 이야기 — 주제별 긴 대화"
+}
+]
