@@ -19,7 +19,9 @@ void main() {
     expect(tier.length, (j['pages'] as List).length);
     expect(tier.keys.every(RegExp(r'^[\w./:#-]{1,120}$').hasMatch), isTrue);
     expect(tier['r0_love_a1'], 'free');
-    expect(tier['r2_s01_love'], 'pro');
+    expect(tier['r2_s01_love'], 'free'); // 2단계 앞 다섯 편은 무료(2026-12-03)
+    expect(tier['r2_s10_love'], 'pro');
+    expect((j['pages'] as List).where((p) => p['tier'] == 'free' && RegExp(r'^r\d_').hasMatch(p['page'] as String)).length, 30);
     expect(tier['sense/L5-talk'], 'free');
     expect(tier['sense/L6-talk'], 'pro');
     expect(tier['l0/day1'], 'free');
