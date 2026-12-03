@@ -1,0 +1,200 @@
+{
+ "id": "l3_friends_06",
+ "level": "L3",
+ "theme": "friends",
+ "title": "대청소하는 날",
+ "scene": "토요일 아침, 셰어하우스",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "청소를 미루는 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "da pena",
+   "def": "está tan mal que pone triste",
+   "ko": "꼴이 말이 아니야"
+  },
+  {
+   "es": "lo reconozco",
+   "def": "es verdad, lo digo yo también",
+   "ko": "인정할게"
+  },
+  {
+   "es": "estamos en paz",
+   "def": "ninguno debe nada al otro",
+   "ko": "그걸로 퉁치자"
+  },
+  {
+   "es": "no es justo",
+   "def": "no está bien para mí",
+   "ko": "불공평해"
+  },
+  {
+   "es": "invito yo",
+   "def": "pago yo",
+   "ko": "내가 살게"
+  },
+  {
+   "es": "hoy toca",
+   "def": "hoy es el día de",
+   "ko": "오늘은 ~하는 날이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Diego, hoy toca limpiar. La sala **da pena**.",
+   "ko": "디에고, 오늘 청소하는 날이야. 거실 꼴이 말이 아니야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Diego,",
+    "hoy toca limpiar.",
+    "La sala da pena."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Hoy? Pensaba pasar el día entero en el sofá.",
+   "ko": "오늘? 하루 종일 소파에 있으려고 했는데.",
+   "emotion": "sad",
+   "chunks": [
+    "¿Hoy?",
+    "Pensaba pasar el día entero en el sofá."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hay un montón de ropa tuya en el suelo.",
+   "ko": "바닥에 네 옷이 산더미야.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Hay un montón de ropa tuya en el suelo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No es un montón. Es un sistema. Sé dónde está cada cosa.",
+   "ko": "산더미가 아니야. 체계지. 뭐가 어디 있는지 다 알아.",
+   "emotion": "amused",
+   "chunks": [
+    "No es un montón.",
+    "Es un sistema.",
+    "Sé dónde está cada cosa."
+   ],
+   "hook": true
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ya. ¿Y la máquina de café, llena de algo verde?",
+   "ko": "그래. 그럼 초록색 뭔가로 가득한 커피 머신은?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Ya.",
+    "¿Y la máquina de café,",
+    "llena de algo verde?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eso sí me da un poco de asco, **lo reconozco**.",
+   "ko": "그건 나도 좀 역겹긴 해, 인정할게.",
+   "emotion": "flustered",
+   "chunks": [
+    "Eso sí me da un poco de asco,",
+    "lo reconozco."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mira, yo ordeno la cocina. Tú, la sala y el baño.",
+   "ko": "자, 난 부엌을 정리할게. 넌 거실이랑 욕실.",
+   "emotion": "stiff",
+   "chunks": [
+    "Mira,",
+    "yo ordeno la cocina. Tú,",
+    "la sala y el baño."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿El baño también? No es justo. El agua caliente la gastas tú.",
+   "ko": "욕실도? 불공평해. 뜨거운 물은 네가 다 쓰잖아.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿El baño también?",
+    "No es justo.",
+    "El agua caliente la gastas tú."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Y tú dejas la luz encendida toda la noche. **Estamos en paz**.",
+   "ko": "넌 밤새 불을 켜 놓잖아. 그걸로 퉁치자.",
+   "emotion": "teasing",
+   "chunks": [
+    "Y tú dejas la luz encendida toda la noche.",
+    "Estamos en paz."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vale, vale. Apago la música y empiezo. ¿Dónde cuelgo esto?",
+   "ko": "알았어, 알았어. 음악 끄고 시작할게. 이건 어디에 걸어?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale, vale.",
+    "Apago la música y empiezo.",
+    "¿Dónde cuelgo esto?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "En tu armario. Ese mueble vacío que tienes en la habitación.",
+   "ko": "네 옷장에. 네 방에 있는 그 텅 빈 가구 말이야.",
+   "emotion": "teasing",
+   "chunks": [
+    "En tu armario.",
+    "Ese mueble vacío que tienes en la habitación."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Qué gracioso. Si terminamos antes de las dos, **invito yo** a comer.",
+   "ko": "재밌기도 하네. 두 시 전에 끝내면 점심은 내가 살게.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Qué gracioso.",
+    "Si terminamos antes de las dos,",
+    "invito yo a comer."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Trato hecho. Nunca te he visto arrancar tan rápido.",
+   "ko": "콜. 네가 이렇게 빨리 움직이는 건 처음 본다.",
+   "emotion": "amused",
+   "chunks": [
+    "Trato hecho.",
+    "Nunca te he visto arrancar tan rápido."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

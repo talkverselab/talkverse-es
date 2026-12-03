@@ -1,0 +1,212 @@
+{
+ "id": "l3_work_02",
+ "level": "L3",
+ "theme": "work",
+ "title": "사무실 간식 도둑 찾기",
+ "scene": "낮, 회사 탕비실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "탐정 놀이에 빠진 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "a mí no me mires",
+   "def": "yo no he sido",
+   "ko": "날 보지 마"
+  },
+  {
+   "es": "la cuestión es",
+   "def": "lo importante es saber",
+   "ko": "문제는 ~야"
+  },
+  {
+   "es": "no me lo esperaba",
+   "def": "es una sorpresa para mí",
+   "ko": "예상 못 했어"
+  },
+  {
+   "es": "que conste",
+   "def": "quiero que quede claro",
+   "ko": "분명히 말해 두는데"
+  },
+  {
+   "es": "disfrutas igual",
+   "def": "te lo pasas bien también",
+   "ko": "똑같이 즐기네"
+  },
+  {
+   "es": "caso resuelto",
+   "def": "ya sabemos la respuesta",
+   "ko": "사건 해결"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alguien se ha comido mi tarta. Y pienso averiguar quién ha sido.",
+   "ko": "누가 내 케이크를 먹었어. 누군지 꼭 알아낼 거야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Alguien se ha comido mi tarta.",
+    "Y pienso averiguar quién ha sido."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Otra vez? Es el tercer crimen de la semana.",
+   "ko": "또? 이번 주 들어 세 번째 범죄네.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Otra vez?",
+    "Es el tercer crimen de la semana."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tengo una lista. El culpable está en esta oficina.",
+   "ko": "명단이 있어. 범인은 이 사무실 안에 있어.",
+   "emotion": "stiff",
+   "chunks": [
+    "Tengo una lista.",
+    "El culpable está en esta oficina."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "A mí no me mires. Soy inocente. No me gusta lo dulce.",
+   "ko": "날 보지 마. 난 결백해. 단 거 안 좋아해.",
+   "emotion": "flustered",
+   "chunks": [
+    "A mí no me mires.",
+    "Soy inocente.",
+    "No me gusta lo dulce."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso es falso. Te vi con un helado el lunes.",
+   "ko": "그건 거짓말이야. 월요일에 아이스크림 먹는 거 봤어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso es falso.",
+    "Te vi con un helado el lunes."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale, pero la tarta no. ¿Cuál sería mi motivo?",
+   "ko": "그래, 근데 케이크는 아니야. 내 동기가 뭔데?",
+   "emotion": "amused",
+   "chunks": [
+    "Vale,",
+    "pero la tarta no.",
+    "¿Cuál sería mi motivo?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "El hambre. La cuestión es quién estuvo aquí entre las dos y las tres.",
+   "ko": "배고픔. 문제는 두 시에서 세 시 사이에 누가 여기 있었느냐야.",
+   "emotion": "stiff",
+   "chunks": [
+    "El hambre.",
+    "La cuestión es quién estuvo aquí entre las dos y las tres."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "El jefe. Lo vi salir con algo en la mano.",
+   "ko": "팀장님. 손에 뭘 들고 나가는 걸 봤어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "El jefe.",
+    "Lo vi salir con algo en la mano."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿El jefe? **No me lo esperaba**. Tiene una mente fría.",
+   "ko": "팀장님? 예상 못 했는데. 냉철한 분이시네.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿El jefe?",
+    "No me lo esperaba.",
+    "Tiene una mente fría."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y qué vas a hacer? No puedes pedir justicia al jefe.",
+   "ko": "어쩔 건데? 팀장님한테 정의를 요구할 순 없잖아.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y qué vas a hacer?",
+    "No puedes pedir justicia al jefe."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Lo voy a vigilar. Mañana dejo otra tarta. Con mucha sal.",
+   "ko": "지켜볼 거야. 내일 케이크를 하나 더 둘 거야. 소금 잔뜩 넣어서.",
+   "emotion": "teasing",
+   "chunks": [
+    "Lo voy a vigilar.",
+    "Mañana dejo otra tarta.",
+    "Con mucha sal."
+   ],
+   "hook": true
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eres terrible. Estoy dispuesto a ayudarte, **que conste**.",
+   "ko": "넌 무서운 애야. 난 기꺼이 도울게, 분명히 말해 두는데.",
+   "emotion": "amused",
+   "chunks": [
+    "Eres terrible.",
+    "Estoy dispuesto a ayudarte,",
+    "que conste."
+   ],
+   "tl_f": "Eres terrible. Estoy dispuesta a ayudarte, **que conste**."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Lo sabía. Tú no eres la víctima, pero **disfrutas igual**.",
+   "ko": "그럴 줄 알았어. 넌 피해자도 아니면서 똑같이 즐기는구나.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo sabía.",
+    "Tú no eres la víctima,",
+    "pero disfrutas igual."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Caso resuelto. O casi.",
+   "ko": "사건 해결. 뭐, 거의.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Caso resuelto.",
+    "O casi."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

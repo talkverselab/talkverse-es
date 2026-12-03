@@ -1,0 +1,46 @@
+# l3_meet_07 | L3 | meet | 프랑스어 쓰는 관광객 돕기 | 낮, 시내 광장 | Turista(길 잃은 관광객) | polite
+1 B: Perdone. ¿Habla usted francés? Mi español es muy malo. / 실례합니다. 프랑스어 하세요? 제 스페인어가 아주 서툴러서요. / worried
+2 A: Francés no. Pero tranquilo, **nos entendemos** despacio. / 프랑스어는 못 해요. 그래도 걱정 마세요, 천천히 하면 통해요. / gentle / F: Francés no. Pero tranquila, **nos entendemos** despacio.
+3 B: Gracias. Busco un restaurante chino. Se llama "La Piedra Roja". / 고맙습니다. 중국 식당을 찾고 있어요. "붉은 돌"이라는 곳이에요. / polite
+4 A: Lo conozco. Pero está cerrado desde hace un mes. / 거기 알아요. 근데 한 달 전부터 닫았어요. / sad
+5 B: ¡No! He perdido el contacto con mi grupo. Íbamos a reunirnos allí. / 안 돼! 일행이랑 연락이 끊겼어요. 거기서 모이기로 했는데. / worried
+6 A: No se preocupe. ¿Tiene el número de alguien? / 걱정 마세요. 누구 전화번호 있으세요? / gentle
+7 B: Mi teléfono no funciona aquí. Estoy muy preocupado. / 제 전화기가 여기선 안 돼요. 너무 걱정이에요. / worried / F: Mi teléfono no funciona aquí. Estoy muy preocupada.
+8 A: Use el mío. O mejor: ahí hay un agente. Él puede ayudar. / 제 걸 쓰세요. 아니면 더 좋은 방법이 있어요. 저기 경찰관이 있어요. 도와줄 거예요. / cheerful
+9 B: Es usted muy amable. No sé cómo darle las gracias. / 정말 친절하시네요. 어떻게 감사해야 할지 모르겠어요. / gentle
+10 A: No tiene valor. A mí también me han ayudado aquí muchas veces. / 별거 아니에요. 저도 여기서 도움을 많이 받았거든요. / gentle
+11 B: ¿Usted tampoco es de aquí? Habla perfectamente. / 당신도 여기 분이 아니에요? 말을 완벽하게 하시는데요. / surprised
+12 A: Qué va. Hace un año no sabía ni pedir un taxi. / 아니에요. 1년 전엔 택시 부르는 법도 몰랐어요. / amused
+13 B: Entonces es un milagro. O una misión. **Me da esperanza**. / 그럼 기적이네요. 아니면 사명이든가. 저한테 희망이 되네요. / cheerful
+14 A: Poco a poco. Venga, vamos juntos. **Esto se resuelve** enseguida. / 조금씩 하면 돼요. 자, 같이 가요. 이건 금방 해결돼요. / cheerful
+표현: nos entendemos = podemos hablar aunque sea difícil / 서로 통해요
+표현: no se preocupe = tranquilo, no pasa nada / 걱정 마세요
+표현: no tiene valor = no es nada, no hay que agradecerlo / 별거 아니에요
+표현: me da esperanza = me hace creer que yo también puedo / 희망이 돼요
+표현: esto se resuelve = el problema se arregla / 이건 해결돼요
+표현: poco a poco = sin prisa, cada día un poco / 조금씩
+받아쓰기: 4,6
+녹음: 12
+# l3_friends_08 | L3 | friends | 고향이 그리운 친구와 통화 | 밤, 영상 통화 | Lucía(다른 도시로 이사 간 친구) | casual
+1 A: ¡Lucía! Por fin te veo la cara. ¿Cómo va la vida nueva? / 루시아! 드디어 얼굴 보네. 새 생활은 어때? / excited
+2 B: Bien, pero **os extraño** muchísimo a todos. / 좋아, 근데 너희 모두가 너무 그리워. / sad
+3 A: Nosotros también. La casa de Javi no es igual sin ti. / 우리도 그래. 하비네 집이 너 없으니까 예전 같지 않아. / gentle
+4 B: ¿Sigue igual de sucia o alguien la ha limpiado? / 여전히 더러워, 아니면 누가 치웠어? / teasing
+5 A: Limpia no ha estado nunca. Eso sería destruir su espíritu. / 깨끗했던 적은 한 번도 없어. 그러면 그 집의 영혼이 사라지지. / amused
+6 B: Cuánto me pesa estar tan lejos. Aquí no conozco a nadie. / 이렇게 멀리 있는 게 얼마나 힘든지. 여기선 아는 사람이 없어. / sad
+7 A: Dale tiempo. Al principio todos somos **el nuevo**. / 시간을 줘 봐. 처음엔 누구나 새로 온 사람이야. / gentle
+8 B: Ya. Tú lo sabes mejor que nadie. ¿Cómo lo hiciste? / 그래. 그건 네가 누구보다 잘 알지. 넌 어떻게 했어? / gentle
+9 A: Dije que sí a todo. Cenas, clases, hasta un club de teatro. / 뭐든 좋다고 했어. 저녁 식사, 수업, 연극 동아리까지. / cheerful
+10 B: ¿Tú en un club de teatro? Eso **tengo que verlo**. / 네가 연극 동아리에? 그건 꼭 봐야겠다. / surprised
+11 A: Hay un vídeo. Pero no lo vas a ver nunca. / 영상이 있어. 근데 넌 절대 못 볼 거야. / flustered
+12 B: Javi me lo manda en cinco minutos, **ya lo verás**. / 하비가 5분 안에 보내 줄걸, 두고 봐. / teasing
+13 A: Traidor. Bueno, si te hace reír, **vale la pena**. / 배신자. 뭐, 네가 웃을 수 있다면 그럴 만하지. / gentle
+14 B: Ya me río. Gracias. Me hacía mucha falta esta llamada. / 벌써 웃고 있어. 고마워. 이 통화가 정말 필요했어. / gentle
+표현: os extraño = me pone triste no veros / 너희가 그리워
+표현: dale tiempo = espera, las cosas cambian / 시간을 줘 봐
+표현: el nuevo = la persona que acaba de llegar / 새로 온 사람
+표현: tengo que verlo = quiero verlo sí o sí / 꼭 봐야겠다
+표현: ya lo verás = estoy segura de que va a pasar / 두고 봐
+표현: vale la pena = es bueno aunque cueste / 그럴 만해
+받아쓰기: 3,7
+녹음: 10

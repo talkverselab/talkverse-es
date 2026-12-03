@@ -1,0 +1,60 @@
+# l2_shop_05 | L2 | shop | 탄 음식과 식당의 사과 | 저녁, 식당 | Camarero(정중한 종업원) | polite
+1 A: Perdone, caballero. ¿Puede venir un momento? / 저기요. 잠깐 와 주시겠어요? / polite
+2 B: Por supuesto. ¿Desea alguna cosa más? / 물론이죠. 더 필요한 게 있으신가요? / polite
+3 A: Es por la carne. Está quemada por un lado. / 고기 때문에요. 한쪽이 탔어요. / neutral
+4 B: Vaya, **cuánto lo siento**. Ahora mismo la cambio. / 저런, 정말 죄송합니다. 지금 바로 바꿔 드리겠습니다. / worried
+5 A: No se preocupe. Estas cosas suceden. / 괜찮아요. 이런 일도 있죠. / gentle
+6 B: Aquí no deberían suceder. Me encargo yo de todo. / 여기선 있으면 안 되는 일이죠. 제가 다 처리하겠습니다. / stiff
+7 A: Gracias. ¿Tardará mucho? Somos un par con bastante hambre. / 감사합니다. 오래 걸릴까요? 우리 둘 다 꽤 배가 고파서요. / amused
+8 B: Diez minutos. Y mientras, **invita la casa** a una copa. / 10분요. 그리고 그동안 가게에서 한 잔 대접하겠습니다. / cheerful
+9 A: No hace falta, de verdad. / 정말 안 그러셔도 돼요. / flustered
+10 B: Es un placer. No queremos que se marchen con mal recuerdo. / 저희가 좋아서요. 안 좋은 기억을 갖고 가시면 안 되니까요. / gentle
+11 A: Con ese trato, **volvemos seguro**. / 이렇게 대해 주시면 꼭 다시 올게요. / cheerful
+12 B: Eso espero. Pero la próxima vez, sin quemar nada. / 그러길 바랍니다. 다만 다음엔 아무것도 안 태우고요. / amused
+표현: cuánto lo siento = lo siento muchísimo / 정말 죄송합니다
+표현: me encargo yo = lo hago yo, es cosa mía / 제가 처리하겠습니다
+표현: invita la casa = el restaurante lo paga / 가게에서 대접합니다
+표현: es un placer = lo hago con gusto / 저희가 좋아서요
+표현: volvemos seguro = vamos a venir otra vez / 꼭 다시 올게요
+받아쓰기: 3,5
+녹음: 8
+# l2_work_06 | L2 | work | 뉴스 얘기하는 점심 | 낮, 회사 식당 | Marta(뉴스를 좋아하는 동료) | casual
+1 B: ¿Te has enterado de lo que ha dicho el presidente? / 대통령이 한 말 들었어? / neutral
+2 A: No. Evito las noticias. **Me ponen** de mal humor. / 아니. 난 뉴스 피해. 기분만 나빠져. / annoyed
+3 B: Pues el gobierno va a cambiar el horario de trabajo. / 정부가 근무 시간을 바꾼대. / excited
+4 A: ¿A mejor o a peor? Porque siempre es a peor. / 더 좋게, 아니면 더 나쁘게? 맨날 나쁜 쪽이니까. / amused
+5 B: A mejor. Quien quiera, puede salir a las tres. / 좋게. 원하는 사람은 세 시에 퇴근할 수 있대. / cheerful
+6 A: ¿En serio? Eso no puede ser realidad. **Hay truco**. / 진짜? 그게 현실일 리 없어. 꿍꿍이가 있을걸. / surprised
+7 B: Claro que lo hay. Se entra a las siete. / 당연히 있지. 일곱 시에 출근해야 해. / teasing
+8 A: Ya decía yo. No existe nada gratis en este estado. / 내 그럴 줄 알았어. 이 나라에 공짜는 없어. / annoyed
+9 B: Yo lo voy a pedir. Así recupero mis tardes. / 난 신청할 거야. 그래야 내 오후를 되찾지. / cheerful
+10 A: ¿Y cuánto tiempo vas a aguantar levantarte a las seis? / 여섯 시에 일어나는 걸 얼마나 버틸 수 있을까? / teasing
+11 B: Cuanto haga falta. **Fíjate** en mi cara: estoy decidida. / 필요한 만큼. 내 얼굴 봐. 나 결심했어. / stiff
+12 A: Me fijo. Parece la cara de alguien que mañana **llega tarde**. / 보고 있어. 내일 지각할 사람 얼굴 같은데. / amused
+표현: te has enterado de = ¿has oído la noticia de…? / ~ 소식 들었어?
+표현: me ponen de mal humor = me hacen estar enfadado / 기분이 나빠져
+표현: hay truco = hay algo escondido, no es tan bueno / 꿍꿍이가 있어
+표현: fíjate = mira bien / 잘 봐
+표현: llega tarde = no llega a su hora / 지각해
+받아쓰기: 4,9
+녹음: 6
+# l2_love_16 | L2 | love | 비 오는 밤, 집 앞의 고백 | 밤, 집 앞 | Marta(우산을 들고 나온 상대) | casual
+1 A: Perdona que venga sin avisar. Necesitaba verte. / 연락도 없이 와서 미안. 널 봐야 했어. / worried
+2 B: Estás empapado. **Pasa**, que te vas a poner malo. / 다 젖었네. 들어와, 감기 걸리겠다. / worried / F: Estás empapada. **Pasa**, que te vas a poner mala.
+3 A: No, espera. Si me siento ahí dentro, no lo digo. / 아니, 잠깐. 안에 들어가 앉으면 말 못 해. / flustered
+4 B: Me estás asustando. Cálmate y dime qué pasa. / 무섭게 왜 그래. 진정하고 무슨 일인지 말해. / worried
+5 A: Llevo días con un lío enorme en la cabeza. / 며칠째 머릿속이 엄청 복잡했어. / sad
+6 B: ¿Un lío por mí? / 나 때문에? / shy
+7 A: Sí. No consigo pensar en otra cosa. Ni trabajar, ni dormir. / 응. 다른 생각을 할 수가 없어. 일도, 잠도 안 돼. / shy
+8 B: {name}… ¿Qué quieres decir? / {name}… 무슨 말을 하려는 거야? / gentle
+9 A: Que no eres solo una amiga, sino la persona que quiero. / 넌 그냥 친구가 아니라 내가 사랑하는 사람이라는 거. / shy / F: Que no eres solo un amigo, sino la persona que quiero.
+10 B: Has tardado. Yo lo sé desde que me agarraste la mano. / 오래 걸렸네. 난 네가 내 손을 잡았을 때부터 알았어. / gentle
+11 A: ¿Y por qué no dijiste nada? / 근데 왜 아무 말 안 했어? / surprised
+12 B: Porque quería oírlo. **Ahora sí**, pasa. Y bésame de una vez. / 듣고 싶었으니까. 이제 됐어, 들어와. 그리고 얼른 키스해 줘. / gentle
+표현: sin avisar = sin decir antes que venía / 연락도 없이
+표현: pasa = entra / 들어와
+표현: no consigo = no soy capaz de / ~할 수가 없어
+표현: qué quieres decir = explícame qué significa / 무슨 말이야?
+표현: ahora sí = ya es el momento / 이제 됐어
+받아쓰기: 4,11
+녹음: 10

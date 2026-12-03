@@ -1,0 +1,112 @@
+# l3_work_01 | L3 | work | 계약서 쓰는 날 | 아침, 회사 사무실 | Directora(꼼꼼한 이사) | polite
+1 B: Pase a mi despacho, {name}. Tengo el contrato preparado. / 제 사무실로 들어오세요, {name}. 계약서 준비해 뒀어요. / polite
+2 A: Gracias, directora. **Llevo días** esperando esta cita. / 감사합니다, 이사님. 이 약속을 며칠이나 기다렸어요. / cheerful
+3 B: He revisado su informe y su experiencia. Me gusta su carrera. / 보고서와 경력을 검토했어요. 걸어온 길이 마음에 드네요. / neutral
+4 A: Me alegra oírlo. ¿Cuál sería mi cargo exactamente? / 그 말씀 들으니 기쁩니다. 제 직책은 정확히 뭔가요? / polite
+5 B: Ayudante del programa nuevo. Con una lista larga de tareas, **le aviso**. / 새 프로그램의 보조예요. 할 일 목록이 길다는 건 미리 말해 두죠. / amused
+6 A: No me asusta el trabajo. ¿Y el horario? / 일은 겁나지 않습니다. 근무 시간은요? / cheerful
+7 B: De nueve a seis. Los lunes nos reunimos todos temprano. / 아홉 시부터 여섯 시. 월요일엔 다 같이 일찍 모여요. / neutral
+8 A: Entendido. ¿Puedo preguntar por el sueldo? / 알겠습니다. 급여를 여쭤봐도 될까요? / shy
+9 B: Está en la segunda página. La compañía no discute ese precio. / 둘째 쪽에 있어요. 회사는 그 금액은 협상하지 않아요. / stiff
+10 A: Es correcto. Más de lo que esperaba, **la verdad**. / 적절하네요. 솔직히 기대한 것보다 많습니다. / surprised
+11 B: Entonces firme aquí. Y aquí. Y en la última, también. / 그럼 여기 서명하세요. 여기도. 마지막 장에도요. / neutral
+12 A: Listo. ¿Cuándo empiezo? / 됐습니다. 언제부터 시작하죠? / excited / F: Lista. ¿Cuándo empiezo?
+13 B: Hace diez minutos. **Bienvenido** a la compañía. / 10분 전부터요. 우리 회사에 온 걸 환영해요. / teasing / F: Hace diez minutos. **Bienvenida** a la compañía.
+표현: llevo días = hace varios días que / 며칠째 ~하고 있어요
+표현: le aviso = se lo digo antes para que lo sepa / 미리 말해 둘게요
+표현: me alegra oírlo = me pone contento que lo diga / 그 말씀 들으니 기뻐요
+표현: no me asusta = no me da miedo / 겁나지 않아요
+표현: la verdad = para ser sincero / 솔직히
+표현: bienvenido = lo dices a alguien que llega / 환영해요
+받아쓰기: 6,8
+녹음: 13
+# l3_shop_01 | L3 | shop | 공항에서 짐이 무거움 | 아침, 공항 탑승 수속대 | Agente(규정대로 하는 항공사 직원) | polite
+1 B: Buenos días. Ponga la maleta aquí, por favor. / 안녕하세요. 가방을 여기 올려 주세요. / polite
+2 A: Aquí tiene. **Espero que** no pese demasiado. / 여기요. 너무 무겁지 않으면 좋겠네요. / worried
+3 B: Veintiséis kilos. El peso máximo es veintitrés. / 26킬로네요. 최대 무게는 23킬로입니다. / stiff
+4 A: ¿Tres kilos de más? ¿Y qué puedo hacer? / 3킬로 초과요? 어떻게 해야 하죠? / worried
+5 B: Pagar cincuenta dólares, o sacar algo y cargarlo en la mano. / 50달러를 내시거나, 뭘 꺼내서 손에 들고 타셔야 해요. / neutral
+6 A: Cincuenta es mucho. A ver qué saco… Son regalos para mi familia. / 50은 너무 비싸네요. 뭘 꺼낼지 봅시다… 가족 선물들이에요. / sad
+7 B: ¿Lleva algo de comida? En el control no pasan ciertas cosas. / 음식 있으세요? 검색대에서 통과 안 되는 것들이 있어요. / neutral
+8 A: Un jamón entero. Es para mi padre. **Le hace mucha ilusión**. / 하몬 한 덩이요. 아버지 드릴 거예요. 엄청 기대하고 계세요. / shy
+9 B: El jamón puede ir. Pero tres kilos son tres kilos. / 하몬은 괜찮아요. 하지만 3킬로는 3킬로죠. / stiff
+10 A: Vale. Me pongo dos abrigos y cuelgo las botas del cuello. / 알겠어요. 코트 두 벌을 입고 부츠는 목에 걸게요. / amused
+11 B: … Veintitrés exactos. **Lo ha conseguido**. Su salida es por la línea verde. / … 정확히 23킬로. 해내셨네요. 출구는 초록색 선을 따라가세요. / amused
+12 A: Gracias. ¿La dirección de la puerta, por favor? / 감사합니다. 탑승구 방향이 어디죠? / polite
+13 B: Al fondo, a la derecha. Y suerte con el calor **ahí dentro**. / 끝까지 가서 오른쪽이요. 그 차림으로 안에서 더위 조심하세요. / teasing
+표현: espero que = ojalá, quiero que sea así / ~면 좋겠어요
+표현: de más = por encima de lo que se permite / 초과로
+표현: le hace mucha ilusión = lo espera con muchas ganas / 엄청 기대하고 계세요
+표현: lo ha conseguido = ha podido hacerlo / 해내셨네요
+표현: al fondo, a la derecha = hasta el final y luego a la derecha / 끝까지 가서 오른쪽
+표현: ahí dentro = en ese sitio cerrado / 그 안에서
+받아쓰기: 4,12
+녹음: 10
+# l3_love_01 | L3 | love | 밤 산책에서 꿈 이야기 | 밤, 달빛 아래 공원 | Marta(평소보다 말이 많은 상대) | casual
+1 B: Mira qué luna. Hace noches así que **me pongo a soñar**. / 달 좀 봐. 이런 밤이면 난 꿈을 꾸게 돼. / gentle
+2 A: ¿Y con qué sueñas tú? Nunca me lo cuentas. / 넌 무슨 꿈을 꾸는데? 한 번도 말 안 해 줬잖아. / gentle
+3 B: Con abrir mi propia tienda. Libros, café y un gato. / 내 가게를 여는 거. 책이랑 커피, 그리고 고양이 한 마리. / shy
+4 A: Suena estupendo. ¿Y qué te lo impide? / 멋진데. 뭐가 그걸 막고 있어? / cheerful
+5 B: El dinero. Y que dudo de mí misma, **para qué negarlo**. / 돈. 그리고 내가 날 못 믿는 거, 부정해 봐야 뭐 해. / sad
+6 A: Pues yo tengo toda la confianza del mundo en ti. / 난 세상 누구보다 널 믿어. / gentle
+7 B: Lo dices porque te has enamorado de mí. No eres objetivo. / 네가 나한테 반해서 하는 말이잖아. 넌 객관적이지 않아. / teasing / F: Lo dices porque te has enamorado de mí. No eres objetiva.
+8 A: Es verdad. Pero también lo creo. ¿Compartimos el sueño? / 맞아. 그래도 진짜 그렇게 생각해. 그 꿈, 같이 꿀까? / shy
+9 B: ¿Qué quieres decir con compartir? / 같이라는 게 무슨 뜻이야? / surprised
+10 A: Tú pones los libros. Yo, el café. Y el gato lo buscamos juntos. / 넌 책을 맡아. 난 커피. 고양이는 같이 찾자. / gentle
+11 B: Ojalá fuera tan fácil. Pero **me encanta** ese detalle del gato. / 그렇게 쉬우면 좋겠다. 근데 고양이 얘기는 정말 마음에 들어. / gentle
+12 A: No pierdas la esperanza. A lo mejor es nuestro destino. / 희망을 잃지 마. 어쩌면 그게 우리 운명일지도 몰라. / cheerful
+13 B: Tengo que confesar una cosa: **ya tengo** el nombre de la tienda. / 하나 고백할게. 가게 이름은 이미 정해 뒀어. / shy
+14 A: ¿Sí? Dímelo. Te prometo que no me río. / 그래? 말해 줘. 안 웃는다고 약속할게. / amused
+표현: me pongo a soñar = empiezo a imaginar cosas / 꿈을 꾸게 돼
+표현: qué te lo impide = ¿por qué no lo haces? / 뭐가 막고 있어?
+표현: para qué negarlo = es verdad, no voy a decir que no / 부정해 봐야 뭐 해
+표현: ojalá fuera tan fácil = me gustaría que fuera así de fácil / 그렇게 쉬우면 좋겠다
+표현: me encanta = me gusta muchísimo / 정말 마음에 들어
+표현: no pierdas la esperanza = sigue creyendo que es posible / 희망을 잃지 마
+받아쓰기: 2,6
+녹음: 7
+# l3_friends_06 | L3 | friends | 대청소하는 날 | 토요일 아침, 셰어하우스 | Diego(청소를 미루는 룸메이트) | casual
+1 A: Diego, hoy toca limpiar. La sala **da pena**. / 디에고, 오늘 청소하는 날이야. 거실 꼴이 말이 아니야. / stiff
+2 B: ¿Hoy? Pensaba pasar el día entero en el sofá. / 오늘? 하루 종일 소파에 있으려고 했는데. / sad
+3 A: Hay un montón de ropa tuya en el suelo. / 바닥에 네 옷이 산더미야. / annoyed
+4 B: No es un montón. Es un sistema. Sé dónde está cada cosa. / 산더미가 아니야. 체계지. 뭐가 어디 있는지 다 알아. / amused
+5 A: Ya. ¿Y la máquina de café, llena de algo verde? / 그래. 그럼 초록색 뭔가로 가득한 커피 머신은? / annoyed
+6 B: Eso sí me da un poco de asco, **lo reconozco**. / 그건 나도 좀 역겹긴 해, 인정할게. / flustered
+7 A: Mira, yo ordeno la cocina. Tú, la sala y el baño. / 자, 난 부엌을 정리할게. 넌 거실이랑 욕실. / stiff
+8 B: ¿El baño también? No es justo. El agua caliente la gastas tú. / 욕실도? 불공평해. 뜨거운 물은 네가 다 쓰잖아. / annoyed
+9 A: Y tú dejas la luz encendida toda la noche. **Estamos en paz**. / 넌 밤새 불을 켜 놓잖아. 그걸로 퉁치자. / teasing
+10 B: Vale, vale. Apago la música y empiezo. ¿Dónde cuelgo esto? / 알았어, 알았어. 음악 끄고 시작할게. 이건 어디에 걸어? / neutral
+11 A: En tu armario. Ese mueble vacío que tienes en la habitación. / 네 옷장에. 네 방에 있는 그 텅 빈 가구 말이야. / teasing
+12 B: Qué gracioso. Si terminamos antes de las dos, **invito yo** a comer. / 재밌기도 하네. 두 시 전에 끝내면 점심은 내가 살게. / cheerful
+13 A: Trato hecho. Nunca te he visto arrancar tan rápido. / 콜. 네가 이렇게 빨리 움직이는 건 처음 본다. / amused
+표현: da pena = está tan mal que pone triste / 꼴이 말이 아니야
+표현: lo reconozco = es verdad, lo digo yo también / 인정할게
+표현: estamos en paz = ninguno debe nada al otro / 그걸로 퉁치자
+표현: no es justo = no está bien para mí / 불공평해
+표현: invito yo = pago yo / 내가 살게
+표현: hoy toca = hoy es el día de / 오늘은 ~하는 날이야
+받아쓰기: 3,7
+녹음: 4
+# l3_taste_01 | L3 | taste | 연극 동아리 첫 연습 | 저녁, 동아리 연습실 | Lucía(동아리를 이끄는 친구) | casual
+1 B: Bienvenidos al club. Hoy vamos a actuar un cuento corto. / 동아리에 온 걸 환영해. 오늘은 짧은 이야기 하나를 연기할 거야. / cheerful
+2 A: ¿Actuar? Yo pensaba que hoy **solo mirábamos**. / 연기? 난 오늘은 구경만 하는 줄 알았는데. / worried
+3 B: Aquí nadie mira. El arte se aprende con el cuerpo. / 여기선 아무도 구경 안 해. 예술은 몸으로 배우는 거야. / stiff
+4 A: Es que me siento ridículo delante de la gente. / 사람들 앞에 서면 내가 우스꽝스럽게 느껴져서. / shy / F: Es que me siento ridícula delante de la gente.
+5 B: Esa es la idea. Aquí venimos a perder la vergüenza. / 바로 그거야. 여긴 부끄러움을 버리러 오는 곳이야. / amused
+6 A: Vale. ¿Y qué papel me toca? / 알았어. 내 역할은 뭐야? / neutral
+7 B: Eres un rey que ha perdido la memoria. / 넌 기억을 잃은 왕이야. / cheerful
+8 A: Estupendo. Así no tengo que aprender el texto. / 멋진데. 그럼 대사를 안 외워도 되잖아. / teasing
+9 B: Qué gracioso. Lo vamos a grabar, para que veas tu imagen. / 재밌기도 하네. 네 모습을 볼 수 있게 녹화할 거야. / amused
+10 A: ¿Grabar? Eso no estaba en el trato. / 녹화? 그건 약속에 없었는데. / worried
+11 B: Tranquilo, es solo para nosotros. Dale tu toque personal. / 걱정 마, 우리끼리만 볼 거야. 너만의 색깔을 넣어 봐. / gentle / F: Tranquila, es solo para nosotros. Dale tu toque personal.
+12 A: "¿Quién soy? ¿Dónde está mi caballo?" ¿Así? / "나는 누구인가? 내 말은 어디 있는가?" 이렇게? / flustered
+13 B: ¡Maravilloso! Exacto. Es puro teatro. **Has nacido para esto**. / 멋져! 바로 그거야. 완전 연극 그 자체야. 넌 이걸 위해 태어났어. / excited
+14 A: O sea, que lo ridículo **me sale solo**. / 그러니까, 우스꽝스러운 건 저절로 나온다는 거네. / amused
+표현: solo mirábamos = no hacíamos nada, solo ver / 구경만 하는
+표현: esa es la idea = justo eso queremos / 바로 그거야
+표현: qué papel me toca = ¿qué persona tengo que ser? / 내 역할은 뭐야?
+표현: dale tu toque personal = hazlo a tu manera / 너만의 색깔을 넣어 봐
+표현: has nacido para esto = lo haces muy bien sin aprender / 넌 이걸 위해 태어났어
+표현: me sale solo = lo hago sin querer / 저절로 나와
+받아쓰기: 4,6
+녹음: 12

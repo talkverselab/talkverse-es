@@ -1,0 +1,198 @@
+{
+ "id": "l3_shop_02",
+ "level": "L3",
+ "theme": "shop",
+ "title": "식당에서 메뉴 묻기",
+ "scene": "밤, 작은 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "partner_note": "솔직한 종업원",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "te vale",
+   "def": "¿te parece bien?",
+   "ko": "괜찮아요?"
+  },
+  {
+   "es": "es mi primera vez",
+   "def": "nunca he venido antes",
+   "ko": "처음이에요"
+  },
+  {
+   "es": "lo mejor de la casa",
+   "def": "el plato más bueno de aquí",
+   "ko": "이 집 최고 메뉴"
+  },
+  {
+   "es": "me sienta fatal",
+   "def": "mi cuerpo lo lleva muy mal",
+   "ko": "나한테 잘 안 맞아요"
+  },
+  {
+   "es": "no vale mucho",
+   "def": "no es muy bueno",
+   "ko": "별로예요"
+  },
+  {
+   "es": "sale con asco",
+   "def": "se va muy poco contento",
+   "ko": "불쾌하게 나가다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Tenéis mesa adentro? Afuera hace bastante frío.",
+   "ko": "안녕하세요. 안에 자리 있어요? 밖은 꽤 춥네요.",
+   "emotion": "polite",
+   "chunks": [
+    "Hola.",
+    "¿Tenéis mesa adentro?",
+    "Afuera hace bastante frío."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Solamente esa del fondo, cerca de la cocina. ¿Te vale?",
+   "ko": "저 안쪽 부엌 옆자리뿐이에요. 괜찮아요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Solamente esa del fondo,",
+    "cerca de la cocina.",
+    "¿Te vale?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Perfecta. ¿Qué me recomiendas? **Es mi primera vez** aquí.",
+   "ko": "딱 좋아요. 뭘 추천해요? 여긴 처음이라서요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Perfecta.",
+    "¿Qué me recomiendas?",
+    "Es mi primera vez aquí."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "La pasta con cerdo es lo mejor de la casa.",
+   "ko": "돼지고기 파스타가 우리 집 최고 메뉴예요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "La pasta con cerdo es lo mejor de la casa."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿El cerdo es curado o fresco?",
+   "ko": "돼지고기는 숙성한 거예요, 생고기예요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿El cerdo es curado o fresco?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Curado. Lo utilizamos cortado muy fino. Un corte especial.",
+   "ko": "숙성한 거요. 아주 얇게 썰어서 써요. 특별한 부위죠.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Curado.",
+    "Lo utilizamos cortado muy fino.",
+    "Un corte especial."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Suena bien. ¿Y lleva algo picante? Me sienta fatal.",
+   "ko": "좋네요. 매운 게 들어가요? 전 매운 게 잘 안 받아서요.",
+   "emotion": "worried",
+   "chunks": [
+    "Suena bien.",
+    "¿Y lleva algo picante?",
+    "Me sienta fatal."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nada. Si quieres, alejo el pimiento de tu plato.",
+   "ko": "전혀요. 원하면 고추는 접시에서 뺄게요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Nada.",
+    "Si quieres,",
+    "alejo el pimiento de tu plato."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias por el trato. ¿Y de postre?",
+   "ko": "신경 써 줘서 고마워요. 디저트는요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias por el trato.",
+    "¿Y de postre?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Sinceramente, el postre de hoy **no vale mucho**. Mejor un café.",
+   "ko": "솔직히 오늘 디저트는 별로예요. 커피가 낫죠.",
+   "emotion": "amused",
+   "chunks": [
+    "Sinceramente,",
+    "el postre de hoy no vale mucho.",
+    "Mejor un café."
+   ],
+   "hook": true
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Qué honesta. No es normal oír eso en un restaurante.",
+   "ko": "정말 솔직하시네요. 식당에서 그런 말 듣기 쉽지 않은데.",
+   "emotion": "surprised",
+   "chunks": [
+    "Qué honesta.",
+    "No es normal oír eso en un restaurante."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Prefiero un cliente que vuelve a uno que **sale con asco**.",
+   "ko": "불쾌하게 나가는 손님보다 다시 오는 손님이 더 좋거든요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Prefiero un cliente que vuelve a uno que sale con asco."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Pues ya tienes uno que vuelve. La pasta, entonces.",
+   "ko": "그럼 다시 올 손님 하나 생겼네요. 파스타로 할게요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Pues ya tienes uno que vuelve.",
+    "La pasta, entonces."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

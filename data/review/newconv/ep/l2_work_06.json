@@ -1,0 +1,178 @@
+{
+ "id": "l2_work_06",
+ "level": "L2",
+ "theme": "work",
+ "title": "뉴스 얘기하는 점심",
+ "scene": "낮, 회사 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "뉴스를 좋아하는 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "te has enterado de",
+   "def": "¿has oído la noticia de…?",
+   "ko": "~ 소식 들었어?"
+  },
+  {
+   "es": "me ponen de mal humor",
+   "def": "me hacen estar enfadado",
+   "ko": "기분이 나빠져"
+  },
+  {
+   "es": "hay truco",
+   "def": "hay algo escondido, no es tan bueno",
+   "ko": "꿍꿍이가 있어"
+  },
+  {
+   "es": "fíjate",
+   "def": "mira bien",
+   "ko": "잘 봐"
+  },
+  {
+   "es": "llega tarde",
+   "def": "no llega a su hora",
+   "ko": "지각해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Te has enterado de lo que ha dicho el presidente?",
+   "ko": "대통령이 한 말 들었어?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Te has enterado de lo que ha dicho el presidente?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No. Evito las noticias. **Me ponen** de mal humor.",
+   "ko": "아니. 난 뉴스 피해. 기분만 나빠져.",
+   "emotion": "annoyed",
+   "chunks": [
+    "No.",
+    "Evito las noticias.",
+    "Me ponen de mal humor."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues el gobierno va a cambiar el horario de trabajo.",
+   "ko": "정부가 근무 시간을 바꾼대.",
+   "emotion": "excited",
+   "chunks": [
+    "Pues el gobierno va a cambiar el horario de trabajo."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿A mejor o a peor? Porque siempre es a peor.",
+   "ko": "더 좋게, 아니면 더 나쁘게? 맨날 나쁜 쪽이니까.",
+   "emotion": "amused",
+   "chunks": [
+    "¿A mejor o a peor?",
+    "Porque siempre es a peor."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "A mejor. Quien quiera, puede salir a las tres.",
+   "ko": "좋게. 원하는 사람은 세 시에 퇴근할 수 있대.",
+   "emotion": "cheerful",
+   "chunks": [
+    "A mejor.",
+    "Quien quiera,",
+    "puede salir a las tres."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿En serio? Eso no puede ser realidad. **Hay truco**.",
+   "ko": "진짜? 그게 현실일 리 없어. 꿍꿍이가 있을걸.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "Eso no puede ser realidad.",
+    "Hay truco."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Claro que lo hay. Se entra a las siete.",
+   "ko": "당연히 있지. 일곱 시에 출근해야 해.",
+   "emotion": "teasing",
+   "chunks": [
+    "Claro que lo hay.",
+    "Se entra a las siete."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ya decía yo. No existe nada gratis en este estado.",
+   "ko": "내 그럴 줄 알았어. 이 나라에 공짜는 없어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Ya decía yo.",
+    "No existe nada gratis en este estado."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yo lo voy a pedir. Así recupero mis tardes.",
+   "ko": "난 신청할 거야. 그래야 내 오후를 되찾지.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo lo voy a pedir.",
+    "Así recupero mis tardes."
+   ],
+   "dict": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y cuánto tiempo vas a aguantar levantarte a las seis?",
+   "ko": "여섯 시에 일어나는 걸 얼마나 버틸 수 있을까?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Y cuánto tiempo vas a aguantar levantarte a las seis?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Cuanto haga falta. **Fíjate** en mi cara: estoy decidida.",
+   "ko": "필요한 만큼. 내 얼굴 봐. 나 결심했어.",
+   "emotion": "stiff",
+   "chunks": [
+    "Cuanto haga falta.",
+    "Fíjate en mi cara: estoy decidida."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Me fijo. Parece la cara de alguien que mañana **llega tarde**.",
+   "ko": "보고 있어. 내일 지각할 사람 얼굴 같은데.",
+   "emotion": "amused",
+   "chunks": [
+    "Me fijo.",
+    "Parece la cara de alguien que mañana llega tarde."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

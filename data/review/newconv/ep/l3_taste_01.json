@@ -1,0 +1,209 @@
+{
+ "id": "l3_taste_01",
+ "level": "L3",
+ "theme": "taste",
+ "title": "연극 동아리 첫 연습",
+ "scene": "저녁, 동아리 연습실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "동아리를 이끄는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "solo mirábamos",
+   "def": "no hacíamos nada, solo ver",
+   "ko": "구경만 하는"
+  },
+  {
+   "es": "esa es la idea",
+   "def": "justo eso queremos",
+   "ko": "바로 그거야"
+  },
+  {
+   "es": "qué papel me toca",
+   "def": "¿qué persona tengo que ser?",
+   "ko": "내 역할은 뭐야?"
+  },
+  {
+   "es": "dale tu toque personal",
+   "def": "hazlo a tu manera",
+   "ko": "너만의 색깔을 넣어 봐"
+  },
+  {
+   "es": "has nacido para esto",
+   "def": "lo haces muy bien sin aprender",
+   "ko": "넌 이걸 위해 태어났어"
+  },
+  {
+   "es": "me sale solo",
+   "def": "lo hago sin querer",
+   "ko": "저절로 나와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenidos al club. Hoy vamos a actuar un cuento corto.",
+   "ko": "동아리에 온 걸 환영해. 오늘은 짧은 이야기 하나를 연기할 거야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bienvenidos al club.",
+    "Hoy vamos a actuar un cuento corto."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Actuar? Yo pensaba que hoy **solo mirábamos**.",
+   "ko": "연기? 난 오늘은 구경만 하는 줄 알았는데.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Actuar?",
+    "Yo pensaba que hoy solo mirábamos."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aquí nadie mira. El arte se aprende con el cuerpo.",
+   "ko": "여기선 아무도 구경 안 해. 예술은 몸으로 배우는 거야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Aquí nadie mira.",
+    "El arte se aprende con el cuerpo."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es que me siento ridículo delante de la gente.",
+   "ko": "사람들 앞에 서면 내가 우스꽝스럽게 느껴져서.",
+   "emotion": "shy",
+   "chunks": [
+    "Es que me siento ridículo delante de la gente."
+   ],
+   "tl_f": "Es que me siento ridícula delante de la gente.",
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Esa es la idea. Aquí venimos a perder la vergüenza.",
+   "ko": "바로 그거야. 여긴 부끄러움을 버리러 오는 곳이야.",
+   "emotion": "amused",
+   "chunks": [
+    "Esa es la idea.",
+    "Aquí venimos a perder la vergüenza."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. ¿Y qué papel me toca?",
+   "ko": "알았어. 내 역할은 뭐야?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿Y qué papel me toca?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Eres un rey que ha perdido la memoria.",
+   "ko": "넌 기억을 잃은 왕이야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Eres un rey que ha perdido la memoria."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Estupendo. Así no tengo que aprender el texto.",
+   "ko": "멋진데. 그럼 대사를 안 외워도 되잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "Estupendo.",
+    "Así no tengo que aprender el texto."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué gracioso. Lo vamos a grabar, para que veas tu imagen.",
+   "ko": "재밌기도 하네. 네 모습을 볼 수 있게 녹화할 거야.",
+   "emotion": "amused",
+   "chunks": [
+    "Qué gracioso.",
+    "Lo vamos a grabar,",
+    "para que veas tu imagen."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Grabar? Eso no estaba en el trato.",
+   "ko": "녹화? 그건 약속에 없었는데.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Grabar?",
+    "Eso no estaba en el trato."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tranquilo, es solo para nosotros. Dale tu toque personal.",
+   "ko": "걱정 마, 우리끼리만 볼 거야. 너만의 색깔을 넣어 봐.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tranquilo,",
+    "es solo para nosotros.",
+    "Dale tu toque personal."
+   ],
+   "tl_f": "Tranquila, es solo para nosotros. Dale tu toque personal."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "\"¿Quién soy? ¿Dónde está mi caballo?\" ¿Así?",
+   "ko": "\"나는 누구인가? 내 말은 어디 있는가?\" 이렇게?",
+   "emotion": "flustered",
+   "chunks": [
+    "\"¿Quién soy?",
+    "¿Dónde está mi caballo?",
+    "\" ¿Así?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡Maravilloso! Exacto. Es puro teatro. **Has nacido para esto**.",
+   "ko": "멋져! 바로 그거야. 완전 연극 그 자체야. 넌 이걸 위해 태어났어.",
+   "emotion": "excited",
+   "chunks": [
+    "¡Maravilloso! Exacto.",
+    "Es puro teatro.",
+    "Has nacido para esto."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "O sea, que lo ridículo **me sale solo**.",
+   "ko": "그러니까, 우스꽝스러운 건 저절로 나온다는 거네.",
+   "emotion": "amused",
+   "chunks": [
+    "O sea,",
+    "que lo ridículo me sale solo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}
