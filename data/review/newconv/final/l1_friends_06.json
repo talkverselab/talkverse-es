@@ -1,0 +1,184 @@
+{
+ "id": "l1_friends_06",
+ "level": "L1",
+ "theme": "friends",
+ "title": "생일을 잊은 날",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "오늘이 생일인 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "qué más",
+   "def": "¿hay otra cosa?",
+   "ko": "그리고 또?"
+  },
+  {
+   "es": "déjalo",
+   "def": "no importa, no hablamos más de eso",
+   "ko": "됐어, 그만두자"
+  },
+  {
+   "es": "abre la puerta",
+   "def": "quiero entrar, abre",
+   "ko": "문 열어"
+  },
+  {
+   "es": "felicidades",
+   "def": "lo dices en un cumpleaños",
+   "ko": "축하해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Sabes a qué día estamos?",
+   "ko": "여보세요. 오늘 무슨 날인지 알아?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola.",
+    "¿Sabes qué día es hoy?"
+   ],
+   "dict": true,
+   "base": "Hola. ¿Sabes qué día es hoy?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Hoy? Es martes, ¿verdad?",
+   "ko": "오늘? 화요일 아니야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Hoy? Martes,",
+    "¿no?"
+   ],
+   "base": "¿Hoy? Martes, ¿no?",
+   "src": "gemma",
+   "alt": [
+    "¿Hoy? Creo que es martes, ¿no?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí, martes. ¿Pero **qué más**?",
+   "ko": "응, 화요일. 그리고 또?",
+   "emotion": "stiff",
+   "chunks": [
+    "Sí, martes.",
+    "¿Y qué más?"
+   ],
+   "base": "Sí, martes. ¿Y **qué más**?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No lo sé… ¿Pasa algo?",
+   "ko": "모르겠는데… 뭐 있어?",
+   "emotion": "worried",
+   "chunks": [
+    "No sé…",
+    "¿Hay algo?"
+   ],
+   "dict": true,
+   "base": "No sé… ¿Hay algo?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nada. Nada. **Déjalo**.",
+   "ko": "아니야. 아니야. 됐어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Nada. Nada. Déjalo."
+   ],
+   "base": "Nada. Nada. **Déjalo**.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Espera… ¡Que hoy es tu cumpleaños!",
+   "ko": "잠깐… 네 생일이잖아!",
+   "emotion": "surprised",
+   "chunks": [
+    "Espera…",
+    "¡Es tu cumpleaños!"
+   ],
+   "base": "Espera… ¡Es tu cumpleaños!",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah, ¿ahora sí?",
+   "ko": "아, 이제야 생각나?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Ah,",
+    "¿ahora sí?"
+   ],
+   "hook": true,
+   "base": "Ah, ¿ahora sí?",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lo siento. **Abre la puerta**, por favor.",
+   "ko": "미안. 문 열어 봐.",
+   "emotion": "amused",
+   "chunks": [
+    "Perdona.",
+    "Abre la puerta."
+   ],
+   "base": "Perdona. **Abre la puerta**.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Que abra la puerta? ¿Para qué?",
+   "ko": "문? 왜?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿La puerta?",
+    "¿Por qué?"
+   ],
+   "base": "¿La puerta? ¿Por qué?",
+   "src": "gemma",
+   "alt": [
+    "¿La puerta? ¿Pero por qué?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Porque estamos todos esperándote. **¡Felicidades!**",
+   "ko": "우리 다 여기 있거든. 생일 축하해!",
+   "emotion": "excited",
+   "chunks": [
+    "Porque estamos todos aquí.",
+    "¡Felicidades!"
+   ],
+   "base": "Porque estamos todos aquí. **¡Felicidades!**",
+   "src": "gemma",
+   "alt": []
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "l1_friends_01",
+ "level": "L1",
+ "theme": "friends",
+ "title": "심심해서 건 전화",
+ "scene": "일요일 오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "느긋한 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me aburro",
+   "def": "no tengo nada que hacer",
+   "ko": "심심해"
+  },
+  {
+   "es": "vale",
+   "def": "sí, de acuerdo",
+   "ko": "좋아, 알았어"
+  },
+  {
+   "es": "qué cara tienes",
+   "def": "lo dices a alguien que pide mucho y no da nada",
+   "ko": "너 참 뻔뻔하다"
+  },
+  {
+   "es": "trae",
+   "def": "ven con una cosa en la mano",
+   "ko": "가져와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Javi. ¿Qué cuentas?",
+   "ko": "여보세요, 하비. 뭐 해?",
+   "emotion": "neutral",
+   "chunks": [
+    "Hola, Javi.",
+    "¿Qué haces?"
+   ],
+   "dict": true,
+   "base": "Hola, Javi. ¿Qué haces?",
+   "src": "gemma",
+   "alt": [
+    "Buenas, Javi. ¿Qué haces?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nada, ¿tú qué?",
+   "ko": "아무것도. 넌?",
+   "emotion": "neutral",
+   "chunks": [
+    "Nada.",
+    "¿Y tú?"
+   ],
+   "base": "Nada. ¿Y tú?",
+   "src": "gemma",
+   "alt": [
+    "Aquí nada, ¿y tú?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nada también. **Me aburro**.",
+   "ko": "나도 아무것도. 심심해.",
+   "emotion": "sad",
+   "chunks": [
+    "Nada también.",
+    "Me aburro."
+   ],
+   "base": "Nada también. **Me aburro**.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yo igual. ¿Quedamos?",
+   "ko": "나도. 나갈까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo también.",
+    "¿Salimos?"
+   ],
+   "base": "Yo también. ¿Salimos?",
+   "src": "gemma",
+   "alt": [
+    "A mí también. ¿Hacemos algo?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "**Vale**. ¿Dónde nos encontramos?",
+   "ko": "좋아. 어디서 볼까?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Vale.",
+    "¿Dónde quedamos?"
+   ],
+   "dict": true,
+   "base": "**Vale**. ¿Dónde quedamos?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En mi casa, que hay comida.",
+   "ko": "우리 집에서. 먹을 거 있어.",
+   "emotion": "amused",
+   "chunks": [
+    "En mi casa.",
+    "Tengo comida."
+   ],
+   "base": "En mi casa. Tengo comida.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Eso no cuenta como salir, Javi.",
+   "ko": "그건 나가는 게 아니잖아, 하비.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso no es salir, Javi."
+   ],
+   "hook": true,
+   "base": "Eso no es salir, Javi.",
+   "src": "gemma",
+   "alt": [
+    "Ir a tu casa no es salir, Javi."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Para ti sí, que sales de casa.",
+   "ko": "넌 나가는 거지. 넌 집에서 나오잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "Para ti sí.",
+    "Tú sales de tu casa."
+   ],
+   "base": "Para ti sí. Tú sales de tu casa.",
+   "src": "gemma",
+   "alt": [
+    "Tú sí sales, sales de tu casa."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "**Qué cara tienes**. Voy ahora.",
+   "ko": "너 진짜 뻔뻔하다. 지금 갈게.",
+   "emotion": "amused",
+   "chunks": [
+    "Qué cara tienes.",
+    "Voy ahora."
+   ],
+   "base": "**Qué cara tienes**. Voy ahora.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Trae** algo para beber.",
+   "ko": "마실 것 좀 가져와.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Trae algo de beber."
+   ],
+   "base": "**Trae** algo de beber.",
+   "src": "gemma",
+   "alt": []
+  }
+ ],
+ "draft": "claude"
+}

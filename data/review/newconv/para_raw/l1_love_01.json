@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Hola. Vengo mucho por aquí.",
+  "v": [
+   "Hola. Paso mucho por aquí.",
+   "Hola. Suelo venir mucho por aquí."
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Lo sé. Vienes todos los días.",
+  "v": [
+   "Lo sé. Vienes a diario.",
+   "Ya lo sé. Vienes cada día."
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Es que… me gusta este sitio.",
+  "v": [
+   "Es que... me encanta este lugar.",
+   "Es que... me gusta este sitio."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¿El sitio? Nunca compras nada.",
+  "v": [
+   "¿El sitio? Si nunca compras nada.",
+   "¿El lugar? No compras nunca nada."
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Bueno. ¿Te apetece un café?",
+  "v": [
+   "Bueno. ¿Quieres tomar un café?",
+   "Bueno. ¿Te hace un café?"
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "¿Ahora? Estoy trabajando.",
+  "v": [
+   "¿Ahora mismo? Estoy trabajando.",
+   "¿Ahora? Es que estoy trabajando."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Claro, perdona. Otro día.",
+  "v": [
+   "Claro, lo siento. Otro día entonces.",
+   "Perdona, tienes razón. Otro día."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "Salgo a las seis.",
+  "v": [
+   "Termino a las seis.",
+   "Acabo de trabajar a las seis."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "¿A las seis? Aquí estaré.",
+  "v": [
+   "¿A las seis? Estaré por aquí.",
+   "¿A las seis? Te espero aquí."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Ya lo sé. Siempre estás aquí.",
+  "v": [
+   "Lo sé. Siempre estás por aquí.",
+   "Ya lo sé. No te vas nunca."
+  ]
+ }
+]

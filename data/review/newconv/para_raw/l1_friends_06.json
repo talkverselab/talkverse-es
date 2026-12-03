@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Hola. ¿Sabes qué día es hoy?",
+  "v": [
+   "Hola. ¿Sabes a qué día estamos?",
+   "Hola. ¿Te acuerdas de qué día es hoy?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "¿Hoy? Martes, ¿no?",
+  "v": [
+   "¿Hoy? Es martes, ¿verdad?",
+   "¿Hoy? Creo que es martes, ¿no?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Sí, martes. ¿Y qué más?",
+  "v": [
+   "Sí, martes. ¿Pero qué más?",
+   "Sí, martes. ¿Y qué pasa hoy?"
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "No sé… ¿Hay algo?",
+  "v": [
+   "No lo sé… ¿Pasa algo?",
+   "No tengo ni idea… ¿Hay algún plan?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Nada. Nada. Déjalo.",
+  "v": [
+   "Nada. Olvídalo. No importa.",
+   "Nada. No digas nada. Olvídalo."
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "Espera… ¡Es tu cumpleaños!",
+  "v": [
+   "Un momento… ¡Es tu cumple!",
+   "Espera… ¡Que hoy es tu cumpleaños!"
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Ah, ¿ahora sí?",
+  "v": [
+   "Ah, ¿ya te has acordado?",
+   "Ah, ¿ahora te acuerdas?"
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "Perdona. Abre la puerta.",
+  "v": [
+   "Lo siento. Abre la puerta, por favor.",
+   "Perdón. Abre la puerta ahora."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "¿La puerta? ¿Por qué?",
+  "v": [
+   "¿Que abra la puerta? ¿Para qué?",
+   "¿La puerta? ¿Pero por qué?"
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Porque estamos todos aquí. ¡Felicidades!",
+  "v": [
+   "Porque estamos todos esperándote. ¡Felicidades!",
+   "Porque estamos todos fuera. ¡Feliz cumpleaños!"
+  ]
+ }
+]

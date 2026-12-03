@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Hola. ¿Qué haces el sábado?",
+  "v": [
+   "Hola. ¿Tienes planes el sábado?",
+   "Buenas. ¿Qué haces este sábado?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Nada. ¿Por qué?",
+  "v": [
+   "Ninguna cosa. ¿Por qué lo dices?",
+   "Nada especial. ¿Por qué?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Cambio de casa. ¿Me ayudas?",
+  "v": [
+   "Me mudo. ¿Me echas una mano?",
+   "Cambio de piso. ¿Me ayudas?"
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¿Tienes muchas cosas?",
+  "v": [
+   "¿Llevas muchas cosas?",
+   "¿Tienes mucho que trasladar?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "No, no. Cuatro cosas.",
+  "v": [
+   "No, que no. Solo cuatro cosas.",
+   "Para nada. Solo cuatro cosas."
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "Vale. ¿A qué hora?",
+  "v": [
+   "De acuerdo. ¿A qué hora quedamos?",
+   "Vale. ¿A qué hora sería?"
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "A las siete de la mañana.",
+  "v": [
+   "A las siete, tempranito.",
+   "A las siete de la mañana."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "¿A las siete? Ni hablar.",
+  "v": [
+   "¿A las siete? De ninguna manera.",
+   "¿A las siete? Imposible."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "Después pago yo la comida.",
+  "v": [
+   "Luego yo invito a comer.",
+   "Después yo pago la comida."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Hecho. Pero como mucho, ¿eh?",
+  "v": [
+   "Trato hecho. Pero comeré mucho, ¿eh?",
+   "Vale. Pero que yo como mucho, ¿eh?"
+  ]
+ }
+]

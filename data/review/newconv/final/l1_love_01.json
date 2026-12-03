@@ -1,0 +1,186 @@
+{
+ "id": "l1_love_01",
+ "level": "L1",
+ "theme": "love",
+ "title": "커피 한잔 청하기",
+ "scene": "오후, 헌책방 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "헌책방 알바, 차분하고 건조한 유머",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "es que",
+   "def": "lo dices para explicar por qué",
+   "ko": "그게 말이야, 왜냐면"
+  },
+  {
+   "es": "te apetece",
+   "def": "¿quieres…?",
+   "ko": "~할래? ~ 어때?"
+  },
+  {
+   "es": "otro día",
+   "def": "hoy no, pero después sí",
+   "ko": "다음에"
+  },
+  {
+   "es": "aquí estaré",
+   "def": "voy a estar aquí",
+   "ko": "여기 있을게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. Paso mucho por aquí.",
+   "ko": "안녕. 나 여기 자주 와.",
+   "emotion": "shy",
+   "chunks": [
+    "Hola.",
+    "Vengo mucho por aquí."
+   ],
+   "base": "Hola. Vengo mucho por aquí.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ya lo sé. Vienes cada día.",
+   "ko": "알아. 매일 오잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo sé.",
+    "Vienes todos los días."
+   ],
+   "base": "Lo sé. Vienes todos los días.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es que... me gusta este sitio.",
+   "ko": "그게… 이 가게가 좋아서.",
+   "emotion": "flustered",
+   "chunks": [
+    "Es que…",
+    "me gusta este sitio."
+   ],
+   "base": "Es que… me gusta este sitio.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿El sitio? Si nunca compras nada.",
+   "ko": "가게가? 한 번도 뭘 산 적이 없는데.",
+   "emotion": "teasing",
+   "chunks": [
+    "¿El sitio?",
+    "Nunca compras nada."
+   ],
+   "base": "¿El sitio? Nunca compras nada.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bueno. ¿**Te apetece** un café?",
+   "ko": "그래. 커피 한잔 할래?",
+   "emotion": "shy",
+   "chunks": [
+    "Bueno.",
+    "¿Te apetece un café?"
+   ],
+   "dict": true,
+   "base": "Bueno. ¿**Te apetece** un café?",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Ahora mismo? Estoy trabajando.",
+   "ko": "지금? 나 일하는 중인데.",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Ahora?",
+    "Estoy trabajando."
+   ],
+   "base": "¿Ahora? Estoy trabajando.",
+   "src": "gemma",
+   "alt": [
+    "¿Ahora? Es que estoy trabajando."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Claro, lo siento. **Otro día** entonces.",
+   "ko": "그렇지, 미안. 다음에.",
+   "emotion": "flustered",
+   "chunks": [
+    "Claro, perdona.",
+    "Otro día."
+   ],
+   "base": "Claro, perdona. **Otro día**.",
+   "src": "gemma",
+   "alt": [
+    "Perdona, tienes razón. Otro día."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Acabo de trabajar a las seis.",
+   "ko": "나 여섯 시에 끝나.",
+   "emotion": "gentle",
+   "chunks": [
+    "Salgo a las seis."
+   ],
+   "dict": true,
+   "hook": true,
+   "base": "Salgo a las seis.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿A las seis? **Aquí estaré**.",
+   "ko": "여섯 시? 여기 있을게.",
+   "emotion": "excited",
+   "chunks": [
+    "¿A las seis?",
+    "Aquí estaré."
+   ],
+   "base": "¿A las seis? **Aquí estaré**.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Lo sé. Siempre estás por aquí.",
+   "ko": "알아. 넌 항상 여기 있잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ya lo sé.",
+    "Siempre estás aquí."
+   ],
+   "base": "Ya lo sé. Siempre estás aquí.",
+   "src": "gemma",
+   "alt": [
+    "Ya lo sé. No te vas nunca."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

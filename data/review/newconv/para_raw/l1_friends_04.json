@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "orig": "{name}, tengo algo que contarte.",
+  "v": [
+   "{name}, tengo que decirte una cosa.",
+   "{name}, quiero contarte algo."
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "¿Bueno o malo?",
+  "v": [
+   "¿Es algo bueno o malo?",
+   "¿Es una buena o mala noticia?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Muy bueno. Tengo novio.",
+  "v": [
+   "Muy bueno. Estoy saliendo con alguien.",
+   "Muy bueno. Ya tengo novio."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¡Qué bien! ¿Lo conozco?",
+  "v": [
+   "¡Genial! ¿Ya lo conozco?",
+   "¡Qué guay! ¿Lo conozco yo?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Sí… Lo conoces muy bien.",
+  "v": [
+   "Sí... Lo conoces perfectamente.",
+   "Sí... Ya lo conoces bien."
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "¿Quién es? ¡Dime!",
+  "v": [
+   "¿Quién es? ¡Cuéntame!",
+   "¿Quién es? ¡Suéltalo ya!"
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Es Javi.",
+  "v": [
+   "Se trata de Javi.",
+   "Es Javi, el Javi."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "¿Javi? ¿Nuestro Javi? No me lo creo.",
+  "v": [
+   "¿Javi? ¿El Javi de siempre? No me lo creo.",
+   "¿Javi? ¿Nuestro amigo Javi? Imposible."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "Pues sí. Y él tampoco se lo cree.",
+  "v": [
+   "Pues sí. Y él tampoco se lo cree.",
+   "Sí. Y él está igual de sorprendido."
+  ]
+ }
+]

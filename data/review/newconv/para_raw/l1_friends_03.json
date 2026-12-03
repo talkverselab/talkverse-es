@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Oye, {name}. ¿Tienes dinero?",
+  "v": [
+   "{name}, ¿tienes algo de dinero?",
+   "Oye, {name}, ¿llevas dinero?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Un poco. ¿Por qué?",
+  "v": [
+   "Algo. ¿Qué pasa?",
+   "Un poco. ¿Para qué?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Necesito veinte euros.",
+  "v": [
+   "Me hacen falta veinte euros.",
+   "¿Me prestas veinte euros?"
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¿Otra vez? ¿Y los de ayer?",
+  "v": [
+   "¿De nuevo? ¿Y lo de ayer?",
+   "¿Otra vez? ¿Y qué pasó con los de ayer?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Ya no los tengo. Es una larga historia.",
+  "v": [
+   "Ya me los he gastado. Es largo.",
+   "No los tengo ya. Es una historia larga."
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "Tengo tiempo. Cuenta.",
+  "v": [
+   "No tengo prisa. Cuéntame.",
+   "Tengo tiempo. Ya me contarás."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Vale… Los perdí con tu hermano.",
+  "v": [
+   "Bueno... Me los jugó tu hermano.",
+   "Vale... Los perdí apostando con tu hermano."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "¿Con mi hermano? ¿A qué?",
+  "v": [
+   "¿Con mi hermano? ¿Jugando a qué?",
+   "¿Con mi hermano? ¿En qué?"
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "A las cartas. Es muy bueno.",
+  "v": [
+   "A jugar a las cartas. Juega muy bien.",
+   "A las cartas. Se le da muy bien."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Lo sé. A mí me debe cincuenta.",
+  "v": [
+   "Ya lo sé. Me debe cincuenta a mí.",
+   "Lo sé. Me debe cincuenta euros."
+  ]
+ }
+]

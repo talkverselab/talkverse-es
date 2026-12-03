@@ -1,0 +1,179 @@
+{
+ "id": "l1_friends_05",
+ "level": "L1",
+ "theme": "friends",
+ "title": "이사 도와 달라기",
+ "scene": "토요일 아침, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "이사하는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me ayudas",
+   "def": "¿puedes ayudarme?",
+   "ko": "도와줄래?"
+  },
+  {
+   "es": "cuatro cosas",
+   "def": "muy pocas cosas",
+   "ko": "몇 개 안 되는 것"
+  },
+  {
+   "es": "ni hablar",
+   "def": "no, de ninguna manera",
+   "ko": "절대 안 돼"
+  },
+  {
+   "es": "hecho",
+   "def": "vale, de acuerdo",
+   "ko": "콜, 그러자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenas. ¿Qué haces este sábado?",
+   "ko": "여보세요. 토요일에 뭐 해?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola.",
+    "¿Qué haces el sábado?"
+   ],
+   "dict": true,
+   "base": "Hola. ¿Qué haces el sábado?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nada especial. ¿Por qué?",
+   "ko": "아무것도. 왜?",
+   "emotion": "neutral",
+   "chunks": [
+    "Nada.",
+    "¿Por qué?"
+   ],
+   "base": "Nada. ¿Por qué?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cambio de casa. ¿**Me ayudas**?",
+   "ko": "나 이사해. 좀 도와줄래?",
+   "emotion": "shy",
+   "chunks": [
+    "Cambio de casa.",
+    "¿Me ayudas?"
+   ],
+   "base": "Cambio de casa. ¿**Me ayudas**?",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Llevas muchas cosas?",
+   "ko": "짐 많아?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Tienes muchas cosas?"
+   ],
+   "base": "¿Tienes muchas cosas?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Para nada. Solo **cuatro cosas**.",
+   "ko": "아니, 아니. 몇 개 안 돼.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No, no.",
+    "Cuatro cosas."
+   ],
+   "base": "No, no. **Cuatro cosas**.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. ¿A qué hora sería?",
+   "ko": "알았어. 몇 시에?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿A qué hora?"
+   ],
+   "dict": true,
+   "base": "Vale. ¿A qué hora?",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A las siete de la mañana.",
+   "ko": "아침 일곱 시.",
+   "emotion": "neutral",
+   "chunks": [
+    "A las siete de la mañana."
+   ],
+   "base": "A las siete de la mañana.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿A las siete? **Ni hablar**.",
+   "ko": "일곱 시? 절대 안 돼.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿A las siete?",
+    "Ni hablar."
+   ],
+   "hook": true,
+   "base": "¿A las siete? **Ni hablar**.",
+   "src": "base",
+   "alt": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Después yo pago la comida.",
+   "ko": "끝나고 밥은 내가 살게.",
+   "emotion": "gentle",
+   "chunks": [
+    "Después pago yo la comida."
+   ],
+   "base": "Después pago yo la comida.",
+   "src": "gemma",
+   "alt": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "**Hecho**. Pero como mucho, ¿eh?",
+   "ko": "콜. 근데 나 많이 먹는다?",
+   "emotion": "teasing",
+   "chunks": [
+    "Hecho.",
+    "Pero como mucho,",
+    "¿eh?"
+   ],
+   "base": "**Hecho**. Pero como mucho, ¿eh?",
+   "src": "base",
+   "alt": []
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Javi, ¿sales ya?",
+  "v": [
+   "Javi, ¿te vas ya?",
+   "Javi, ¿ya estás saliendo?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "¿Salir? Está lloviendo.",
+  "v": [
+   "¿Salir? Si está lloviendo.",
+   "¿Ahora? Pero si llueve."
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Un poco, nada más.",
+  "v": [
+   "Solo un poco.",
+   "No llueve casi nada."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¿Un poco? Mira por la ventana.",
+  "v": [
+   "¿Un poco? Echa un vistazo fuera.",
+   "¿Un poco? Mira cómo llueve."
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Vale, mucho. Pero quedamos, ¿no?",
+  "v": [
+   "Vale, llueve mucho. Pero quedamos, ¿no?",
+   "De acuerdo, es verdad. ¿Pero nos vemos?"
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "Sí, pero otro día. Hoy no puedo.",
+  "v": [
+   "Sí, pero mejor otro día. Hoy no.",
+   "Sí, pero ya quedaremos. Hoy es imposible."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Qué pena. Tengo tu comida favorita.",
+  "v": [
+   "Qué mal. Tengo lo que más te gusta.",
+   "Lástima. He hecho tu plato favorito."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "¿Cuál?",
+  "v": [
+   "¿Qué comida?",
+   "¿Cuál es?"
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "La de mi madre. Y hay mucha.",
+  "v": [
+   "La que hace mi madre. Hay un montón.",
+   "La de mi madre. He cocinado mucho."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Voy para allá. Cinco minutos.",
+  "v": [
+   "Ya voy. Llego en cinco minutos.",
+   "Voy para allá ahora mismo. Cinco minutos."
+  ]
+ }
+]

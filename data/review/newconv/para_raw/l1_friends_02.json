@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "¿{name}? Soy yo, Lucía.",
+  "v": [
+   "¿{name}? Habla Lucía.",
+   "¿{name}? Soy Lucía, ¿qué tal?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "¡Lucía! Un mes sin llamar.",
+  "v": [
+   "¡Lucía! Llevas un mes sin llamar.",
+   "¡Lucía! Hace un mes que no llamas."
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Lo sé. Perdona, de verdad.",
+  "v": [
+   "Ya lo sé. Siento mucho no llamar.",
+   "Lo sé. Perdóname, de verdad."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "¿Estás bien? ¿Qué pasa?",
+  "v": [
+   "¿Todo bien? ¿Qué ha pasado?",
+   "¿Estás bien? ¿Qué te ocurre?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Nada malo. Tengo trabajo nuevo.",
+  "v": [
+   "Nada grave. He empezado un trabajo nuevo.",
+   "Nada malo. Me han dado un trabajo."
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "¡Qué bien! ¿Y dónde?",
+  "v": [
+   "¡Genial! ¿Y dónde es?",
+   "¡Qué alegría! ¿Y dónde trabajas?"
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "En tu calle. Empiezo mañana.",
+  "v": [
+   "En tu misma calle. Empiezo mañana.",
+   "En tu calle. Mañana es mi primer día."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "¿En mi calle? ¡No puede ser!",
+  "v": [
+   "¿En mi calle? ¡No me lo creo!",
+   "¿En mi calle? ¡Qué fuerte!"
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "Sí. Ahora vas a verme todos los días.",
+  "v": [
+   "Sí. Ahora nos veremos a diario.",
+   "Sí. Ahora me verás todos los días."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Un mes sin ti… y ahora esto.",
+  "v": [
+   "Un mes sin saber de ti… y ahora esto.",
+   "Llevo un mes sin ti… y ahora esto."
+  ]
+ }
+]

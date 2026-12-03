@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "Hola, Javi. ¿Qué haces?",
+  "v": [
+   "Hola, Javi. ¿Qué cuentas?",
+   "Buenas, Javi. ¿Qué haces?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Nada. ¿Y tú?",
+  "v": [
+   "Nada, ¿tú qué?",
+   "Aquí nada, ¿y tú?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Nada también. Me aburro.",
+  "v": [
+   "Yo tampoco. Estoy aburrido.",
+   "Igual, que estoy aburrido."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "Yo también. ¿Salimos?",
+  "v": [
+   "Yo igual. ¿Quedamos?",
+   "A mí también. ¿Hacemos algo?"
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Vale. ¿Dónde quedamos?",
+  "v": [
+   "De acuerdo. ¿Dónde nos vemos?",
+   "Vale. ¿Dónde nos encontramos?"
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "En mi casa. Tengo comida.",
+  "v": [
+   "En mi casa, que hay comida.",
+   "En casa mía. Tengo algo de comer."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Eso no es salir, Javi.",
+  "v": [
+   "Eso no cuenta como salir, Javi.",
+   "Ir a tu casa no es salir, Javi."
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "Para ti sí. Tú sales de tu casa.",
+  "v": [
+   "Para ti sí, que sales de casa.",
+   "Tú sí sales, sales de tu casa."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "Qué cara tienes. Voy ahora.",
+  "v": [
+   "Qué fuerte. Voy para allá.",
+   "No tienes vergüenza. Voy ya."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Trae algo de beber.",
+  "v": [
+   "Trae alguna bebida.",
+   "Trae algo para beber."
+  ]
+ }
+]
