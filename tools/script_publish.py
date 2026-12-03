@@ -29,7 +29,10 @@ PREFIX = 'script/es'
 
 
 def current():
-    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-5]/*/*.json'))) + [p for p in [str(DATA / 'grammar/sense_course.json')] if Path(p).exists()]
+    # 회화 + 서버로 갱신되는 자료 폴더 전부(2026-12-03 — 앞으로 생기는 폴더도 여기 이름만 있으면 따라 올라간다)
+    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-5]/*/*.json'))) + sorted(
+        p for d in ('grammar', 'particles', 'functionwords', 'cliff', 'sentences', 'opi') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [
+        p for p in [str(DATA / 'map_places.json')] if Path(p).exists()]
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

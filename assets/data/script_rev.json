@@ -62,7 +62,10 @@
 "dialogues/R5/study/r5_t10_study.json": "2094402a9f60",
 "dialogues/R5/travel/r5_t06_travel.json": "78dc0ddd3ac5",
 "dialogues/R5/work/r5_t02_work.json": "6db1e821668a",
-"grammar/sense_course.json": "0cbf65a93e75"
+"grammar/alphabet_es.json": "7fa5ce7b12d1",
+"grammar/sense_course.json": "0cbf65a93e75",
+"grammar/verbs_core.json": "7dd0c7a9d08f",
+"sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 9
+"rev": 10
 }

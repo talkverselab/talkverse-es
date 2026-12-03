@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/embed_env.dart';
@@ -10,6 +9,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
 
@@ -23,7 +23,16 @@ class L0Item {
 class L0Data {
   static const perDay = 20;
   static Future<List<L0Item>>? _f;
-  static Future<List<L0Item>> load() => _f ??= rootBundle.loadString(assetPath('assets/data/sentences/es_l0_sentences.json')).then(parse);
+  static int _rev = -1;
+
+  /// 서버 원고(ScriptSync)가 있으면 그것, 없으면 앱 안 것 — 문장을 고쳐 올리면 새 빌드 없이 바뀐다(2026-12-03).
+  /// 문장 id 는 학습 기록의 열쇠이므로 다시 매기지 않는다.
+  static Future<List<L0Item>> load() {
+    final rev = ScriptSync.instance.shownRev;
+    if (_f != null && rev == _rev) return _f!;
+    _rev = rev;
+    return _f = ScriptSync.instance.load('sentences/es_l0_sentences.json').then(parse);
+  }
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)
