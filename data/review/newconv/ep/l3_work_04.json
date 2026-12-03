@@ -1,0 +1,208 @@
+{
+ "id": "l3_work_04",
+ "level": "L3",
+ "theme": "work",
+ "title": "동료와 업무 분담",
+ "scene": "오후, 회의실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "일을 나누려는 동료",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "cómo lo repartimos",
+   "def": "¿qué parte hace cada uno?",
+   "ko": "어떻게 나눌까?"
+  },
+  {
+   "es": "se me da bien",
+   "def": "lo hago bien sin esfuerzo",
+   "ko": "그건 내가 잘해"
+  },
+  {
+   "es": "a mí me pasó lo mismo",
+   "def": "yo viví eso también",
+   "ko": "나도 똑같이 당했어"
+  },
+  {
+   "es": "sin falta",
+   "def": "seguro, sin excusas",
+   "ko": "꼭"
+  },
+  {
+   "es": "de última hora",
+   "def": "justo antes del final",
+   "ko": "막판의"
+  },
+  {
+   "es": "nos enrollamos",
+   "def": "hablamos demasiado",
+   "ko": "말이 늘어져"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tenemos que entregar el informe el viernes. **¿Cómo lo repartimos?**",
+   "ko": "금요일에 보고서를 내야 해. 어떻게 나눌까?",
+   "emotion": "neutral",
+   "chunks": [
+    "Tenemos que entregar el informe el viernes.",
+    "¿Cómo lo repartimos?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yo puedo hacer la parte de los números. Se me da bien.",
+   "ko": "숫자 부분은 내가 할 수 있어. 그건 내가 잘해.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Yo puedo hacer la parte de los números.",
+    "Se me da bien."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Perfecto, porque yo los odio. Yo escribo el texto.",
+   "ko": "잘됐다, 난 숫자가 싫거든. 글은 내가 쓸게.",
+   "emotion": "amused",
+   "chunks": [
+    "Perfecto,",
+    "porque yo los odio.",
+    "Yo escribo el texto."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y las imágenes? Alguien tiene que buscarlas.",
+   "ko": "그림 자료는? 누가 찾아야 하는데.",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y las imágenes?",
+    "Alguien tiene que buscarlas."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso se lo pedimos al nuevo. Así aprende.",
+   "ko": "그건 새로 온 사람한테 부탁하자. 그래야 배우지.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso se lo pedimos al nuevo.",
+    "Así aprende."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pobre. Lleva dos días y ya le cargamos trabajo.",
+   "ko": "불쌍해. 온 지 이틀 됐는데 벌써 일을 떠넘기네.",
+   "emotion": "amused",
+   "chunks": [
+    "Pobre.",
+    "Lleva dos días y ya le cargamos trabajo."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A mí me pasó lo mismo. Es una tradición de la oficina.",
+   "ko": "나도 똑같이 당했어. 이 사무실 전통이야.",
+   "emotion": "amused",
+   "chunks": [
+    "A mí me pasó lo mismo.",
+    "Es una tradición de la oficina."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vale. ¿Cuándo nos reunimos para juntarlo todo?",
+   "ko": "알았어. 다 합치려면 언제 모일까?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿Cuándo nos reunimos para juntarlo todo?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El jueves por la tarde. **Sin falta**. No quiero sorpresas de última hora.",
+   "ko": "목요일 오후. 꼭이야. 막판에 깜짝 놀랄 일은 싫어.",
+   "emotion": "stiff",
+   "chunks": [
+    "El jueves por la tarde.",
+    "Sin falta.",
+    "No quiero sorpresas de última hora."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "De acuerdo. ¿Y quién lo presenta ante el director?",
+   "ko": "좋아. 이사님 앞에서 발표는 누가 해?",
+   "emotion": "worried",
+   "chunks": [
+    "De acuerdo.",
+    "¿Y quién lo presenta ante el director?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tú. Hablas mejor en público que yo.",
+   "ko": "네가. 사람들 앞에선 네가 나보다 말을 잘해.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tú.",
+    "Hablas mejor en público que yo."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Yo? Pero si es mi segundo idioma.",
+   "ko": "내가? 나한텐 외국어인데.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Yo?",
+    "Pero si es mi segundo idioma."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Por eso. Hablas claro y corto. Nosotros **nos enrollamos**.",
+   "ko": "그래서야. 넌 분명하고 짧게 말해. 우리는 말이 늘어져.",
+   "emotion": "teasing",
+   "chunks": [
+    "Por eso.",
+    "Hablas claro y corto.",
+    "Nosotros nos enrollamos."
+   ],
+   "hook": true
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Nunca lo había visto así. Vale, lo presento yo.",
+   "ko": "그렇게 생각해 본 적 없는데. 좋아, 내가 발표할게.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Nunca lo había visto así. Vale,",
+    "lo presento yo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

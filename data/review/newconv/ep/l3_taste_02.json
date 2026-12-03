@@ -1,0 +1,213 @@
+{
+ "id": "l3_taste_02",
+ "level": "L3",
+ "theme": "taste",
+ "title": "헬스장 등록",
+ "scene": "저녁, 헬스장 안내 데스크",
+ "speakers": {
+  "A": "{name}",
+  "B": "Monitor"
+ },
+ "partner_note": "열정적인 트레이너",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "has elegido",
+   "def": "has tomado esta opción",
+   "ko": "골랐네요"
+  },
+  {
+   "es": "no lo tengo claro",
+   "def": "todavía no estoy seguro",
+   "ko": "아직 확실하지 않아요"
+  },
+  {
+   "es": "mes a mes",
+   "def": "pagas cada mes, sin contrato largo",
+   "ko": "한 달씩"
+  },
+  {
+   "es": "lo dejas y en paz",
+   "def": "terminas y no pasa nada",
+   "ko": "그만두면 그만이에요"
+  },
+  {
+   "es": "eso me convence",
+   "def": "con eso digo que sí",
+   "ko": "그건 마음에 들어요"
+  },
+  {
+   "es": "hazme caso",
+   "def": "haz lo que te digo",
+   "ko": "내 말 들어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Vienes a apuntarte? **Has elegido** el mejor día.",
+   "ko": "안녕하세요! 등록하러 왔어요? 날을 정말 잘 골랐네요.",
+   "emotion": "excited",
+   "chunks": [
+    "¡Hola!",
+    "¿Vienes a apuntarte?",
+    "Has elegido el mejor día."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vengo a preguntar. Todavía no lo tengo claro.",
+   "ko": "물어보러 왔어요. 아직 확실히 정하진 않았어요.",
+   "emotion": "shy",
+   "chunks": [
+    "Vengo a preguntar.",
+    "Todavía no lo tengo claro."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Cuál es tu objetivo? ¿Perder peso, ganar fuerza?",
+   "ko": "목표가 뭐예요? 살 빼기, 근력 키우기?",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Cuál es tu objetivo?",
+    "¿Perder peso,",
+    "ganar fuerza?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Subir las escaleras de mi casa sin morirme.",
+   "ko": "우리 집 계단을 죽지 않고 올라가는 거요.",
+   "emotion": "amused",
+   "chunks": [
+    "Subir las escaleras de mi casa sin morirme."
+   ],
+   "hook": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ja. Objetivo aceptado. ¿Has hecho deporte antes?",
+   "ko": "하. 목표 접수. 전에 운동해 본 적 있어요?",
+   "emotion": "amused",
+   "chunks": [
+    "Ja.",
+    "Objetivo aceptado.",
+    "¿Has hecho deporte antes?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "De niño. Desde entonces, solamente camino hasta el metro.",
+   "ko": "어릴 때요. 그 뒤로는 지하철역까지 걷는 게 전부예요.",
+   "emotion": "flustered",
+   "chunks": [
+    "De niño.",
+    "Desde entonces,",
+    "solamente camino hasta el metro."
+   ],
+   "tl_f": "De niña. Desde entonces, solamente camino hasta el metro."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "No pasa nada. Empezamos con poco peso y mucha calma.",
+   "ko": "괜찮아요. 가벼운 무게로 아주 천천히 시작하면 돼요.",
+   "emotion": "gentle",
+   "chunks": [
+    "No pasa nada.",
+    "Empezamos con poco peso y mucha calma."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y cuánto cuesta al mes?",
+   "ko": "한 달에 얼마예요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y cuánto cuesta al mes?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Treinta euros. Con clases incluidas. La primera semana es gratis.",
+   "ko": "30유로. 수업 포함이에요. 첫 주는 무료고요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Treinta euros.",
+    "Con clases incluidas.",
+    "La primera semana es gratis."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Hay que firmar por un año entero?",
+   "ko": "1년 통째로 계약해야 해요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Hay que firmar por un año entero?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "No. Mes a mes. Si no te gusta, **lo dejas** y en paz.",
+   "ko": "아뇨. 한 달씩이에요. 마음에 안 들면 그만두면 그만이죠.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No.",
+    "Mes a mes.",
+    "Si no te gusta,",
+    "lo dejas y en paz."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eso me convence. Lo de la semana gratis, sobre todo.",
+   "ko": "그건 마음에 드네요. 특히 무료 한 주가요.",
+   "emotion": "amused",
+   "chunks": [
+    "Eso me convence.",
+    "Lo de la semana gratis,",
+    "sobre todo."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Estupendo. Mañana a las siete. Y no cenes mucho, **hazme caso**.",
+   "ko": "좋아요. 내일 일곱 시. 그리고 저녁은 많이 먹지 마요, 내 말 들어요.",
+   "emotion": "teasing",
+   "chunks": [
+    "Estupendo.",
+    "Mañana a las siete.",
+    "Y no cenes mucho,",
+    "hazme caso."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿A las siete de la mañana? Ya empiezo a arrepentirme.",
+   "ko": "아침 일곱 시요? 벌써 후회되기 시작하네요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿A las siete de la mañana?",
+    "Ya empiezo a arrepentirme."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,196 @@
+{
+ "id": "l3_friends_09",
+ "level": "L3",
+ "theme": "friends",
+ "title": "군대 이야기하는 삼촌",
+ "scene": "낮, 친구네 집 식탁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tío"
+ },
+ "partner_note": "하비의 삼촌, 이야기꾼",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "algo me dijo",
+   "def": "me contó un poco",
+   "ko": "조금 들었어요"
+  },
+  {
+   "es": "mandaba más",
+   "def": "tenía más poder",
+   "ko": "더 큰소리쳤어"
+  },
+  {
+   "es": "cómo es posible",
+   "def": "¿cómo puede ser?",
+   "ko": "어떻게 가능해요?"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "es lógico",
+   "ko": "말이 돼요"
+  },
+  {
+   "es": "se le pasó",
+   "def": "dejó de quejarse",
+   "ko": "잠잠해졌어"
+  },
+  {
+   "es": "llegará lejos",
+   "def": "va a tener mucho éxito",
+   "ko": "크게 될 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Siéntate, hombre. ¿Javi te ha contado que estuve en el ejército?",
+   "ko": "앉아요. 하비가 내가 군대에 있었다는 얘기 했어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Siéntate, hombre.",
+    "¿Javi te ha contado que estuve en el ejército?"
+   ],
+   "tl_f": "Siéntate, mujer. ¿Javi te ha contado que estuve en el ejército?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Algo me dijo. Que era usted oficial, ¿no?",
+   "ko": "조금 들었어요. 장교셨다면서요?",
+   "emotion": "polite",
+   "chunks": [
+    "Algo me dijo.",
+    "Que era usted oficial,",
+    "¿no?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Qué va. Cocinero. Pero **mandaba más** que el coronel.",
+   "ko": "무슨. 취사병이었지. 그래도 대령보다 내가 더 큰소리쳤어요.",
+   "emotion": "amused",
+   "chunks": [
+    "Qué va. Cocinero.",
+    "Pero mandaba más que el coronel."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y eso cómo es posible?",
+   "ko": "정말요? 그게 어떻게 가능해요?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "¿Y eso cómo es posible?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Muy fácil. El que controla la comida, controla la paz.",
+   "ko": "아주 쉽지. 밥을 쥔 사람이 평화를 쥐는 거야.",
+   "emotion": "teasing",
+   "chunks": [
+    "Muy fácil.",
+    "El que controla la comida,",
+    "controla la paz."
+   ],
+   "hook": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tiene sentido. ¿Y cuál fue su misión más difícil?",
+   "ko": "말이 되네요. 가장 어려웠던 임무는 뭐였어요?",
+   "emotion": "amused",
+   "chunks": [
+    "Tiene sentido.",
+    "¿Y cuál fue su misión más difícil?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dar de comer a doscientos hombres con cien huevos.",
+   "ko": "달걀 백 개로 이백 명을 먹이는 거.",
+   "emotion": "stiff",
+   "chunks": [
+    "Dar de comer a doscientos hombres con cien huevos."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y lo consiguió?",
+   "ko": "해내셨어요?",
+   "emotion": "excited",
+   "chunks": [
+    "¿Y lo consiguió?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hice una sopa. Mucha agua, mucho valor y un poco de suerte.",
+   "ko": "수프를 끓였지. 물 많이, 용기 많이, 그리고 운 조금.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hice una sopa.",
+    "Mucha agua,",
+    "mucho valor y un poco de suerte."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y nadie se quejó?",
+   "ko": "아무도 불평 안 했어요?",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y nadie se quejó?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Uno. Lo puse a pelar patatas un mes. **Se le pasó**.",
+   "ko": "한 명. 한 달 동안 감자 껍질을 벗기게 했지. 그러니까 잠잠해지더군.",
+   "emotion": "teasing",
+   "chunks": [
+    "Uno.",
+    "Lo puse a pelar patatas un mes.",
+    "Se le pasó."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Recuérdeme que nunca me queje de su comida.",
+   "ko": "삼촌 음식에 절대 불평하지 말라고 저한테 일깨워 주세요.",
+   "emotion": "amused",
+   "chunks": [
+    "Recuérdeme que nunca me queje de su comida."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Chico listo. Javi, este amigo tuyo **llegará lejos**.",
+   "ko": "똑똑한 친구네. 하비, 네 친구는 크게 될 거야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Chico listo. Javi,",
+    "este amigo tuyo llegará lejos."
+   ],
+   "tl_f": "Chica lista. Javi, esta amiga tuya **llegará lejos**."
+  }
+ ],
+ "draft": "claude"
+}

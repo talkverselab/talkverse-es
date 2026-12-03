@@ -1,0 +1,212 @@
+{
+ "id": "l3_meet_09",
+ "level": "L3",
+ "theme": "meet",
+ "title": "우체국에서 소포 보내기",
+ "scene": "아침, 우체국 창구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Empleado"
+ },
+ "partner_note": "우체국 직원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "qué lleva dentro",
+   "def": "¿qué hay en el paquete?",
+   "ko": "안에 뭐가 들었죠?"
+  },
+  {
+   "es": "lo he mirado bien",
+   "def": "lo he comprobado con cuidado",
+   "ko": "잘 확인했어요"
+  },
+  {
+   "es": "queda un mes",
+   "def": "todavía falta un mes",
+   "ko": "한 달 남았어요"
+  },
+  {
+   "es": "por si acaso",
+   "def": "porque nunca se sabe",
+   "ko": "혹시 모르니"
+  },
+  {
+   "es": "ya lo verá",
+   "def": "estoy seguro de que será así",
+   "ko": "두고 보세요"
+  },
+  {
+   "es": "quería mandar",
+   "def": "me gustaría enviar",
+   "ko": "보내고 싶은데요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. Quería mandar este paquete a mi país.",
+   "ko": "안녕하세요. 이 소포를 제 나라로 보내고 싶은데요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "Quería mandar este paquete a mi país."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Muy bien. Póngalo aquí. ¿Qué lleva dentro?",
+   "ko": "좋습니다. 여기 올려 주세요. 안에 뭐가 들었죠?",
+   "emotion": "neutral",
+   "chunks": [
+    "Muy bien.",
+    "Póngalo aquí.",
+    "¿Qué lleva dentro?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ropa, libros y unos dulces para mis padres.",
+   "ko": "옷, 책, 그리고 부모님 드릴 과자 조금요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Ropa,",
+    "libros y unos dulces para mis padres."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Los dulces, ¿llevan algo fresco? Leche, huevo…",
+   "ko": "과자에 신선 재료가 들어가나요? 우유, 달걀…",
+   "emotion": "worried",
+   "chunks": [
+    "Los dulces,",
+    "¿llevan algo fresco? Leche, huevo…"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No, son de los que duran meses. **Lo he mirado bien**.",
+   "ko": "아뇨, 몇 달씩 가는 거예요. 잘 확인했어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "No,",
+    "son de los que duran meses.",
+    "Lo he mirado bien."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Entonces pueden ir. Pesa dos kilos. ¿Normal o urgente?",
+   "ko": "그럼 보낼 수 있어요. 2킬로네요. 일반이요, 빠른우편이요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Entonces pueden ir.",
+    "Pesa dos kilos.",
+    "¿Normal o urgente?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Cuál es la diferencia de precio?",
+   "ko": "가격 차이가 얼마나 나요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Cuál es la diferencia de precio?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Normal, veinte euros y tres semanas. Urgente, cuarenta y cinco días.",
+   "ko": "일반은 20유로에 3주. 빠른우편은 40유로에 닷새요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Normal,",
+    "veinte euros y tres semanas. Urgente,",
+    "cuarenta y cinco días."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Normal. Es el cumpleaños de mi madre, pero **queda un mes**.",
+   "ko": "일반으로요. 엄마 생신인데 한 달 남았어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Normal.",
+    "Es el cumpleaños de mi madre,",
+    "pero queda un mes."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Buen hijo. Rellene esta nota con la dirección, en letras grandes.",
+   "ko": "효자네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Buen hijo.",
+    "Rellene esta nota con la dirección,",
+    "en letras grandes."
+   ],
+   "tl_f": "Buena hija. Rellene esta nota con la dirección, en letras grandes."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En mi idioma o en español?",
+   "ko": "제 나라 말로요, 스페인어로요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿En mi idioma o en español?"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "En los dos, por si acaso. Así no se pierde por el camino.",
+   "ko": "혹시 모르니 둘 다요. 그래야 가는 길에 안 잃어버려요.",
+   "emotion": "gentle",
+   "chunks": [
+    "En los dos,",
+    "por si acaso.",
+    "Así no se pierde por el camino."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Listo. Ojalá llegue entero.",
+   "ko": "다 됐어요. 무사히 도착하면 좋겠네요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Listo.",
+    "Ojalá llegue entero."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Llegará. Y su madre va a llorar, **ya lo verá**.",
+   "ko": "도착할 거예요. 어머니가 우실걸요, 두고 보세요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Llegará.",
+    "Y su madre va a llorar,",
+    "ya lo verá."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

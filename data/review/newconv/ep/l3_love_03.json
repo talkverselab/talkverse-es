@@ -1,0 +1,206 @@
+{
+ "id": "l3_love_03",
+ "level": "L3",
+ "theme": "love",
+ "title": "요리를 망친 기념일 저녁",
+ "scene": "밤, 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "일찍 도착한 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "tengo todo bajo control",
+   "def": "no hay ningún problema (o eso digo)",
+   "ko": "다 내 통제 아래 있어"
+  },
+  {
+   "es": "huele a quemado",
+   "def": "el olor dice que algo se ha quemado",
+   "ko": "탄 냄새가 나"
+  },
+  {
+   "es": "por si acaso",
+   "def": "para estar seguro",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "lo que vale es el detalle",
+   "def": "lo importante es que has pensado en mí",
+   "ko": "중요한 건 그 마음이야"
+  },
+  {
+   "es": "se ha salvado",
+   "def": "no se ha estropeado",
+   "ko": "살아남았어"
+  },
+  {
+   "es": "eso tiene arreglo",
+   "def": "eso se puede arreglar",
+   "ko": "그건 해결할 수 있어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Huele a quemado desde la escalera. ¿Va todo bien?",
+   "ko": "계단에서부터 탄 냄새가 나. 다 괜찮은 거야?",
+   "emotion": "worried",
+   "chunks": [
+    "Huele a quemado desde la escalera.",
+    "¿Va todo bien?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No entres todavía. **Tengo todo bajo control**. Más o menos.",
+   "ko": "아직 들어오지 마. 다 내 통제 아래 있어. 대충은.",
+   "emotion": "flustered",
+   "chunks": [
+    "No entres todavía.",
+    "Tengo todo bajo control.",
+    "Más o menos."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hay humo saliendo por debajo de la puerta.",
+   "ko": "문 아래로 연기가 나오는데.",
+   "emotion": "amused",
+   "chunks": [
+    "Hay humo saliendo por debajo de la puerta."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale, entra. Pero no mires hacia la cocina.",
+   "ko": "알았어, 들어와. 근데 부엌 쪽은 보지 마.",
+   "emotion": "sad",
+   "chunks": [
+    "Vale, entra.",
+    "Pero no mires hacia la cocina."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Qué era eso negro antes de quemarse?",
+   "ko": "저 까만 건 타기 전에 뭐였어?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Qué era eso negro antes de quemarse?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Una carne al horno. La receta decía una hora. Yo le di dos, **por si acaso**.",
+   "ko": "오븐에 구운 고기. 레시피엔 한 시간이라고 돼 있었어. 난 혹시 몰라서 두 시간 했고.",
+   "emotion": "flustered",
+   "chunks": [
+    "Una carne al horno.",
+    "La receta decía una hora.",
+    "Yo le di dos,",
+    "por si acaso."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ay, {name}. ¿Y todo esto es por nuestro aniversario?",
+   "ko": "아이고, {name}. 이게 다 우리 기념일 때문이야?",
+   "emotion": "gentle",
+   "chunks": [
+    "Ay, {name}.",
+    "¿Y todo esto es por nuestro aniversario?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Quería hacerte algo especial con mis propias manos.",
+   "ko": "내 손으로 직접 너한테 특별한 걸 해 주고 싶었어.",
+   "emotion": "shy",
+   "chunks": [
+    "Quería hacerte algo especial con mis propias manos."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Y lo has hecho. Nadie había destruido una cocina por mí.",
+   "ko": "해 줬잖아. 날 위해 부엌을 초토화한 사람은 아무도 없었어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Y lo has hecho.",
+    "Nadie había destruido una cocina por mí."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "No te rías. Estoy muy enfadado conmigo.",
+   "ko": "웃지 마. 나 나한테 엄청 화났어.",
+   "emotion": "sad",
+   "chunks": [
+    "No te rías.",
+    "Estoy muy enfadado conmigo."
+   ],
+   "tl_f": "No te rías. Estoy muy enfadada conmigo."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ven aquí. Lo que vale es el detalle. Y la ensalada **se ha salvado**.",
+   "ko": "이리 와. 중요한 건 그 마음이야. 그리고 샐러드는 살아남았네.",
+   "emotion": "gentle",
+   "chunks": [
+    "Ven aquí.",
+    "Lo que vale es el detalle.",
+    "Y la ensalada se ha salvado."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "La ensalada la compré hecha.",
+   "ko": "샐러드는 다 된 걸 사 온 거야.",
+   "emotion": "flustered",
+   "chunks": [
+    "La ensalada la compré hecha."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Pues está perfecta. Pedimos una pizza y cenamos a la luz de las velas.",
+   "ko": "그럼 완벽하네. 피자 시켜서 촛불 켜고 먹자.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Pues está perfecta.",
+    "Pedimos una pizza y cenamos a la luz de las velas."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Las velas también se me han caído. Pero **eso tiene arreglo**.",
+   "ko": "초도 떨어뜨렸어. 근데 그건 해결할 수 있어.",
+   "emotion": "amused",
+   "chunks": [
+    "Las velas también se me han caído.",
+    "Pero eso tiene arreglo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

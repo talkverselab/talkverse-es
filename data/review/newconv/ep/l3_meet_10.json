@@ -1,0 +1,209 @@
+{
+ "id": "l3_meet_10",
+ "level": "L3",
+ "theme": "meet",
+ "title": "도서관 회원증 만들기",
+ "scene": "오후, 동네 도서관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bibliotecaria"
+ },
+ "partner_note": "조용조용한 사서",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "a la vez",
+   "def": "al mismo tiempo",
+   "ko": "한 번에"
+  },
+  {
+   "es": "se puede renovar",
+   "def": "puede tenerlo más tiempo",
+   "ko": "연장할 수 있어요"
+  },
+  {
+   "es": "me viene muy bien",
+   "def": "es justo lo que necesito",
+   "ko": "저한테 딱 좋아요"
+  },
+  {
+   "es": "hay que hablar bajo",
+   "def": "no se puede subir la voz",
+   "ko": "작게 말해야 해요"
+  },
+  {
+   "es": "no se preocupe antes de tiempo",
+   "def": "no piense en problemas que no han pasado",
+   "ko": "미리 걱정하지 마세요"
+  },
+  {
+   "es": "en voz alta",
+   "def": "hablando para que se oiga",
+   "ko": "소리 내서"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Qué necesito para sacar libros?",
+   "ko": "안녕하세요. 책을 빌리려면 뭐가 필요해요?",
+   "emotion": "polite",
+   "chunks": [
+    "Hola.",
+    "¿Qué necesito para sacar libros?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Solamente un documento y una dirección en la ciudad.",
+   "ko": "신분증이랑 시내 주소만 있으면 돼요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Solamente un documento y una dirección en la ciudad."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Aquí tiene. ¿Cuántos libros puedo llevarme a la vez?",
+   "ko": "여기요. 한 번에 몇 권 가져갈 수 있어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Aquí tiene.",
+    "¿Cuántos libros puedo llevarme a la vez?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cinco, durante tres semanas. Si no ha terminado, **se puede renovar**.",
+   "ko": "다섯 권, 3주 동안요. 다 못 읽으셨으면 연장할 수 있어요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Cinco,",
+    "durante tres semanas.",
+    "Si no ha terminado,",
+    "se puede renovar."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Perfecto. Estoy aprendiendo español. ¿Tienen libros fáciles?",
+   "ko": "좋네요. 스페인어를 배우는 중인데, 쉬운 책 있어요?",
+   "emotion": "shy",
+   "chunks": [
+    "Perfecto.",
+    "Estoy aprendiendo español.",
+    "¿Tienen libros fáciles?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Una sala entera. Lecturas cortas, cuentos, y con la grabación incluida.",
+   "ko": "방 하나가 통째로 있어요. 짧은 읽을거리, 동화, 녹음까지 포함해서요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Una sala entera.",
+    "Lecturas cortas, cuentos,",
+    "y con la grabación incluida."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Con grabación? Eso me viene muy bien para repetir en voz alta.",
+   "ko": "녹음까지요? 소리 내서 따라 하기에 딱 좋겠네요.",
+   "emotion": "excited",
+   "chunks": [
+    "¿Con grabación?",
+    "Eso me viene muy bien para repetir en voz alta."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Para eso tenemos una habitación aparte. Aquí **hay que hablar bajo**.",
+   "ko": "그러라고 따로 방이 있어요. 여기선 작게 말해야 하거든요.",
+   "emotion": "amused",
+   "chunks": [
+    "Para eso tenemos una habitación aparte.",
+    "Aquí hay que hablar bajo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Perdón. Me he puesto contento y he subido la voz.",
+   "ko": "죄송해요. 신이 나서 목소리가 커졌네요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Perdón.",
+    "Me he puesto contento y he subido la voz."
+   ],
+   "tl_f": "Perdón. Me he puesto contenta y he subido la voz."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No pasa nada. Es bonito ver a alguien con tantas ganas.",
+   "ko": "괜찮아요. 이렇게 의욕 넘치는 사람을 보니 좋네요.",
+   "emotion": "gentle",
+   "chunks": [
+    "No pasa nada.",
+    "Es bonito ver a alguien con tantas ganas."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Y si pierdo un libro?",
+   "ko": "책을 잃어버리면요?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y si pierdo un libro?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Lo paga o trae otro igual. Pero **no se preocupe antes de tiempo**.",
+   "ko": "변상하거나 같은 책을 가져오시면 돼요. 근데 미리 걱정하진 마세요.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo paga o trae otro igual.",
+    "Pero no se preocupe antes de tiempo."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Tiene razón. ¿Cuál me recomienda para empezar?",
+   "ko": "맞아요. 처음엔 뭘 추천하세요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Tiene razón.",
+    "¿Cuál me recomienda para empezar?"
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Este. Un niño, su perro y un final que hace llorar.",
+   "ko": "이거요. 한 아이와 강아지, 그리고 눈물 나는 결말.",
+   "emotion": "gentle",
+   "chunks": [
+    "Este.",
+    "Un niño,",
+    "su perro y un final que hace llorar."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

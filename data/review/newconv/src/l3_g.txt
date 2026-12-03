@@ -1,0 +1,92 @@
+# l3_meet_09 | L3 | meet | 우체국에서 소포 보내기 | 아침, 우체국 창구 | Empleado(우체국 직원) | polite
+1 A: Buenos días. Quería mandar este paquete a mi país. / 안녕하세요. 이 소포를 제 나라로 보내고 싶은데요. / polite
+2 B: Muy bien. Póngalo aquí. ¿Qué lleva dentro? / 좋습니다. 여기 올려 주세요. 안에 뭐가 들었죠? / neutral
+3 A: Ropa, libros y unos dulces para mis padres. / 옷, 책, 그리고 부모님 드릴 과자 조금요. / cheerful
+4 B: Los dulces, ¿llevan algo fresco? Leche, huevo… / 과자에 신선 재료가 들어가나요? 우유, 달걀… / worried
+5 A: No, son de los que duran meses. **Lo he mirado bien**. / 아뇨, 몇 달씩 가는 거예요. 잘 확인했어요. / cheerful
+6 B: Entonces pueden ir. Pesa dos kilos. ¿Normal o urgente? / 그럼 보낼 수 있어요. 2킬로네요. 일반이요, 빠른우편이요? / neutral
+7 A: ¿Cuál es la diferencia de precio? / 가격 차이가 얼마나 나요? / neutral
+8 B: Normal, veinte euros y tres semanas. Urgente, cuarenta y cinco días. / 일반은 20유로에 3주. 빠른우편은 40유로에 닷새요. / neutral
+9 A: Normal. Es el cumpleaños de mi madre, pero **queda un mes**. / 일반으로요. 엄마 생신인데 한 달 남았어요. / cheerful
+10 B: Buen hijo. Rellene esta nota con la dirección, en letras grandes. / 효자네요. 이 종이에 주소를 큰 글씨로 써 주세요. / gentle / F: Buena hija. Rellene esta nota con la dirección, en letras grandes.
+11 A: ¿En mi idioma o en español? / 제 나라 말로요, 스페인어로요? / worried
+12 B: En los dos, por si acaso. Así no se pierde por el camino. / 혹시 모르니 둘 다요. 그래야 가는 길에 안 잃어버려요. / gentle
+13 A: Listo. Ojalá llegue entero. / 다 됐어요. 무사히 도착하면 좋겠네요. / cheerful
+14 B: Llegará. Y su madre va a llorar, **ya lo verá**. / 도착할 거예요. 어머니가 우실걸요, 두고 보세요. / gentle
+표현: qué lleva dentro = ¿qué hay en el paquete? / 안에 뭐가 들었죠?
+표현: lo he mirado bien = lo he comprobado con cuidado / 잘 확인했어요
+표현: queda un mes = todavía falta un mes / 한 달 남았어요
+표현: por si acaso = porque nunca se sabe / 혹시 모르니
+표현: ya lo verá = estoy seguro de que será así / 두고 보세요
+표현: quería mandar = me gustaría enviar / 보내고 싶은데요
+받아쓰기: 2,7
+녹음: 8
+# l3_meet_10 | L3 | meet | 도서관 회원증 만들기 | 오후, 동네 도서관 | Bibliotecaria(조용조용한 사서) | polite
+1 A: Hola. ¿Qué necesito para sacar libros? / 안녕하세요. 책을 빌리려면 뭐가 필요해요? / polite
+2 B: Solamente un documento y una dirección en la ciudad. / 신분증이랑 시내 주소만 있으면 돼요. / gentle
+3 A: Aquí tiene. ¿Cuántos libros puedo llevarme a la vez? / 여기요. 한 번에 몇 권 가져갈 수 있어요? / cheerful
+4 B: Cinco, durante tres semanas. Si no ha terminado, **se puede renovar**. / 다섯 권, 3주 동안요. 다 못 읽으셨으면 연장할 수 있어요. / gentle
+5 A: Perfecto. Estoy aprendiendo español. ¿Tienen libros fáciles? / 좋네요. 스페인어를 배우는 중인데, 쉬운 책 있어요? / shy
+6 B: Una sala entera. Lecturas cortas, cuentos, y con la grabación incluida. / 방 하나가 통째로 있어요. 짧은 읽을거리, 동화, 녹음까지 포함해서요. / cheerful
+7 A: ¿Con grabación? Eso me viene muy bien para repetir en voz alta. / 녹음까지요? 소리 내서 따라 하기에 딱 좋겠네요. / excited
+8 B: Para eso tenemos una habitación aparte. Aquí **hay que hablar bajo**. / 그러라고 따로 방이 있어요. 여기선 작게 말해야 하거든요. / amused
+9 A: Perdón. Me he puesto contento y he subido la voz. / 죄송해요. 신이 나서 목소리가 커졌네요. / flustered / F: Perdón. Me he puesto contenta y he subido la voz.
+10 B: No pasa nada. Es bonito ver a alguien con tantas ganas. / 괜찮아요. 이렇게 의욕 넘치는 사람을 보니 좋네요. / gentle
+11 A: ¿Y si pierdo un libro? / 책을 잃어버리면요? / worried
+12 B: Lo paga o trae otro igual. Pero **no se preocupe antes de tiempo**. / 변상하거나 같은 책을 가져오시면 돼요. 근데 미리 걱정하진 마세요. / amused
+13 A: Tiene razón. ¿Cuál me recomienda para empezar? / 맞아요. 처음엔 뭘 추천하세요? / cheerful
+14 B: Este. Un niño, su perro y un final que hace llorar. / 이거요. 한 아이와 강아지, 그리고 눈물 나는 결말. / gentle
+표현: a la vez = al mismo tiempo / 한 번에
+표현: se puede renovar = puede tenerlo más tiempo / 연장할 수 있어요
+표현: me viene muy bien = es justo lo que necesito / 저한테 딱 좋아요
+표현: hay que hablar bajo = no se puede subir la voz / 작게 말해야 해요
+표현: no se preocupe antes de tiempo = no piense en problemas que no han pasado / 미리 걱정하지 마세요
+표현: en voz alta = hablando para que se oiga / 소리 내서
+받아쓰기: 3,11
+녹음: 8
+# l3_love_03 | L3 | love | 요리를 망친 기념일 저녁 | 밤, 집 부엌 | Marta(일찍 도착한 상대) | casual
+1 B: Huele a quemado desde la escalera. ¿Va todo bien? / 계단에서부터 탄 냄새가 나. 다 괜찮은 거야? / worried
+2 A: No entres todavía. **Tengo todo bajo control**. Más o menos. / 아직 들어오지 마. 다 내 통제 아래 있어. 대충은. / flustered
+3 B: Hay humo saliendo por debajo de la puerta. / 문 아래로 연기가 나오는데. / amused
+4 A: Vale, entra. Pero no mires hacia la cocina. / 알았어, 들어와. 근데 부엌 쪽은 보지 마. / sad
+5 B: ¿Qué era eso negro antes de quemarse? / 저 까만 건 타기 전에 뭐였어? / teasing
+6 A: Una carne al horno. La receta decía una hora. Yo le di dos, **por si acaso**. / 오븐에 구운 고기. 레시피엔 한 시간이라고 돼 있었어. 난 혹시 몰라서 두 시간 했고. / flustered
+7 B: Ay, {name}. ¿Y todo esto es por nuestro aniversario? / 아이고, {name}. 이게 다 우리 기념일 때문이야? / gentle
+8 A: Quería hacerte algo especial con mis propias manos. / 내 손으로 직접 너한테 특별한 걸 해 주고 싶었어. / shy
+9 B: Y lo has hecho. Nadie había destruido una cocina por mí. / 해 줬잖아. 날 위해 부엌을 초토화한 사람은 아무도 없었어. / teasing
+10 A: No te rías. Estoy muy enfadado conmigo. / 웃지 마. 나 나한테 엄청 화났어. / sad / F: No te rías. Estoy muy enfadada conmigo.
+11 B: Ven aquí. Lo que vale es el detalle. Y la ensalada **se ha salvado**. / 이리 와. 중요한 건 그 마음이야. 그리고 샐러드는 살아남았네. / gentle
+12 A: La ensalada la compré hecha. / 샐러드는 다 된 걸 사 온 거야. / flustered
+13 B: Pues está perfecta. Pedimos una pizza y cenamos a la luz de las velas. / 그럼 완벽하네. 피자 시켜서 촛불 켜고 먹자. / cheerful
+14 A: Las velas también se me han caído. Pero **eso tiene arreglo**. / 초도 떨어뜨렸어. 근데 그건 해결할 수 있어. / amused
+표현: tengo todo bajo control = no hay ningún problema (o eso digo) / 다 내 통제 아래 있어
+표현: huele a quemado = el olor dice que algo se ha quemado / 탄 냄새가 나
+표현: por si acaso = para estar seguro / 혹시 몰라서
+표현: lo que vale es el detalle = lo importante es que has pensado en mí / 중요한 건 그 마음이야
+표현: se ha salvado = no se ha estropeado / 살아남았어
+표현: eso tiene arreglo = eso se puede arreglar / 그건 해결할 수 있어
+받아쓰기: 4,8
+녹음: 9
+# l3_taste_04 | L3 | taste | 벼룩시장에서 낡은 라디오 | 일요일 아침, 벼룩시장 | Vendedora(입담 좋은 상인) | casual
+1 A: Buenos días. ¿Esa radio antigua funciona? / 안녕하세요. 저 오래된 라디오 작동해요? / cheerful
+2 B: Como el primer día. Era de mi abuelo, **que en paz descanse**. / 처음 산 날 그대로예요. 돌아가신 우리 할아버지 거였어요. / cheerful
+3 A: Es preciosa. ¿Cuánto pide por ella? / 정말 예쁘네요. 얼마에 파세요? / neutral
+4 B: Sesenta euros. Es una pieza con mucha historia. / 60유로요. 사연이 많은 물건이에요. / stiff
+5 A: Sesenta me parece mucho. Tiene un golpe en este lado. / 60은 좀 비싼 것 같아요. 이쪽에 찍힌 자국이 있네요. / worried
+6 B: Ese golpe es de cuando mi abuelo oyó ganar a su equipo. / 그 자국은 우리 할아버지가 응원하던 팀이 이긴 걸 들었을 때 생긴 거예요. / amused
+7 A: Buena historia. Pero el golpe sigue ahí. ¿Cuarenta? / 좋은 얘기네요. 그래도 자국은 그대로잖아요. 40은요? / teasing
+8 B: Por cuarenta te vendo la historia, pero no la radio. / 40이면 사연은 팔아도 라디오는 못 팔죠. / teasing
+9 A: Cincuenta, y me la llevo ahora mismo. **Es mi última oferta**. / 50이요, 그리고 지금 바로 가져갈게요. 이게 마지막 제안이에요. / stiff
+10 B: Cincuenta y cinco, y te regalo las pilas. / 55에 건전지를 그냥 줄게요. / cheerful
+11 A: Hecho. ¿Puedo probarla antes de pagar? / 좋아요. 계산하기 전에 한번 틀어 봐도 돼요? / cheerful
+12 B: Claro. Escucha… ¿Ves? Suena como una orquesta. / 그럼요. 들어 봐요… 봐요. 오케스트라 같은 소리가 나죠. / excited
+13 A: Solo se oye una emisora. Y en chino. / 방송이 하나밖에 안 잡혀요. 그것도 중국어로요. / amused
+14 B: Mejor. Así aprendes otro idioma. **Sin coste**. / 더 좋죠. 다른 언어도 배우잖아요. 공짜로. / teasing
+표현: que en paz descanse = lo dices de alguien que ha muerto, con cariño / 고이 잠드소서(돌아가신 분)
+표현: cuánto pide por ella = ¿qué precio tiene? / 얼마에 파세요?
+표현: me parece mucho = creo que es caro / 좀 비싼 것 같아요
+표현: es mi última oferta = no voy a pagar más / 마지막 제안이에요
+표현: me la llevo = la compro / 가져갈게요
+표현: sin coste = gratis / 공짜로
+받아쓰기: 3,11
+녹음: 8

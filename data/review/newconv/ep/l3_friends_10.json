@@ -1,0 +1,204 @@
+{
+ "id": "l3_friends_10",
+ "level": "L3",
+ "theme": "friends",
+ "title": "고민을 들어 주는 밤",
+ "scene": "밤, 옥상",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "걱정 많은 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "dándole vueltas",
+   "def": "pensando en lo mismo una y otra vez",
+   "ko": "계속 고민 중이야"
+  },
+  {
+   "es": "lo peor que puede pasar",
+   "def": "la cosa más mala posible",
+   "ko": "일어날 수 있는 최악"
+  },
+  {
+   "es": "y no pasa nada",
+   "def": "y todo sigue bien",
+   "ko": "그래도 괜찮아"
+  },
+  {
+   "es": "pienso demasiado",
+   "def": "le doy muchas vueltas a todo",
+   "ko": "생각이 너무 많아"
+  },
+  {
+   "es": "acuérdate de mí",
+   "def": "no me olvides",
+   "ko": "나 잊지 마"
+  },
+  {
+   "es": "puede ser",
+   "def": "a lo mejor",
+   "ko": "그럴지도"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Puedo contarte algo? Llevo días **dándole vueltas**.",
+   "ko": "얘기 하나 해도 돼? 며칠째 계속 고민 중이야.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Puedo contarte algo?",
+    "Llevo días dándole vueltas."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Claro. Para eso hemos subido aquí. Cuenta.",
+   "ko": "당연하지. 그러려고 여기 올라온 거잖아. 말해.",
+   "emotion": "gentle",
+   "chunks": [
+    "Claro.",
+    "Para eso hemos subido aquí. Cuenta."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Me han ofrecido dirigir un equipo. Y me da miedo no estar preparada.",
+   "ko": "팀을 이끌라는 제안을 받았어. 근데 내가 준비가 안 됐을까 봐 겁나.",
+   "emotion": "worried",
+   "chunks": [
+    "Me han ofrecido dirigir un equipo.",
+    "Y me da miedo no estar preparada."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Tú? Si organizas hasta nuestras vacaciones minuto a minuto.",
+   "ko": "네가? 넌 우리 휴가도 분 단위로 짜잖아.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Tú?",
+    "Si organizas hasta nuestras vacaciones minuto a minuto."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso es distinto. Aquí habría gente que depende de mí.",
+   "ko": "그건 달라. 여긴 나한테 기대는 사람들이 생기는 거야.",
+   "emotion": "sad",
+   "chunks": [
+    "Eso es distinto.",
+    "Aquí habría gente que depende de mí."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y qué es lo peor que puede pasar?",
+   "ko": "일어날 수 있는 최악이 뭔데?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Y qué es lo peor que puede pasar?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Que me equivoque y todos lo vean.",
+   "ko": "내가 실수하고 그걸 다들 보는 거.",
+   "emotion": "shy",
+   "chunks": [
+    "Que me equivoque y todos lo vean."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Te vas a equivocar, seguro. Como todo el mundo. **Y no pasa nada**.",
+   "ko": "실수는 할 거야, 분명히. 누구나 그렇듯이. 그래도 괜찮아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Te vas a equivocar, seguro.",
+    "Como todo el mundo.",
+    "Y no pasa nada."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué manera de animar tienes.",
+   "ko": "위로하는 방식 한번 독특하다.",
+   "emotion": "amused",
+   "chunks": [
+    "Qué manera de animar tienes."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es que es verdad. Lo importante es cómo lo arreglas después.",
+   "ko": "사실이니까. 중요한 건 그다음에 어떻게 수습하느냐야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Es que es verdad.",
+    "Lo importante es cómo lo arreglas después."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Puede ser. Mi madre dice que **pienso demasiado**.",
+   "ko": "그럴지도. 우리 엄마는 내가 생각이 너무 많대.",
+   "emotion": "amused",
+   "chunks": [
+    "Puede ser.",
+    "Mi madre dice que pienso demasiado."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tu madre es sabia. ¿Cuándo tienes que contestar?",
+   "ko": "너희 어머니는 현명하셔. 언제까지 답해야 해?",
+   "emotion": "neutral",
+   "chunks": [
+    "Tu madre es sabia.",
+    "¿Cuándo tienes que contestar?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "El lunes. Creo que voy a decir que sí.",
+   "ko": "월요일. 하겠다고 말할 것 같아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "El lunes.",
+    "Creo que voy a decir que sí."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Lo sabía. Y cuando seas jefa, **acuérdate de mí**.",
+   "ko": "그럴 줄 알았어. 그리고 팀장 되면 나 잊지 마.",
+   "emotion": "teasing",
+   "chunks": [
+    "Lo sabía.",
+    "Y cuando seas jefa,",
+    "acuérdate de mí."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

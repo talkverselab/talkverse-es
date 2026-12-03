@@ -1,0 +1,115 @@
+# l3_work_05 | L3 | work | 아르바이트 첫날 실수 | 저녁, 카페 계산대 | Jefe(다정한 카페 사장) | casual
+1 A: Jefe, creo que **la he liado**. Le he cobrado mal a un cliente. / 사장님, 제가 사고 친 것 같아요. 손님한테 계산을 잘못했어요. / worried
+2 B: A ver, tranquilo. ¿De más o de menos? / 자, 진정해. 더 받았어, 덜 받았어? / gentle / F: A ver, tranquila. ¿De más o de menos?
+3 A: De más. Le cobré dos cafés y solo tomó uno. / 더 받았어요. 커피 두 잔 값을 받았는데 한 잔만 마셨어요. / sad
+4 B: ¿Y se ha ido ya? / 벌써 갔어? / neutral
+5 A: Hace cinco minutos. Era un señor mayor con un perro blanco. / 5분 전에요. 흰 강아지를 데리고 온 할아버지였어요. / worried
+6 B: Ah, don Antonio. Viene cada mañana. Mañana **se lo devolvemos**. / 아, 안토니오 어르신. 매일 아침 오셔. 내일 돌려드리면 돼. / cheerful
+7 A: ¿No está enfadado conmigo? / 저한테 화 안 나셨어요? / shy
+8 B: ¿Por dos euros? El primer día yo tiré una bandeja entera encima de una boda. / 2유로 때문에? 난 첫날 결혼식 손님들 위로 쟁반을 통째로 엎었어. / amused
+9 A: ¿En serio? ¿Y qué pasó? / 정말요? 그래서 어떻게 됐어요? / surprised
+10 B: Que la novia se rió y me dieron propina. **De todo se sale**. / 신부가 웃었고 난 팁을 받았지. 뭐든 지나가게 돼 있어. / cheerful
+11 A: Gracias. Pensaba que me iba a despedir. / 감사합니다. 저 잘리는 줄 알았어요. / gentle
+12 B: ¿Despedirte? Si has venido a decírmelo tú. Eso vale oro. / 자른다고? 네가 먼저 와서 말했잖아. 그게 금보다 귀한 거야. / gentle
+13 A: Mañana le invito yo al café a don Antonio. / 내일 안토니오 어르신 커피는 제가 살게요. / cheerful
+14 B: Buena idea. Pero cóbrate bien esta vez, ¿eh? / 좋은 생각이야. 대신 이번엔 계산 똑바로 해, 알았지? / teasing
+표현: la he liado = he hecho algo mal y hay un problema / 사고 쳤어요
+표현: de más o de menos = ¿mucho o poco? / 더 받았어, 덜 받았어?
+표현: se lo devolvemos = le damos otra vez su dinero / 돌려드리자
+표현: de todo se sale = todos los problemas pasan / 뭐든 지나가게 돼 있어
+표현: eso vale oro = eso es muy bueno, tiene mucho valor / 그게 금보다 귀해
+표현: pensaba que = yo creía que / ~인 줄 알았어요
+받아쓰기: 3,7
+녹음: 10
+# l3_friends_10 | L3 | friends | 고민을 들어 주는 밤 | 밤, 옥상 | Lucía(걱정 많은 친구) | casual
+1 B: ¿Puedo contarte algo? Llevo días **dándole vueltas**. / 얘기 하나 해도 돼? 며칠째 계속 고민 중이야. / worried
+2 A: Claro. Para eso hemos subido aquí. Cuenta. / 당연하지. 그러려고 여기 올라온 거잖아. 말해. / gentle
+3 B: Me han ofrecido dirigir un equipo. Y me da miedo no estar preparada. / 팀을 이끌라는 제안을 받았어. 근데 내가 준비가 안 됐을까 봐 겁나. / worried
+4 A: ¿Tú? Si organizas hasta nuestras vacaciones minuto a minuto. / 네가? 넌 우리 휴가도 분 단위로 짜잖아. / amused
+5 B: Eso es distinto. Aquí habría gente que depende de mí. / 그건 달라. 여긴 나한테 기대는 사람들이 생기는 거야. / sad
+6 A: ¿Y qué es lo peor que puede pasar? / 일어날 수 있는 최악이 뭔데? / gentle
+7 B: Que me equivoque y todos lo vean. / 내가 실수하고 그걸 다들 보는 거. / shy
+8 A: Te vas a equivocar, seguro. Como todo el mundo. **Y no pasa nada**. / 실수는 할 거야, 분명히. 누구나 그렇듯이. 그래도 괜찮아. / gentle
+9 B: Qué manera de animar tienes. / 위로하는 방식 한번 독특하다. / amused
+10 A: Es que es verdad. Lo importante es cómo lo arreglas después. / 사실이니까. 중요한 건 그다음에 어떻게 수습하느냐야. / gentle
+11 B: Puede ser. Mi madre dice que **pienso demasiado**. / 그럴지도. 우리 엄마는 내가 생각이 너무 많대. / amused
+12 A: Tu madre es sabia. ¿Cuándo tienes que contestar? / 너희 어머니는 현명하셔. 언제까지 답해야 해? / neutral
+13 B: El lunes. Creo que voy a decir que sí. / 월요일. 하겠다고 말할 것 같아. / cheerful
+14 A: Lo sabía. Y cuando seas jefa, **acuérdate de mí**. / 그럴 줄 알았어. 그리고 팀장 되면 나 잊지 마. / teasing
+표현: dándole vueltas = pensando en lo mismo una y otra vez / 계속 고민 중이야
+표현: lo peor que puede pasar = la cosa más mala posible / 일어날 수 있는 최악
+표현: y no pasa nada = y todo sigue bien / 그래도 괜찮아
+표현: pienso demasiado = le doy muchas vueltas a todo / 생각이 너무 많아
+표현: acuérdate de mí = no me olvides / 나 잊지 마
+표현: puede ser = a lo mejor / 그럴지도
+받아쓰기: 6,12
+녹음: 8
+# l3_shop_06 | L3 | shop | 자전거 수리점 | 낮, 자전거 가게 | Mecánico(솔직한 수리공) | casual
+1 A: Hola. La bici hace un ruido raro cuando subo cuestas. / 안녕하세요. 오르막을 오를 때 자전거에서 이상한 소리가 나요. / worried
+2 B: Déjame verla. ¿Desde cuándo lo hace? / 어디 봐요. 언제부터 그랬어요? / neutral
+3 A: Desde que me caí la semana pasada. Fue un golpe tonto. / 지난주에 넘어진 뒤로요. 별것 아닌 충격이었는데. / flustered
+4 B: Aquí está. La cadena está suelta y esta pieza, torcida. / 여기 있네요. 체인이 느슨하고 이 부품은 휘었어요. / neutral
+5 A: ¿Es grave? No puedo quedarme sin ella. **La uso para todo**. / 심각해요? 자전거 없이 못 지내요. 뭐든 이걸로 다니거든요. / worried
+6 B: Grave no. Media hora de trabajo. ¿Puedes esperar? / 심각하진 않아요. 30분이면 돼요. 기다릴 수 있어요? / cheerful
+7 A: Sí. ¿Cuánto me va a costar? / 네. 얼마 들까요? / neutral
+8 B: Veinte euros. Si cambio la pieza por una nueva, cuarenta. / 20유로요. 부품을 새 걸로 바꾸면 40이고요. / neutral
+9 A: ¿Hace falta cambiarla? / 꼭 바꿔야 해요? / worried
+10 B: Sinceramente, no. La arreglo y **te dura** un par de años. / 솔직히 아니요. 고쳐 쓰면 2년은 더 가요. / gentle
+11 A: Gracias por no venderme lo que no necesito. / 필요 없는 걸 안 팔아 줘서 고마워요. / cheerful
+12 B: Prefiero que vuelvas. Los frenos, por ejemplo, **piden cambio** pronto. / 다시 와 주는 게 더 좋으니까요. 예를 들어 브레이크는 곧 갈아야 해요. / amused
+13 A: Ya decía yo que había trampa. / 내 그럴 줄 알았어요, 뭔가 있다 했더니. / amused
+14 B: No es trampa, es cariño. Con frenos malos **no vuelves**. / 꼼수가 아니라 애정이에요. 브레이크가 나쁘면 다시 못 오잖아요. / teasing
+표현: desde cuándo = ¿cuándo empezó? / 언제부터?
+표현: la uso para todo = voy con ella a todas partes / 뭐든 이걸로 다녀요
+표현: te dura = sigue funcionando (ese tiempo) / ~는 더 가요
+표현: piden cambio = hay que cambiarlos / 갈아야 해요
+표현: ya decía yo = yo ya lo pensaba / 내 그럴 줄 알았어
+표현: hace falta = ¿es necesario? / 꼭 필요해요?
+받아쓰기: 2,7
+녹음: 14
+# l3_love_04 | L3 | love | 장거리 연애의 시차 | 밤과 아침, 영상 통화 | Marta(지구 반대편으로 출장 간 상대) | casual
+1 A: Buenos días. ¿O son buenas noches para ti? / 좋은 아침. 아니면 너한텐 좋은 밤인가? / cheerful
+2 B: Las once de la noche. Estoy agotada, pero **quería verte**. / 밤 열한 시. 녹초인데, 그래도 네 얼굴이 보고 싶었어. / gentle / F: Las once de la noche. Estoy agotado, pero **quería verte**.
+3 A: Yo acabo de levantarme. Qué raro es esto. / 난 방금 일어났어. 이거 참 이상하다. / amused
+4 B: ¿Qué vas a desayunar? Cuéntamelo, que aquí todo es distinto. / 아침은 뭐 먹을 거야? 말해 줘, 여긴 뭐든 다르거든. / sad
+5 A: Pan con tomate. Y un café doble, porque anoche no dormí. / 토마토 올린 빵. 그리고 진한 커피, 어젯밤에 못 잤거든. / neutral
+6 B: ¿Por qué no dormiste? / 왜 못 잤어? / worried
+7 A: Me quedé esperando tu mensaje. Y luego me puse a pensar. / 네 메시지를 기다리고 있었어. 그러다 생각이 많아졌어. / shy
+8 B: Perdona. Aquí las reuniones duran una eternidad. ¿En qué pensabas? / 미안. 여긴 회의가 끝도 없이 길어. 무슨 생각 했는데? / gentle
+9 A: En que faltan veinte días. Los tengo apuntados en la pared. / 20일 남았다는 거. 벽에 적어 놨어. / shy
+10 B: ¿En la pared? ¿Como en la cárcel? / 벽에? 감옥처럼? / amused
+11 A: Más o menos. Cada mañana **tacho uno**. / 대충 그래. 매일 아침 하나씩 지워. / amused
+12 B: Qué exagerado. Yo los cuento en el móvil. Diecinueve, en realidad. / 호들갑은. 난 핸드폰으로 세. 사실은 19일이야. / teasing / F: Qué exagerada. Yo los cuento en el móvil. Diecinueve, en realidad.
+13 A: ¿Diecinueve? ¿He contado mal? / 19일? 내가 잘못 셌나? / surprised
+14 B: No. He cambiado el vuelo. Vuelvo un día antes. **Sorpresa**. / 아니. 비행기를 바꿨어. 하루 일찍 돌아가. 서프라이즈. / shy
+표현: quería verte = tenía ganas de verte / 네가 보고 싶었어
+표현: acabo de levantarme = me he levantado hace un momento / 방금 일어났어
+표현: me puse a pensar = empecé a pensar / 생각이 많아졌어
+표현: duran una eternidad = no terminan nunca / 끝도 없이 길어
+표현: tacho uno = quito un día de la lista / 하나씩 지워
+표현: en realidad = la verdad es que / 사실은
+받아쓰기: 3,6
+녹음: 12
+# l3_taste_05 | L3 | taste | 미술관에서 그림 앞 | 오후, 미술관 | Diego(그림을 진지하게 보는 룸메이트) | casual
+1 B: Mira este cuadro. ¿No te parece maravilloso? / 이 그림 좀 봐. 정말 멋지지 않아? / excited
+2 A: Sinceramente, veo tres líneas y una mancha. / 솔직히 내 눈엔 선 세 개랑 얼룩 하나만 보여. / amused
+3 B: Es que hay que mirarlo con calma. Aléjate un poco. / 차분히 봐야 해. 조금 뒤로 물러서 봐. / gentle
+4 A: Vale… Desde aquí siguen siendo tres líneas. / 그래… 여기서 봐도 여전히 선 세 개야. / teasing
+5 B: El artista quería mostrar el vacío de la vida moderna. / 화가는 현대 생활의 공허함을 보여 주려고 했어. / stiff
+6 A: ¿Eso lo pone en algún sitio, o **te lo has inventado**? / 그거 어디 쓰여 있어, 아니면 네가 지어낸 거야? / amused
+7 B: Lo pone en la nota de al lado. Pero yo también lo siento. / 옆에 있는 설명에 쓰여 있어. 근데 나도 그렇게 느껴져. / flustered
+8 A: Yo siento hambre. ¿Cuánto falta para la salida? / 난 배고픔이 느껴져. 출구까지 얼마나 남았어? / sad
+9 B: Qué poco espíritu tienes. El arte necesita tiempo. / 넌 정말 감성이 없구나. 예술은 시간이 필요해. / annoyed
+10 A: Espera. Ese sí me gusta. El del perro bajo la luna. / 잠깐. 저건 마음에 든다. 달 아래 강아지 그림. / excited
+11 B: Ese es el más sencillo de toda la sala. / 그건 이 전시실에서 제일 단순한 그림인데. / surprised
+12 A: Por eso. Lo entiendo sin leer la nota. **Me dice algo**. / 그래서 좋아. 설명을 안 읽어도 이해돼. 나한테 뭔가 말을 걸어. / gentle
+13 B: Pues eso es exactamente el arte. **Acabas de entenderlo**. / 그게 바로 예술이야. 넌 방금 그걸 이해한 거야. / cheerful
+14 A: ¿Sí? Entonces ya puedo ir a comer con la conciencia tranquila. / 그래? 그럼 이제 마음 편히 밥 먹으러 가도 되겠네. / teasing
+표현: con calma = sin prisa / 차분히
+표현: te lo has inventado = no es verdad, lo has creado tú / 네가 지어낸 거야
+표현: cuánto falta = ¿cuánto queda? / 얼마나 남았어?
+표현: me dice algo = me hace sentir algo / 나한테 뭔가 말을 걸어
+표현: acabas de entenderlo = lo has entendido ahora mismo / 방금 이해했어
+표현: con la conciencia tranquila = sin sentirme mal / 마음 편히
+받아쓰기: 3,8
+녹음: 4

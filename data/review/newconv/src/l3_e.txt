@@ -1,0 +1,113 @@
+# l3_shop_03 | L3 | shop | 은행 계좌 만들기 | 아침, 은행 창구 | Empleada(친절한 은행 직원) | polite
+1 A: Buenos días. Quería abrir una cuenta, por favor. / 안녕하세요. 계좌를 하나 만들고 싶은데요. / polite
+2 B: Muy bien. ¿Tiene algún documento oficial? / 좋습니다. 공식 신분증 있으세요? / polite
+3 A: Sí, aquí tiene. Y mi contrato de trabajo, **por si hace falta**. / 네, 여기요. 필요할까 봐 근로 계약서도 가져왔어요. / cheerful
+4 B: Perfecto. ¿Cuál es su dirección actual? / 완벽하네요. 현재 주소가 어떻게 되세요? / neutral
+5 A: Calle del Río, doce, segundo. Vivo allí desde hace poco. / 리오 거리 12번지 2층이요. 거기 산 지 얼마 안 됐어요. / polite
+6 B: ¿Y un teléfono de contacto? / 연락 가능한 전화번호는요? / neutral
+7 A: El mismo que sale en el contrato. ¿Tiene algún coste la cuenta? / 계약서에 있는 번호랑 같아요. 계좌에 비용이 드나요? / worried
+8 B: Ninguno si recibe aquí su sueldo. Si no, tres euros al mes. / 급여를 여기로 받으시면 없어요. 아니면 한 달에 3유로입니다. / neutral
+9 A: Menos mal. ¿Y la tarjeta? ¿Cuánto tarda en llegar? / 다행이네요. 카드는요? 오는 데 얼마나 걸려요? / cheerful
+10 B: Una semana. Se la mandamos a casa. Firme aquí, por favor. / 일주일요. 댁으로 보내 드려요. 여기 서명해 주세요. / polite
+11 A: Ya está. Perdone, es que **es mi primera cuenta** en este país. / 됐습니다. 죄송해요, 이 나라에서 처음 만드는 계좌라서요. / shy
+12 B: Pues lo ha hecho mejor que mucha gente de aquí. Nosotros nos liamos más. / 여기 사람들 대부분보다 잘하셨어요. 우리가 오히려 더 헤매요. / amused
+13 A: Gracias. Me quita usted **un peso de encima**. / 감사합니다. 덕분에 마음이 한결 가벼워졌어요. / cheerful
+표현: por si hace falta = porque a lo mejor es necesario / 필요할까 봐
+표현: desde hace poco = empezó hace poco tiempo / 얼마 전부터
+표현: ya está = terminado / 됐습니다
+표현: es mi primera cuenta = nunca he tenido otra / 처음 만드는 계좌예요
+표현: un peso de encima = una preocupación menos / 마음의 짐
+표현: quería abrir una cuenta = me gustaría tener una cuenta en el banco / 계좌를 만들고 싶어요
+받아쓰기: 4,9
+녹음: 12
+# l3_shop_04 | L3 | shop | 집주인에게 고장 알리기 | 저녁, 전화 | Casero(느긋한 집주인) | polite
+1 A: Buenas tardes. Le llamo por un problema en el piso. / 안녕하세요. 집에 문제가 있어서 전화드렸어요. / polite
+2 B: Dígame. ¿Otra vez la puerta? / 말씀하세요. 또 문인가요? / neutral
+3 A: No, ahora es el agua caliente. Lleva tres días sin funcionar. / 아뇨, 이번엔 온수예요. 사흘째 안 나와요. / annoyed
+4 B: Huy. ¿Ha mirado si la máquina tiene la luz verde? / 어이쿠. 보일러에 초록 불이 들어와 있는지 보셨어요? / worried
+5 A: Está en rojo. Y hace un ruido de mil demonios. / 빨간 불이에요. 그리고 소리가 엄청 요란해요. / annoyed
+6 B: Eso no es buena señal. Le mando a alguien el lunes. / 좋은 신호는 아니네요. 월요일에 사람을 보낼게요. / neutral
+7 A: ¿El lunes? Hoy es martes. Ducharse con agua fría **es un infierno**. / 월요일요? 오늘이 화요일인데요. 찬물로 씻는 건 지옥이에요. / surprised
+8 B: Ya, pero el técnico está de baja. No hay otro. / 그렇긴 한데 기사가 병가 중이에요. 다른 사람이 없어요. / sad
+9 A: Entonces busco yo a uno y **le paso la factura**. ¿Le parece? / 그럼 제가 한 명 찾아서 청구서를 드릴게요. 괜찮으세요? / stiff
+10 B: Menudo carácter. Bueno, de acuerdo. Pero que no sea caro. / 성격 한번 대단하시네. 뭐, 좋아요. 대신 비싼 데는 말고요. / amused
+11 A: El más barato que encuentre. **Se lo aseguro**. / 찾을 수 있는 가장 싼 곳으로요. 장담합니다. / cheerful
+12 B: Vale. Y perdone las molestias. Es usted el mejor inquilino que tengo. / 좋아요. 불편을 드려 죄송해요. 세입자 중에 제일 좋은 분이세요. / gentle
+13 A: Gracias. El mejor y **el más limpio**, cuando haya agua. / 고맙습니다. 물만 나오면 제일 좋고 제일 깨끗한 세입자죠. / teasing
+표현: le llamo por = llamo para hablar de / ~ 때문에 전화드려요
+표현: es un infierno = es horrible / 지옥이에요
+표현: está de baja = no trabaja porque está enfermo / 병가 중이에요
+표현: le paso la factura = le doy el papel para que pague usted / 청구서를 드릴게요
+표현: se lo aseguro = puede estar seguro / 장담합니다
+표현: perdone las molestias = siento el problema / 불편을 드려 죄송해요
+받아쓰기: 3,6
+녹음: 7
+# l3_taste_02 | L3 | taste | 헬스장 등록 | 저녁, 헬스장 안내 데스크 | Monitor(열정적인 트레이너) | casual
+1 B: ¡Hola! ¿Vienes a apuntarte? **Has elegido** el mejor día. / 안녕하세요! 등록하러 왔어요? 날을 정말 잘 골랐네요. / excited
+2 A: Vengo a preguntar. Todavía no lo tengo claro. / 물어보러 왔어요. 아직 확실히 정하진 않았어요. / shy
+3 B: ¿Cuál es tu objetivo? ¿Perder peso, ganar fuerza? / 목표가 뭐예요? 살 빼기, 근력 키우기? / cheerful
+4 A: Subir las escaleras de mi casa sin morirme. / 우리 집 계단을 죽지 않고 올라가는 거요. / amused
+5 B: Ja. Objetivo aceptado. ¿Has hecho deporte antes? / 하. 목표 접수. 전에 운동해 본 적 있어요? / amused
+6 A: De niño. Desde entonces, solamente camino hasta el metro. / 어릴 때요. 그 뒤로는 지하철역까지 걷는 게 전부예요. / flustered / F: De niña. Desde entonces, solamente camino hasta el metro.
+7 B: No pasa nada. Empezamos con poco peso y mucha calma. / 괜찮아요. 가벼운 무게로 아주 천천히 시작하면 돼요. / gentle
+8 A: ¿Y cuánto cuesta al mes? / 한 달에 얼마예요? / neutral
+9 B: Treinta euros. Con clases incluidas. La primera semana es gratis. / 30유로. 수업 포함이에요. 첫 주는 무료고요. / cheerful
+10 A: ¿Hay que firmar por un año entero? / 1년 통째로 계약해야 해요? / worried
+11 B: No. Mes a mes. Si no te gusta, **lo dejas** y en paz. / 아뇨. 한 달씩이에요. 마음에 안 들면 그만두면 그만이죠. / cheerful
+12 A: Eso me convence. Lo de la semana gratis, sobre todo. / 그건 마음에 드네요. 특히 무료 한 주가요. / amused
+13 B: Estupendo. Mañana a las siete. Y no cenes mucho, **hazme caso**. / 좋아요. 내일 일곱 시. 그리고 저녁은 많이 먹지 마요, 내 말 들어요. / teasing
+14 A: ¿A las siete de la mañana? Ya empiezo a arrepentirme. / 아침 일곱 시요? 벌써 후회되기 시작하네요. / worried
+표현: has elegido = has tomado esta opción / 골랐네요
+표현: no lo tengo claro = todavía no estoy seguro / 아직 확실하지 않아요
+표현: mes a mes = pagas cada mes, sin contrato largo / 한 달씩
+표현: lo dejas y en paz = terminas y no pasa nada / 그만두면 그만이에요
+표현: eso me convence = con eso digo que sí / 그건 마음에 들어요
+표현: hazme caso = haz lo que te digo / 내 말 들어요
+받아쓰기: 2,8
+녹음: 4
+# l3_work_03 | L3 | work | 말하기 시험 전 대기실 | 아침, 어학 시험장 복도 | Diego(같이 시험 보는 친구) | casual
+1 B: ¿Nervioso? Tienes la cara blanca. / 긴장돼? 얼굴이 하얘. / worried / F: ¿Nerviosa? Tienes la cara blanca.
+2 A: Un poco. Me pesa más el examen de habla que el escrito. / 조금. 필기보다 말하기 시험이 더 부담돼. / worried
+3 B: Pero si hablas todo el día. Con nosotros no te callas. / 넌 하루 종일 말하잖아. 우리랑 있을 땐 입을 안 다물면서. / teasing
+4 A: Con vosotros es distinto. Ahí dentro hay dos profesores mirando. / 너희랑은 다르지. 저 안엔 선생님 두 분이 지켜보고 계셔. / flustered
+5 B: Piensa que son dos vecinos. Uno pregunta, tú contestas. / 이웃 두 명이라고 생각해. 한 명이 묻고, 넌 대답하고. / gentle
+6 A: ¿Y si no entiendo la pregunta? / 질문을 못 알아들으면? / worried
+7 B: Pides que la repitan. Eso no baja la nota. **Al contrario**. / 다시 말해 달라고 해. 그건 감점이 아니야. 오히려 좋아. / cheerful
+8 A: ¿Seguro? En mi país eso estaría fatal. / 확실해? 우리 나라에선 그러면 큰일 나. / surprised
+9 B: Aquí vale más hablar con errores que quedarse callado. / 여기선 가만히 있는 것보다 틀리더라도 말하는 게 더 쳐줘. / gentle
+10 A: Tienes razón. ¿Cuál era el tema de hoy? / 네 말이 맞아. 오늘 주제가 뭐였지? / neutral
+11 B: Un viaje que te cambió. Tú tienes uno buenísimo: **venir aquí**. / 널 바꿔 놓은 여행. 너한텐 아주 좋은 게 있잖아. 여기 온 것. / gentle
+12 A: Es verdad. Eso sí lo puedo contar sin pensar. / 맞아. 그건 생각 안 하고도 말할 수 있어. / cheerful
+13 B: Pues ya está. Te llaman. Entra y **cuéntalo como a un amigo**. / 그럼 됐네. 너 부른다. 들어가서 친구한테 하듯이 말해. / cheerful
+14 A: Allá voy. Si salgo vivo, pago yo el desayuno. / 간다. 살아서 나오면 아침은 내가 살게. / amused / F: Allá voy. Si salgo viva, pago yo el desayuno.
+표현: me pesa más = me cuesta más, me preocupa más / 더 부담돼
+표현: al contrario = es justo lo otro / 오히려
+표현: vale más = es mejor, cuenta más / 더 쳐줘
+표현: venir aquí = el viaje a este país / 여기 온 것
+표현: cuéntalo como a un amigo = habla tranquilo, sin miedo / 친구한테 하듯이 말해
+표현: allá voy = empiezo ya / 간다
+받아쓰기: 6,10
+녹음: 9
+# l3_meet_08 | L3 | meet | 버스를 잘못 탐 | 저녁, 시내버스 안 | Conductora(버스 기사) | polite
+1 A: Perdone. ¿Este autobús pasa por la plaza de la Cruz? / 실례합니다. 이 버스 크루스 광장 지나가나요? / polite
+2 B: Huy, no. Este va justo al contrario. Hacia el río. / 어이구, 아뇨. 이건 정반대로 가요. 강 쪽으로요. / surprised
+3 A: ¿En serio? En la parada ponía el número doce. / 정말요? 정류장에 12번이라고 쓰여 있었는데요. / worried
+4 B: Este es el doce B. El llamado "doce largo". **Pasa mucho**. / 이건 12-B예요. 이른바 "긴 12번"이죠. 흔한 일이에요. / amused
+5 A: Vaya. ¿Y ahora qué hago? Me esperan a las ocho. / 저런. 이제 어떡하죠? 여덟 시에 약속이 있는데요. / worried
+6 B: Baje en la próxima y cruce la calle. Allí para el doce normal. / 다음 정류장에서 내려서 길을 건너세요. 거기 일반 12번이 서요. / gentle
+7 A: ¿Tengo que pagar otra vez? / 요금을 또 내야 하나요? / worried
+8 B: No. Con el mismo billete, **si no ha pasado** una hora. / 아뇨. 한 시간 안 지났으면 같은 표로 돼요. / cheerful
+9 A: Menos mal. ¿Cuánto tarda desde allí? / 다행이네요. 거기서 얼마나 걸려요? / neutral
+10 B: Veinte minutos. Si tiene prisa, un taxi tarda diez. / 20분요. 급하시면 택시는 10분 걸려요. / neutral
+11 A: Prefiero el autobús. Hoy ya me he equivocado bastante. / 버스가 좋겠어요. 오늘은 이미 실수를 충분히 했거든요. / amused
+12 B: No se preocupe. Yo el primer mes me perdí con el autobús lleno. / 걱정 마세요. 난 첫 달에 승객을 가득 태우고 길을 잃었어요. / teasing
+13 A: ¿De verdad? Eso **me consuela** bastante. / 정말요? 그 말 꽤 위로가 되네요. / amused
+14 B: Para eso lo cuento. Su parada. ¡Suerte con la cita! / 그러라고 하는 얘기예요. 내리실 곳이에요. 약속 잘 다녀오세요! / cheerful
+표현: pasa mucho = ocurre muchas veces / 흔한 일이에요
+표현: va justo al contrario = va hacia el otro lado / 정반대로 가요
+표현: si no ha pasado = antes de que termine (ese tiempo) / ~가 안 지났으면
+표현: tiene prisa = necesita llegar rápido / 급하시면
+표현: me consuela = me hace sentir mejor / 위로가 돼요
+표현: me esperan = hay gente que espera que yo llegue / 약속이 있어요
+받아쓰기: 5,9
+녹음: 12

@@ -1,0 +1,114 @@
+# l3_shop_05 | L3 | shop | 온라인 주문 반품 | 낮, 고객센터 전화 | Operadora(고객센터 상담원) | polite
+1 B: Atención al cliente, buenos días. ¿En qué puedo ayudarle? / 고객센터입니다, 안녕하세요. 무엇을 도와드릴까요? / polite
+2 A: Buenos días. Pedí unos zapatos y me han llegado otros. / 안녕하세요. 신발을 주문했는데 다른 게 왔어요. / neutral
+3 B: Vaya, lo siento. ¿Me dice el número del pedido? / 저런, 죄송합니다. 주문 번호 말씀해 주시겠어요? / polite
+4 A: Cuatro, siete, dos, uno. Los míos eran negros. Estos son verdes. / 4, 7, 2, 1요. 제 건 검은색이었어요. 이건 초록색이고요. / annoyed
+5 B: Lo veo. Ha habido un error en el almacén. / 확인됩니다. 창고에서 착오가 있었네요. / worried
+6 A: ¿Y cómo lo arreglamos? Los necesito para el sábado. / 어떻게 해결하죠? 토요일에 필요한데요. / worried
+7 B: Le mandamos los negros hoy mismo. **Sin coste**, claro. / 오늘 바로 검은색을 보내 드리겠습니다. 물론 비용 없이요. / cheerful
+8 A: ¿Y los verdes? ¿Tengo que llevarlos a algún sitio? / 초록색은요? 어디로 가져다줘야 하나요? / neutral
+9 B: No hace falta. Pasa un mensajero a recogerlos **cuando le venga bien**. / 그러실 필요 없어요. 편하실 때 택배 기사가 가지러 갑니다. / polite
+10 A: Por la tarde, a partir de las seis. Antes no hay nadie. / 오후 여섯 시 이후로요. 그 전엔 아무도 없어요. / neutral
+11 B: Apuntado. ¿Puedo ayudarle en algo más? / 적어 뒀습니다. 더 도와드릴 일 있을까요? / polite
+12 A: Una pregunta. Los verdes, ¿cuánto cuestan? Me empiezan a gustar. / 하나만요. 초록색은 얼마예요? 마음에 들기 시작해서요. / amused
+13 B: Lo mismo. Si quiere, **se queda con los dos** y le hago un descuento. / 같은 가격이에요. 원하시면 둘 다 가지시고 할인해 드릴게요. / amused
+14 A: Trato hecho. Así el error **nos sale bien** a los dos. / 좋아요. 그럼 그 착오가 우리 둘 다한테 잘된 일이네요. / cheerful
+표현: en qué puedo ayudarle = ¿qué necesita? / 무엇을 도와드릴까요?
+표현: hoy mismo = hoy, sin esperar a mañana / 오늘 바로
+표현: sin coste = no hay que pagar / 비용 없이
+표현: cuando le venga bien = a la hora que usted quiera / 편하실 때
+표현: se queda con los dos = no devuelve ninguno / 둘 다 가지세요
+표현: nos sale bien = al final es bueno para nosotros / 우리한테 잘된 일이에요
+받아쓰기: 2,6
+녹음: 12
+# l3_taste_03 | L3 | taste | 요리 수업에서 | 저녁, 요리 교실 | Chef(엄하지만 웃긴 강사) | casual
+1 B: A ver, {name}. ¿Qué es eso que tienes en la sartén? / 자, {name}. 프라이팬에 있는 그게 뭐죠? / stiff
+2 A: Se supone que es una tortilla. **Todavía no lo parece**. / 토르티야여야 하는데요. 아직은 그렇게 안 보이네요. / flustered
+3 B: Parece una piedra. ¿Cuánto tiempo lleva en el fuego? / 돌덩이 같네요. 불에 얼마나 올려 뒀어요? / amused
+4 A: Diez minutos. Usted dijo que no tuviéramos prisa. / 10분요. 서두르지 말라고 하셨잖아요. / worried
+5 B: Prisa no, pero tampoco hay que dormirse. Apaga eso. / 서두르지 말랬지, 졸라고는 안 했어요. 그거 꺼요. / annoyed
+6 A: Lo siento. En mi casa siempre cocinaba mi madre. / 죄송합니다. 집에선 늘 엄마가 요리하셨거든요. / shy
+7 B: Pues aquí vas a aprender. Otra vez. Dos huevos, y **bátelos bien**. / 그럼 여기서 배우면 되죠. 다시. 달걀 두 개, 잘 풀어요. / gentle
+8 A: ¿Así? ¿O más fuerte? / 이렇게요? 아니면 더 세게요? / worried
+9 B: Con ganas, hombre. Como si te debieran dinero. / 힘껏 해요. 돈 떼인 사람처럼. / teasing / F: Con ganas, mujer. Como si te debieran dinero.
+10 A: Vale. Ahora la patata. ¿El fuego alto o bajo? / 네. 이제 감자요. 불은 세게요, 약하게요? / neutral
+11 B: Medio. Y no la muevas tanto. Déjala respirar. / 중간. 그리고 그렇게 자꾸 뒤적이지 마요. 숨 쉬게 놔둬요. / gentle
+12 A: Ya huele mejor. Creo que **esta vez sí**. / 벌써 냄새가 더 좋네요. 이번엔 될 것 같아요. / excited
+13 B: Dale la vuelta. Con valor. ¡Ahora! / 뒤집어요. 과감하게. 지금! / shout
+14 A: ¡Ha salido entera! No me lo puedo creer. / 안 부서지고 뒤집혔어요! 믿을 수가 없어요. / excited
+표현: se supone que = tenía que ser / ~여야 하는데
+표현: todavía no lo parece = aún no tiene esa forma / 아직은 그렇게 안 보여요
+표현: bátelos bien = muévelos rápido hasta mezclarlos / 잘 풀어요
+표현: con ganas = con fuerza y con alegría / 힘껏
+표현: esta vez sí = ahora va a salir bien / 이번엔 될 거예요
+표현: no me lo puedo creer = es increíble / 믿을 수가 없어요
+받아쓰기: 5,10
+녹음: 9
+# l3_work_04 | L3 | work | 동료와 업무 분담 | 오후, 회의실 | Marta(일을 나누려는 동료) | casual
+1 B: Tenemos que entregar el informe el viernes. **¿Cómo lo repartimos?** / 금요일에 보고서를 내야 해. 어떻게 나눌까? / neutral
+2 A: Yo puedo hacer la parte de los números. Se me da bien. / 숫자 부분은 내가 할 수 있어. 그건 내가 잘해. / cheerful
+3 B: Perfecto, porque yo los odio. Yo escribo el texto. / 잘됐다, 난 숫자가 싫거든. 글은 내가 쓸게. / amused
+4 A: ¿Y las imágenes? Alguien tiene que buscarlas. / 그림 자료는? 누가 찾아야 하는데. / neutral
+5 B: Eso se lo pedimos al nuevo. Así aprende. / 그건 새로 온 사람한테 부탁하자. 그래야 배우지. / teasing
+6 A: Pobre. Lleva dos días y ya le cargamos trabajo. / 불쌍해. 온 지 이틀 됐는데 벌써 일을 떠넘기네. / amused
+7 B: A mí me pasó lo mismo. Es una tradición de la oficina. / 나도 똑같이 당했어. 이 사무실 전통이야. / amused
+8 A: Vale. ¿Cuándo nos reunimos para juntarlo todo? / 알았어. 다 합치려면 언제 모일까? / neutral
+9 B: El jueves por la tarde. **Sin falta**. No quiero sorpresas de última hora. / 목요일 오후. 꼭이야. 막판에 깜짝 놀랄 일은 싫어. / stiff
+10 A: De acuerdo. ¿Y quién lo presenta ante el director? / 좋아. 이사님 앞에서 발표는 누가 해? / worried
+11 B: Tú. Hablas mejor en público que yo. / 네가. 사람들 앞에선 네가 나보다 말을 잘해. / gentle
+12 A: ¿Yo? Pero si es mi segundo idioma. / 내가? 나한텐 외국어인데. / surprised
+13 B: Por eso. Hablas claro y corto. Nosotros **nos enrollamos**. / 그래서야. 넌 분명하고 짧게 말해. 우리는 말이 늘어져. / teasing
+14 A: Nunca lo había visto así. Vale, lo presento yo. / 그렇게 생각해 본 적 없는데. 좋아, 내가 발표할게. / cheerful
+표현: cómo lo repartimos = ¿qué parte hace cada uno? / 어떻게 나눌까?
+표현: se me da bien = lo hago bien sin esfuerzo / 그건 내가 잘해
+표현: a mí me pasó lo mismo = yo viví eso también / 나도 똑같이 당했어
+표현: sin falta = seguro, sin excusas / 꼭
+표현: de última hora = justo antes del final / 막판의
+표현: nos enrollamos = hablamos demasiado / 말이 늘어져
+받아쓰기: 2,8
+녹음: 13
+# l3_love_02 | L3 | love | 사진을 지워 달라는 부탁 | 밤, 전화 | Marta(화가 난 상대) | casual
+1 B: {name}, ¿has subido tú esa foto mía durmiendo? / {name}, 내가 자는 그 사진 네가 올렸어? / annoyed
+2 A: Sí… Es que salías tan tranquila. **Me hizo gracia**. / 응… 네가 너무 평온해 보여서. 웃겨서 그랬어. / flustered / F: Sí… Es que salías tan tranquilo. **Me hizo gracia**.
+3 B: A mí ninguna. Tengo la boca abierta. Lo ha visto media ciudad. / 난 하나도 안 웃겨. 입을 벌리고 있잖아. 도시의 절반이 봤어. / annoyed
+4 A: Perdona. No pensé que te molestara tanto. / 미안. 그렇게까지 싫어할 줄 몰랐어. / worried
+5 B: Ese es el problema. No pensaste. Mi imagen es mía. / 그게 문제야. 생각을 안 한 거. 내 모습은 내 거야. / stiff
+6 A: Tienes toda la razón. La borro ahora mismo. / 전적으로 네 말이 맞아. 지금 바로 지울게. / sad
+7 B: Y la próxima vez, me preguntas antes. ¿De acuerdo? / 그리고 다음엔 먼저 물어봐. 알았지? / stiff
+8 A: Te lo prometo. Ya está borrada. ¿Me perdonas? / 약속할게. 벌써 지웠어. 용서해 줄래? / shy
+9 B: Depende. ¿Cuánta gente la había visto? / 글쎄. 몇 명이나 봤는데? / neutral
+10 A: Doce personas. Y tu madre le dio a "me gusta". / 열두 명. 그리고 너희 어머니가 "좋아요"를 누르셨어. / flustered
+11 B: ¿Mi madre? **No me lo puedo creer**. Con razón me ha llamado. / 우리 엄마가? 믿을 수가 없네. 그래서 전화하셨구나. / surprised
+12 A: ¿Y qué te ha dicho? / 뭐라고 하셨는데? / worried
+13 B: Que por fin tengo a alguien que **me mira así** mientras duermo. / 드디어 내가 잘 때 그렇게 바라봐 주는 사람이 생겼다고. / shy
+14 A: Tu madre me cae cada día mejor. / 너희 어머니가 날이 갈수록 더 좋아진다. / amused
+표현: me hizo gracia = me pareció divertido / 웃겨서 그랬어
+표현: no pensé que = no imaginaba que / ~할 줄 몰랐어
+표현: tienes toda la razón = es totalmente verdad lo que dices / 전적으로 네 말이 맞아
+표현: no me lo puedo creer = es increíble / 믿을 수가 없어
+표현: con razón = ahora entiendo por qué / 그래서 그랬구나
+표현: me mira así = me mira con tanto cariño / 그렇게 바라봐 줘
+받아쓰기: 4,7
+녹음: 5
+# l3_friends_09 | L3 | friends | 군대 이야기하는 삼촌 | 낮, 친구네 집 식탁 | Tío(하비의 삼촌, 이야기꾼) | polite
+1 B: Siéntate, hombre. ¿Javi te ha contado que estuve en el ejército? / 앉아요. 하비가 내가 군대에 있었다는 얘기 했어요? / cheerful / F: Siéntate, mujer. ¿Javi te ha contado que estuve en el ejército?
+2 A: Algo me dijo. Que era usted oficial, ¿no? / 조금 들었어요. 장교셨다면서요? / polite
+3 B: Qué va. Cocinero. Pero **mandaba más** que el coronel. / 무슨. 취사병이었지. 그래도 대령보다 내가 더 큰소리쳤어요. / amused
+4 A: ¿En serio? ¿Y eso cómo es posible? / 정말요? 그게 어떻게 가능해요? / surprised
+5 B: Muy fácil. El que controla la comida, controla la paz. / 아주 쉽지. 밥을 쥔 사람이 평화를 쥐는 거야. / teasing
+6 A: Tiene sentido. ¿Y cuál fue su misión más difícil? / 말이 되네요. 가장 어려웠던 임무는 뭐였어요? / amused
+7 B: Dar de comer a doscientos hombres con cien huevos. / 달걀 백 개로 이백 명을 먹이는 거. / stiff
+8 A: ¿Y lo consiguió? / 해내셨어요? / excited
+9 B: Hice una sopa. Mucha agua, mucho valor y un poco de suerte. / 수프를 끓였지. 물 많이, 용기 많이, 그리고 운 조금. / cheerful
+10 A: ¿Y nadie se quejó? / 아무도 불평 안 했어요? / amused
+11 B: Uno. Lo puse a pelar patatas un mes. **Se le pasó**. / 한 명. 한 달 동안 감자 껍질을 벗기게 했지. 그러니까 잠잠해지더군. / teasing
+12 A: Recuérdeme que nunca me queje de su comida. / 삼촌 음식에 절대 불평하지 말라고 저한테 일깨워 주세요. / amused
+13 B: Chico listo. Javi, este amigo tuyo **llegará lejos**. / 똑똑한 친구네. 하비, 네 친구는 크게 될 거야. / cheerful / F: Chica lista. Javi, esta amiga tuya **llegará lejos**.
+표현: algo me dijo = me contó un poco / 조금 들었어요
+표현: mandaba más = tenía más poder / 더 큰소리쳤어
+표현: cómo es posible = ¿cómo puede ser? / 어떻게 가능해요?
+표현: tiene sentido = es lógico / 말이 돼요
+표현: se le pasó = dejó de quejarse / 잠잠해졌어
+표현: llegará lejos = va a tener mucho éxito / 크게 될 거야
+받아쓰기: 4,8
+녹음: 5

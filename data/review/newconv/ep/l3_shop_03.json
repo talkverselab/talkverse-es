@@ -1,0 +1,200 @@
+{
+ "id": "l3_shop_03",
+ "level": "L3",
+ "theme": "shop",
+ "title": "은행 계좌 만들기",
+ "scene": "아침, 은행 창구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Empleada"
+ },
+ "partner_note": "친절한 은행 직원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "por si hace falta",
+   "def": "porque a lo mejor es necesario",
+   "ko": "필요할까 봐"
+  },
+  {
+   "es": "desde hace poco",
+   "def": "empezó hace poco tiempo",
+   "ko": "얼마 전부터"
+  },
+  {
+   "es": "ya está",
+   "def": "terminado",
+   "ko": "됐습니다"
+  },
+  {
+   "es": "es mi primera cuenta",
+   "def": "nunca he tenido otra",
+   "ko": "처음 만드는 계좌예요"
+  },
+  {
+   "es": "un peso de encima",
+   "def": "una preocupación menos",
+   "ko": "마음의 짐"
+  },
+  {
+   "es": "quería abrir una cuenta",
+   "def": "me gustaría tener una cuenta en el banco",
+   "ko": "계좌를 만들고 싶어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. Quería abrir una cuenta, por favor.",
+   "ko": "안녕하세요. 계좌를 하나 만들고 싶은데요.",
+   "emotion": "polite",
+   "chunks": [
+    "Buenos días.",
+    "Quería abrir una cuenta,",
+    "por favor."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Muy bien. ¿Tiene algún documento oficial?",
+   "ko": "좋습니다. 공식 신분증 있으세요?",
+   "emotion": "polite",
+   "chunks": [
+    "Muy bien.",
+    "¿Tiene algún documento oficial?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sí, aquí tiene. Y mi contrato de trabajo, **por si hace falta**.",
+   "ko": "네, 여기요. 필요할까 봐 근로 계약서도 가져왔어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Sí,",
+    "aquí tiene.",
+    "Y mi contrato de trabajo,",
+    "por si hace falta."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Perfecto. ¿Cuál es su dirección actual?",
+   "ko": "완벽하네요. 현재 주소가 어떻게 되세요?",
+   "emotion": "neutral",
+   "chunks": [
+    "Perfecto.",
+    "¿Cuál es su dirección actual?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Calle del Río, doce, segundo. Vivo allí desde hace poco.",
+   "ko": "리오 거리 12번지 2층이요. 거기 산 지 얼마 안 됐어요.",
+   "emotion": "polite",
+   "chunks": [
+    "Calle del Río, doce, segundo.",
+    "Vivo allí desde hace poco."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Y un teléfono de contacto?",
+   "ko": "연락 가능한 전화번호는요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y un teléfono de contacto?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "El mismo que sale en el contrato. ¿Tiene algún coste la cuenta?",
+   "ko": "계약서에 있는 번호랑 같아요. 계좌에 비용이 드나요?",
+   "emotion": "worried",
+   "chunks": [
+    "El mismo que sale en el contrato.",
+    "¿Tiene algún coste la cuenta?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ninguno si recibe aquí su sueldo. Si no, tres euros al mes.",
+   "ko": "급여를 여기로 받으시면 없어요. 아니면 한 달에 3유로입니다.",
+   "emotion": "neutral",
+   "chunks": [
+    "Ninguno si recibe aquí su sueldo.",
+    "Si no,",
+    "tres euros al mes."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Menos mal. ¿Y la tarjeta? ¿Cuánto tarda en llegar?",
+   "ko": "다행이네요. 카드는요? 오는 데 얼마나 걸려요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Menos mal.",
+    "¿Y la tarjeta?",
+    "¿Cuánto tarda en llegar?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Una semana. Se la mandamos a casa. Firme aquí, por favor.",
+   "ko": "일주일요. 댁으로 보내 드려요. 여기 서명해 주세요.",
+   "emotion": "polite",
+   "chunks": [
+    "Una semana.",
+    "Se la mandamos a casa.",
+    "Firme aquí,",
+    "por favor."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ya está. Perdone, es que **es mi primera cuenta** en este país.",
+   "ko": "됐습니다. 죄송해요, 이 나라에서 처음 만드는 계좌라서요.",
+   "emotion": "shy",
+   "chunks": [
+    "Ya está. Perdone,",
+    "es que es mi primera cuenta en este país."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Pues lo ha hecho mejor que mucha gente de aquí. Nosotros nos liamos más.",
+   "ko": "여기 사람들 대부분보다 잘하셨어요. 우리가 오히려 더 헤매요.",
+   "emotion": "amused",
+   "chunks": [
+    "Pues lo ha hecho mejor que mucha gente de aquí.",
+    "Nosotros nos liamos más."
+   ],
+   "hook": true
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Gracias. Me quita usted **un peso de encima**.",
+   "ko": "감사합니다. 덕분에 마음이 한결 가벼워졌어요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias.",
+    "Me quita usted un peso de encima."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

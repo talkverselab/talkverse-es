@@ -1,0 +1,212 @@
+{
+ "id": "l3_shop_05",
+ "level": "L3",
+ "theme": "shop",
+ "title": "온라인 주문 반품",
+ "scene": "낮, 고객센터 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Operadora"
+ },
+ "partner_note": "고객센터 상담원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "en qué puedo ayudarle",
+   "def": "¿qué necesita?",
+   "ko": "무엇을 도와드릴까요?"
+  },
+  {
+   "es": "hoy mismo",
+   "def": "hoy, sin esperar a mañana",
+   "ko": "오늘 바로"
+  },
+  {
+   "es": "sin coste",
+   "def": "no hay que pagar",
+   "ko": "비용 없이"
+  },
+  {
+   "es": "cuando le venga bien",
+   "def": "a la hora que usted quiera",
+   "ko": "편하실 때"
+  },
+  {
+   "es": "se queda con los dos",
+   "def": "no devuelve ninguno",
+   "ko": "둘 다 가지세요"
+  },
+  {
+   "es": "nos sale bien",
+   "def": "al final es bueno para nosotros",
+   "ko": "우리한테 잘된 일이에요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Atención al cliente, buenos días. ¿En qué puedo ayudarle?",
+   "ko": "고객센터입니다, 안녕하세요. 무엇을 도와드릴까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Atención al cliente,",
+    "buenos días.",
+    "¿En qué puedo ayudarle?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Buenos días. Pedí unos zapatos y me han llegado otros.",
+   "ko": "안녕하세요. 신발을 주문했는데 다른 게 왔어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Buenos días.",
+    "Pedí unos zapatos y me han llegado otros."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Vaya, lo siento. ¿Me dice el número del pedido?",
+   "ko": "저런, 죄송합니다. 주문 번호 말씀해 주시겠어요?",
+   "emotion": "polite",
+   "chunks": [
+    "Vaya,",
+    "lo siento.",
+    "¿Me dice el número del pedido?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Cuatro, siete, dos, uno. Los míos eran negros. Estos son verdes.",
+   "ko": "4, 7, 2, 1요. 제 건 검은색이었어요. 이건 초록색이고요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Cuatro, siete, dos, uno.",
+    "Los míos eran negros.",
+    "Estos son verdes."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Lo veo. Ha habido un error en el almacén.",
+   "ko": "확인됩니다. 창고에서 착오가 있었네요.",
+   "emotion": "worried",
+   "chunks": [
+    "Lo veo.",
+    "Ha habido un error en el almacén."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y cómo lo arreglamos? Los necesito para el sábado.",
+   "ko": "어떻게 해결하죠? 토요일에 필요한데요.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y cómo lo arreglamos?",
+    "Los necesito para el sábado."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Le mandamos los negros hoy mismo. **Sin coste**, claro.",
+   "ko": "오늘 바로 검은색을 보내 드리겠습니다. 물론 비용 없이요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Le mandamos los negros hoy mismo.",
+    "Sin coste, claro."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y los verdes? ¿Tengo que llevarlos a algún sitio?",
+   "ko": "초록색은요? 어디로 가져다줘야 하나요?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y los verdes?",
+    "¿Tengo que llevarlos a algún sitio?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No hace falta. Pasa un mensajero a recogerlos **cuando le venga bien**.",
+   "ko": "그러실 필요 없어요. 편하실 때 택배 기사가 가지러 갑니다.",
+   "emotion": "polite",
+   "chunks": [
+    "No hace falta.",
+    "Pasa un mensajero a recogerlos cuando le venga bien."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Por la tarde, a partir de las seis. Antes no hay nadie.",
+   "ko": "오후 여섯 시 이후로요. 그 전엔 아무도 없어요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Por la tarde,",
+    "a partir de las seis.",
+    "Antes no hay nadie."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Apuntado. ¿Puedo ayudarle en algo más?",
+   "ko": "적어 뒀습니다. 더 도와드릴 일 있을까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Apuntado.",
+    "¿Puedo ayudarle en algo más?"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Una pregunta. Los verdes, ¿cuánto cuestan? Me empiezan a gustar.",
+   "ko": "하나만요. 초록색은 얼마예요? 마음에 들기 시작해서요.",
+   "emotion": "amused",
+   "chunks": [
+    "Una pregunta.",
+    "Los verdes,",
+    "¿cuánto cuestan?",
+    "Me empiezan a gustar."
+   ],
+   "hook": true
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Lo mismo. Si quiere, **se queda con los dos** y le hago un descuento.",
+   "ko": "같은 가격이에요. 원하시면 둘 다 가지시고 할인해 드릴게요.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo mismo.",
+    "Si quiere,",
+    "se queda con los dos y le hago un descuento."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Trato hecho. Así el error **nos sale bien** a los dos.",
+   "ko": "좋아요. 그럼 그 착오가 우리 둘 다한테 잘된 일이네요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Trato hecho.",
+    "Así el error nos sale bien a los dos."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

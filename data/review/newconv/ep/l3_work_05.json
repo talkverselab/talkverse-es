@@ -1,0 +1,208 @@
+{
+ "id": "l3_work_05",
+ "level": "L3",
+ "theme": "work",
+ "title": "아르바이트 첫날 실수",
+ "scene": "저녁, 카페 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jefe"
+ },
+ "partner_note": "다정한 카페 사장",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "la he liado",
+   "def": "he hecho algo mal y hay un problema",
+   "ko": "사고 쳤어요"
+  },
+  {
+   "es": "de más o de menos",
+   "def": "¿mucho o poco?",
+   "ko": "더 받았어, 덜 받았어?"
+  },
+  {
+   "es": "se lo devolvemos",
+   "def": "le damos otra vez su dinero",
+   "ko": "돌려드리자"
+  },
+  {
+   "es": "de todo se sale",
+   "def": "todos los problemas pasan",
+   "ko": "뭐든 지나가게 돼 있어"
+  },
+  {
+   "es": "eso vale oro",
+   "def": "eso es muy bueno, tiene mucho valor",
+   "ko": "그게 금보다 귀해"
+  },
+  {
+   "es": "pensaba que",
+   "def": "yo creía que",
+   "ko": "~인 줄 알았어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Jefe, creo que **la he liado**. Le he cobrado mal a un cliente.",
+   "ko": "사장님, 제가 사고 친 것 같아요. 손님한테 계산을 잘못했어요.",
+   "emotion": "worried",
+   "chunks": [
+    "Jefe,",
+    "creo que la he liado.",
+    "Le he cobrado mal a un cliente."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "A ver, tranquilo. ¿De más o de menos?",
+   "ko": "자, 진정해. 더 받았어, 덜 받았어?",
+   "emotion": "gentle",
+   "chunks": [
+    "A ver, tranquilo.",
+    "¿De más o de menos?"
+   ],
+   "tl_f": "A ver, tranquila. ¿De más o de menos?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "De más. Le cobré dos cafés y solo tomó uno.",
+   "ko": "더 받았어요. 커피 두 잔 값을 받았는데 한 잔만 마셨어요.",
+   "emotion": "sad",
+   "chunks": [
+    "De más.",
+    "Le cobré dos cafés y solo tomó uno."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Y se ha ido ya?",
+   "ko": "벌써 갔어?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y se ha ido ya?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hace cinco minutos. Era un señor mayor con un perro blanco.",
+   "ko": "5분 전에요. 흰 강아지를 데리고 온 할아버지였어요.",
+   "emotion": "worried",
+   "chunks": [
+    "Hace cinco minutos.",
+    "Era un señor mayor con un perro blanco."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ah, don Antonio. Viene cada mañana. Mañana **se lo devolvemos**.",
+   "ko": "아, 안토니오 어르신. 매일 아침 오셔. 내일 돌려드리면 돼.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Ah,",
+    "don Antonio.",
+    "Viene cada mañana.",
+    "Mañana se lo devolvemos."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No está enfadado conmigo?",
+   "ko": "저한테 화 안 나셨어요?",
+   "emotion": "shy",
+   "chunks": [
+    "¿No está enfadado conmigo?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Por dos euros? El primer día yo tiré una bandeja entera encima de una boda.",
+   "ko": "2유로 때문에? 난 첫날 결혼식 손님들 위로 쟁반을 통째로 엎었어.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Por dos euros?",
+    "El primer día yo tiré una bandeja entera encima de una boda."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y qué pasó?",
+   "ko": "정말요? 그래서 어떻게 됐어요?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "¿Y qué pasó?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Que la novia se rió y me dieron propina. **De todo se sale**.",
+   "ko": "신부가 웃었고 난 팁을 받았지. 뭐든 지나가게 돼 있어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Que la novia se rió y me dieron propina.",
+    "De todo se sale."
+   ],
+   "hook": true
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gracias. Pensaba que me iba a despedir.",
+   "ko": "감사합니다. 저 잘리는 줄 알았어요.",
+   "emotion": "gentle",
+   "chunks": [
+    "Gracias.",
+    "Pensaba que me iba a despedir."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Despedirte? Si has venido a decírmelo tú. Eso vale oro.",
+   "ko": "자른다고? 네가 먼저 와서 말했잖아. 그게 금보다 귀한 거야.",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Despedirte?",
+    "Si has venido a decírmelo tú.",
+    "Eso vale oro."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Mañana le invito yo al café a don Antonio.",
+   "ko": "내일 안토니오 어르신 커피는 제가 살게요.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Mañana le invito yo al café a don Antonio."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Buena idea. Pero cóbrate bien esta vez, ¿eh?",
+   "ko": "좋은 생각이야. 대신 이번엔 계산 똑바로 해, 알았지?",
+   "emotion": "teasing",
+   "chunks": [
+    "Buena idea.",
+    "Pero cóbrate bien esta vez,",
+    "¿eh?"
+   ]
+  }
+ ],
+ "draft": "claude"
+}
