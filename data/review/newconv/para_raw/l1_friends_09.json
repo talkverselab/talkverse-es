@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "{name}, ¿sigues en casa?",
+  "v": [
+   "{name}, ¿estás todavía en casa?",
+   "{name}, ¿estás por casa?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Sí. Salgo luego. ¿Por qué?",
+  "v": [
+   "Sí, salgo ahora. ¿Pasa algo?",
+   "Sí. Me voy luego. ¿Qué pasa?"
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Mira sobre la mesa. ¿Está mi móvil?",
+  "v": [
+   "Mira en la mesa. ¿Ves mi móvil?",
+   "Mira la mesa. ¿Está ahí mi móvil?"
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "Diego. Me llamas con tu móvil.",
+  "v": [
+   "Diego, me estás llamando con tu móvil.",
+   "Diego, que me llamas desde tu móvil."
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "Ah… Es verdad. Entonces, las llaves.",
+  "v": [
+   "Ah, es cierto. Entonces, ¿y las llaves?",
+   "Cierto. Entonces, ¿dónde están las llaves?"
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "A ver… No. Aquí no hay nada.",
+  "v": [
+   "A ver... No, no veo nada aquí.",
+   "Mira... No, aquí no hay nada."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "¿Y en la entrada? ¿Entre los zapatos?",
+  "v": [
+   "¿Y en el recibidor? ¿Junto a los zapatos?",
+   "¿Y en la entrada? ¿Al lado de los zapatos?"
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "Tampoco. ¿Dónde las pones siempre?",
+  "v": [
+   "Tampoco. ¿Dónde las sueles dejar?",
+   "No están. ¿Dónde las pones normalmente?"
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "En la mano. Las tengo en la mano.",
+  "v": [
+   "En la mano. Las llevo en la mano.",
+   "En la mano. Las tengo yo aquí."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Vuelve a casa y duerme, anda.",
+  "v": [
+   "Vuelve a casa a dormir, anda.",
+   "Vuelve a casa y vete a dormir, anda."
+  ]
+ }
+]

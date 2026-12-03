@@ -36,7 +36,7 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "{name}, **tengo algo que contarte**.",
+   "tl": "{name}, quiero… **tengo algo que contarte**.",
    "ko": "{name}, 너한테 할 말 있어.",
    "emotion": "excited",
    "chunks": [
@@ -44,7 +44,7 @@
     "tengo algo que contarte."
    ],
    "base": "{name}, **tengo algo que contarte**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -80,7 +80,7 @@
   {
    "num": 4,
    "speaker": "A",
-   "tl": "**¡Qué bien!** ¿Lo conozco?",
+   "tl": "**¡Qué bien!** ¿Lo conozco yo?",
    "ko": "잘됐다! 내가 아는 사람이야?",
    "emotion": "cheerful",
    "chunks": [
@@ -88,7 +88,7 @@
     "¿Lo conozco?"
    ],
    "base": "**¡Qué bien!** ¿Lo conozco?",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -109,7 +109,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "¿Quién es? ¡Dime!",
+   "tl": "¿Quién es? ¡Cuéntame!",
    "ko": "누군데? 말해!",
    "emotion": "excited",
    "chunks": [
@@ -117,7 +117,7 @@
     "¡Dime!"
    ],
    "base": "¿Quién es? ¡Dime!",
-   "src": "base",
+   "src": "gemma",
    "alt": []
   },
   {

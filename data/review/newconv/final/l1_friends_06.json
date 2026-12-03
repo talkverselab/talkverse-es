@@ -96,14 +96,14 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Nada. Nada. **Déjalo**.",
+   "tl": "Nada. **Déjalo**. No importa.",
    "ko": "아니야. 아니야. 됐어.",
    "emotion": "annoyed",
    "chunks": [
     "Nada. Nada. Déjalo."
    ],
    "base": "Nada. Nada. **Déjalo**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -123,7 +123,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Ah, ¿ahora sí?",
+   "tl": "Ah, ¿ahora te acuerdas?",
    "ko": "아, 이제야 생각나?",
    "emotion": "annoyed",
    "chunks": [
@@ -132,7 +132,7 @@
    ],
    "hook": true,
    "base": "Ah, ¿ahora sí?",
-   "src": "base",
+   "src": "gemma",
    "alt": []
   },
   {

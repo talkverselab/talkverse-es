@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "orig": "¿Quién es este hombre?",
+  "v": [
+   "¿Quién es este señor?",
+   "¿Quién es él?"
+  ]
+ },
+ {
+  "n": 2,
+  "orig": "Mi padre. Y esa mujer es mi madre.",
+  "v": [
+   "Es mi padre. Y ella es mi madre.",
+   "Mi padre. Y esa es mi madre."
+  ]
+ },
+ {
+  "n": 3,
+  "orig": "Te pareces mucho a tu padre.",
+  "v": [
+   "Eres igualito que tu padre.",
+   "Te pareces un montón a tu padre."
+  ]
+ },
+ {
+  "n": 4,
+  "orig": "Todo el mundo lo dice.",
+  "v": [
+   "Todo el mundo me lo dice.",
+   "Todo el mundo dice lo mismo."
+  ]
+ },
+ {
+  "n": 5,
+  "orig": "¿Y la niña? ¿Es tu hermana?",
+  "v": [
+   "¿Y la pequeña? ¿Es tu hermana?",
+   "¿Y quién es la niña? ¿Tu hermana?"
+  ]
+ },
+ {
+  "n": 6,
+  "orig": "No. Es la hija de mi tío.",
+  "v": [
+   "No, es mi prima.",
+   "No, es la hija de mi tío."
+  ]
+ },
+ {
+  "n": 7,
+  "orig": "Qué familia más grande.",
+  "v": [
+   "Vaya familia más numerosa.",
+   "¡Qué familia tan grande!"
+  ]
+ },
+ {
+  "n": 8,
+  "orig": "Sí. Y cada uno habla más que otro.",
+  "v": [
+   "Sí, y no paran de hablar.",
+   "Sí, y todos hablan muchísimo."
+  ]
+ },
+ {
+  "n": 9,
+  "orig": "Ahora entiendo de dónde vienes.",
+  "v": [
+   "Ya veo de dónde vienes.",
+   "Ahora entiendo por qué eres así."
+  ]
+ },
+ {
+  "n": 10,
+  "orig": "Oye. Yo soy el único tranquilo.",
+  "v": [
+   "Oye, que yo soy el más tranquilo.",
+   "Oye, que yo soy el único calmado."
+  ]
+ }
+]

@@ -69,7 +69,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "**Necesito** veinte euros.",
+   "tl": "**Necesito** veinte euros. ¿Me los das?",
    "ko": "20유로가 필요해.",
    "emotion": "flustered",
    "chunks": [
@@ -77,7 +77,7 @@
    ],
    "dict": true,
    "base": "**Necesito** veinte euros.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -100,7 +100,7 @@
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Ya no los tengo. **Es una larga historia**.",
+   "tl": "No los tengo ya. **Es una larga historia**.",
    "ko": "이제 없어. 얘기하자면 길어.",
    "emotion": "sad",
    "chunks": [
@@ -108,26 +108,26 @@
     "Es una larga historia."
    ],
    "base": "Ya no los tengo. **Es una larga historia**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Tengo tiempo. **Cuenta**.",
+   "tl": "Hay tiempo. **Cuenta**.",
    "ko": "시간 많아. 말해 봐.",
    "emotion": "amused",
    "chunks": [
     "Tengo tiempo. Cuenta."
    ],
    "base": "Tengo tiempo. **Cuenta**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Vale… Los perdí con tu hermano.",
+   "tl": "Vale… Los perdí jugando con tu hermano.",
    "ko": "그래… 네 형이랑 하다가 잃었어.",
    "emotion": "flustered",
    "chunks": [
@@ -135,7 +135,7 @@
     "Los perdí con tu hermano."
    ],
    "base": "Vale… Los perdí con tu hermano.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -155,7 +155,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "A las cartas. **Es muy bueno**.",
+   "tl": "A las cartas. **Es muy bueno**, juega muy bien.",
    "ko": "카드 게임. 걔 진짜 잘해.",
    "emotion": "sad",
    "chunks": [
@@ -163,7 +163,7 @@
     "Es muy bueno."
    ],
    "base": "A las cartas. **Es muy bueno**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {

@@ -65,7 +65,7 @@
   {
    "num": 3,
    "speaker": "B",
-   "tl": "Cambio de casa. ¿**Me ayudas**?",
+   "tl": "Cambio de piso. ¿**Me ayudas**?",
    "ko": "나 이사해. 좀 도와줄래?",
    "emotion": "shy",
    "chunks": [
@@ -73,7 +73,7 @@
     "¿Me ayudas?"
    ],
    "base": "Cambio de casa. ¿**Me ayudas**?",
-   "src": "base",
+   "src": "gemma",
    "alt": []
   },
   {
@@ -121,20 +121,20 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "A las siete de la mañana.",
+   "tl": "A las siete, muy pronto.",
    "ko": "아침 일곱 시.",
    "emotion": "neutral",
    "chunks": [
     "A las siete de la mañana."
    ],
    "base": "A las siete de la mañana.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "¿A las siete? **Ni hablar**.",
+   "tl": "¿A las siete? **Ni hablar**, de ninguna manera.",
    "ko": "일곱 시? 절대 안 돼.",
    "emotion": "surprised",
    "chunks": [
@@ -143,7 +143,7 @@
    ],
    "hook": true,
    "base": "¿A las siete? **Ni hablar**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -162,7 +162,7 @@
   {
    "num": 10,
    "speaker": "A",
-   "tl": "**Hecho**. Pero como mucho, ¿eh?",
+   "tl": "**Hecho**. Pero comeré mucho, ¿eh?",
    "ko": "콜. 근데 나 많이 먹는다?",
    "emotion": "teasing",
    "chunks": [
@@ -171,7 +171,7 @@
     "¿eh?"
    ],
    "base": "**Hecho**. Pero como mucho, ¿eh?",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   }
  ],

@@ -108,7 +108,7 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "¡Qué bien! ¿Y dónde?",
+   "tl": "¡Qué bien! ¿Y dónde es?",
    "ko": "잘됐다! 어디서?",
    "emotion": "excited",
    "chunks": [
@@ -116,7 +116,7 @@
     "¿Y dónde?"
    ],
    "base": "¡Qué bien! ¿Y dónde?",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -138,7 +138,7 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "¿En mi calle? **¡No puede ser!**",
+   "tl": "¿En mi calle? ¡No puede ser, no me lo creo!",
    "ko": "우리 동네? 말도 안 돼!",
    "emotion": "surprised",
    "chunks": [
@@ -147,13 +147,13 @@
    ],
    "hook": true,
    "base": "¿En mi calle? **¡No puede ser!**",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Sí. Ahora **vas a verme** todos los días.",
+   "tl": "Sí. Ahora **vas a verme** cada día.",
    "ko": "응. 이제 나 매일 보게 될걸.",
    "emotion": "teasing",
    "chunks": [
@@ -161,7 +161,7 @@
     "Ahora vas a verme todos los días."
    ],
    "base": "Sí. Ahora **vas a verme** todos los días.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {

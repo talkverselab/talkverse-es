@@ -78,7 +78,7 @@
   {
    "num": 4,
    "speaker": "B",
-   "tl": "¿Un poco? Mira por la ventana.",
+   "tl": "¿Un poco? Mira cómo llueve.",
    "ko": "조금? 창밖 좀 봐.",
    "emotion": "surprised",
    "chunks": [
@@ -87,13 +87,13 @@
    ],
    "dict": true,
    "base": "¿Un poco? Mira por la ventana.",
-   "src": "base",
+   "src": "gemma",
    "alt": []
   },
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Vale, mucho. Pero **quedamos**, ¿no?",
+   "tl": "Vale, llueve mucho. Pero **quedamos**, ¿no?",
    "ko": "그래, 많이 오네. 그래도 만나기로 했잖아?",
    "emotion": "worried",
    "chunks": [
@@ -102,7 +102,7 @@
     "¿no?"
    ],
    "base": "Vale, mucho. Pero **quedamos**, ¿no?",
-   "src": "base",
+   "src": "gemma",
    "alt": []
   },
   {
@@ -124,7 +124,7 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "**Qué pena**. Tengo tu comida favorita.",
+   "tl": "**Qué pena**. Tengo lo que más te gusta.",
    "ko": "아쉽네. 네가 제일 좋아하는 음식 있는데.",
    "emotion": "teasing",
    "chunks": [
@@ -132,7 +132,7 @@
     "Tengo tu comida favorita."
    ],
    "base": "**Qué pena**. Tengo tu comida favorita.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -151,7 +151,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "La de mi madre. Y hay mucha.",
+   "tl": "La que hace mi madre. Hay mucha.",
    "ko": "우리 엄마가 한 거. 엄청 많아.",
    "emotion": "amused",
    "chunks": [
@@ -159,7 +159,7 @@
     "Y hay mucha."
    ],
    "base": "La de mi madre. Y hay mucha.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {

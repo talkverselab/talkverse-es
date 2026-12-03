@@ -35,7 +35,7 @@ if os.path.exists(D + 'pick.tsv'):
     for l in open(D + 'pick.tsv', encoding='utf-8'):
         p = l.rstrip('\n').split('\t')
         if len(p) >= 3: PICK[(p[0], int(p[1]))] = p[2:]
-ids = [os.path.basename(f)[:-5] for f in sorted(glob.glob(D + 'para_raw/*.json'))]
+ids = [os.path.basename(f)[:-5] for f in sorted(glob.glob(D + 'para_raw/*.json')) if open(f, encoding='utf-8').read(4) != 'HOLD']
 if sys.argv[1] == 'lemmas':      # 변형과 밑글을 낱말 세는 기계로 보내 원형을 받아 둔다
     import subprocess
     L = []

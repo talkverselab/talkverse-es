@@ -92,7 +92,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "tl": "Bueno. ¿**Te apetece** un café?",
+   "tl": "Bueno. ¿**Te apetece** tomar un café?",
    "ko": "그래. 커피 한잔 할래?",
    "emotion": "shy",
    "chunks": [
@@ -101,7 +101,7 @@
    ],
    "dict": true,
    "base": "Bueno. ¿**Te apetece** un café?",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
@@ -154,7 +154,7 @@
   {
    "num": 9,
    "speaker": "A",
-   "tl": "¿A las seis? **Aquí estaré**.",
+   "tl": "¿A las seis? Pues **aquí estaré**.",
    "ko": "여섯 시? 여기 있을게.",
    "emotion": "excited",
    "chunks": [
@@ -162,7 +162,7 @@
     "Aquí estaré."
    ],
    "base": "¿A las seis? **Aquí estaré**.",
-   "src": "base",
+   "src": "gemma_edit",
    "alt": []
   },
   {
