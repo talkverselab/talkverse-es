@@ -48,8 +48,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final c = kWordCliffs;
     return {
       'ALL': _Region(tr('전체'), AppColors.sumi),
-      'R1': _Region('${kCliffNames[0]} · 1-${c[0]}', AppColors.beni),
-      'R2': _Region('${kCliffNames[1]} · ${c[0] + 1}-${c[1]}', AppColors.beniLight),
+      'R1': _Region('${kCliffNames[0]} · 1-${c[1]}', AppColors.beni),
       'R3': _Region('${kCliffNames[2]} · ${c[1] + 1}-${c[2]}', AppColors.kinDeep),
       'R4': _Region('${kCliffNames[3]} · ${c[2] + 1}-${c[3]}', AppColors.matcha),
       'R5': _Region('${kCliffNames[4]} · ${c[3] + 1}-$kWordCap', AppColors.muted),
@@ -68,7 +67,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           ..where((w) => w.rank.isBetweenValues(1, kWordCap))
           ..orderBy([(w) => OrderingTerm.asc(w.rank)]))
         .get();
-    final entries = [for (final w in rows) _Tile(w.rank, w.word, w.meaningKo ?? '', regionOf(w.rank))];
+    final entries = [for (final w in rows) _Tile(w.rank, w.word, w.meaningKo ?? '', shownRegion(regionOf(w.rank)))];
     final conv = <_Tile>[];
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_es.json'))) as Map<String, dynamic>;

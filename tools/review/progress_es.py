@@ -23,18 +23,18 @@ def ends(f, start, targets):
 
 
 def levels(f):
-    """베트남어에서 확정한 끊는 법: L0A·L0B = 전체의 55·60% → L1 = 나머지의 55% → L2·L3 = 그 나머지의 30·60% → L4 = 그 뒤 1,200개."""
-    a, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3 = ends(f, l1, [30, 60])
-    return [a, b, l1, l2, l3, min(l3 + L4_WORDS, len(f))]
+    """베트남어에서 확정한 끊는 법: L0 = 전체의 60% → L1 = 나머지의 55% → L2·L3 = 그 나머지의 30·60% → L4 = 그 뒤 1,200개."""
+    _, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3 = ends(f, l1, [30, 60])
+    return [b, l1, l2, l3, min(l3 + L4_WORDS, len(f))]
 
 
 def levels_b(f):
     """12-01 방식(이탈리아어 창에서 쓴 것): L0·L1 은 같고, L2·L3·L4 = L0·L1 을 뺀 나머지의 60·70·80%."""
-    a, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3, l4 = ends(f, l1, [60, 70, 80])
-    return [a, b, l1, l2, l3, l4]
+    _, b = ends(f, 0, [55, 60]); (l1,) = ends(f, b, [55]); l2, l3, l4 = ends(f, l1, [60, 70, 80])
+    return [b, l1, l2, l3, l4]
 
 
-NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']; COL = ['c0', 'c1', 'c2', 'c3', 'c5', 'c6']
+NAMES = ['L0', 'L1', 'L2', 'L3', 'L4']; COL = ['c0', 'c2', 'c3', 'c5', 'c6']
 POP = 2500
 CUTS = levels_b(FQ[:POP])                         # 사용자 12-02 es 창: 이탈리아어 창에서 정한 조건(상위 2,500 원형 · 나머지의 60·70·80%)으로. L4 를 1,200개로 고정하지 않는다
 PTOT = sum(FQ[:POP])
@@ -42,13 +42,13 @@ NA = '60 · 70 · 80%'
 OPTS = [(f'상위 {n:,} 원형', NA, levels_b(FQ[:n])) for n in (2000, 2500, 3000, 5000)] + [('전체 원형 ' + f'{len(FQ):,}개', NA, levels_b(FQ))]
 rank = {r['word']: int(r['rank']) for r in W}
 lv_of = lambda rk: next((n for n, c in zip(NAMES, CUTS) if rk <= c), '밖')
-LV = ['L0', 'L1', 'L2', 'L3', 'L4']; lvw = lambda n: 'L0' if n in ('L0A', 'L0B') else n
+LV = ['L0', 'L1', 'L2', 'L3', 'L4']; lvw = lambda n: n
 col = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 dlg = collections.Counter(); l0 = set(); eps = set()
 for t in TX:
     ws = {w: k for w, k in t['words'].items() if not w.startswith('#')}
     if t['kind'] == 'dlg': dlg.update(ws); eps.add(t['id'])
-    else: l0 |= set(ws)
+    elif t['kind'] == 'l0': l0 |= set(ws)       # 'new' = 아직 앱에 없는 새 회화 밑글(아래 커버률 표에서만 센다)
 NEP = len(eps); NL0 = sum(t['kind'] == 'l0' for t in TX); dtot = sum(dlg.values()); allseen = set(dlg) | l0
 known = lambda c: sum(k for w, k in dlg.items() if rank.get(w, 10 ** 9) <= c) / dtot * 100
 WS = {}
@@ -97,9 +97,9 @@ def bars():
 def otable():
     o = ''
     for i, (name, how, c) in enumerate(OPTS):
-        o += f'<tr><th>{name}{"<span class=sub>이 페이지의 구간(이탈리아어와 같은 조건)</span>" if i == 1 else ""}</th><td>{how}</td>' + ''.join(f'<td>{x:,}</td>' for x in c) + f'<td class="grp">{c[1]:,} · {c[2] - c[1]:,} · {c[3] - c[2]:,} · {c[4] - c[3]:,} · {c[5] - c[4]:,}</td><td>{sum(FQ[:c[5]]) / TOT * 100:.1f}%</td></tr>'
+        o += f'<tr><th>{name}{"<span class=sub>이 페이지의 구간(이탈리아어와 같은 조건)</span>" if i == 1 else ""}</th><td>{how}</td>' + ''.join(f'<td>{x:,}</td>' for x in c) + f'<td class="grp">{c[0]:,} · {c[1] - c[0]:,} · {c[2] - c[1]:,} · {c[3] - c[2]:,} · {c[4] - c[3]:,}</td><td>{sum(FQ[:c[4]]) / TOT * 100:.1f}%</td></tr>'
     old = [45, 69, 168, 570, 2000]
-    o += f'<tr><th>지금 앱(옛 표 · 옛 끊는 법)<span class="sub">끝 2,000위</span></th><td>전체의 55 · 60 · 70 · 80%</td><td>{old[0]}</td><td>{old[1]}</td><td>{old[2]}</td><td>{old[3]}</td><td>{old[4]:,}</td><td>—</td><td class="grp">{old[1]} · {old[2] - old[1]} · {old[3] - old[2]} · {old[4] - old[3]:,} · —</td><td>—</td></tr>'
+    o += f'<tr><th>지금 앱(옛 표 · 옛 끊는 법)<span class="sub">끝 2,000위</span></th><td>전체의 60 · 70 · 80%</td><td>{old[1]}</td><td>{old[2]}</td><td>{old[3]}</td><td>{old[4]:,}</td><td>—</td><td class="grp">{old[1]} · {old[2] - old[1]} · {old[3] - old[2]} · {old[4] - old[3]:,} · —</td><td>—</td></tr>'
     return o
 
 
@@ -128,15 +128,25 @@ def chart(x0, cuts, cols, lab):
     return o + '</svg>'
 
 
+def covsec():
+    """새 회화까지 넣은 구간별 커버률(tools/newconv/coverage.py --show 의 표 그대로)."""
+    import subprocess
+    rows = [l.split() for l in subprocess.run([sys.executable, 'tools/newconv/coverage.py', '--show'], capture_output=True, text=True).stdout.splitlines()[1:]]
+    note = {'L0': '자주 쓰는 문장으로', 'L1': '옛 회화 1편 + 새 회화 45편', 'L2': '옛 회화 20편 + 새 회화 45편', 'L3': '새 회화 40편', 'L4': '옛 회화 41편(새로 쓰지 않음)'}
+    tb = ''.join(f'<tr><th><span class="dot {col[r[0]]}"></span>{r[0]}</th><td>{int(r[1]):,}</td><td>{int(r[2]):,}</td><td>{r[3]}</td><td>{"—" if r[0] == "L0" else r[4]}</td><td style="text-align:left">{note[r[0]]}</td></tr>' for r in rows)
+    return f'''<section><h2>구간별 커버률 — 새 회화 밑글까지</h2>
+<div class="tw"><table><thead><tr><th>구간</th><th>배울 낱말</th><th>회화·문장에서 만남</th><th>커버률</th><th>회화 편 수</th><th style="text-align:left">무엇으로</th></tr></thead><tbody>{tb}</tbody></table></div>
+<p class="mut" style="margin-top:10px">그 구간의 낱말을 L0 문장과 그 레벨까지의 회화에서 한 번이라도 만나는 비율입니다. 새 회화 130편은 밑글이고 아직 앱에 넣지 않았습니다(바꿔 말하기와 리뷰가 남음). 옛 회화 62편은 새 구간 기준으로 21편만 L1·L2에 남기고 41편은 L4로 보았습니다. L1~L3에서 못 만난 낱말은 대부분 욕, 중남미 말, 원형이 잘못 묶인 낱말입니다.</p></section>'''
+
+
 def frange(a, b): return f'{FQ[a]:,}~{FQ[b - 1]:,}번'
 c = CUTS
 FEAT = [
-    ('L0A', 'c0', '말의 뼈대', f'관사·전치사·대명사와 ser·estar·haber·ir·tener·hacer 같은 기본 동사. 낱말 하나가 {frange(0, c[0])} 나옵니다.', 'el · que · no · de · ser · yo · estar · ir · tener · hacer · querer'),
-    ('L0B', 'c1', '뼈대 마무리', '소유·정도·자리를 말하는 말과 pasar·dar·venir. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'su · bueno · bien · más · tu · aquí · como · pasar · dar · venir'),
-    ('L1', 'c2', '기본 동사·명사', f'날마다 쓰는 동사, 사람·시간·기분을 말하는 낱말. 명사와 동사가 비슷하게 많습니다. {frange(c[1], c[2])}.', ' · '.join(r['word'] for r in W[c[1]:c[2]][2::20] if r['status'] == '학습')),
-    ('L2', 'c3', '생활 낱말', f'일·집·몸·감정을 말하는 낱말. 명사가 가장 많습니다. {frange(c[2], c[3])}.', ' · '.join(r['word'] for r in W[c[2]:c[3]][5::70] if r['status'] == '학습')),
-    ('L3', 'c5', '장면 낱말', f'직업·장소·사건처럼 장면마다 달라지는 낱말. 명사가 절반쯤입니다. {frange(c[3], c[4])}이라 한 편에 한두 번만 나옵니다.', ' · '.join(r['word'] for r in W[c[3]:c[4]][3::28] if r['status'] == '학습')),
-    ('L4', 'c6', '분야 낱말', f'어떤 분야에 들어가야 쓰는 낱말. 명사가 절반을 넘습니다. {frange(c[4], c[5])}뿐이라 순위가 우연에 가깝습니다.', ' · '.join(r['word'] for r in W[c[4]:c[5]][4::38] if r['status'] == '학습')),
+    ('L0', 'c0', '말의 뼈대', f'관사·전치사·대명사, ser·estar·haber·ir·tener·hacer 같은 기본 동사, 소유·정도·자리를 말하는 말. 「자주 쓰는 문장」으로 배우는 범위입니다. 낱말 하나가 {frange(0, c[0])} 나옵니다.', 'el · que · no · de · ser · yo · estar · ir · tener · su · bueno · bien · más · aquí · dar · venir'),
+    ('L1', 'c2', '기본 동사·명사', f'날마다 쓰는 동사, 사람·시간·기분을 말하는 낱말. 명사와 동사가 비슷하게 많습니다. {frange(c[0], c[1])}.', ' · '.join(r['word'] for r in W[c[0]:c[1]][2::20] if r['status'] == '학습')),
+    ('L2', 'c3', '생활 낱말', f'일·집·몸·감정을 말하는 낱말. 명사가 가장 많습니다. {frange(c[1], c[2])}.', ' · '.join(r['word'] for r in W[c[1]:c[2]][5::70] if r['status'] == '학습')),
+    ('L3', 'c5', '장면 낱말', f'직업·장소·사건처럼 장면마다 달라지는 낱말. 명사가 절반쯤입니다. {frange(c[2], c[3])}이라 한 편에 한두 번만 나옵니다.', ' · '.join(r['word'] for r in W[c[2]:c[3]][3::28] if r['status'] == '학습')),
+    ('L4', 'c6', '분야 낱말', f'어떤 분야에 들어가야 쓰는 낱말. 명사가 절반을 넘습니다. {frange(c[3], c[4])}뿐이라 순위가 우연에 가깝습니다.', ' · '.join(r['word'] for r in W[c[3]:c[4]][4::38] if r['status'] == '학습')),
 ]
 frow = ''.join(f'<tr><th><span class="dot {cl}"></span>{n}</th><td class="tx"><b>{t}</b></td><td class="tx">{d}</td><td class="tx" lang="es">{x}</td></tr>' for n, cl, t, d, x in FEAT)
 
@@ -180,22 +190,23 @@ page = f'''<title>스페인어 절벽구간과 진행률</title>
 </tbody></table></div>
 <p class="mut" style="margin-top:10px">새 회화는 Grok이 다시 열리면 씁니다. 리뷰 페이지가 생기면 여기에 주소를 겁니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
+{covsec()}
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars()}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {NEP}편에서 아는 낱말(누적)</th></tr></thead><tbody>{ctable()}</tbody></table></div>
 <h2 style="margin-top:22px">모집단에 따라 달라지는 끝 순위</h2>
-<div class="tw"><table><thead><tr><th>모집단</th><th>L2 · L3 · L4 끊는 법</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th class="grp">낱말 수 L0 · L1 · L2 · L3 · L4</th><th>L4 끝까지 덮는 몫</th></tr></thead><tbody>{otable()}</tbody></table></div>
-<p class="mut" style="margin-top:10px">끊는 법은 모든 줄이 같고, 100%로 놓는 낱말 범위만 다릅니다. 모집단을 넓히면 드문 낱말이 들어와 구간 끝이 뒤로 밀립니다. 같은 조건(상위 2,500 원형)의 이탈리아어는 38 · 50 · 253 · 836 · 1,066 · 1,378, 포르투갈어는 32 · 45 · 260 · 863 · 1,093 · 1,405입니다. 맨 아래 줄은 지금 앱에 들어 있는 값입니다. 옛 표는 이름과 잘못 잡힌 말까지 100%에 넣고 55 · 60 · 70 · 80%에서 끊었습니다. 새 표에서 같은 순위가 덮는 몫은 45위 {cov(45):.0f}% · 69위 {cov(69):.0f}% · 168위 {cov(168):.0f}% · 570위 {cov(570):.0f}%입니다.</p>
+<div class="tw"><table><thead><tr><th>모집단</th><th>L2 · L3 · L4 끊는 법</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th class="grp">낱말 수 L0 · L1 · L2 · L3 · L4</th><th>L4 끝까지 덮는 몫</th></tr></thead><tbody>{otable()}</tbody></table></div>
+<p class="mut" style="margin-top:10px">끊는 법은 모든 줄이 같고, 100%로 놓는 낱말 범위만 다릅니다. 모집단을 넓히면 드문 낱말이 들어와 구간 끝이 뒤로 밀립니다. 같은 조건(상위 2,500 원형)의 이탈리아어는 50 · 253 · 836 · 1,066 · 1,378, 포르투갈어는 45 · 260 · 863 · 1,093 · 1,405입니다. 맨 아래 줄은 지금 앱에 들어 있는 값입니다. 옛 표는 이름과 잘못 잡힌 말까지 100%에 넣고 60 · 70 · 80%에서 끊었습니다. 새 표에서 같은 순위가 덮는 몫은 69위 {cov(69):.0f}% · 168위 {cov(168):.0f}% · 570위 {cov(570):.0f}%입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{CUTS[-1]:,}위이고, 그 뒤는 학습범위 밖입니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: 빈도 상위 2,500 원형이 덮는 대사를 100%로 놓습니다. L0A · L0B는 그 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 문턱을 넘기 직전 순위입니다. 표의 「덮는 몫」과 「전체 누적」은 2,500위 밖 낱말까지 넣은 전체 대사에 대한 값입니다.</p>
+<p class="mut" style="margin-top:10px">학습 범위는 1~{CUTS[-1]:,}위이고, 그 뒤는 학습범위 밖입니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법: 빈도 상위 2,500 원형이 덮는 대사를 100%로 놓습니다. L0는 그 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 문턱을 넘기 직전 순위입니다. 표의 「덮는 몫」과 「전체 누적」은 2,500위 밖 낱말까지 넣은 전체 대사에 대한 값입니다.</p>
 <p class="mut" style="margin-top:6px">세는 법: 활용형은 원형 하나로 모았습니다(quiero · quieres → querer). 사람·땅 이름과 사전에 없는 말은 모집단에서 뺐습니다(대사의 {100 - TOT / 57897675 * 100:.1f}%). 자동으로 원형을 찾은 것이라 잘못 모인 낱말이 조금 남아 있습니다.</p></section>
-<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, CUTS[:2], ['c0', 'c1', 'c4'], 'L0 포함')}<div class="leg"><span><span class="dot c0"></span>L0A</span><span><span class="dot c1"></span>L0B</span><span><span class="dot c4"></span>그 뒤</span></div></div>
-<p class="mut" style="margin-top:8px">세로는 상위 2,500 원형이 덮는 대사를 100%로 놓은 누적 몫입니다. 낱말 {CUTS[1]}개가 {covp(CUTS[1]):.0f}%를 덮습니다.</p></section>
-<section><h2>그래프 2 — L0 제외, {CUTS[1] + 1}위부터 남은 낱말로</h2><div class="fig">{chart(CUTS[1], CUTS[2:3], ['c2', 'c4'], 'L0 제외')}<div class="leg"><span><span class="dot c2"></span>L1</span><span><span class="dot c4"></span>그 뒤</span></div></div>
-<p class="mut" style="margin-top:8px">L0가 덮는 {covp(CUTS[1]):.0f}%를 빼고 남은 {100 - covp(CUTS[1]):.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {CUTS[2]:,}위가 L1의 끝입니다.</p></section>
-<section><h2>그래프 3 — L0 · L1 제외, {CUTS[2] + 1}위부터 남은 낱말로</h2><div class="fig">{chart(CUTS[2], CUTS[3:6], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')}<div class="leg"><span><span class="dot c3"></span>L2</span><span><span class="dot c5"></span>L3</span><span><span class="dot c6"></span>L4</span><span><span class="dot c4"></span>학습범위 밖</span></div></div>
-<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {covp(CUTS[2]):.0f}%를 빼고 남은 {100 - covp(CUTS[2]):.0f}%를 100%로 놓았습니다. 60 · 70 · 80%에서 끊어 L2 · L3 · L4가 됩니다.</p></section>
+<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, CUTS[:1], ['c0', 'c4'], 'L0 포함')}<div class="leg"><span><span class="dot c0"></span>L0</span><span><span class="dot c4"></span>그 뒤</span></div></div>
+<p class="mut" style="margin-top:8px">세로는 상위 2,500 원형이 덮는 대사를 100%로 놓은 누적 몫입니다. 낱말 {CUTS[0]}개가 {covp(CUTS[0]):.0f}%를 덮습니다.</p></section>
+<section><h2>그래프 2 — L0 제외, {CUTS[0] + 1}위부터 남은 낱말로</h2><div class="fig">{chart(CUTS[0], CUTS[1:2], ['c2', 'c4'], 'L0 제외')}<div class="leg"><span><span class="dot c2"></span>L1</span><span><span class="dot c4"></span>그 뒤</span></div></div>
+<p class="mut" style="margin-top:8px">L0가 덮는 {covp(CUTS[0]):.0f}%를 빼고 남은 {100 - covp(CUTS[0]):.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {CUTS[1]:,}위가 L1의 끝입니다.</p></section>
+<section><h2>그래프 3 — L0 · L1 제외, {CUTS[1] + 1}위부터 남은 낱말로</h2><div class="fig">{chart(CUTS[1], CUTS[2:5], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')}<div class="leg"><span><span class="dot c3"></span>L2</span><span><span class="dot c5"></span>L3</span><span><span class="dot c6"></span>L4</span><span><span class="dot c4"></span>학습범위 밖</span></div></div>
+<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {covp(CUTS[1]):.0f}%를 빼고 남은 {100 - covp(CUTS[1]):.0f}%를 100%로 놓았습니다. 60 · 70 · 80%에서 끊어 L2 · L3 · L4가 됩니다.</p></section>
 <section><h2>낱말 목록 — {CUTS[-1]:,}위가 기준</h2>
 <p class="mut">학습 범위 안에서 가르치지 않을 낱말 {exn}개는 지우지 않고 「비속어로 제외」 · 「영어로 제외」라고 적었고, {CUTS[-1] + 1:,}위부터 {OUT_END:,}위까지는 「학습범위 밖」으로 두었습니다. 뜻이 비어 있는 낱말 {nogloss:,}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 자동으로 붙였습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
