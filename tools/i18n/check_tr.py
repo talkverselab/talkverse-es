@@ -18,5 +18,7 @@ for i, (k, v) in enumerate(zip(src, tr)):
     if why: bad.append((i, why, k[:40])); v = ''
     out[k] = v
 (ROOT / f'data/i18n/tr/{code}.json').write_text(json.dumps({'s': out}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+days = [out.get(k, '') for k in '월화수목금토일']
+if len(set(days)) != 7 or not all(days): bad.append((-1, '요일 일곱 개가 비었거나 겹침', ' '.join(days)))
 for b in bad: print('문제', *b)
 print(code, '번역', sum(1 for v in out.values() if v), '빈 값', sum(1 for v in out.values() if not v), '통과' if not bad else f'문제 {len(bad)}')
