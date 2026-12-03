@@ -1,0 +1,164 @@
+{
+ "id": "l1_meet_01",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "계단에서 마주친 이웃",
+ "emoji": "👋",
+ "scene": "아침, 건물 계단",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "mucho gusto",
+  "perdone",
+  "menos mal",
+  "no pasa nada"
+ ],
+ "expr_notes": [
+  {
+   "es": "mucho gusto",
+   "def": "lo dices cuando conoces a alguien",
+   "ko": "만나서 반가워요"
+  },
+  {
+   "es": "perdone",
+   "def": "lo dices para pedir perdón a un señor o una señora",
+   "ko": "죄송합니다(usted)"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué bien, no hay problema",
+   "ko": "다행이다"
+  },
+  {
+   "es": "no pasa nada",
+   "def": "no hay problema, todo está bien",
+   "ko": "괜찮아요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Tú vives aquí?",
+   "rd": "올라! 뚜 비베스 아끼?",
+   "ko": "안녕하세요! 여기 살아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, desde ayer. Me llamo {name}.",
+   "rd": "시, 데스데 아예르. 메 야모 {name}.",
+   "ko": "네, 어제부터요. 저는 {name}예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mucho gusto, hijo. Yo soy Carmen.",
+   "rd": "무초 구스또, 이호. 요 소이 까르멘.",
+   "ko": "반가워요, 총각. 난 카르멘이에요.",
+   "tl_f": "Mucho gusto, hija. Yo soy Carmen.",
+   "rd_f": "무초 구스또, 이하. 요 소이 까르멘.",
+   "ko_f": "반가워요, 아가씨. 난 카르멘이에요.",
+   "note": "",
+   "tags": [
+    "expr:mucho gusto"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Usted vive aquí también?",
+   "rd": "우스떼드 비베 아끼 땀비엔?",
+   "ko": "아주머니도 여기 사세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí, en el tercero. ¿Y tú?",
+   "rd": "시, 엔 엘 떼르쎄로. 이 뚜?",
+   "ko": "응, 3층에. 그쪽은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "En el segundo. Perdone, ¿la música…?",
+   "rd": "엔 엘 세군도. 뻬르도네, 라 무시까…?",
+   "ko": "2층이요. 죄송한데, 혹시 음악 소리가…?",
+   "note": "",
+   "tags": [
+    "expr:perdone"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Qué música? Yo no oigo nada.",
+   "rd": "께 무시까? 요 노 오이고 나다.",
+   "ko": "무슨 음악? 난 아무것도 안 들리는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Menos mal. Toco muy mal.",
+   "rd": "메노스 말. 또꼬 무이 말.",
+   "ko": "다행이네요. 저 정말 못 치거든요.",
+   "note": "",
+   "tags": [
+    "expr:menos mal"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No pasa nada. ¡Yo canto peor!",
+   "rd": "노 빠사 나다. 요 깐또 뻬오르!",
+   "ko": "괜찮아요. 난 노래를 더 못해!",
+   "note": "",
+   "tags": [
+    "expr:no pasa nada"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

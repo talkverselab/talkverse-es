@@ -1,0 +1,201 @@
+{
+ "id": "l2_friends_06",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "영화 결말 스포일러",
+ "emoji": "🤝",
+ "scene": "밤, 영화관 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "más te vale",
+  "ni una palabra más",
+  "termina mal",
+  "me callo",
+  "al final"
+ ],
+ "expr_notes": [
+  {
+   "es": "más te vale",
+   "def": "es mejor para ti que lo hagas así",
+   "ko": "그러는 게 좋을걸"
+  },
+  {
+   "es": "ni una palabra más",
+   "def": "no digas nada más",
+   "ko": "한마디도 더 하지 마"
+  },
+  {
+   "es": "termina mal",
+   "def": "el final es malo para él",
+   "ko": "끝이 안 좋아"
+  },
+  {
+   "es": "me callo",
+   "def": "no digo nada más",
+   "ko": "입 다물게"
+  },
+  {
+   "es": "al final",
+   "def": "en la última parte",
+   "ko": "결국"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Por fin vamos a ver esta película. Llevo meses esperando.",
+   "rd": "뽀르 핀 바모스 아 베르 에스따 뻴리꿀라. 예보 메세스 에스뻬란도.",
+   "ko": "드디어 이 영화 본다. 몇 달을 기다렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Es buena. El final es una sorpresa muy grande.",
+   "rd": "에스 부에나. 엘 피날 에스 우나 소르쁘레사 무이 그란데.",
+   "ko": "괜찮아. 결말이 엄청난 반전이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Espera. ¿Tú ya la has visto?",
+   "rd": "에스뻬라. 뚜 야 라 아스 비스또?",
+   "ko": "잠깐. 너 벌써 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dos veces. Pero no te cuento nada, tranquilo.",
+   "rd": "도스 베쎄스. 뻬로 노 떼 꾸엔또 나다, 뜨란낄로.",
+   "ko": "두 번. 근데 아무 말 안 할게, 걱정 마.",
+   "tl_f": "Dos veces. Pero no te cuento nada, tranquila.",
+   "rd_f": "도스 베쎄스. 뻬로 노 떼 꾸엔또 나다, 뜨란낄라.",
+   "note": "",
+   "tags": [
+    "expr:tranquilo"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Más te vale. No quiero saber quién roba el dinero.",
+   "rd": "마스 떼 발레. 노 끼에로 사베르 끼엔 로바 엘 디네로.",
+   "ko": "그러는 게 좋을 거야. 누가 돈을 훔치는지 알고 싶지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Claro. Aunque el policía está loco, ¿eh?",
+   "rd": "끌라로. 아운께 엘 뽈리씨아 에스따 로꼬, 에?",
+   "ko": "당연하지. 근데 그 경찰 진짜 미쳤어, 그치?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¡Javi! Ni una palabra más.",
+   "rd": "하비! 니 우나 빨라브라 마스.",
+   "ko": "하비! 한마디도 더 하지 마.",
+   "note": "",
+   "tags": [
+    "expr:ni una palabra más"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perdona. Solo digo que intenta escapar y termina mal.",
+   "rd": "뻬르도나. 솔로 디고 께 인뗀따 에스까빠르 이 떼르미나 말.",
+   "ko": "미안. 그냥 도망치려다 끝이 안 좋다는 것만 말하는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Quién termina mal? ¿El policía?",
+   "rd": "끼엔 떼르미나 말? 엘 뽈리씨아?",
+   "ko": "누가 끝이 안 좋아? 경찰이?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No, el otro. El que se esconde en… Vale, me callo.",
+   "rd": "노, 엘 오뜨로. 엘 께 세 에스꼰데 엔… 발레, 메 까요.",
+   "ko": "아니, 다른 사람. 거기 숨는… 알았어, 입 다물게.",
+   "note": "",
+   "tags": [
+    "expr:me callo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Ya lo sé casi todo. ¡Y decías que no ibas a contar nada!",
+   "rd": "야 로 세 까시 또도. 이 데씨아스 께 노 이바스 아 꼰따르 나다!",
+   "ko": "이제 거의 다 알겠다. 아무 말 안 한다며!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Lo importante no te lo he dicho: al final mueren todos.",
+   "rd": "로 임뽀르딴떼 노 떼 로 에 디초: 알 피날 무에렌 또도스.",
+   "ko": "중요한 건 말 안 했어. 결국 다 죽어.",
+   "note": "",
+   "tags": [
+    "expr:al final"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "l1_friends_03",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "돈 빌려 달라는 말",
+ "emoji": "🤝",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "necesito",
+  "es una larga historia",
+  "cuenta",
+  "es muy bueno"
+ ],
+ "expr_notes": [
+  {
+   "es": "necesito",
+   "def": "tengo que tener",
+   "ko": "필요해"
+  },
+  {
+   "es": "es una larga historia",
+   "def": "hay mucho que contar",
+   "ko": "얘기하자면 길어"
+  },
+  {
+   "es": "cuenta",
+   "def": "dime qué pasó",
+   "ko": "말해 봐"
+  },
+  {
+   "es": "es muy bueno",
+   "def": "lo hace muy bien",
+   "ko": "진짜 잘해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿tienes algo de dinero?",
+   "rd": "{name}, 띠에네스 알고 데 디네로?",
+   "ko": "야, {name}. 돈 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Algo. ¿Qué pasa?",
+   "rd": "알고. 께 빠사?",
+   "ko": "조금. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Necesito veinte euros. ¿Me los das?",
+   "rd": "네쎄시또 베인떼 에우로스. 메 로스 다스?",
+   "ko": "20유로가 필요해.",
+   "note": "",
+   "tags": [
+    "expr:necesito"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿De nuevo? ¿Y lo de ayer?",
+   "rd": "데 누에보? 이 로 데 아예르?",
+   "ko": "또? 어제 건?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "No los tengo ya. Es una larga historia.",
+   "rd": "노 로스 뗀고 야. 에스 우나 라르가 이스또리아.",
+   "ko": "이제 없어. 얘기하자면 길어.",
+   "note": "",
+   "tags": [
+    "expr:es una larga historia"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Hay tiempo. Cuenta.",
+   "rd": "아이 띠엠뽀. 꾸엔따.",
+   "ko": "시간 많아. 말해 봐.",
+   "note": "",
+   "tags": [
+    "expr:cuenta"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vale… Los perdí jugando con tu hermano.",
+   "rd": "발레… 로스 뻬르디 후간도 꼰 뚜 에르마노.",
+   "ko": "그래… 네 형이랑 하다가 잃었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Con mi hermano? ¿En qué?",
+   "rd": "꼰 미 에르마노? 엔 께?",
+   "ko": "우리 형이랑? 뭐 하다가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "A las cartas. Es muy bueno, juega muy bien.",
+   "rd": "아 라스 까르따스. 에스 무이 부에노, 후에가 무이 비엔.",
+   "ko": "카드 게임. 걔 진짜 잘해.",
+   "note": "",
+   "tags": [
+    "expr:es muy bueno"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ya lo sé. Me debe cincuenta a mí.",
+   "rd": "야 로 세. 메 데베 씬꾸엔따 아 미.",
+   "ko": "알아. 걔 나한테 50 빚졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "l1_love_06",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "음성 메시지 답장",
+ "emoji": "💘",
+ "scene": "밤, 주고받는 음성 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "y eso",
+  "qué pena",
+  "hasta mañana",
+  "yo tampoco"
+ ],
+ "expr_notes": [
+  {
+   "es": "y eso",
+   "def": "y cosas así",
+   "ko": "뭐 그런 거"
+  },
+  {
+   "es": "qué pena",
+   "def": "me pone un poco triste",
+   "ko": "아쉽다, 안됐다"
+  },
+  {
+   "es": "hasta mañana",
+   "def": "nos vemos mañana",
+   "ko": "내일 봐"
+  },
+  {
+   "es": "yo tampoco",
+   "def": "yo no, igual que tú",
+   "ko": "나도 (안 그래)"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Marta. ¿Duermes ya?",
+   "rd": "올라, 마르따. 두에르메스 야?",
+   "ko": "안녕, 마르타. 벌써 자?",
+   "tl_f": "Hola, Mateo. ¿Duermes ya?",
+   "rd_f": "올라, 마떼오. 두에르메스 야?",
+   "ko_f": "안녕, 마테오. 벌써 자?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Estoy en la cama, pero no duermo.",
+   "rd": "노. 에스또이 엔 라 까마, 뻬로 노 두에르모.",
+   "ko": "아니. 누워 있는데 안 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yo tampoco puedo dormir.",
+   "rd": "요 땀뽀꼬 뿌에도 도르미르.",
+   "ko": "나도 잠이 안 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Por qué? ¿Qué te pasa?",
+   "rd": "뽀르 께? 께 떼 빠사?",
+   "ko": "왜? 무슨 일 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Nada. Pienso mucho.",
+   "rd": "나다. 삐엔소 무초.",
+   "ko": "아니. 생각이 많아서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿En qué piensas?",
+   "rd": "엔 께 삐엔사스?",
+   "ko": "무슨 생각?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "En… el trabajo. Y eso.",
+   "rd": "엔… 엘 뜨라바호. 이 에소.",
+   "ko": "그냥… 일. 뭐 그런 거.",
+   "note": "",
+   "tags": [
+    "expr:y eso"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya. El trabajo. Qué pena.",
+   "rd": "야. 엘 뜨라바호. 께 뻬나.",
+   "ko": "그래. 일이구나. 아쉽네.",
+   "note": "",
+   "tags": [
+    "expr:qué pena"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Qué pena? ¿Por qué?",
+   "rd": "께 뻬나? 뽀르 께?",
+   "ko": "뭐가 아쉬워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Porque yo pensaba en ti. Hasta mañana.",
+   "rd": "뽀르께 요 뻰사바 엔 띠. 아스따 마냐나.",
+   "ko": "난 네 생각 하고 있었거든. 내일 봐.",
+   "note": "",
+   "tags": [
+    "expr:hasta mañana"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

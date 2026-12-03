@@ -1,0 +1,227 @@
+{
+ "id": "l3_friends_07",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "동네 축구 경기 뒤",
+ "emoji": "🤝",
+ "scene": "저녁, 운동장 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "casi lloro",
+  "no seas modesto",
+  "no pudo contigo",
+  "me pongo rojo",
+  "deséame suerte",
+  "es peor que"
+ ],
+ "expr_notes": [
+  {
+   "es": "casi lloro",
+   "def": "estuve muy cerca de llorar",
+   "ko": "울 뻔했어"
+  },
+  {
+   "es": "no seas modesto",
+   "def": "no digas que no fue nada",
+   "ko": "겸손 떨지 마"
+  },
+  {
+   "es": "no pudo contigo",
+   "def": "no fue capaz de ganarte",
+   "ko": "널 못 이겼어"
+  },
+  {
+   "es": "me pongo rojo",
+   "def": "me da vergüenza",
+   "ko": "얼굴 빨개진다"
+  },
+  {
+   "es": "deséame suerte",
+   "def": "espero que me vaya bien",
+   "ko": "행운을 빌어 줘"
+  },
+  {
+   "es": "es peor que",
+   "def": "da más miedo que",
+   "ko": "~보다 더해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Qué partido! Cuando paraste esa pelota, casi lloro.",
+   "rd": "께 빠르띠도! 꾸안도 빠라스떼 에사 뻴로따, 까시 요로.",
+   "ko": "대단한 경기였어! 네가 그 공을 막았을 때 울 뻔했어.",
+   "note": "",
+   "tags": [
+    "expr:casi lloro"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Fue pura suerte. Cerré los ojos y puse las manos.",
+   "rd": "푸에 뿌라 수에르떼. 쎄레 로스 오호스 이 뿌세 라스 마노스.",
+   "ko": "순전히 운이었어. 눈을 감고 손을 내밀었을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No seas modesto. El público entero daba gritos.",
+   "rd": "노 세아스 모데스또. 엘 뿌블리꼬 엔떼로 다바 그리또스.",
+   "ko": "겸손 떨지 마. 관중 전체가 소리를 질렀어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Su ataque era muy fuerte. Nos atacaban por todos lados.",
+   "rd": "수 아따께 에라 무이 푸에르떼. 노스 아따까반 뽀르 또도스 라도스.",
+   "ko": "걔네 공격이 엄청 셌어. 사방에서 몰아쳤다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Y el enemigo número uno, ese alto, no pudo contigo.",
+   "rd": "이 엘 에네미고 누메로 우노, 에세 알또, 노 뿌도 꼰띠고.",
+   "ko": "그리고 적 1호, 그 키 큰 애는 널 못 이겼지.",
+   "note": "",
+   "tags": [
+    "expr:no pudo contigo"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ese me daba miedo. Pero no quería parecer un cobarde.",
+   "rd": "에세 메 다바 미에도. 뻬로 노 께리아 빠레쎄르 운 꼬바르데.",
+   "ko": "걔는 무서웠어. 근데 겁쟁이처럼 보이긴 싫었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bravo. Hoy la gloria es tuya, Javi.",
+   "rd": "브라보. 오이 라 글로리아 에스 뚜야, 하비.",
+   "ko": "브라보. 오늘의 영광은 네 거야, 하비.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Basta, que me pongo rojo. ¿Sabes qué me obligó a jugar bien?",
+   "rd": "바스따, 께 메 뽄고 로호. 사베스 께 메 오블리고 아 후가르 비엔?",
+   "ko": "그만해, 얼굴 빨개진다. 뭐 때문에 내가 잘할 수밖에 없었는지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿El honor del barrio?",
+   "rd": "엘 오노르 델 바리오?",
+   "ko": "동네의 명예?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No. La chica del parque estaba mirando. No podía retirarme.",
+   "rd": "노. 라 치까 델 빠르께 에스따바 미란도. 노 뽀디아 레띠라르메.",
+   "ko": "아니. 공원의 그 여자애가 보고 있었어. 물러설 수가 없었지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¡Ahora lo entiendo todo! ¿Y has hablado con ella?",
+   "rd": "아오라 로 엔띠엔도 또도! 이 아스 아블라도 꼰 에야?",
+   "ko": "이제 다 이해된다! 걔랑 얘기는 해 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Todavía no controlo eso. Las pelotas sí; las palabras, no.",
+   "rd": "또다비아 노 꼰뜨롤로 에소. 라스 뻴로따스 시; 라스 빨라브라스, 노.",
+   "ko": "그건 아직 내 마음대로 안 돼. 공은 되는데, 말은 안 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Pues atiende: te está esperando en la salida. Ve ahora.",
+   "rd": "뿌에스 아띠엔데: 떼 에스따 에스뻬란도 엔 라 살리다. 베 아오라.",
+   "ko": "그럼 잘 봐. 출구에서 널 기다리고 있어. 지금 가.",
+   "note": "",
+   "tags": [
+    "expr:atiende"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Es verdad… Deséame suerte. Esto es peor que el partido.",
+   "rd": "에스 베르다드… 데세아메 수에르떼. 에스또 에스 뻬오르 께 엘 빠르띠도.",
+   "ko": "진짜네… 행운을 빌어 줘. 이건 경기보다 더 떨려.",
+   "note": "",
+   "tags": [
+    "expr:es peor que"
+   ],
+   "new": [],
+   "emotion": "worried"
+  }
+ ]
+}

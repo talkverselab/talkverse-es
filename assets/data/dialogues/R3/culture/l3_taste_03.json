@@ -1,0 +1,227 @@
+{
+ "id": "l3_taste_03",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "요리 수업에서",
+ "emoji": "🎵",
+ "scene": "저녁, 요리 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Chef"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "se supone que",
+  "todavía no lo parece",
+  "bátelos bien",
+  "con ganas",
+  "esta vez sí",
+  "no me lo puedo creer"
+ ],
+ "expr_notes": [
+  {
+   "es": "se supone que",
+   "def": "tenía que ser",
+   "ko": "~여야 하는데"
+  },
+  {
+   "es": "todavía no lo parece",
+   "def": "aún no tiene esa forma",
+   "ko": "아직은 그렇게 안 보여요"
+  },
+  {
+   "es": "bátelos bien",
+   "def": "muévelos rápido hasta mezclarlos",
+   "ko": "잘 풀어요"
+  },
+  {
+   "es": "con ganas",
+   "def": "con fuerza y con alegría",
+   "ko": "힘껏"
+  },
+  {
+   "es": "esta vez sí",
+   "def": "ahora va a salir bien",
+   "ko": "이번엔 될 거예요"
+  },
+  {
+   "es": "no me lo puedo creer",
+   "def": "es increíble",
+   "ko": "믿을 수가 없어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "A ver, {name}. ¿Qué es eso que tienes en la sartén?",
+   "rd": "아 베르, {name}. 께 에스 에소 께 띠에네스 엔 라 사르뗀?",
+   "ko": "자, {name}. 프라이팬에 있는 그게 뭐죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Se supone que es una tortilla. Todavía no lo parece.",
+   "rd": "세 수뽀네 께 에스 우나 또르띠야. 또다비아 노 로 빠레쎄.",
+   "ko": "토르티야여야 하는데요. 아직은 그렇게 안 보이네요.",
+   "note": "",
+   "tags": [
+    "expr:todavía no lo parece"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Parece una piedra. ¿Cuánto tiempo lleva en el fuego?",
+   "rd": "빠레쎄 우나 삐에드라. 꾸안또 띠엠뽀 예바 엔 엘 푸에고?",
+   "ko": "돌덩이 같네요. 불에 얼마나 올려 뒀어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diez minutos. Usted dijo que no tuviéramos prisa.",
+   "rd": "디에쓰 미누또스. 우스떼드 디호 께 노 뚜비에라모스 쁘리사.",
+   "ko": "10분요. 서두르지 말라고 하셨잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Prisa no, pero tampoco hay que dormirse. Apaga eso.",
+   "rd": "쁘리사 노, 뻬로 땀뽀꼬 아이 께 도르미르세. 아빠가 에소.",
+   "ko": "서두르지 말랬지, 졸라고는 안 했어요. 그거 꺼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lo siento. En mi casa siempre cocinaba mi madre.",
+   "rd": "로 시엔또. 엔 미 까사 시엠쁘레 꼬씨나바 미 마드레.",
+   "ko": "죄송합니다. 집에선 늘 엄마가 요리하셨거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Pues aquí vas a aprender. Otra vez. Dos huevos, y bátelos bien.",
+   "rd": "뿌에스 아끼 바스 아 아쁘렌데르. 오뜨라 베쓰. 도스 우에보스, 이 바뗄로스 비엔.",
+   "ko": "그럼 여기서 배우면 되죠. 다시. 달걀 두 개, 잘 풀어요.",
+   "note": "",
+   "tags": [
+    "expr:bátelos bien"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Así? ¿O más fuerte?",
+   "rd": "아시? 오 마스 푸에르떼?",
+   "ko": "이렇게요? 아니면 더 세게요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Con ganas, hombre. Como si te debieran dinero.",
+   "rd": "꼰 가나스, 옴브레. 꼬모 시 떼 데비에란 디네로.",
+   "ko": "힘껏 해요. 돈 떼인 사람처럼.",
+   "tl_f": "Con ganas, mujer. Como si te debieran dinero.",
+   "rd_f": "꼰 가나스, 무헤르. 꼬모 시 떼 데비에란 디네로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Ahora la patata. ¿El fuego alto o bajo?",
+   "rd": "발레. 아오라 라 빠따따. 엘 푸에고 알또 오 바호?",
+   "ko": "네. 이제 감자요. 불은 세게요, 약하게요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Medio. Y no la muevas tanto. Déjala respirar.",
+   "rd": "메디오. 이 노 라 무에바스 딴또. 데할라 레스삐라르.",
+   "ko": "중간. 그리고 그렇게 자꾸 뒤적이지 마요. 숨 쉬게 놔둬요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ya huele mejor. Creo que esta vez sí.",
+   "rd": "야 우엘레 메호르. 끄레오 께 에스따 베쓰 시.",
+   "ko": "벌써 냄새가 더 좋네요. 이번엔 될 것 같아요.",
+   "note": "",
+   "tags": [
+    "expr:esta vez sí"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Dale la vuelta. Con valor. ¡Ahora!",
+   "rd": "달레 라 부엘따. 꼰 발로르. 아오라!",
+   "ko": "뒤집어요. 과감하게. 지금!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¡Ha salido entera! No me lo puedo creer.",
+   "rd": "아 살리도 엔떼라! 노 메 로 뿌에도 끄레에르.",
+   "ko": "안 부서지고 뒤집혔어요! 믿을 수가 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

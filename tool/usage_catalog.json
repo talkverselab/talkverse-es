@@ -7,12 +7,12 @@
   },
   {
    "page": "r0_friends_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "조금 배고픈데"
   },
   {
    "page": "r0_friends_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "네 집 문 앞이야"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "page": "r0_love_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "내 사진 말고"
   },
   {
@@ -37,13 +37,133 @@
   },
   {
    "page": "r0_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "책 속 남자"
+  },
+  {
+   "page": "l1_taste_01",
+   "tier": "free",
+   "title": "산이냐 바다냐"
+  },
+  {
+   "page": "l1_taste_02",
+   "tier": "free",
+   "title": "요즘 듣는 음악"
+  },
+  {
+   "page": "l1_taste_03",
+   "tier": "free",
+   "title": "영화 고르기"
+  },
+  {
+   "page": "l1_taste_04",
+   "tier": "free",
+   "title": "운동 시작한 친구"
+  },
+  {
+   "page": "l1_taste_05",
+   "tier": "pro",
+   "title": "요리하는 사람과 시켜 먹는 사람"
+  },
+  {
+   "page": "l1_taste_06",
+   "tier": "pro",
+   "title": "강아지와 고양이"
+  },
+  {
+   "page": "l1_taste_07",
+   "tier": "pro",
+   "title": "뭐든 좋다는 친구"
   },
   {
    "page": "r1_s08_culture",
    "tier": "pro",
    "title": "동네 챔피언"
+  },
+  {
+   "page": "l1_friends_01",
+   "tier": "free",
+   "title": "심심해서 건 전화"
+  },
+  {
+   "page": "l1_friends_02",
+   "tier": "free",
+   "title": "연락 끊겼던 친구"
+  },
+  {
+   "page": "l1_friends_03",
+   "tier": "free",
+   "title": "돈 빌려 달라는 말"
+  },
+  {
+   "page": "l1_friends_04",
+   "tier": "free",
+   "title": "친구의 새 연인"
+  },
+  {
+   "page": "l1_friends_05",
+   "tier": "pro",
+   "title": "이사 도와 달라기"
+  },
+  {
+   "page": "l1_friends_06",
+   "tier": "pro",
+   "title": "생일을 잊은 날"
+  },
+  {
+   "page": "l1_friends_07",
+   "tier": "pro",
+   "title": "비 오는 날 약속"
+  },
+  {
+   "page": "l1_friends_08",
+   "tier": "pro",
+   "title": "가족 사진 보여 주기"
+  },
+  {
+   "page": "l1_friends_09",
+   "tier": "pro",
+   "title": "문 앞에 두고 온 것"
+  },
+  {
+   "page": "l1_meet_01",
+   "tier": "free",
+   "title": "계단에서 마주친 이웃"
+  },
+  {
+   "page": "l1_meet_02",
+   "tier": "free",
+   "title": "언어교류 모임 첫날"
+  },
+  {
+   "page": "l1_meet_03",
+   "tier": "free",
+   "title": "길 묻는 관광객"
+  },
+  {
+   "page": "l1_meet_04",
+   "tier": "free",
+   "title": "친구의 친구와 인사"
+  },
+  {
+   "page": "l1_meet_05",
+   "tier": "pro",
+   "title": "몇 년 만에 마주친 옛 반 친구"
+  },
+  {
+   "page": "l1_meet_06",
+   "tier": "pro",
+   "title": "언어교류 앱 첫 통화"
+  },
+  {
+   "page": "l1_meet_07",
+   "tier": "pro",
+   "title": "엘리베이터에 갇힘"
+  },
+  {
+   "page": "l1_meet_08",
+   "tier": "pro",
+   "title": "이름을 잘못 들은 이웃"
   },
   {
    "page": "r1_s02_friends",
@@ -61,14 +181,84 @@
    "title": "어제 경기"
   },
   {
-   "page": "r1_s01_life",
+   "page": "l1_shop_01",
    "tier": "free",
+   "title": "옷 바꾸러 가기"
+  },
+  {
+   "page": "l1_shop_02",
+   "tier": "free",
+   "title": "시장에서 값 깎기"
+  },
+  {
+   "page": "l1_shop_03",
+   "tier": "free",
+   "title": "자리 없는 식당"
+  },
+  {
+   "page": "l1_shop_04",
+   "tier": "free",
+   "title": "주문이 잘못 나옴"
+  },
+  {
+   "page": "l1_shop_05",
+   "tier": "pro",
+   "title": "계산을 누가 하나"
+  },
+  {
+   "page": "l1_shop_06",
+   "tier": "pro",
+   "title": "약국에서"
+  },
+  {
+   "page": "r1_s01_life",
+   "tier": "pro",
    "title": "그 방의 주인"
   },
   {
    "page": "r1_s07_life",
    "tier": "pro",
    "title": "분홍색 하루"
+  },
+  {
+   "page": "l1_love_01",
+   "tier": "free",
+   "title": "커피 한잔 청하기"
+  },
+  {
+   "page": "l1_love_02",
+   "tier": "free",
+   "title": "정중히 거절하기"
+  },
+  {
+   "page": "l1_love_03",
+   "tier": "free",
+   "title": "또 늦은 상대"
+  },
+  {
+   "page": "l1_love_04",
+   "tier": "pro",
+   "title": "답이 없던 사흘"
+  },
+  {
+   "page": "l1_love_05",
+   "tier": "pro",
+   "title": "질투 아닌 척하기"
+  },
+  {
+   "page": "l1_love_06",
+   "tier": "pro",
+   "title": "음성 메시지 답장"
+  },
+  {
+   "page": "l1_love_07",
+   "tier": "pro",
+   "title": "집 앞까지 바래다주기"
+  },
+  {
+   "page": "l1_love_08",
+   "tier": "pro",
+   "title": "아빠가 받은 전화"
   },
   {
    "page": "r1_love_a1",
@@ -96,8 +286,128 @@
    "title": "톨레도행 열차"
   },
   {
-   "page": "r2_s04_friends",
+   "page": "l1_work_01",
    "tier": "free",
+   "title": "시험 전날"
+  },
+  {
+   "page": "l1_work_02",
+   "tier": "free",
+   "title": "발표 끝난 뒤"
+  },
+  {
+   "page": "l1_work_03",
+   "tier": "free",
+   "title": "새 동료 첫날"
+  },
+  {
+   "page": "l1_work_04",
+   "tier": "free",
+   "title": "상사에게 휴가 말하기"
+  },
+  {
+   "page": "l1_work_05",
+   "tier": "pro",
+   "title": "회의에 늦은 아침"
+  },
+  {
+   "page": "l1_work_06",
+   "tier": "pro",
+   "title": "수업 첫날 자기소개"
+  },
+  {
+   "page": "l1_work_07",
+   "tier": "pro",
+   "title": "일 끝나고 녹초"
+  },
+  {
+   "page": "l2_taste_01",
+   "tier": "free",
+   "title": "노래방에 끌려감"
+  },
+  {
+   "page": "l2_taste_02",
+   "tier": "pro",
+   "title": "책 추천"
+  },
+  {
+   "page": "l2_taste_03",
+   "tier": "pro",
+   "title": "할아버지의 시골 마을"
+  },
+  {
+   "page": "l2_taste_04",
+   "tier": "pro",
+   "title": "왕과 전쟁이 나오는 드라마"
+  },
+  {
+   "page": "l2_taste_05",
+   "tier": "pro",
+   "title": "연극을 보고 나서"
+  },
+  {
+   "page": "l2_friends_01",
+   "tier": "free",
+   "title": "친구가 비밀을 털어놓음"
+  },
+  {
+   "page": "l2_friends_02",
+   "tier": "pro",
+   "title": "열쇠를 잃어버린 밤"
+  },
+  {
+   "page": "l2_friends_03",
+   "tier": "pro",
+   "title": "헤어진 친구 달래기"
+  },
+  {
+   "page": "l2_friends_04",
+   "tier": "pro",
+   "title": "여행 계획 세우기"
+  },
+  {
+   "page": "l2_friends_05",
+   "tier": "pro",
+   "title": "빌려준 옷이 돌아오지 않음"
+  },
+  {
+   "page": "l2_friends_06",
+   "tier": "pro",
+   "title": "영화 결말 스포일러"
+  },
+  {
+   "page": "l2_friends_07",
+   "tier": "pro",
+   "title": "배 타고 떠나는 친구 배웅"
+  },
+  {
+   "page": "l2_friends_08",
+   "tier": "pro",
+   "title": "자전거 벌금"
+  },
+  {
+   "page": "l2_friends_09",
+   "tier": "pro",
+   "title": "길 잃은 아이 돕기"
+  },
+  {
+   "page": "l2_meet_01",
+   "tier": "free",
+   "title": "동네를 안내해 주는 이웃"
+  },
+  {
+   "page": "l2_meet_02",
+   "tier": "pro",
+   "title": "발코니의 담배 연기"
+  },
+  {
+   "page": "l2_meet_03",
+   "tier": "pro",
+   "title": "미용실에서"
+  },
+  {
+   "page": "r2_s04_friends",
+   "tier": "pro",
    "title": "오 분만"
   },
   {
@@ -111,13 +421,38 @@
    "title": "공짜 추로스"
   },
   {
-   "page": "r2_life_b1",
+   "page": "l2_shop_01",
    "tier": "free",
+   "title": "호텔 방이 예약과 다름"
+  },
+  {
+   "page": "l2_shop_02",
+   "tier": "pro",
+   "title": "바에서 타파스 고르기"
+  },
+  {
+   "page": "l2_shop_03",
+   "tier": "pro",
+   "title": "잃어버린 지갑을 찾음"
+  },
+  {
+   "page": "l2_shop_04",
+   "tier": "pro",
+   "title": "진료실에서"
+  },
+  {
+   "page": "l2_shop_05",
+   "tier": "pro",
+   "title": "탄 음식과 식당의 사과"
+  },
+  {
+   "page": "r2_life_b1",
+   "tier": "pro",
    "title": "「Sí, sí」의 대가"
   },
   {
    "page": "r2_s03_life",
-   "tier": "free",
+   "tier": "pro",
    "title": "파에야 2인분"
   },
   {
@@ -126,8 +461,93 @@
    "title": "화해 케이크"
   },
   {
+   "page": "l2_love_01",
+   "tier": "pro",
+   "title": "첫 데이트 장소 정하기"
+  },
+  {
+   "page": "l2_love_02",
+   "tier": "pro",
+   "title": "좋아한다고 말하기 직전"
+  },
+  {
+   "page": "l2_love_03",
+   "tier": "pro",
+   "title": "처음으로 다툰 날"
+  },
+  {
+   "page": "l2_love_04",
+   "tier": "pro",
+   "title": "그 사람의 누나를 만남"
+  },
+  {
+   "page": "l2_love_05",
+   "tier": "pro",
+   "title": "멀리 떠나기 전날"
+  },
+  {
+   "page": "l2_love_06",
+   "tier": "pro",
+   "title": "기념일을 잊음"
+  },
+  {
+   "page": "l2_love_07",
+   "tier": "pro",
+   "title": "결혼식 하객으로"
+  },
+  {
+   "page": "l2_love_08",
+   "tier": "pro",
+   "title": "전 애인 이야기"
+  },
+  {
+   "page": "l2_love_09",
+   "tier": "pro",
+   "title": "같이 살자는 말"
+  },
+  {
+   "page": "l2_love_10",
+   "tier": "pro",
+   "title": "부모님께 소개하는 날"
+  },
+  {
+   "page": "l2_love_11",
+   "tier": "pro",
+   "title": "병문안"
+  },
+  {
+   "page": "l2_love_12",
+   "tier": "pro",
+   "title": "장난으로 한 거짓말"
+  },
+  {
+   "page": "l2_love_13",
+   "tier": "pro",
+   "title": "잘못 보낸 음성 메시지"
+  },
+  {
+   "page": "l2_love_14",
+   "tier": "pro",
+   "title": "언니 결혼식에서"
+  },
+  {
+   "page": "l2_love_15",
+   "tier": "pro",
+   "title": "관계에 대한 불안"
+  },
+  {
+   "page": "l2_love_16",
+   "tier": "pro",
+   "title": "비 오는 밤, 집 앞의 고백"
+  },
+  {
+   "page": "l2_love_17",
+   "tier": "pro",
+   "title": "지켜 주고 싶은 마음"
+  },
+  {
    "page": "r2_s01_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "책 속의 번호"
   },
   {
@@ -142,8 +562,38 @@
   },
   {
    "page": "r2_s02_travel",
-   "tier": "free",
+   "tier": "pro",
    "title": "사진 한 장만"
+  },
+  {
+   "page": "l2_work_01",
+   "tier": "free",
+   "title": "면접 보러 간 날"
+  },
+  {
+   "page": "l2_work_02",
+   "tier": "pro",
+   "title": "영어 수업 대신 맡기"
+  },
+  {
+   "page": "l2_work_03",
+   "tier": "pro",
+   "title": "서류에 실수함"
+  },
+  {
+   "page": "l2_work_04",
+   "tier": "pro",
+   "title": "학교 대항 경기"
+  },
+  {
+   "page": "l2_work_05",
+   "tier": "pro",
+   "title": "새 회사 첫 발표"
+  },
+  {
+   "page": "l2_work_06",
+   "tier": "pro",
+   "title": "뉴스 얘기하는 점심"
   },
   {
    "page": "r2_s06_work",
@@ -151,23 +601,148 @@
    "title": "또 취소"
   },
   {
+   "page": "l3_taste_01",
+   "tier": "free",
+   "title": "연극 동아리 첫 연습"
+  },
+  {
+   "page": "l3_taste_02",
+   "tier": "pro",
+   "title": "헬스장 등록"
+  },
+  {
+   "page": "l3_taste_03",
+   "tier": "pro",
+   "title": "요리 수업에서"
+  },
+  {
+   "page": "l3_taste_04",
+   "tier": "pro",
+   "title": "벼룩시장에서 낡은 라디오"
+  },
+  {
+   "page": "l3_taste_05",
+   "tier": "pro",
+   "title": "미술관에서 그림 앞"
+  },
+  {
    "page": "r3_s08_culture",
    "tier": "pro",
    "title": "동네 챔피언들"
   },
   {
-   "page": "r3_friends_b1",
+   "page": "l3_friends_01",
    "tier": "free",
+   "title": "깜짝 생일 파티 준비"
+  },
+  {
+   "page": "l3_friends_02",
+   "tier": "pro",
+   "title": "친구에게 솔직한 조언"
+  },
+  {
+   "page": "l3_friends_03",
+   "tier": "pro",
+   "title": "귀신이 나온다는 집"
+  },
+  {
+   "page": "l3_friends_04",
+   "tier": "pro",
+   "title": "친구가 약속을 또 취소"
+  },
+  {
+   "page": "l3_friends_05",
+   "tier": "pro",
+   "title": "고향 음식이 그리운 날"
+  },
+  {
+   "page": "l3_friends_06",
+   "tier": "pro",
+   "title": "대청소하는 날"
+  },
+  {
+   "page": "l3_friends_07",
+   "tier": "pro",
+   "title": "동네 축구 경기 뒤"
+  },
+  {
+   "page": "l3_friends_08",
+   "tier": "pro",
+   "title": "고향이 그리운 친구와 통화"
+  },
+  {
+   "page": "l3_friends_09",
+   "tier": "pro",
+   "title": "군대 이야기하는 삼촌"
+  },
+  {
+   "page": "l3_friends_10",
+   "tier": "pro",
+   "title": "고민을 들어 주는 밤"
+  },
+  {
+   "page": "l3_meet_01",
+   "tier": "free",
+   "title": "새 집 보러 가기"
+  },
+  {
+   "page": "l3_meet_02",
+   "tier": "pro",
+   "title": "이웃의 소음 항의"
+  },
+  {
+   "page": "l3_meet_03",
+   "tier": "pro",
+   "title": "기차 옆자리 승객"
+  },
+  {
+   "page": "l3_meet_04",
+   "tier": "pro",
+   "title": "파티에서 아는 척하는 사람"
+  },
+  {
+   "page": "l3_meet_05",
+   "tier": "pro",
+   "title": "택시 기사와 수다"
+  },
+  {
+   "page": "l3_meet_06",
+   "tier": "pro",
+   "title": "친구 가족의 일요일 점심"
+  },
+  {
+   "page": "l3_meet_07",
+   "tier": "pro",
+   "title": "프랑스어 쓰는 관광객 돕기"
+  },
+  {
+   "page": "l3_meet_08",
+   "tier": "pro",
+   "title": "버스를 잘못 탐"
+  },
+  {
+   "page": "l3_meet_09",
+   "tier": "pro",
+   "title": "우체국에서 소포 보내기"
+  },
+  {
+   "page": "l3_meet_10",
+   "tier": "pro",
+   "title": "도서관 회원증 만들기"
+  },
+  {
+   "page": "r3_friends_b1",
+   "tier": "pro",
    "title": "삼 년째 한 시간 일찍"
   },
   {
    "page": "r3_s02_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "아픈 사람들 어디 있게"
   },
   {
    "page": "r3_s04_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "다 좋아한다면서요"
   },
   {
@@ -176,8 +751,38 @@
    "title": "어제 경기들"
   },
   {
-   "page": "r3_s01_life",
+   "page": "l3_shop_01",
    "tier": "free",
+   "title": "공항에서 짐이 무거움"
+  },
+  {
+   "page": "l3_shop_02",
+   "tier": "pro",
+   "title": "식당에서 메뉴 묻기"
+  },
+  {
+   "page": "l3_shop_03",
+   "tier": "pro",
+   "title": "은행 계좌 만들기"
+  },
+  {
+   "page": "l3_shop_04",
+   "tier": "pro",
+   "title": "집주인에게 고장 알리기"
+  },
+  {
+   "page": "l3_shop_05",
+   "tier": "pro",
+   "title": "온라인 주문 반품"
+  },
+  {
+   "page": "l3_shop_06",
+   "tier": "pro",
+   "title": "자전거 수리점"
+  },
+  {
+   "page": "r3_s01_life",
+   "tier": "pro",
    "title": "그 방들의 주인"
   },
   {
@@ -186,8 +791,28 @@
    "title": "분홍색 하루들"
   },
   {
+   "page": "l3_love_01",
+   "tier": "pro",
+   "title": "밤 산책에서 꿈 이야기"
+  },
+  {
+   "page": "l3_love_02",
+   "tier": "pro",
+   "title": "사진을 지워 달라는 부탁"
+  },
+  {
+   "page": "l3_love_03",
+   "tier": "pro",
+   "title": "요리를 망친 기념일 저녁"
+  },
+  {
+   "page": "l3_love_04",
+   "tier": "pro",
+   "title": "장거리 연애의 시차"
+  },
+  {
    "page": "r3_s03_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "여섯 시의 손님들"
   },
   {
@@ -206,13 +831,38 @@
    "title": "톨레도행 열차들"
   },
   {
-   "page": "r4_g05_culture",
+   "page": "l3_work_01",
    "tier": "free",
+   "title": "계약서 쓰는 날"
+  },
+  {
+   "page": "l3_work_02",
+   "tier": "pro",
+   "title": "사무실 간식 도둑 찾기"
+  },
+  {
+   "page": "l3_work_03",
+   "tier": "pro",
+   "title": "말하기 시험 전 대기실"
+  },
+  {
+   "page": "l3_work_04",
+   "tier": "pro",
+   "title": "동료와 업무 분담"
+  },
+  {
+   "page": "l3_work_05",
+   "tier": "pro",
+   "title": "아르바이트 첫날 실수"
+  },
+  {
+   "page": "r4_g05_culture",
+   "tier": "pro",
    "title": "미술관 벤치"
   },
   {
    "page": "r4_g04_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "추로스 도둑"
   },
   {
@@ -227,7 +877,7 @@
   },
   {
    "page": "r4_g01_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "마지막 장"
   },
   {
@@ -247,12 +897,12 @@
   },
   {
    "page": "r4_g02_travel",
-   "tier": "free",
+   "tier": "pro",
    "title": "도착하면 문자해"
   },
   {
    "page": "r4_g03_work",
-   "tier": "free",
+   "tier": "pro",
    "title": "금요일을 청하다"
   },
   {
@@ -267,7 +917,7 @@
   },
   {
    "page": "r5_t05_friends",
-   "tier": "free",
+   "tier": "pro",
    "title": "맑음, 한때 우박"
   },
   {
@@ -277,12 +927,12 @@
   },
   {
    "page": "r5_t01_life",
-   "tier": "free",
+   "tier": "pro",
    "title": "오늘 오후 열두 팀"
   },
   {
    "page": "r5_t03_life",
-   "tier": "free",
+   "tier": "pro",
    "title": "39도의 진실"
   },
   {
@@ -292,7 +942,7 @@
   },
   {
    "page": "r5_t04_love",
-   "tier": "free",
+   "tier": "pro",
    "title": "질투 아니야"
   },
   {
@@ -307,7 +957,7 @@
   },
   {
    "page": "r5_t02_work",
-   "tier": "free",
+   "tier": "pro",
    "title": "샌드위치 백 개"
   },
   {

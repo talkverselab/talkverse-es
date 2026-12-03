@@ -1,0 +1,171 @@
+{
+ "id": "l1_meet_05",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "몇 년 만에 마주친 옛 반 친구",
+ "emoji": "👋",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "cuánto tiempo",
+  "qué tal",
+  "no me digas",
+  "nos vemos"
+ ],
+ "expr_notes": [
+  {
+   "es": "cuánto tiempo",
+   "def": "hace mucho tiempo que no te veo",
+   "ko": "오랜만이야"
+  },
+  {
+   "es": "qué tal",
+   "def": "¿cómo estás?, ¿cómo va?",
+   "ko": "어때? 잘 지내?"
+  },
+  {
+   "es": "no me digas",
+   "def": "¿de verdad? No lo puedo creer",
+   "ko": "설마, 말도 안 돼"
+  },
+  {
+   "es": "nos vemos",
+   "def": "hasta otro día",
+   "ko": "또 보자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿{name}? ¿Eres tú?",
+   "rd": "{name}? 에레스 뚜?",
+   "ko": "{name}? 너 맞아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¡Diego! ¡Cuánto tiempo!",
+   "rd": "디에고! 꾸안또 띠엠뽀!",
+   "ko": "디에고! 이게 얼마 만이야!",
+   "note": "",
+   "tags": [
+    "expr:¡cuánto tiempo!"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Dos años, creo. ¿Qué tal todo?",
+   "rd": "도스 아뇨스, 끄레오. 께 딸 또도?",
+   "ko": "2년 됐을걸. 다 잘 지내?",
+   "note": "",
+   "tags": [
+    "expr:qué tal"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Bien, bien. Ahora vivo aquí.",
+   "rd": "비엔, 비엔. 아오라 비보 아끼.",
+   "ko": "잘 지내. 나 이제 여기 살아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Aquí? ¿En mi calle?",
+   "rd": "아끼? 엔 미 까예?",
+   "ko": "여기? 우리 동네에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Sí, en esa casa.",
+   "rd": "시, 엔 에사 까사.",
+   "ko": "응, 저 집에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "No me digas. Yo vivo ahí también.",
+   "rd": "노 메 디가스. 요 비보 아이 땀비엔.",
+   "ko": "설마. 나도 저기 사는데.",
+   "note": "",
+   "tags": [
+    "expr:no me digas"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y nunca nos vemos?",
+   "rd": "엔 세리오? 이 눈까 노스 베모스?",
+   "ko": "진짜? 근데 왜 한 번도 못 봤지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yo duermo de día. Trabajo de noche.",
+   "rd": "요 두에르모 데 디아. 뜨라바호 데 노체.",
+   "ko": "난 낮에 자. 밤에 일하거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Pues nos vemos… ¿algún día?",
+   "rd": "뿌에스 노스 베모스… 알군 디아?",
+   "ko": "그럼 언제… 한번 보자?",
+   "note": "",
+   "tags": [
+    "expr:nos vemos"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

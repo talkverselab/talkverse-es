@@ -1,0 +1,208 @@
+{
+ "id": "l3_meet_01",
+ "free": true,
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "새 집 보러 가기",
+ "emoji": "👋",
+ "scene": "오후, 셰어하우스 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "me encanta",
+  "la verdad",
+  "tiene su gracia",
+  "con todo incluido",
+  "solo hasta las once",
+  "me lo quedo"
+ ],
+ "expr_notes": [
+  {
+   "es": "me encanta",
+   "def": "me gusta muchísimo",
+   "ko": "너무 마음에 들어"
+  },
+  {
+   "es": "la verdad",
+   "def": "para ser sincero",
+   "ko": "솔직히"
+  },
+  {
+   "es": "tiene su gracia",
+   "def": "es raro, pero me gusta",
+   "ko": "나름 매력 있어"
+  },
+  {
+   "es": "con todo incluido",
+   "def": "no hay que pagar nada más",
+   "ko": "다 포함해서"
+  },
+  {
+   "es": "solo hasta las once",
+   "def": "después de las once, no",
+   "ko": "열한 시까지만"
+  },
+  {
+   "es": "me lo quedo",
+   "def": "lo tomo, es para mí",
+   "ko": "내가 할게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola, tú eres {name}, ¿no? Pasa, pasa. Te enseño el piso.",
+   "rd": "올라, 뚜 에레스 {name}, 노? 빠사, 빠사. 떼 엔세뇨 엘 삐소.",
+   "ko": "안녕, 네가 {name}지? 들어와. 집 보여 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias. La zona me encanta. Está todo muy cerca.",
+   "rd": "그라씨아스. 라 쏘나 메 엔깐따. 에스따 또도 무이 쎄르까.",
+   "ko": "고마워. 동네가 너무 마음에 들어. 뭐든 가깝네.",
+   "note": "",
+   "tags": [
+    "expr:me encanta"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí, el metro está a dos calles. Esta es la habitación.",
+   "rd": "시, 엘 메뜨로 에스따 아 도스 까예스. 에스따 에스 라 아비따씨온.",
+   "ko": "응, 지하철이 두 블록 거리야. 여기가 방이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es más pequeña que en las fotos, la verdad.",
+   "rd": "에스 마스 뻬께냐 께 엔 라스 포또스, 라 베르다드.",
+   "ko": "솔직히 사진보다 작네.",
+   "note": "",
+   "tags": [
+    "expr:la verdad"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Las fotos las hizo el dueño. Tiene mucha imaginación.",
+   "rd": "라스 포또스 라스 이쏘 엘 두에뇨. 띠에네 무차 이마히나씨온.",
+   "ko": "사진은 집주인이 찍었어. 상상력이 풍부하시지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ya veo. ¿Y esa pared de color verde?",
+   "rd": "야 베오. 이 에사 빠레드 데 꼴로르 베르데?",
+   "ko": "그렇구나. 저 초록색 벽은 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Idea mía. Si no te gusta, se puede pintar.",
+   "rd": "이데아 미아. 시 노 떼 구스따, 세 뿌에데 삔따르.",
+   "ko": "내 아이디어. 마음에 안 들면 칠해도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No, no. Tiene su gracia. ¿Cuánto es al mes?",
+   "rd": "노, 노. 띠에네 수 그라씨아. 꾸안또 에스 알 메스?",
+   "ko": "아니, 아니. 나름 매력 있어. 한 달에 얼마야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cuatrocientos, con todo incluido. Luz, agua y mis canciones.",
+   "rd": "꾸아뜨로씨엔또스, 꼰 또도 인끌루이도. 루쓰, 아구아 이 미스 깐씨오네스.",
+   "ko": "400, 다 포함해서. 전기, 물, 그리고 내 노래까지.",
+   "note": "",
+   "tags": [
+    "expr:con todo incluido"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Tus canciones? ¿Tocas la guitarra?",
+   "rd": "뚜스 깐씨오네스? 또까스 라 기따라?",
+   "ko": "네 노래? 기타 쳐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Todas las noches. Pero solo hasta las once, lo prometo.",
+   "rd": "또다스 라스 노체스. 뻬로 솔로 아스따 라스 온쎄, 로 쁘로메또.",
+   "ko": "매일 밤. 근데 열한 시까지만이야, 약속해.",
+   "note": "",
+   "tags": [
+    "expr:solo hasta las once"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bueno. Si tocas bien, me lo quedo. Si no, también.",
+   "rd": "부에노. 시 또까스 비엔, 메 로 께도. 시 노, 땀비엔.",
+   "ko": "그래. 잘 치면 계약할게. 못 쳐도 할 거고.",
+   "note": "",
+   "tags": [
+    "expr:me lo quedo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

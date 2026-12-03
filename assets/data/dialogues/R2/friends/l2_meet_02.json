@@ -1,0 +1,197 @@
+{
+ "id": "l2_meet_02",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "발코니의 담배 연기",
+ "emoji": "👋",
+ "scene": "저녁, 발코니 너머",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vecino"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "le importa si",
+  "entra todo",
+  "hablando se entiende la gente",
+  "no hacía falta",
+  "me faltaba"
+ ],
+ "expr_notes": [
+  {
+   "es": "le importa si",
+   "def": "¿está bien si…?",
+   "ko": "~해도 괜찮을까요?"
+  },
+  {
+   "es": "entra todo",
+   "def": "pasa todo adentro",
+   "ko": "다 들어와요"
+  },
+  {
+   "es": "hablando se entiende la gente",
+   "def": "si hablamos, se arregla",
+   "ko": "말로 하면 다 통해요"
+  },
+  {
+   "es": "no hacía falta",
+   "def": "no era necesario",
+   "ko": "그럴 필요 없었는데"
+  },
+  {
+   "es": "me faltaba",
+   "def": "no tenía",
+   "ko": "~가 없었어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone, vecino. ¿Le importa si le digo una cosa?",
+   "rd": "뻬르도네, 베씨노. 레 임뽀르따 시 레 디고 우나 꼬사?",
+   "ko": "저기요, 이웃분. 한 말씀 드려도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Claro que no. ¿Ocurre algo?",
+   "rd": "끌라로 께 노. 오꾸레 알고?",
+   "ko": "그럼요. 무슨 일 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es por el humo. Cuando fuma, entra todo en mi casa.",
+   "rd": "에스 뽀르 엘 우모. 꾸안도 푸마, 엔뜨라 또도 엔 미 까사.",
+   "ko": "연기 때문에요. 담배 피우시면 연기가 다 우리 집으로 들어와요.",
+   "note": "",
+   "tags": [
+    "expr:entra todo"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vaya, no tenía ni idea. Según mi mujer, fumo muy poquito.",
+   "rd": "바야, 노 떼니아 니 이데아. 세군 미 무헤르, 푸모 무이 뽀끼또.",
+   "ko": "저런, 전혀 몰랐네요. 집사람 말로는 내가 아주 조금 피운다던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Incluso un poquito se nota. Tengo la ropa fuera.",
+   "rd": "인끌루소 운 뽀끼또 세 노따. 뗀고 라 로빠 푸에라.",
+   "ko": "조금이라도 티가 나요. 빨래를 밖에 널어 두거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tiene razón. No es modo de tratar a un vecino.",
+   "rd": "띠에네 라쏜. 노 에스 모도 데 뜨라따르 아 운 베씨노.",
+   "ko": "맞는 말이에요. 이웃한테 이러면 안 되죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "No quiero que resulte un problema entre nosotros.",
+   "rd": "노 끼에로 께 레술떼 운 쁘로블레마 엔뜨레 노소뜨로스.",
+   "ko": "이게 우리 사이에 문제가 되는 건 원치 않아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qué va. Somos humanos, hablando se entiende la gente.",
+   "rd": "께 바. 소모스 우마노스, 아블란도 세 엔띠엔데 라 헨떼.",
+   "ko": "무슨요. 우리도 사람인데, 말로 하면 다 통하죠.",
+   "note": "",
+   "tags": [
+    "expr:hablando se entiende la gente"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. ¿Podría fumar en la otra ventana?",
+   "rd": "그라씨아스. 뽀드리아 푸마르 엔 라 오뜨라 벤따나?",
+   "ko": "감사합니다. 다른 쪽 창에서 피워 주실 수 있을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Mejor aún: lo dejo. El médico me lo manda desde hace años.",
+   "rd": "메호르 아운: 로 데호. 엘 메디꼬 메 로 만다 데스데 아쎄 아뇨스.",
+   "ko": "더 좋은 방법이 있어요. 끊을게요. 의사가 몇 년째 끊으라고 하거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿De verdad? No hacía falta tanto.",
+   "rd": "데 베르다드? 노 아씨아 팔따 딴또.",
+   "ko": "정말요? 그렇게까지는 안 하셔도 되는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Sí hacía. Me faltaba alguien que me lo pidiera con educación.",
+   "rd": "시 아씨아. 메 팔따바 알기엔 께 메 로 삐디에라 꼰 에두까씨온.",
+   "ko": "해야 했어요. 이렇게 정중하게 부탁하는 사람이 없었을 뿐이죠.",
+   "note": "",
+   "tags": [
+    "expr:me faltaba"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

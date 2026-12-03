@@ -1,0 +1,220 @@
+{
+ "id": "l3_shop_04",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "집주인에게 고장 알리기",
+ "emoji": "🛍️",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Casero"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "le llamo por",
+  "es un infierno",
+  "está de baja",
+  "le paso la factura",
+  "se lo aseguro",
+  "perdone las molestias"
+ ],
+ "expr_notes": [
+  {
+   "es": "le llamo por",
+   "def": "llamo para hablar de",
+   "ko": "~ 때문에 전화드려요"
+  },
+  {
+   "es": "es un infierno",
+   "def": "es horrible",
+   "ko": "지옥이에요"
+  },
+  {
+   "es": "está de baja",
+   "def": "no trabaja porque está enfermo",
+   "ko": "병가 중이에요"
+  },
+  {
+   "es": "le paso la factura",
+   "def": "le doy el papel para que pague usted",
+   "ko": "청구서를 드릴게요"
+  },
+  {
+   "es": "se lo aseguro",
+   "def": "puede estar seguro",
+   "ko": "장담합니다"
+  },
+  {
+   "es": "perdone las molestias",
+   "def": "siento el problema",
+   "ko": "불편을 드려 죄송해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenas tardes. Le llamo por un problema en el piso.",
+   "rd": "부에나스 따르데스. 레 야모 뽀르 운 쁘로블레마 엔 엘 삐소.",
+   "ko": "안녕하세요. 집에 문제가 있어서 전화드렸어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dígame. ¿Otra vez la puerta?",
+   "rd": "디가메. 오뜨라 베쓰 라 뿌에르따?",
+   "ko": "말씀하세요. 또 문인가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No, ahora es el agua caliente. Lleva tres días sin funcionar.",
+   "rd": "노, 아오라 에스 엘 아구아 깔리엔떼. 예바 뜨레스 디아스 신 푼씨오나르.",
+   "ko": "아뇨, 이번엔 온수예요. 사흘째 안 나와요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Huy. ¿Ha mirado si la máquina tiene la luz verde?",
+   "rd": "우이. 아 미라도 시 라 마끼나 띠에네 라 루쓰 베르데?",
+   "ko": "어이쿠. 보일러에 초록 불이 들어와 있는지 보셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Está en rojo. Y hace un ruido de mil demonios.",
+   "rd": "에스따 엔 로호. 이 아쎄 운 루이도 데 밀 데모니오스.",
+   "ko": "빨간 불이에요. 그리고 소리가 엄청 요란해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eso no es buena señal. Le mando a alguien el lunes.",
+   "rd": "에소 노 에스 부에나 세냘. 레 만도 아 알기엔 엘 루네스.",
+   "ko": "좋은 신호는 아니네요. 월요일에 사람을 보낼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿El lunes? Hoy es martes. Ducharse con agua fría es un infierno.",
+   "rd": "엘 루네스? 오이 에스 마르떼스. 두차르세 꼰 아구아 프리아 에스 운 인피에르노.",
+   "ko": "월요일요? 오늘이 화요일인데요. 찬물로 씻는 건 지옥이에요.",
+   "note": "",
+   "tags": [
+    "expr:es un infierno"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya, pero el técnico está de baja. No hay otro.",
+   "rd": "야, 뻬로 엘 떼끄니꼬 에스따 데 바하. 노 아이 오뜨로.",
+   "ko": "그렇긴 한데 기사가 병가 중이에요. 다른 사람이 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Entonces busco yo a uno y le paso la factura. ¿Le parece?",
+   "rd": "엔똔쎄스 부스꼬 요 아 우노 이 레 빠소 라 파끄뚜라. 레 빠레쎄?",
+   "ko": "그럼 제가 한 명 찾아서 청구서를 드릴게요. 괜찮으세요?",
+   "note": "",
+   "tags": [
+    "expr:le paso la factura"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Menudo carácter. Bueno, de acuerdo. Pero que no sea caro.",
+   "rd": "메누도 까라끄떼르. 부에노, 데 아꾸에르도. 뻬로 께 노 세아 까로.",
+   "ko": "성격 한번 대단하시네. 뭐, 좋아요. 대신 비싼 데는 말고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "El más barato que encuentre. Se lo aseguro.",
+   "rd": "엘 마스 바라또 께 엔꾸엔뜨레. 세 로 아세구로.",
+   "ko": "찾을 수 있는 가장 싼 곳으로요. 장담합니다.",
+   "note": "",
+   "tags": [
+    "expr:se lo aseguro"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Vale. Y perdone las molestias. Es usted el mejor inquilino que tengo.",
+   "rd": "발레. 이 뻬르도네 라스 몰레스띠아스. 에스 우스떼드 엘 메호르 인낄리노 께 뗀고.",
+   "ko": "좋아요. 불편을 드려 죄송해요. 세입자 중에 제일 좋은 분이세요.",
+   "tl_f": "Vale. Y perdone las molestias. Es usted la mejor inquilina que tengo.",
+   "rd_f": "발레. 이 뻬르도네 라스 몰레스띠아스. 에스 우스떼드 라 메호르 인낄리나 께 뗀고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Gracias. El mejor y el más limpio, cuando haya agua.",
+   "rd": "그라씨아스. 엘 메호르 이 엘 마스 림삐오, 꾸안도 아야 아구아.",
+   "ko": "고맙습니다. 물만 나오면 제일 좋고 제일 깨끗한 세입자죠.",
+   "tl_f": "Gracias. La mejor y la más limpia, cuando haya agua.",
+   "rd_f": "그라씨아스. 라 메호르 이 라 마스 림삐아, 꾸안도 아야 아구아.",
+   "note": "",
+   "tags": [
+    "expr:el más limpio"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

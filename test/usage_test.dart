@@ -18,10 +18,10 @@ void main() {
     final tier = {for (final p in (j['pages'] as List).cast<Map<String, dynamic>>()) p['page'] as String: p['tier']};
     expect(tier.length, (j['pages'] as List).length);
     expect(tier.keys.every(RegExp(r'^[\w./:#-]{1,120}$').hasMatch), isTrue);
-    expect(tier['r0_love_a1'], 'free');
-    expect(tier['r2_s01_love'], 'free'); // 2단계 앞 다섯 편은 무료(2026-12-03)
+    expect(tier['l1_meet_01'], 'free');
+    expect(tier['l2_meet_01'], 'free'); // 2단계 앞 다섯 편은 무료(2026-12-03)
     expect(tier['r2_s10_love'], 'pro');
-    expect((j['pages'] as List).where((p) => p['tier'] == 'free' && RegExp(r'^r\d_').hasMatch(p['page'] as String)).length, 30);
+    expect((j['pages'] as List).where((p) => p['tier'] == 'free' && RegExp(r'^[rl]\d_').hasMatch(p['page'] as String)).length, 38);
     expect(tier['sense/L5-talk'], 'free');
     expect(tier['sense/L6-talk'], 'pro');
     expect(tier['l0/day1'], 'free');

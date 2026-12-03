@@ -1,0 +1,167 @@
+{
+ "id": "l1_friends_09",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "문 앞에 두고 온 것",
+ "emoji": "🤝",
+ "scene": "낮, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "sigues en casa",
+  "es verdad",
+  "tampoco",
+  "vuelve a casa"
+ ],
+ "expr_notes": [
+  {
+   "es": "sigues en casa",
+   "def": "todavía estás en casa",
+   "ko": "아직 집이야?"
+  },
+  {
+   "es": "es verdad",
+   "def": "tienes razón",
+   "ko": "맞다"
+  },
+  {
+   "es": "tampoco",
+   "def": "aquí también no",
+   "ko": "거기도 아니야"
+  },
+  {
+   "es": "vuelve a casa",
+   "def": "ven otra vez a casa",
+   "ko": "집으로 돌아와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿sigues por casa?",
+   "rd": "{name}, 시게스 뽀르 까사?",
+   "ko": "{name}, 아직 집이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Me voy luego. ¿Qué pasa?",
+   "rd": "시. 메 보이 루에고. 께 빠사?",
+   "ko": "응. 좀 있다 나가. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mira sobre la mesa. ¿Ves mi móvil?",
+   "rd": "미라 소브레 라 메사. 베스 미 모빌?",
+   "ko": "탁자 위 좀 봐. 내 핸드폰 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diego, me estás llamando con tu móvil.",
+   "rd": "디에고, 메 에스따스 야만도 꼰 뚜 모빌.",
+   "ko": "디에고. 너 지금 네 핸드폰으로 전화하고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ah, es verdad. Entonces, ¿y las llaves?",
+   "rd": "아, 에스 베르다드. 엔똔쎄스, 이 라스 야베스?",
+   "ko": "아… 맞다. 그럼 열쇠.",
+   "note": "",
+   "tags": [
+    "expr:es verdad"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "A ver... No, no veo nada aquí.",
+   "rd": "아 베르... 노, 노 베오 나다 아끼.",
+   "ko": "어디 보자… 아니. 여긴 아무것도 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y en la entrada? ¿Ahí, entre los zapatos?",
+   "rd": "이 엔 라 엔뜨라다? 아이, 엔뜨레 로스 싸빠또스?",
+   "ko": "현관은? 신발 사이는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No están. ¿Dónde las pones siempre?",
+   "rd": "노 에스딴. 돈데 라스 뽀네스 시엠쁘레?",
+   "ko": "거기도 없어. 맨날 어디에 두는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "En la mano. Las llevo en la mano.",
+   "rd": "엔 라 마노. 라스 예보 엔 라 마노.",
+   "ko": "손에. 나 지금 손에 들고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vuelve a casa a dormir, anda.",
+   "rd": "부엘베 아 까사 아 도르미르, 안다.",
+   "ko": "집에 돌아와서 잠이나 자, 좀.",
+   "note": "",
+   "tags": [
+    "expr:vuelve a casa"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

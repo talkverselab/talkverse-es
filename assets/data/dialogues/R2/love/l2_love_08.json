@@ -1,0 +1,215 @@
+{
+ "id": "l2_love_08",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "전 애인 이야기",
+ "emoji": "💘",
+ "scene": "밤, 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "ya me lo imaginaba",
+  "lo dejasteis",
+  "qué rabia me da",
+  "no seas así",
+  "lo que tú digas"
+ ],
+ "expr_notes": [
+  {
+   "es": "ya me lo imaginaba",
+   "def": "lo pensaba antes de que lo dijeras",
+   "ko": "그럴 줄 알았어"
+  },
+  {
+   "es": "lo dejasteis",
+   "def": "ya no sois novios",
+   "ko": "헤어졌어"
+  },
+  {
+   "es": "qué rabia me da",
+   "def": "me enfada mucho",
+   "ko": "엄청 열받아"
+  },
+  {
+   "es": "no seas así",
+   "def": "no te pongas de esa manera",
+   "ko": "그러지 마"
+  },
+  {
+   "es": "lo que tú digas",
+   "def": "hago lo que tú quieres",
+   "ko": "네가 하자는 대로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Quién era la chica que te saludó antes?",
+   "rd": "끼엔 에라 라 치까 께 떼 살루도 안떼스?",
+   "ko": "아까 너한테 인사한 여자 누구야?",
+   "tl_f": "¿Quién era el chico que te saludó antes?",
+   "rd_f": "끼엔 에라 엘 치꼬 께 떼 살루도 안떼스?",
+   "ko_f": "아까 너한테 인사한 남자 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Un amigo de hace años.",
+   "rd": "운 아미고 데 아쎄 아뇨스.",
+   "ko": "몇 년 된 친구야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Un amigo? Te ha dado dos besos muy largos.",
+   "rd": "운 아미고? 떼 아 다도 도스 베소스 무이 라르고스.",
+   "ko": "친구? 볼 인사가 아주 길던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale. Fue mi novia. Hace mucho.",
+   "rd": "발레. 푸에 미 노비아. 아쎄 무초.",
+   "ko": "그래. 여자친구였어. 오래전에.",
+   "tl_f": "Vale. Fue mi novio. Hace mucho.",
+   "rd_f": "발레. 푸에 미 노비오. 아쎄 무초.",
+   "ko_f": "그래. 남자친구였어. 오래전에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya me lo imaginaba. ¿Y por qué lo dejasteis?",
+   "rd": "야 메 로 이마히나바. 이 뽀르 께 로 데하스떼이스?",
+   "ko": "그럴 줄 알았어. 왜 헤어졌어?",
+   "note": "",
+   "tags": [
+    "expr:ya me lo imaginaba"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ella quería irse a otro país. Yo no.",
+   "rd": "에야 께리아 이르세 아 오뜨로 빠이스. 요 노.",
+   "ko": "걔는 다른 나라로 가고 싶어 했어. 난 아니었고.",
+   "tl_f": "Él quería irse a otro país. Yo no.",
+   "rd_f": "엘 께리아 이르세 아 오뜨로 빠이스. 요 노.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y todavía piensas en ella?",
+   "rd": "이 또다비아 삐엔사스 엔 에야?",
+   "ko": "아직도 걔 생각해?",
+   "tl_f": "¿Y todavía piensas en él?",
+   "rd_f": "이 또다비아 삐엔사스 엔 엘?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "A veces. Como en una canción vieja.",
+   "rd": "아 베쎄스. 꼬모 엔 우나 깐씨온 비에하.",
+   "ko": "가끔. 옛날 노래처럼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué bonito. Y qué rabia me da.",
+   "rd": "께 보니또. 이 께 라비아 메 다.",
+   "ko": "예쁜 말이네. 그리고 엄청 열받네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "No seas así. Ahora estoy contigo.",
+   "rd": "노 세아스 아시. 아오라 에스또이 꼰띠고.",
+   "ko": "그러지 마. 지금은 너랑 있잖아.",
+   "note": "",
+   "tags": [
+    "expr:no seas así"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Demuéstralo. Invítame a otra copa.",
+   "rd": "데무에스뜨랄로. 인비따메 아 오뜨라 꼬빠.",
+   "ko": "증명해 봐. 한 잔 더 사.",
+   "note": "",
+   "tags": [
+    "expr:invítame a"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lo que tú digas.",
+   "rd": "로 께 뚜 디가스.",
+   "ko": "네가 하자는 대로.",
+   "note": "",
+   "tags": [
+    "expr:lo que tú digas"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "l3_work_02",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "사무실 간식 도둑 찾기",
+ "emoji": "💼",
+ "scene": "낮, 회사 탕비실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "a mí no me mires",
+  "la cuestión es",
+  "no me lo esperaba",
+  "que conste",
+  "disfrutas igual",
+  "caso resuelto"
+ ],
+ "expr_notes": [
+  {
+   "es": "a mí no me mires",
+   "def": "yo no he sido",
+   "ko": "날 보지 마"
+  },
+  {
+   "es": "la cuestión es",
+   "def": "lo importante es saber",
+   "ko": "문제는 ~야"
+  },
+  {
+   "es": "no me lo esperaba",
+   "def": "es una sorpresa para mí",
+   "ko": "예상 못 했어"
+  },
+  {
+   "es": "que conste",
+   "def": "quiero que quede claro",
+   "ko": "분명히 말해 두는데"
+  },
+  {
+   "es": "disfrutas igual",
+   "def": "te lo pasas bien también",
+   "ko": "똑같이 즐기네"
+  },
+  {
+   "es": "caso resuelto",
+   "def": "ya sabemos la respuesta",
+   "ko": "사건 해결"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Alguien se ha comido mi tarta. Y pienso averiguar quién ha sido.",
+   "rd": "알기엔 세 아 꼬미도 미 따르따. 이 삐엔소 아베리구아르 끼엔 아 시도.",
+   "ko": "누가 내 케이크를 먹었어. 누군지 꼭 알아낼 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Otra vez? Es el tercer crimen de la semana.",
+   "rd": "오뜨라 베쓰? 에스 엘 떼르쎄르 끄리멘 데 라 세마나.",
+   "ko": "또? 이번 주 들어 세 번째 범죄네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tengo una lista. El culpable está en esta oficina.",
+   "rd": "뗀고 우나 리스따. 엘 꿀빠블레 에스따 엔 에스따 오피씨나.",
+   "ko": "명단이 있어. 범인은 이 사무실 안에 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "A mí no me mires. Soy inocente. No me gusta lo dulce.",
+   "rd": "아 미 노 메 미레스. 소이 이노쎈떼. 노 메 구스따 로 둘쎄.",
+   "ko": "날 보지 마. 난 결백해. 단 거 안 좋아해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso es falso. Te vi con un helado el lunes.",
+   "rd": "에소 에스 팔소. 떼 비 꼰 운 엘라도 엘 루네스.",
+   "ko": "그건 거짓말이야. 월요일에 아이스크림 먹는 거 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale, pero la tarta no. ¿Cuál sería mi motivo?",
+   "rd": "발레, 뻬로 라 따르따 노. 꾸알 세리아 미 모띠보?",
+   "ko": "그래, 근데 케이크는 아니야. 내 동기가 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "El hambre. La cuestión es quién estuvo aquí entre las dos y las tres.",
+   "rd": "엘 암브레. 라 꾸에스띠온 에스 끼엔 에스뚜보 아끼 엔뜨레 라스 도스 이 라스 뜨레스.",
+   "ko": "배고픔. 문제는 두 시에서 세 시 사이에 누가 여기 있었느냐야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "El jefe. Lo vi salir con algo en la mano.",
+   "rd": "엘 헤페. 로 비 살리르 꼰 알고 엔 라 마노.",
+   "ko": "팀장님. 손에 뭘 들고 나가는 걸 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿El jefe? No me lo esperaba. Tiene una mente fría.",
+   "rd": "엘 헤페? 노 메 로 에스뻬라바. 띠에네 우나 멘떼 프리아.",
+   "ko": "팀장님? 예상 못 했는데. 냉철한 분이시네.",
+   "note": "",
+   "tags": [
+    "expr:no me lo esperaba"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y qué vas a hacer? No puedes pedir justicia al jefe.",
+   "rd": "이 께 바스 아 아쎄르? 노 뿌에데스 뻬디르 후스띠씨아 알 헤페.",
+   "ko": "어쩔 건데? 팀장님한테 정의를 요구할 순 없잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Lo voy a vigilar. Mañana dejo otra tarta. Con mucha sal.",
+   "rd": "로 보이 아 비힐라르. 마냐나 데호 오뜨라 따르따. 꼰 무차 살.",
+   "ko": "지켜볼 거야. 내일 케이크를 하나 더 둘 거야. 소금 잔뜩 넣어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eres terrible. Estoy dispuesto a ayudarte, que conste.",
+   "rd": "에레스 떼리블레. 에스또이 디스뿌에스또 아 아유다르떼, 께 꼰스떼.",
+   "ko": "넌 무서운 애야. 난 기꺼이 도울게, 분명히 말해 두는데.",
+   "tl_f": "Eres terrible. Estoy dispuesta a ayudarte, que conste.",
+   "rd_f": "에레스 떼리블레. 에스또이 디스뿌에스따 아 아유다르떼, 께 꼰스떼.",
+   "note": "",
+   "tags": [
+    "expr:que conste"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Lo sabía. Tú no eres la víctima, pero disfrutas igual.",
+   "rd": "로 사비아. 뚜 노 에레스 라 비끄띠마, 뻬로 디스프루따스 이구알.",
+   "ko": "그럴 줄 알았어. 넌 피해자도 아니면서 똑같이 즐기는구나.",
+   "note": "",
+   "tags": [
+    "expr:disfrutas igual"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Caso resuelto. O casi.",
+   "rd": "까소 레수엘또. 오 까시.",
+   "ko": "사건 해결. 뭐, 거의.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "l1_taste_01",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "산이냐 바다냐",
+ "emoji": "🎵",
+ "scene": "저녁, 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "no hay nada",
+  "me encanta",
+  "por eso",
+  "me quedo con"
+ ],
+ "expr_notes": [
+  {
+   "es": "no hay nada",
+   "def": "no hay ninguna cosa",
+   "ko": "아무것도 없어"
+  },
+  {
+   "es": "me encanta",
+   "def": "me gusta mucho",
+   "ko": "너무 좋아"
+  },
+  {
+   "es": "por eso",
+   "def": "esa es la razón",
+   "ko": "그래서, 그러니까"
+  },
+  {
+   "es": "me quedo con",
+   "def": "prefiero, tomo esto",
+   "ko": "~로 할래"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Dónde vamos este año?",
+   "rd": "돈데 바모스 에스떼 아뇨?",
+   "ko": "올해는 어디 가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yo quiero ir al mar.",
+   "rd": "요 끼에로 이르 알 마르.",
+   "ko": "난 바다 가고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Al mar? Hay mucha gente.",
+   "rd": "알 마르? 아이 무차 헨떼.",
+   "ko": "바다? 사람 너무 많아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y tú qué quieres?",
+   "rd": "이 뚜 께 끼에레스?",
+   "ko": "그럼 넌 뭐가 좋은데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La montaña. No hay nadie.",
+   "rd": "라 몬따냐. 노 아이 나디에.",
+   "ko": "산. 아무도 없잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Claro. Porque no hay nada.",
+   "rd": "끌라로. 뽀르께 노 아이 나다.",
+   "ko": "그렇지. 아무것도 없으니까.",
+   "note": "",
+   "tags": [
+    "expr:no hay nada"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Hay silencio. Me encanta.",
+   "rd": "아이 실렌씨오. 메 엔깐따.",
+   "ko": "고요하잖아. 난 그게 너무 좋아.",
+   "note": "",
+   "tags": [
+    "expr:me encanta"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tú hablas todo el día, Diego.",
+   "rd": "뚜 아블라스 또도 엘 디아, 디에고.",
+   "ko": "넌 하루 종일 떠들잖아, 디에고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Por eso. Allí solo me oyes tú.",
+   "rd": "뽀르 에소. 아이 솔로 메 오예스 뚜.",
+   "ko": "그러니까. 거기선 너만 내 말을 듣지.",
+   "note": "",
+   "tags": [
+    "expr:por eso"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Me quedo con el mar.",
+   "rd": "발레. 메 께도 꼰 엘 마르.",
+   "ko": "됐어. 난 바다로 할래.",
+   "note": "",
+   "tags": [
+    "expr:me quedo con"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

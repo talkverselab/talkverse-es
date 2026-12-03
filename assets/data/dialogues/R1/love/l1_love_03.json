@@ -1,0 +1,182 @@
+{
+ "id": "l1_love_03",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "또 늦은 상대",
+ "emoji": "💘",
+ "scene": "저녁, 영화관 앞에서 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "ya voy",
+  "te lo juro",
+  "te veo",
+  "date la vuelta"
+ ],
+ "expr_notes": [
+  {
+   "es": "ya voy",
+   "def": "estoy en camino, llego pronto",
+   "ko": "지금 가, 가고 있어"
+  },
+  {
+   "es": "te lo juro",
+   "def": "de verdad, es verdad",
+   "ko": "맹세해, 진짜야"
+  },
+  {
+   "es": "te veo",
+   "def": "puedo verte",
+   "ko": "너 보여"
+  },
+  {
+   "es": "date la vuelta",
+   "def": "mira para el otro lado",
+   "ko": "뒤돌아봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Dónde estás? Ya es tarde.",
+   "rd": "돈데 에스따스? 야 에스 따르데.",
+   "ko": "어디야? 벌써 늦었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ya voy. Cinco minutos.",
+   "rd": "야 보이. 씬꼬 미누또스.",
+   "ko": "가고 있어. 5분만.",
+   "note": "",
+   "tags": [
+    "expr:ya voy"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Siempre dices cinco minutos.",
+   "rd": "시엠쁘레 디쎄스 씬꼬 미누또스.",
+   "ko": "맨날 5분이래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Hoy es verdad. Te lo juro.",
+   "rd": "오이 에스 베르다드. 떼 로 후로.",
+   "ko": "오늘은 진짜야. 맹세해.",
+   "note": "",
+   "tags": [
+    "expr:te lo juro"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. Te espero aquí.",
+   "rd": "발레. 떼 에스뻬로 아끼.",
+   "ko": "알았어. 여기서 기다릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Oye… ¿estás solo?",
+   "rd": "오예… 에스따스 솔로?",
+   "ko": "저기… 혼자 있어?",
+   "tl_f": "Oye… ¿estás sola?",
+   "rd_f": "오예… 에스따스 솔라?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Claro. ¿Por qué?",
+   "rd": "끌라로. 뽀르 께?",
+   "ko": "당연하지. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Porque te veo. Estoy aquí.",
+   "rd": "뽀르께 떼 베오. 에스또이 아끼.",
+   "ko": "너 보여서. 나 여기 있어.",
+   "note": "",
+   "tags": [
+    "expr:te veo"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Qué? ¿Dónde? No te veo.",
+   "rd": "께? 돈데? 노 떼 베오.",
+   "ko": "뭐? 어디? 안 보이는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Date la vuelta, tonto.",
+   "rd": "다떼 라 부엘따, 똔또.",
+   "ko": "뒤돌아봐, 바보야.",
+   "tl_f": "Date la vuelta, tonta.",
+   "rd_f": "다떼 라 부엘따, 똔따.",
+   "note": "",
+   "tags": [
+    "expr:date la vuelta"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

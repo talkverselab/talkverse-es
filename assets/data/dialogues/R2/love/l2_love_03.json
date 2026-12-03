@@ -1,0 +1,213 @@
+{
+ "id": "l2_love_03",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "처음으로 다툰 날",
+ "emoji": "💘",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "perdóname",
+  "por lo menos",
+  "tienes razón",
+  "eso espero",
+  "pasa"
+ ],
+ "expr_notes": [
+  {
+   "es": "perdóname",
+   "def": "te pido perdón",
+   "ko": "용서해 줘"
+  },
+  {
+   "es": "por lo menos",
+   "def": "como mínimo",
+   "ko": "적어도"
+  },
+  {
+   "es": "tienes razón",
+   "def": "lo que dices es verdad",
+   "ko": "네 말이 맞아"
+  },
+  {
+   "es": "eso espero",
+   "def": "quiero que sea así",
+   "ko": "그러길 바라"
+  },
+  {
+   "es": "pasa",
+   "def": "entra en casa",
+   "ko": "들어와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Sigues enfadada conmigo?",
+   "rd": "시게스 엔파다다 꼰미고?",
+   "ko": "아직도 나한테 화났어?",
+   "tl_f": "¿Sigues enfadado conmigo?",
+   "rd_f": "시게스 엔파다도 꼰미고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No estoy enfadada. Estoy triste, que es peor.",
+   "rd": "노 에스또이 엔파다다. 에스또이 뜨리스떼, 께 에스 뻬오르.",
+   "ko": "화난 거 아니야. 슬픈 거야, 그게 더 나쁘지.",
+   "tl_f": "No estoy enfadado. Estoy triste, que es peor.",
+   "rd_f": "노 에스또이 엔파다도. 에스또이 뜨리스떼, 께 에스 뻬오르.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Perdóname. Fue culpa mía.",
+   "rd": "뻬르도나메. 푸에 꿀빠 미아.",
+   "ko": "용서해 줘. 내 잘못이었어.",
+   "note": "",
+   "tags": [
+    "expr:perdóname"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Sabes por qué estoy triste, por lo menos?",
+   "rd": "사베스 뽀르 께 에스또이 뜨리스떼, 뽀르 로 메노스?",
+   "ko": "내가 왜 슬픈지는 알아, 적어도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Porque no contesté a tus mensajes.",
+   "rd": "뽀르께 노 꼰떼스떼 아 뚜스 멘사헤스.",
+   "ko": "네 메시지에 답을 안 해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "No. Porque ni siquiera me avisaste.",
+   "rd": "노. 뽀르께 니 시끼에라 메 아비사스떼.",
+   "ko": "아니. 미리 말조차 안 해서야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tienes razón. Tenía que avisarte.",
+   "rd": "띠에네스 라쏜. 떼니아 께 아비사르떼.",
+   "ko": "네 말이 맞아. 미리 말했어야 했어.",
+   "note": "",
+   "tags": [
+    "expr:tienes razón"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Yo te esperé una hora, como una tonta.",
+   "rd": "요 떼 에스뻬레 우나 오라, 꼬모 우나 똔따.",
+   "ko": "난 바보처럼 한 시간을 기다렸어.",
+   "tl_f": "Yo te esperé una hora, como un tonto.",
+   "rd_f": "요 떼 에스뻬레 우나 오라, 꼬모 운 똔또.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Lo sé. No va a pasar otra vez, te lo aseguro.",
+   "rd": "로 세. 노 바 아 빠사르 오뜨라 베쓰, 떼 로 아세구로.",
+   "ko": "알아. 다시는 안 그럴게, 장담해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Eso espero. ¿Y dónde estabas?",
+   "rd": "에소 에스뻬로. 이 돈데 에스따바스?",
+   "ko": "그러길 바라. 근데 어디 있었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Buscando esto. Abre la puerta, anda.",
+   "rd": "부스깐도 에스또. 아브레 라 뿌에르따, 안다.",
+   "ko": "이거 찾고 있었어. 문 좀 열어 봐.",
+   "note": "",
+   "tags": [
+    "expr:abre"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Flores? Qué tonto eres… Pasa.",
+   "rd": "플로레스? 께 똔또 에레스… 빠사.",
+   "ko": "꽃? 진짜 바보다… 들어와.",
+   "tl_f": "¿Flores? Qué tonta eres… Pasa.",
+   "rd_f": "플로레스? 께 똔따 에레스… 빠사.",
+   "note": "",
+   "tags": [
+    "expr:pasa"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

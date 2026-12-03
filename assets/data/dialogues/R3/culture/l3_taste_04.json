@@ -1,0 +1,225 @@
+{
+ "id": "l3_taste_04",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "벼룩시장에서 낡은 라디오",
+ "emoji": "🎵",
+ "scene": "일요일 아침, 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vendedora"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "que en paz descanse",
+  "cuánto pide por ella",
+  "me parece mucho",
+  "es mi última oferta",
+  "me la llevo",
+  "sin coste"
+ ],
+ "expr_notes": [
+  {
+   "es": "que en paz descanse",
+   "def": "lo dices de alguien que ha muerto, con cariño",
+   "ko": "고이 잠드소서(돌아가신 분)"
+  },
+  {
+   "es": "cuánto pide por ella",
+   "def": "¿qué precio tiene?",
+   "ko": "얼마에 파세요?"
+  },
+  {
+   "es": "me parece mucho",
+   "def": "creo que es caro",
+   "ko": "좀 비싼 것 같아요"
+  },
+  {
+   "es": "es mi última oferta",
+   "def": "no voy a pagar más",
+   "ko": "마지막 제안이에요"
+  },
+  {
+   "es": "me la llevo",
+   "def": "la compro",
+   "ko": "가져갈게요"
+  },
+  {
+   "es": "sin coste",
+   "def": "gratis",
+   "ko": "공짜로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. ¿Esa radio antigua funciona?",
+   "rd": "부에노스 디아스. 에사 라디오 안띠구아 푼씨오나?",
+   "ko": "안녕하세요. 저 오래된 라디오 작동해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Como el primer día. Era de mi abuelo, que en paz descanse.",
+   "rd": "꼬모 엘 쁘리메르 디아. 에라 데 미 아부엘로, 께 엔 빠쓰 데스깐세.",
+   "ko": "처음 산 날 그대로예요. 돌아가신 우리 할아버지 거였어요.",
+   "note": "",
+   "tags": [
+    "expr:que en paz descanse"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es preciosa. ¿Cuánto pide por ella?",
+   "rd": "에스 쁘레씨오사. 꾸안또 삐데 뽀르 에야?",
+   "ko": "정말 예쁘네요. 얼마에 파세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sesenta euros. Es una pieza con mucha historia.",
+   "rd": "세센따 에우로스. 에스 우나 삐에싸 꼰 무차 이스또리아.",
+   "ko": "60유로요. 사연이 많은 물건이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sesenta me parece mucho. Tiene un golpe en este lado.",
+   "rd": "세센따 메 빠레쎄 무초. 띠에네 운 골뻬 엔 에스떼 라도.",
+   "ko": "60은 좀 비싼 것 같아요. 이쪽에 찍힌 자국이 있네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ese golpe es de cuando mi abuelo oyó ganar a su equipo.",
+   "rd": "에세 골뻬 에스 데 꾸안도 미 아부엘로 오요 가나르 아 수 에끼뽀.",
+   "ko": "그 자국은 우리 할아버지가 응원하던 팀이 이긴 걸 들었을 때 생긴 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Buena historia. Pero el golpe sigue ahí. ¿Cuarenta?",
+   "rd": "부에나 이스또리아. 뻬로 엘 골뻬 시게 아이. 꾸아렌따?",
+   "ko": "좋은 얘기네요. 그래도 자국은 그대로잖아요. 40은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Por cuarenta te vendo la historia, pero no la radio.",
+   "rd": "뽀르 꾸아렌따 떼 벤도 라 이스또리아, 뻬로 노 라 라디오.",
+   "ko": "40이면 사연은 팔아도 라디오는 못 팔죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Cincuenta, y me la llevo ahora mismo. Es mi última oferta.",
+   "rd": "씬꾸엔따, 이 메 라 예보 아오라 미스모. 에스 미 울띠마 오페르따.",
+   "ko": "50이요, 그리고 지금 바로 가져갈게요. 이게 마지막 제안이에요.",
+   "note": "",
+   "tags": [
+    "expr:es mi última oferta"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cincuenta y cinco, y te regalo las pilas.",
+   "rd": "씬꾸엔따 이 씬꼬, 이 떼 레갈로 라스 삘라스.",
+   "ko": "55에 건전지를 그냥 줄게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hecho. ¿Puedo probarla antes de pagar?",
+   "rd": "에초. 뿌에도 쁘로바를라 안떼스 데 빠가르?",
+   "ko": "좋아요. 계산하기 전에 한번 틀어 봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Claro. Escucha… ¿Ves? Suena como una orquesta.",
+   "rd": "끌라로. 에스꾸차… 베스? 수에나 꼬모 우나 오르께스따.",
+   "ko": "그럼요. 들어 봐요… 봐요. 오케스트라 같은 소리가 나죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Solo se oye una emisora. Y en chino.",
+   "rd": "솔로 세 오예 우나 에미소라. 이 엔 치노.",
+   "ko": "방송이 하나밖에 안 잡혀요. 그것도 중국어로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mejor. Así aprendes otro idioma. Sin coste.",
+   "rd": "메호르. 아시 아쁘렌데스 오뜨로 이디오마. 신 꼬스떼.",
+   "ko": "더 좋죠. 다른 언어도 배우잖아요. 공짜로.",
+   "note": "",
+   "tags": [
+    "expr:sin coste"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

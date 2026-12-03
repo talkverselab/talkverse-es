@@ -1,0 +1,202 @@
+{
+ "id": "l2_work_01",
+ "free": true,
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "면접 보러 간 날",
+ "emoji": "💼",
+ "scene": "아침, 회사 로비",
+ "speakers": {
+  "A": "{name}",
+  "B": "Recepcionista"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "por si acaso",
+  "si quiere",
+  "dígame",
+  "menos mal",
+  "por cierto"
+ ],
+ "expr_notes": [
+  {
+   "es": "por si acaso",
+   "def": "porque nunca se sabe",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "si quiere",
+   "def": "si usted lo desea",
+   "ko": "원하시면"
+  },
+  {
+   "es": "dígame",
+   "def": "le escucho",
+   "ko": "말씀하세요"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué suerte",
+   "ko": "다행이다"
+  },
+  {
+   "es": "por cierto",
+   "def": "ahora que lo pienso",
+   "ko": "참, 그런데"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. Tengo una entrevista a las diez.",
+   "rd": "부에노스 디아스. 뗀고 우나 엔뜨레비스따 아 라스 디에쓰.",
+   "ko": "안녕하세요. 열 시에 면접이 있는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Buenos días. ¿Me dice su nombre, por favor?",
+   "rd": "부에노스 디아스. 메 디쎄 수 놈브레, 뽀르 파보르?",
+   "ko": "안녕하세요. 성함 말씀해 주시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "{name}. Vengo para el puesto de ayudante.",
+   "rd": "{name}. 벤고 빠라 엘 뿌에스또 데 아유단떼.",
+   "ko": "{name}입니다. 보조 자리 때문에 왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aquí está. Llega usted media hora antes.",
+   "rd": "아끼 에스따. 예가 우스떼드 메디아 오라 안떼스.",
+   "ko": "여기 있네요. 30분 일찍 오셨어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sí. Por si acaso. Estoy un poco nervioso.",
+   "rd": "시. 뽀르 시 아까소. 에스또이 운 뽀꼬 네르비오소.",
+   "ko": "네. 혹시 몰라서요. 조금 긴장돼서요.",
+   "tl_f": "Sí. Por si acaso. Estoy un poco nerviosa.",
+   "rd_f": "시. 뽀르 시 아까소. 에스또이 운 뽀꼬 네르비오사.",
+   "note": "",
+   "tags": [
+    "expr:por si acaso"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es normal. Siéntese ahí, si quiere.",
+   "rd": "에스 노르말. 시엔떼세 아이, 시 끼에레.",
+   "ko": "당연하죠. 원하시면 저기 앉으세요.",
+   "note": "",
+   "tags": [
+    "expr:si quiere"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Gracias. ¿Puedo preguntarle algo?",
+   "rd": "그라씨아스. 뿌에도 쁘레군따를레 알고?",
+   "ko": "감사합니다. 뭐 하나 여쭤봐도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Claro. Dígame.",
+   "rd": "끌라로. 디가메.",
+   "ko": "그럼요. 말씀하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "La directora… ¿es muy dura?",
+   "rd": "라 디레끄또라… 에스 무이 두라?",
+   "ko": "이사님이… 많이 엄하신가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Depende. Con la gente que llega tarde, sí.",
+   "rd": "데뻰데. 꼰 라 헨떼 께 예가 따르데, 시.",
+   "ko": "경우에 따라서요. 늦는 사람한테는 그래요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Menos mal. Entonces voy bien.",
+   "rd": "메노스 말. 엔똔쎄스 보이 비엔.",
+   "ko": "다행이네요. 그럼 전 잘하고 있네요.",
+   "note": "",
+   "tags": [
+    "expr:menos mal"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Muy bien. Por cierto, la directora soy yo.",
+   "rd": "무이 비엔. 뽀르 씨에르또, 라 디레끄또라 소이 요.",
+   "ko": "아주 잘하고 계세요. 참, 이사가 저예요.",
+   "note": "",
+   "tags": [
+    "expr:soy yo"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

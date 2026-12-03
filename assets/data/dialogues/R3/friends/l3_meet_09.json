@@ -1,0 +1,228 @@
+{
+ "id": "l3_meet_09",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "우체국에서 소포 보내기",
+ "emoji": "👋",
+ "scene": "아침, 우체국 창구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Empleado"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "qué lleva dentro",
+  "lo he mirado bien",
+  "queda un mes",
+  "por si acaso",
+  "ya lo verá",
+  "quería mandar"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué lleva dentro",
+   "def": "¿qué hay en el paquete?",
+   "ko": "안에 뭐가 들었죠?"
+  },
+  {
+   "es": "lo he mirado bien",
+   "def": "lo he comprobado con cuidado",
+   "ko": "잘 확인했어요"
+  },
+  {
+   "es": "queda un mes",
+   "def": "todavía falta un mes",
+   "ko": "한 달 남았어요"
+  },
+  {
+   "es": "por si acaso",
+   "def": "porque nunca se sabe",
+   "ko": "혹시 모르니"
+  },
+  {
+   "es": "ya lo verá",
+   "def": "estoy seguro de que será así",
+   "ko": "두고 보세요"
+  },
+  {
+   "es": "quería mandar",
+   "def": "me gustaría enviar",
+   "ko": "보내고 싶은데요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. Quería mandar este paquete a mi país.",
+   "rd": "부에노스 디아스. 께리아 만다르 에스떼 빠께떼 아 미 빠이스.",
+   "ko": "안녕하세요. 이 소포를 제 나라로 보내고 싶은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Muy bien. Póngalo aquí. ¿Qué lleva dentro?",
+   "rd": "무이 비엔. 뽄갈로 아끼. 께 예바 덴뜨로?",
+   "ko": "좋습니다. 여기 올려 주세요. 안에 뭐가 들었죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ropa, libros y unos dulces para mis padres.",
+   "rd": "로빠, 리브로스 이 우노스 둘쎄스 빠라 미스 빠드레스.",
+   "ko": "옷, 책, 그리고 부모님 드릴 과자 조금요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Los dulces, ¿llevan algo fresco? Leche, huevo…",
+   "rd": "로스 둘쎄스, 예반 알고 프레스꼬? 레체, 우에보…",
+   "ko": "과자에 신선 재료가 들어가나요? 우유, 달걀…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No, son de los que duran meses. Lo he mirado bien.",
+   "rd": "노, 손 데 로스 께 두란 메세스. 로 에 미라도 비엔.",
+   "ko": "아뇨, 몇 달씩 가는 거예요. 잘 확인했어요.",
+   "note": "",
+   "tags": [
+    "expr:lo he mirado bien"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Entonces pueden ir. Pesa dos kilos. ¿Normal o urgente?",
+   "rd": "엔똔쎄스 뿌에덴 이르. 뻬사 도스 낄로스. 노르말 오 우르헨떼?",
+   "ko": "그럼 보낼 수 있어요. 2킬로네요. 일반이요, 빠른우편이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Cuál es la diferencia de precio?",
+   "rd": "꾸알 에스 라 디페렌씨아 데 쁘레씨오?",
+   "ko": "가격 차이가 얼마나 나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Normal, veinte euros y tres semanas. Urgente, cuarenta euros y cinco días.",
+   "rd": "노르말, 베인떼 에우로스 이 뜨레스 세마나스. 우르헨떼, 꾸아렌따 에우로스 이 씬꼬 디아스.",
+   "ko": "일반은 20유로에 3주. 빠른우편은 40유로에 닷새요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Normal. Es el cumpleaños de mi madre, pero queda un mes.",
+   "rd": "노르말. 에스 엘 꿈쁠레아뇨스 데 미 마드레, 뻬로 께다 운 메스.",
+   "ko": "일반으로요. 엄마 생신인데 한 달 남았어요.",
+   "note": "",
+   "tags": [
+    "expr:queda un mes"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Buen hijo. Rellene esta nota con la dirección, en letras grandes.",
+   "rd": "부엔 이호. 레예네 에스따 노따 꼰 라 디레끄씨온, 엔 레뜨라스 그란데스.",
+   "ko": "효자네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+   "tl_f": "Buena hija. Rellene esta nota con la dirección, en letras grandes.",
+   "rd_f": "부에나 이하. 레예네 에스따 노따 꼰 라 디레끄씨온, 엔 레뜨라스 그란데스.",
+   "ko_f": "효녀네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En mi idioma o en español?",
+   "rd": "엔 미 이디오마 오 엔 에스빠뇰?",
+   "ko": "제 나라 말로요, 스페인어로요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "En los dos, por si acaso. Así no se pierde por el camino.",
+   "rd": "엔 로스 도스, 뽀르 시 아까소. 아시 노 세 삐에르데 뽀르 엘 까미노.",
+   "ko": "혹시 모르니 둘 다요. 그래야 가는 길에 안 잃어버려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Listo. Ojalá llegue entero.",
+   "rd": "리스또. 오할라 예게 엔떼로.",
+   "ko": "다 됐어요. 무사히 도착하면 좋겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Llegará. Y su madre va a llorar, ya lo verá.",
+   "rd": "예가라. 이 수 마드레 바 아 요라르, 야 로 베라.",
+   "ko": "도착할 거예요. 어머니가 우실걸요, 두고 보세요.",
+   "note": "",
+   "tags": [
+    "expr:ya lo verá"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

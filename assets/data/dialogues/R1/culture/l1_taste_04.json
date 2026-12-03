@@ -1,0 +1,170 @@
+{
+ "id": "l1_taste_04",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "운동 시작한 친구",
+ "emoji": "🎵",
+ "scene": "아침, 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "hago deporte",
+  "ya entiendo",
+  "no lo sé",
+  "poco a poco"
+ ],
+ "expr_notes": [
+  {
+   "es": "hago deporte",
+   "def": "corro, juego, muevo el cuerpo",
+   "ko": "운동해"
+  },
+  {
+   "es": "ya entiendo",
+   "def": "ahora lo sé",
+   "ko": "이제 알겠다"
+  },
+  {
+   "es": "no lo sé",
+   "def": "no tengo ni idea",
+   "ko": "몰라"
+  },
+  {
+   "es": "poco a poco",
+   "def": "sin correr, un poco cada día",
+   "ko": "조금씩, 천천히"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Javi? ¿Tú aquí a las siete?",
+   "rd": "하비? 뚜 아끼 아 라스 시에떼?",
+   "ko": "하비? 네가 일곱 시에 여길?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Desde hoy hago deporte.",
+   "rd": "시. 데스데 오이 아고 데뽀르떼.",
+   "ko": "응. 오늘부터 운동해.",
+   "note": "",
+   "tags": [
+    "expr:hago deporte"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Tú? ¿Por qué?",
+   "rd": "뚜? 뽀르 께?",
+   "ko": "네가? 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Por una chica. Viene aquí todos los días.",
+   "rd": "뽀르 우나 치까. 비에네 아끼 또도스 로스 디아스.",
+   "ko": "여자 때문에. 매일 여기 오거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ah, ya entiendo. ¿Y dónde está?",
+   "rd": "아, 야 엔띠엔도. 이 돈데 에스따?",
+   "ko": "아, 이제 알겠다. 그래서 어디 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "No lo sé. Hoy no viene.",
+   "rd": "노 로 세. 오이 노 비에네.",
+   "ko": "몰라. 오늘은 안 오네.",
+   "note": "",
+   "tags": [
+    "expr:no lo sé"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bueno, ¿corremos un poco?",
+   "rd": "부에노, 꼬레모스 운 뽀꼬?",
+   "ko": "그럼 좀 뛸까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Correr? No, no. Yo solo miro.",
+   "rd": "꼬레르? 노, 노. 요 솔로 미로.",
+   "ko": "뛰어? 아니, 아니. 난 보기만 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Eso no es deporte, Javi.",
+   "rd": "에소 노 에스 데뽀르떼, 하비.",
+   "ko": "그건 운동이 아니야, 하비.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Poco a poco. Mañana vengo otra vez.",
+   "rd": "뽀꼬 아 뽀꼬. 마냐나 벤고 오뜨라 베쓰.",
+   "ko": "천천히 하는 거지. 내일 또 올 거야.",
+   "note": "",
+   "tags": [
+    "expr:poco a poco"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

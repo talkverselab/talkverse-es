@@ -1,0 +1,215 @@
+{
+ "id": "l2_love_07",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "결혼식 하객으로",
+ "emoji": "💘",
+ "scene": "낮, 결혼식 피로연",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "qué guapa estás",
+  "las bodas son así",
+  "no te separes de mí",
+  "por nada",
+  "calla"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué guapa estás",
+   "def": "hoy estás muy bonita",
+   "ko": "오늘 진짜 예쁘다"
+  },
+  {
+   "es": "las bodas son así",
+   "def": "en todas las bodas pasa lo mismo",
+   "ko": "결혼식이 원래 그래"
+  },
+  {
+   "es": "no te separes de mí",
+   "def": "quédate a mi lado",
+   "ko": "나한테서 떨어지지 마"
+  },
+  {
+   "es": "por nada",
+   "def": "no hay ninguna razón",
+   "ko": "그냥"
+  },
+  {
+   "es": "calla",
+   "def": "no hables más",
+   "ko": "조용히 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Qué guapa estás. Ese vestido es precioso.",
+   "rd": "께 구아빠 에스따스. 에세 베스띠도 에스 쁘레씨오소.",
+   "ko": "진짜 예쁘다. 그 원피스 너무 예뻐.",
+   "tl_f": "Qué guapo estás. Ese traje es precioso.",
+   "rd_f": "께 구아뽀 에스따스. 에세 뜨라헤 에스 쁘레씨오소.",
+   "ko_f": "진짜 멋지다. 그 정장 너무 멋져.",
+   "note": "",
+   "tags": [
+    "expr:qué guapa estás"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Gracias. Tú tampoco estás mal con traje.",
+   "rd": "그라씨아스. 뚜 땀뽀꼬 에스따스 말 꼰 뜨라헤.",
+   "ko": "고마워. 너도 정장 입으니까 나쁘지 않네.",
+   "tl_f": "Gracias. Tú tampoco estás mal con vestido.",
+   "rd_f": "그라씨아스. 뚜 땀뽀꼬 에스따스 말 꼰 베스띠도.",
+   "ko_f": "고마워. 너도 원피스 입으니까 나쁘지 않네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me aprieta un poco. No puedo ni respirar.",
+   "rd": "메 아쁘리에따 운 뽀꼬. 노 뿌에도 니 레스삐라르.",
+   "ko": "좀 껴. 숨도 못 쉬겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aguanta. Las bodas son así.",
+   "rd": "아구안따. 라스 보다스 손 아시.",
+   "ko": "참아. 결혼식이 원래 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Conoces a mucha gente aquí?",
+   "rd": "꼬노쎄스 아 무차 헨떼 아끼?",
+   "ko": "여기 아는 사람 많아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "A casi nadie. Solo a la novia, del colegio.",
+   "rd": "아 까시 나디에. 솔로 아 라 노비아, 델 꼴레히오.",
+   "ko": "거의 없어. 신부만, 학교 때 친구야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Entonces no te separes de mí.",
+   "rd": "엔똔쎄스 노 떼 세빠레스 데 미.",
+   "ko": "그럼 나한테서 떨어지지 마.",
+   "note": "",
+   "tags": [
+    "expr:no te separes de mí"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Tranquilo. Oye, ¿tú has pensado en casarte?",
+   "rd": "뜨란낄로. 오예, 뚜 아스 뻰사도 엔 까사르떼?",
+   "ko": "걱정 마. 있잖아, 넌 결혼 생각해 봤어?",
+   "tl_f": "Tranquila. Oye, ¿tú has pensado en casarte?",
+   "rd_f": "뜨란낄라. 오예, 뚜 아스 뻰사도 엔 까사르떼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Yo? Alguna vez. ¿Por qué lo preguntas?",
+   "rd": "요? 알구나 베쓰. 뽀르 께 로 쁘레군따스?",
+   "ko": "나? 가끔. 왜 물어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Por nada. Curiosidad.",
+   "rd": "뽀르 나다. 꾸리오시다드.",
+   "ko": "그냥. 궁금해서.",
+   "note": "",
+   "tags": [
+    "expr:por nada"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Estás roja.",
+   "rd": "에스따스 로하.",
+   "ko": "얼굴 빨개졌어.",
+   "tl_f": "Estás rojo.",
+   "rd_f": "에스따스 로호.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Es el vino. Calla y baila conmigo.",
+   "rd": "에스 엘 비노. 까야 이 바일라 꼰미고.",
+   "ko": "와인 때문이야. 조용히 하고 나랑 춤이나 춰.",
+   "note": "",
+   "tags": [
+    "expr:calla"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "l3_meet_03",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "기차 옆자리 승객",
+ "emoji": "👋",
+ "scene": "낮, 기차 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Señora"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "más o menos",
+  "a mí también me pasa",
+  "muy especial",
+  "ya decía yo",
+  "hágame caso",
+  "se lo dije yo"
+ ],
+ "expr_notes": [
+  {
+   "es": "más o menos",
+   "def": "no exactamente, pero casi",
+   "ko": "~쯤"
+  },
+  {
+   "es": "a mí también me pasa",
+   "def": "yo tengo el mismo problema",
+   "ko": "저도 그래요"
+  },
+  {
+   "es": "muy especial",
+   "def": "no es como las otras",
+   "ko": "아주 특별한"
+  },
+  {
+   "es": "ya decía yo",
+   "def": "yo lo pensaba",
+   "ko": "내 그럴 줄 알았지"
+  },
+  {
+   "es": "hágame caso",
+   "def": "haga lo que le digo",
+   "ko": "내 말 들어요"
+  },
+  {
+   "es": "se lo dije yo",
+   "def": "fui yo quien habló",
+   "ko": "내가 말했어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Perdone, joven. ¿Este tren va directo o hay que cambiar?",
+   "rd": "뻬르도네, 호벤. 에스떼 뜨렌 바 디레끄또 오 아이 께 깜비아르?",
+   "ko": "저기, 젊은이. 이 기차는 직행인가요, 갈아타야 하나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Va directo, señora. Llegamos en dos horas, más o menos.",
+   "rd": "바 디레끄또, 세뇨라. 예가모스 엔 도스 오라스, 마스 오 메노스.",
+   "ko": "직행이에요, 할머니. 두 시간쯤 걸려요.",
+   "note": "",
+   "tags": [
+    "expr:más o menos"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Menos mal. La última vez me perdí en la estación.",
+   "rd": "메노스 말. 라 울띠마 베쓰 메 뻬르디 엔 라 에스따씨온.",
+   "ko": "다행이네. 지난번엔 역에서 길을 잃었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "A mí también me pasa. Las estaciones grandes son terribles.",
+   "rd": "아 미 땀비엔 메 빠사. 라스 에스따씨오네스 그란데스 손 떼리블레스.",
+   "ko": "저도 그래요. 큰 역은 정말 끔찍해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Y usted adónde va? ¿De vacaciones?",
+   "rd": "이 우스떼드 아돈데 바? 데 바까씨오네스?",
+   "ko": "그쪽은 어디 가요? 휴가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "A ver a una amiga. Hace meses que no nos vemos.",
+   "rd": "아 베르 아 우나 아미가. 아쎄 메세스 께 노 노스 베모스.",
+   "ko": "친구 보러요. 몇 달째 못 봤거든요.",
+   "tl_f": "A ver a un amigo. Hace meses que no nos vemos.",
+   "rd_f": "아 베르 아 운 아미고. 아쎄 메세스 께 노 노스 베모스.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Una amiga, ¿eh? Y lleva flores para una amiga.",
+   "rd": "우나 아미가, 에? 이 예바 플로레스 빠라 우나 아미가.",
+   "ko": "친구라, 응? 친구한테 줄 꽃을 들고 있고.",
+   "tl_f": "Un amigo, ¿eh? Y lleva flores para un amigo.",
+   "rd_f": "운 아미고, 에? 이 예바 플로레스 빠라 운 아미고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… es una amiga muy especial.",
+   "rd": "부에노… 에스 우나 아미가 무이 에스뻬씨알.",
+   "ko": "음… 아주 특별한 친구예요.",
+   "tl_f": "Bueno… es un amigo muy especial.",
+   "rd_f": "부에노… 에스 운 아미고 무이 에스뻬씨알.",
+   "note": "",
+   "tags": [
+    "expr:muy especial"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Ya decía yo. ¿Y ella lo sabe?",
+   "rd": "야 데씨아 요. 이 에야 로 사베?",
+   "ko": "내 그럴 줄 알았지. 그 아가씨는 알아요?",
+   "tl_f": "Ya decía yo. ¿Y él lo sabe?",
+   "rd_f": "야 데씨아 요. 이 엘 로 사베?",
+   "ko_f": "내 그럴 줄 알았지. 그 청년은 알아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Todavía no. Pensaba decírselo hoy. Si me atrevo.",
+   "rd": "또다비아 노. 뻰사바 데씨르셀로 오이. 시 메 아뜨레보.",
+   "ko": "아직요. 오늘 말하려고요. 용기가 나면요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hágame caso: dígaselo en la estación. Antes de pensar demasiado.",
+   "rd": "아가메 까소: 디가셀로 엔 라 에스따씨온. 안떼스 데 뻰사르 데마시아도.",
+   "ko": "내 말 들어요. 역에서 바로 말해요. 생각이 많아지기 전에.",
+   "note": "",
+   "tags": [
+    "expr:hágame caso"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Así se lo dijo su marido?",
+   "rd": "아시 세 로 디호 수 마리도?",
+   "ko": "할아버지가 그렇게 말씀하셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "No. Se lo dije yo a él. Cincuenta años ya.",
+   "rd": "노. 세 로 디헤 요 아 엘. 씬꾸엔따 아뇨스 야.",
+   "ko": "아니. 내가 그이한테 말했지. 벌써 50년이네.",
+   "note": "",
+   "tags": [
+    "expr:se lo dije yo"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

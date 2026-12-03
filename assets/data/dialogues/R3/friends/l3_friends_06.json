@@ -1,0 +1,216 @@
+{
+ "id": "l3_friends_06",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "대청소하는 날",
+ "emoji": "🤝",
+ "scene": "토요일 아침, 셰어하우스",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "da pena",
+  "lo reconozco",
+  "estamos en paz",
+  "no es justo",
+  "invito yo",
+  "hoy toca"
+ ],
+ "expr_notes": [
+  {
+   "es": "da pena",
+   "def": "está tan mal que pone triste",
+   "ko": "꼴이 말이 아니야"
+  },
+  {
+   "es": "lo reconozco",
+   "def": "es verdad, lo digo yo también",
+   "ko": "인정할게"
+  },
+  {
+   "es": "estamos en paz",
+   "def": "ninguno debe nada al otro",
+   "ko": "그걸로 퉁치자"
+  },
+  {
+   "es": "no es justo",
+   "def": "no está bien para mí",
+   "ko": "불공평해"
+  },
+  {
+   "es": "invito yo",
+   "def": "pago yo",
+   "ko": "내가 살게"
+  },
+  {
+   "es": "hoy toca",
+   "def": "hoy es el día de",
+   "ko": "오늘은 ~하는 날이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Diego, hoy toca limpiar. La sala da pena.",
+   "rd": "디에고, 오이 또까 림삐아르. 라 살라 다 뻬나.",
+   "ko": "디에고, 오늘 청소하는 날이야. 거실 꼴이 말이 아니야.",
+   "note": "",
+   "tags": [
+    "expr:da pena"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Hoy? Pensaba pasar el día entero en el sofá.",
+   "rd": "오이? 뻰사바 빠사르 엘 디아 엔떼로 엔 엘 소파.",
+   "ko": "오늘? 하루 종일 소파에 있으려고 했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hay un montón de ropa tuya en el suelo.",
+   "rd": "아이 운 몬똔 데 로빠 뚜야 엔 엘 수엘로.",
+   "ko": "바닥에 네 옷이 산더미야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No es un montón. Es un sistema. Sé dónde está cada cosa.",
+   "rd": "노 에스 운 몬똔. 에스 운 시스떼마. 세 돈데 에스따 까다 꼬사.",
+   "ko": "산더미가 아니야. 체계지. 뭐가 어디 있는지 다 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ya. ¿Y la máquina de café, llena de algo verde?",
+   "rd": "야. 이 라 마끼나 데 까페, 예나 데 알고 베르데?",
+   "ko": "그래. 그럼 초록색 뭔가로 가득한 커피 머신은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eso sí me da un poco de asco, lo reconozco.",
+   "rd": "에소 시 메 다 운 뽀꼬 데 아스꼬, 로 레꼬노쓰꼬.",
+   "ko": "그건 나도 좀 역겹긴 해, 인정할게.",
+   "note": "",
+   "tags": [
+    "expr:lo reconozco"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Mira, yo ordeno la cocina. Tú, la sala y el baño.",
+   "rd": "미라, 요 오르데노 라 꼬씨나. 뚜, 라 살라 이 엘 바뇨.",
+   "ko": "자, 난 부엌을 정리할게. 넌 거실이랑 욕실.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿El baño también? No es justo. El agua caliente la gastas tú.",
+   "rd": "엘 바뇨 땀비엔? 노 에스 후스또. 엘 아구아 깔리엔떼 라 가스따스 뚜.",
+   "ko": "욕실도? 불공평해. 뜨거운 물은 네가 다 쓰잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Y tú dejas la luz encendida toda la noche. Estamos en paz.",
+   "rd": "이 뚜 데하스 라 루쓰 엔쎈디다 또다 라 노체. 에스따모스 엔 빠쓰.",
+   "ko": "넌 밤새 불을 켜 놓잖아. 그걸로 퉁치자.",
+   "note": "",
+   "tags": [
+    "expr:estamos en paz"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vale, vale. Apago la música y empiezo. ¿Dónde cuelgo esto?",
+   "rd": "발레, 발레. 아빠고 라 무시까 이 엠삐에쏘. 돈데 꾸엘고 에스또?",
+   "ko": "알았어, 알았어. 음악 끄고 시작할게. 이건 어디에 걸어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "En tu armario. Ese mueble vacío que tienes en la habitación.",
+   "rd": "엔 뚜 아르마리오. 에세 무에블레 바씨오 께 띠에네스 엔 라 아비따씨온.",
+   "ko": "네 옷장에. 네 방에 있는 그 텅 빈 가구 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Qué gracioso. Si terminamos antes de las dos, invito yo a comer.",
+   "rd": "께 그라씨오소. 시 떼르미나모스 안떼스 데 라스 도스, 인비또 요 아 꼬메르.",
+   "ko": "재밌기도 하네. 두 시 전에 끝내면 점심은 내가 살게.",
+   "note": "",
+   "tags": [
+    "expr:invito yo"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Trato hecho. Nunca te he visto arrancar tan rápido.",
+   "rd": "뜨라또 에초. 눈까 떼 에 비스또 아란까르 딴 라삐도.",
+   "ko": "콜. 네가 이렇게 빨리 움직이는 건 처음 본다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

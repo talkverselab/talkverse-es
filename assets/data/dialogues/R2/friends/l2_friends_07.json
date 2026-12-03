@@ -1,0 +1,199 @@
+{
+ "id": "l2_friends_07",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "배 타고 떠나는 친구 배웅",
+ "emoji": "🤝",
+ "scene": "아침, 항구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "lo necesito",
+  "a quién llamas",
+  "date prisa",
+  "adiós, no; hasta luego",
+  "me voy"
+ ],
+ "expr_notes": [
+  {
+   "es": "lo necesito",
+   "def": "para mí es muy importante",
+   "ko": "난 이게 필요해"
+  },
+  {
+   "es": "a quién llamas",
+   "def": "¿con quién hablas por teléfono?",
+   "ko": "누구한테 전화해?"
+  },
+  {
+   "es": "date prisa",
+   "def": "hazlo rápido",
+   "ko": "서둘러"
+  },
+  {
+   "es": "adiós, no; hasta luego",
+   "def": "no es el final, nos vemos pronto",
+   "ko": "안녕이 아니라 또 보자"
+  },
+  {
+   "es": "me voy",
+   "def": "salgo ya",
+   "ko": "나 간다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿De verdad vas a viajar en barco tú sola?",
+   "rd": "데 베르다드 바스 아 비아하르 엔 바르꼬 뚜 솔라?",
+   "ko": "진짜 혼자 배 타고 여행 갈 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Quizá es una locura, pero lo necesito.",
+   "rd": "시. 끼싸 에스 우나 로꾸라, 뻬로 로 네쎄시또.",
+   "ko": "응. 미친 짓일지도 모르지만, 난 이게 필요해.",
+   "note": "",
+   "tags": [
+    "expr:lo necesito"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿No es peligroso cruzar el mar así?",
+   "rd": "노 에스 뻴리그로소 끄루싸르 엘 마르 아시?",
+   "ko": "그렇게 바다를 건너는 거 위험하지 않아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No hay ningún peligro. Es un barco enorme.",
+   "rd": "노 아이 닌군 뻴리그로. 에스 운 바르꼬 에노르메.",
+   "ko": "위험할 거 하나도 없어. 엄청 큰 배야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ya. Pero si pasa algo, ¿a quién llamas?",
+   "rd": "야. 뻬로 시 빠사 알고, 아 끼엔 야마스?",
+   "ko": "그래. 근데 무슨 일 생기면 누구한테 전화할 거야?",
+   "note": "",
+   "tags": [
+    "expr:¿a quién llamas?"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "A ti, claro. Aunque no es posible hacer nada desde aquí.",
+   "rd": "아 띠, 끌라로. 아운께 노 에스 뽀시블레 아쎄르 나다 데스데 아끼.",
+   "ko": "당연히 너지. 여기선 아무것도 할 수 없긴 하지만.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué graciosa. Toma, un recuerdo para el viaje.",
+   "rd": "께 그라씨오사. 또마, 운 레꾸에르도 빠라 엘 비아헤.",
+   "ko": "재밌기도 하네. 자, 여행 가서 볼 기념품.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Una foto de los tres? Ay, que lloro.",
+   "rd": "우나 포또 데 로스 뜨레스? 아이, 께 요로.",
+   "ko": "우리 셋 사진? 아, 나 울겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No llores, que el barco sale ya. Date prisa.",
+   "rd": "노 요레스, 께 엘 바르꼬 살레 야. 다떼 쁘리사.",
+   "ko": "울지 마, 배 곧 떠나. 서둘러.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Vale. No me gusta despedirme. Adiós, no; hasta luego.",
+   "rd": "발레. 노 메 구스따 데스뻬디르메. 아디오스, 노; 아스따 루에고.",
+   "ko": "알았어. 난 작별 인사가 싫어. 안녕이 아니라 또 보자야.",
+   "note": "",
+   "tags": [
+    "expr:adiós, no; hasta luego"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hasta luego. Y no saltes al agua para hacer fotos.",
+   "rd": "아스따 루에고. 이 노 살떼스 알 아구아 빠라 아쎄르 포또스.",
+   "ko": "또 보자. 그리고 사진 찍겠다고 물에 뛰어들지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¡No prometo nada! … ¡Suelta mi mano, que me voy!",
+   "rd": "노 쁘로메또 나다! … 수엘따 미 마노, 께 메 보이!",
+   "ko": "약속은 못 해! … 손 놔, 나 간다!",
+   "note": "",
+   "tags": [
+    "expr:me voy"
+   ],
+   "new": [],
+   "emotion": "shout"
+  }
+ ]
+}

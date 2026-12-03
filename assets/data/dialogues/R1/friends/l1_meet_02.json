@@ -1,0 +1,172 @@
+{
+ "id": "l1_meet_02",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "언어교류 모임 첫날",
+ "emoji": "👋",
+ "scene": "저녁, 카페의 언어교류 모임",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "qué bien",
+  "lo siento",
+  "qué va",
+  "en serio"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué bien",
+   "def": "lo dices cuando algo te gusta",
+   "ko": "잘됐다, 좋다"
+  },
+  {
+   "es": "lo siento",
+   "def": "lo dices para pedir perdón",
+   "ko": "미안해"
+  },
+  {
+   "es": "qué va",
+   "def": "no, eso no es verdad",
+   "ko": "아니야, 무슨 소리야"
+  },
+  {
+   "es": "en serio",
+   "def": "¿de verdad?",
+   "ko": "진짜?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Eres nuevo?",
+   "rd": "올라! 에레스 누에보?",
+   "ko": "안녕! 처음 왔어?",
+   "tl_f": "¡Hola! ¿Eres nueva?",
+   "rd_f": "올라! 에레스 누에바?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Hoy es mi primer día.",
+   "rd": "시. 오이 에스 미 쁘리메르 디아.",
+   "ko": "응. 오늘이 첫날이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Qué bien! ¿Cómo te llamas?",
+   "rd": "께 비엔! 꼬모 떼 야마스?",
+   "ko": "잘됐다! 이름이 뭐야?",
+   "note": "",
+   "tags": [
+    "expr:¡qué bien!"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. Hablo muy poco, lo siento.",
+   "rd": "{name}. 아블로 무이 뽀꼬, 로 시엔또.",
+   "ko": "{name}. 말을 잘 못해, 미안.",
+   "note": "",
+   "tags": [
+    "expr:lo siento"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¡Qué va! Hablas muy bien.",
+   "rd": "께 바! 아블라스 무이 비엔.",
+   "ko": "무슨 소리야! 엄청 잘하는데.",
+   "note": "",
+   "tags": [
+    "expr:¡qué va!"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gracias. ¿Tú vienes siempre?",
+   "rd": "그라씨아스. 뚜 비에네스 시엠쁘레?",
+   "ko": "고마워. 넌 매번 와?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Siempre. Bueno… yo trabajo aquí.",
+   "rd": "시엠쁘레. 부에노… 요 뜨라바호 아끼.",
+   "ko": "매번. 그게… 나 여기서 일해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y hablas con todos?",
+   "rd": "엔 세리오? 이 아블라스 꼰 또도스?",
+   "ko": "진짜? 그럼 모든 사람이랑 얘기해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Con todos no. Solo contigo.",
+   "rd": "꼰 또도스 노. 솔로 꼰띠고.",
+   "ko": "다는 아니고. 너하고만.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces… vengo mañana también.",
+   "rd": "엔똔쎄스… 벤고 마냐나 땀비엔.",
+   "ko": "그럼… 내일도 올게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

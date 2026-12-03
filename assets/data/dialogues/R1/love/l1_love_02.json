@@ -1,0 +1,174 @@
+{
+ "id": "l1_love_02",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "정중히 거절하기",
+ "emoji": "💘",
+ "scene": "밤, 바 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Alguien"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "es pronto",
+  "lo siento",
+  "no tengo ganas",
+  "buenas noches"
+ ],
+ "expr_notes": [
+  {
+   "es": "es pronto",
+   "def": "todavía no es tarde",
+   "ko": "아직 일러"
+  },
+  {
+   "es": "lo siento",
+   "def": "lo dices para pedir perdón o decir que no",
+   "ko": "미안해"
+  },
+  {
+   "es": "no tengo ganas",
+   "def": "no quiero",
+   "ko": "내키지 않아"
+  },
+  {
+   "es": "buenas noches",
+   "def": "lo dices por la noche para decir adiós",
+   "ko": "좋은 밤, 잘 가"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Te vas ya? Es pronto.",
+   "rd": "떼 바스 야? 에스 쁘론또.",
+   "ko": "벌써 가? 아직 이른데.",
+   "note": "",
+   "tags": [
+    "expr:es pronto"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Mañana trabajo.",
+   "rd": "시. 마냐나 뜨라바호.",
+   "ko": "응. 내일 일해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mañana es domingo.",
+   "rd": "마냐나 에스 도민고.",
+   "ko": "내일 일요일인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ya. Trabajo los domingos.",
+   "rd": "야. 뜨라바호 로스 도민고스.",
+   "ko": "알아. 일요일에도 일해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Me das tu número?",
+   "rd": "메 다스 뚜 누메로?",
+   "ko": "번호 줄래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Lo siento, no puedo.",
+   "rd": "로 시엔또, 노 뿌에도.",
+   "ko": "미안, 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:lo siento"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Por qué? ¿Tienes novia?",
+   "rd": "뽀르 께? 띠에네스 노비아?",
+   "ko": "왜? 사귀는 사람 있어?",
+   "tl_f": "¿Por qué? ¿Tienes novio?",
+   "rd_f": "뽀르 께? 띠에네스 노비오?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No. No tengo ganas, nada más.",
+   "rd": "노. 노 뗀고 가나스, 나다 마스.",
+   "ko": "아니. 그냥 내키지 않아, 그게 다야.",
+   "note": "",
+   "tags": [
+    "expr:no tengo ganas"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vale, vale. Buenas noches.",
+   "rd": "발레, 발레. 부에나스 노체스.",
+   "ko": "알았어, 알았어. 잘 가.",
+   "note": "",
+   "tags": [
+    "expr:buenas noches"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Buenas noches. Y gracias.",
+   "rd": "부에나스 노체스. 이 그라씨아스.",
+   "ko": "잘 가. 그리고 고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": "l3_meet_04",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "파티에서 아는 척하는 사람",
+ "emoji": "👋",
+ "scene": "밤, 친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Desconocido"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "nos conocemos",
+  "me confundes con otra persona",
+  "tengo muy buena memoria",
+  "siento decepcionarte",
+  "ya que estamos",
+  "sobre todo"
+ ],
+ "expr_notes": [
+  {
+   "es": "nos conocemos",
+   "def": "¿tú y yo nos hemos visto antes?",
+   "ko": "우리 아는 사이야?"
+  },
+  {
+   "es": "me confundes con otra persona",
+   "def": "piensas que soy alguien que no soy",
+   "ko": "날 다른 사람이랑 헷갈렸어"
+  },
+  {
+   "es": "tengo muy buena memoria",
+   "def": "recuerdo bien las cosas",
+   "ko": "난 기억력이 좋아"
+  },
+  {
+   "es": "siento decepcionarte",
+   "def": "perdona, no soy lo que esperabas",
+   "ko": "실망시켜서 미안"
+  },
+  {
+   "es": "ya que estamos",
+   "def": "como ya estamos aquí",
+   "ko": "이왕 이렇게 된 거"
+  },
+  {
+   "es": "sobre todo",
+   "def": "más que nada",
+   "ko": "특히"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hombre! ¡Cuánto tiempo! ¿Cómo va todo?",
+   "rd": "옴브레! 꾸안또 띠엠뽀! 꼬모 바 또도?",
+   "ko": "이야! 오랜만이다! 다 잘 지내?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bien, bien… Perdona, ¿nos conocemos?",
+   "rd": "비엔, 비엔… 뻬르도나, 노스 꼬노쎄모스?",
+   "ko": "잘 지내… 미안한데, 우리 아는 사이야?",
+   "note": "",
+   "tags": [
+    "expr:nos conocemos"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Claro! Del colegio. Tú te sentabas al fondo, con el pelo largo.",
+   "rd": "끌라로! 델 꼴레히오. 뚜 떼 센따바스 알 폰도, 꼰 엘 뻴로 라르고.",
+   "ko": "당연하지! 학교에서. 넌 뒤에 앉았잖아, 긴 머리로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Creo que me confundes con otra persona.",
+   "rd": "끄레오 께 메 꼰푼데스 꼰 오뜨라 뻬르소나.",
+   "ko": "날 다른 사람이랑 헷갈린 것 같은데.",
+   "note": "",
+   "tags": [
+    "expr:me confundes con otra persona"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Qué va. Tengo muy buena memoria para las caras.",
+   "rd": "께 바. 뗀고 무이 부에나 메모리아 빠라 라스 까라스.",
+   "ko": "아니야. 난 얼굴은 진짜 잘 기억해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Es que yo no fui al colegio aquí. Ni siquiera crecí en este país.",
+   "rd": "에스 께 요 노 푸이 알 꼴레히오 아끼. 니 시끼에라 끄레씨 엔 에스떼 빠이스.",
+   "ko": "그게, 난 여기서 학교를 안 다녔어. 이 나라에서 자라지도 않았고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿En serio? Pues eres igual que Pablo.",
+   "rd": "엔 세리오? 뿌에스 에레스 이구알 께 빠블로.",
+   "ko": "진짜? 근데 파블로랑 똑같이 생겼다.",
+   "tl_f": "¿En serio? Pues eres igual que Paula.",
+   "rd_f": "엔 세리오? 뿌에스 에레스 이구알 께 빠울라.",
+   "ko_f": "진짜? 근데 파울라랑 똑같이 생겼다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Me llamo {name}. Siento decepcionarte.",
+   "rd": "메 야모 {name}. 시엔또 데쎄쁘씨오나르떼.",
+   "ko": "난 {name}야. 실망시켜서 미안.",
+   "note": "",
+   "tags": [
+    "expr:siento decepcionarte"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué vergüenza. Llevo cinco minutos contándote mi vida.",
+   "rd": "께 베르구엔싸. 예보 씬꼬 미누또스 꼰딴도떼 미 비다.",
+   "ko": "창피하다. 5분 동안 내 인생 얘기를 늘어놨네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tranquilo. Era una historia interesante. Sobre todo lo del perro.",
+   "rd": "뜨란낄로. 에라 우나 이스또리아 인떼레산떼. 소브레 또도 로 델 뻬로.",
+   "ko": "괜찮아. 재미있는 얘기였어. 특히 강아지 얘기.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bueno, ya que estamos… encantado, {name}. Soy Rubén.",
+   "rd": "부에노, 야 께 에스따모스… 엔깐따도, {name}. 소이 루벤.",
+   "ko": "뭐, 이왕 이렇게 된 거… 반가워, {name}. 난 루벤이야.",
+   "note": "",
+   "tags": [
+    "expr:encantado"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Encantado, Rubén. ¿Y qué pasó al final con el perro?",
+   "rd": "엔깐따도, 루벤. 이 께 빠소 알 피날 꼰 엘 뻬로?",
+   "ko": "반가워, 루벤. 그래서 강아지는 결국 어떻게 됐어?",
+   "tl_f": "Encantada, Rubén. ¿Y qué pasó al final con el perro?",
+   "rd_f": "엔깐따다, 루벤. 이 께 빠소 알 피날 꼰 엘 뻬로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

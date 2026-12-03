@@ -1,0 +1,172 @@
+{
+ "id": "l1_shop_04",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "주문이 잘못 나옴",
+ "emoji": "🛍️",
+ "scene": "낮, 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "sin azúcar",
+  "ahora mismo",
+  "se nota",
+  "un té"
+ ],
+ "expr_notes": [
+  {
+   "es": "sin azúcar",
+   "def": "no quiero azúcar",
+   "ko": "설탕 빼고"
+  },
+  {
+   "es": "ahora mismo",
+   "def": "ya, en este momento",
+   "ko": "지금 바로"
+  },
+  {
+   "es": "se nota",
+   "def": "se puede ver",
+   "ko": "티 나요"
+  },
+  {
+   "es": "un té",
+   "def": "bebida de agua y hojas",
+   "ko": "차"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Aquí tienes. Un café solo.",
+   "rd": "아끼 띠에네스. 운 까페 솔로.",
+   "ko": "여기요. 블랙커피 한 잔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Perdona. Yo pedí un café con leche.",
+   "rd": "뻬르도나. 요 뻬디 운 까페 꼰 레체.",
+   "ko": "저기요. 저는 카페라테 시켰는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Con leche? ¿Seguro?",
+   "rd": "꼰 레체? 세구로?",
+   "ko": "라테요? 확실해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Sí. Y sin azúcar.",
+   "rd": "시. 이 신 아쑤까르.",
+   "ko": "네. 설탕 빼고요.",
+   "note": "",
+   "tags": [
+    "expr:sin azúcar"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ay, perdona. Ahora mismo te lo cambio.",
+   "rd": "아이, 뻬르도나. 아오라 미스모 떼 로 깜비오.",
+   "ko": "아, 죄송해요. 지금 바로 바꿔 드릴게요.",
+   "note": "",
+   "tags": [
+    "expr:ahora mismo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tranquila. No pasa nada.",
+   "rd": "뜨란낄라. 노 빠사 나다.",
+   "ko": "괜찮아요. 별일 아니에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Es mi primer día. Se nota, ¿no?",
+   "rd": "에스 미 쁘리메르 디아. 세 노따, 노?",
+   "ko": "오늘이 첫날이에요. 티 나죠?",
+   "note": "",
+   "tags": [
+    "expr:se nota"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Un poco. Pero lo haces bien.",
+   "rd": "운 뽀꼬. 뻬로 로 아쎄스 비엔.",
+   "ko": "조금요. 그래도 잘하고 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Gracias. Toma, tu café con leche.",
+   "rd": "그라씨아스. 또마, 뚜 까페 꼰 레체.",
+   "ko": "고마워요. 여기, 카페라테요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Esto… es un té.",
+   "rd": "에스또… 에스 운 떼.",
+   "ko": "이건… 차인데요.",
+   "note": "",
+   "tags": [
+    "expr:un té"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

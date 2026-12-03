@@ -1,0 +1,207 @@
+{
+ "id": "l2_meet_03",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "미용실에서",
+ "emoji": "👋",
+ "scene": "오후, 동네 미용실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Peluquera"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "se puede hacer",
+  "por probar",
+  "cada uno a lo suyo",
+  "haber empezado por ahí",
+  "me basta"
+ ],
+ "expr_notes": [
+  {
+   "es": "se puede hacer",
+   "def": "es posible hacer",
+   "ko": "할 수 있어요"
+  },
+  {
+   "es": "por probar",
+   "def": "solo para ver qué pasaba",
+   "ko": "그냥 해 보려고"
+  },
+  {
+   "es": "cada uno a lo suyo",
+   "def": "cada persona debe hacer su trabajo",
+   "ko": "사람은 자기 일을 해야지"
+  },
+  {
+   "es": "haber empezado por ahí",
+   "def": "tenías que decirlo antes",
+   "ko": "진작 그 말부터 하지"
+  },
+  {
+   "es": "me basta",
+   "def": "es suficiente para mí",
+   "ko": "충분해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Siéntate aquí, querido. ¿Qué te hago hoy?",
+   "rd": "시엔따떼 아끼, 께리도. 께 떼 아고 오이?",
+   "ko": "여기 앉아요. 오늘은 어떻게 해 줄까?",
+   "tl_f": "Siéntate aquí, querida. ¿Qué te hago hoy?",
+   "rd_f": "시엔따떼 아끼, 께리다. 께 떼 아고 오이?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Solo arreglar un poco. Por detrás y por el frente.",
+   "rd": "솔로 아레글라르 운 뽀꼬. 뽀르 데뜨라스 이 뽀르 엘 프렌떼.",
+   "ko": "조금만 다듬어 주세요. 뒤랑 앞쪽이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Seguro? Con este pelo se puede hacer algo más vivo.",
+   "rd": "세구로? 꼰 에스떼 뻴로 세 뿌에데 아쎄르 알고 마스 비보.",
+   "ko": "정말? 이 머리면 좀 더 생기 있게 할 수 있는데.",
+   "note": "",
+   "tags": [
+    "expr:se puede hacer"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No, gracias. La última vez acabé con un pelo muy feo.",
+   "rd": "노, 그라씨아스. 라 울띠마 베쓰 아까베 꼰 운 뻴로 무이 페오.",
+   "ko": "아뇨, 괜찮아요. 지난번엔 머리가 엄청 이상해졌거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Quién te lo hizo? Porque yo no fui.",
+   "rd": "끼엔 떼 로 이쏘? 뽀르께 요 노 푸이.",
+   "ko": "누가 그랬는데? 난 아니잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un abogado amigo mío. Por probar.",
+   "rd": "운 아보가도 아미고 미오. 뽀르 쁘로바르.",
+   "ko": "변호사인 제 친구가요. 그냥 해 본다고.",
+   "note": "",
+   "tags": [
+    "expr:por probar"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Madre mía. Cada uno a lo suyo. Yo no defiendo a nadie.",
+   "rd": "마드레 미아. 까다 우노 아 로 수요. 요 노 데피엔도 아 나디에.",
+   "ko": "세상에. 사람은 자기 일을 해야지. 난 누굴 변호하진 않잖아.",
+   "note": "",
+   "tags": [
+    "expr:cada uno a lo suyo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tiene razón. ¿Me va a doler? Agarra las tijeras con mucha fuerza.",
+   "rd": "띠에네 라쏜. 메 바 아 돌레르? 아가라 라스 띠헤라스 꼰 무차 푸에르싸.",
+   "ko": "맞아요. 아플까요? 가위를 엄청 세게 쥐시는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tranquilo. Tengo permiso para cortar desde antes de que nacieras.",
+   "rd": "뜨란낄로. 뗀고 뻬르미소 빠라 꼬르따르 데스데 안떼스 데 께 나씨에라스.",
+   "ko": "걱정 마요. 난 그쪽이 태어나기 전부터 머리 자른 사람이야.",
+   "tl_f": "Tranquila. Tengo permiso para cortar desde antes de que nacieras.",
+   "rd_f": "뜨란낄라. 뗀고 뻬르미소 빠라 꼬르따르 데스데 안떼스 데 께 나씨에라스.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Pero poco. Tras el corte tengo una cita.",
+   "rd": "발레. 뻬로 뽀꼬. 뜨라스 엘 꼬르떼 뗀고 우나 씨따.",
+   "ko": "알겠어요. 근데 조금만요. 자르고 나서 약속이 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Una cita? Haber empezado por ahí. Te convierto en estrella.",
+   "rd": "우나 씨따? 아베르 엠뻬싸도 뽀르 아이. 떼 꼰비에르또 엔 에스뜨레야.",
+   "ko": "데이트? 진작 그 말부터 하지. 스타로 만들어 줄게.",
+   "note": "",
+   "tags": [
+    "expr:haber empezado por ahí"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Con parecer yo mismo me basta.",
+   "rd": "꼰 빠레쎄르 요 미스모 메 바스따.",
+   "ko": "그냥 저답게만 보이면 충분해요.",
+   "tl_f": "Con parecer yo misma me basta.",
+   "rd_f": "꼰 빠레쎄르 요 미스마 메 바스따.",
+   "note": "",
+   "tags": [
+    "expr:me basta"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

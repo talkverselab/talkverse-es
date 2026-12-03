@@ -1,0 +1,199 @@
+{
+ "id": "l2_taste_02",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "책 추천",
+ "emoji": "🎵",
+ "scene": "오후, 헌책방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "me da lo mismo",
+  "qué poca fe",
+  "hazme caso",
+  "al final",
+  "llévatelo"
+ ],
+ "expr_notes": [
+  {
+   "es": "me da lo mismo",
+   "def": "no me importa cuál",
+   "ko": "아무거나 괜찮아"
+  },
+  {
+   "es": "qué poca fe",
+   "def": "no confías nada en mí",
+   "ko": "날 그렇게 못 믿어?"
+  },
+  {
+   "es": "hazme caso",
+   "def": "haz lo que te digo",
+   "ko": "내 말 들어"
+  },
+  {
+   "es": "al final",
+   "def": "en la última parte",
+   "ko": "끝에 가서"
+  },
+  {
+   "es": "llévatelo",
+   "def": "tómalo y vete con él",
+   "ko": "가져가"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Busco un libro fácil. Para practicar.",
+   "rd": "부스꼬 운 리브로 파씰. 빠라 쁘라끄띠까르.",
+   "ko": "쉬운 책을 찾고 있어. 연습하려고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿De qué tipo? ¿Amor, miedo, viajes?",
+   "rd": "데 께 띠뽀? 아모르, 미에도, 비아헤스?",
+   "ko": "어떤 종류? 사랑, 공포, 여행?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me da lo mismo. Con frases cortas.",
+   "rd": "메 다 로 미스모. 꼰 프라세스 꼬르따스.",
+   "ko": "아무거나. 문장이 짧은 걸로.",
+   "note": "",
+   "tags": [
+    "expr:me da lo mismo"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Toma este. Es de un niño y su perro.",
+   "rd": "또마 에스떼. 에스 데 운 니뇨 이 수 뻬로.",
+   "ko": "이거 가져가. 한 아이와 강아지 얘기야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Para niños? ¿No hay nada para mi edad?",
+   "rd": "빠라 니뇨스? 노 아이 나다 빠라 미 에다드?",
+   "ko": "어린이용? 내 나이에 맞는 건 없어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sí. Pero no vas a entender ni la primera página.",
+   "rd": "시. 뻬로 노 바스 아 엔뗀데르 니 라 쁘리메라 빠히나.",
+   "ko": "있지. 근데 첫 장도 이해 못 할걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué poca fe tienes en mí.",
+   "rd": "께 뽀까 페 띠에네스 엔 미.",
+   "ko": "날 그렇게 못 믿어?",
+   "note": "",
+   "tags": [
+    "expr:qué poca fe"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Soy realista. Empieza por este, hazme caso.",
+   "rd": "소이 레알리스따. 엠삐에싸 뽀르 에스떼, 아쓰메 까소.",
+   "ko": "난 현실적인 거야. 이것부터 시작해, 내 말 들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bueno. ¿Y tú lo has leído?",
+   "rd": "부에노. 이 뚜 로 아스 레이도?",
+   "ko": "그래. 넌 이거 읽어 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tres veces. Al final siempre lloro.",
+   "rd": "뜨레스 베쎄스. 알 피날 시엠쁘레 요로.",
+   "ko": "세 번. 끝에 가면 맨날 울어.",
+   "note": "",
+   "tags": [
+    "expr:al final"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Tú? ¿Con un libro de niños?",
+   "rd": "뚜? 꼰 운 리브로 데 니뇨스?",
+   "ko": "네가? 어린이 책 보고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Cállate y llévatelo. Es un regalo.",
+   "rd": "까야떼 이 예바뗄로. 에스 운 레갈로.",
+   "ko": "조용히 하고 가져가. 선물이야.",
+   "note": "",
+   "tags": [
+    "expr:llévatelo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

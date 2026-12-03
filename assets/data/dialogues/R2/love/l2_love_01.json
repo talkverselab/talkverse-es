@@ -1,0 +1,205 @@
+{
+ "id": "l2_love_01",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "첫 데이트 장소 정하기",
+ "emoji": "💘",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "no tengo ni idea",
+  "por supuesto",
+  "te lo prometo",
+  "te invito a cenar",
+  "trato hecho"
+ ],
+ "expr_notes": [
+  {
+   "es": "no tengo ni idea",
+   "def": "no sé nada de eso",
+   "ko": "전혀 모르겠어"
+  },
+  {
+   "es": "por supuesto",
+   "def": "claro que sí",
+   "ko": "당연하지"
+  },
+  {
+   "es": "te lo prometo",
+   "def": "seguro que lo voy a hacer",
+   "ko": "약속할게"
+  },
+  {
+   "es": "te invito a cenar",
+   "def": "pago yo la cena",
+   "ko": "저녁 살게"
+  },
+  {
+   "es": "trato hecho",
+   "def": "estamos de acuerdo",
+   "ko": "콜, 그러기로 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Entonces, ¿quedamos el sábado?",
+   "rd": "엔똔쎄스, 께다모스 엘 사바도?",
+   "ko": "그럼 토요일에 만나는 거지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Pero no tengo ni idea de dónde ir.",
+   "rd": "시. 뻬로 노 뗀고 니 이데아 데 돈데 이르.",
+   "ko": "응. 근데 어디 갈지 전혀 모르겠어.",
+   "note": "",
+   "tags": [
+    "expr:no tengo ni idea"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Prefieres cenar o dar un paseo?",
+   "rd": "쁘레피에레스 쎄나르 오 다르 운 빠세오?",
+   "ko": "저녁 먹을래, 아니면 좀 걸을래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Las dos cosas. Primero el paseo, por supuesto.",
+   "rd": "라스 도스 꼬사스. 쁘리메로 엘 빠세오, 뽀르 수뿌에스또.",
+   "ko": "둘 다. 당연히 산책 먼저.",
+   "note": "",
+   "tags": [
+    "expr:por supuesto"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. Conozco un sitio precioso cerca del río.",
+   "rd": "발레. 꼬노쓰꼬 운 시띠오 쁘레씨오소 쎄르까 델 리오.",
+   "ko": "좋아. 강 근처에 진짜 예쁜 곳 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Está muy lejos? No quiero andar durante horas.",
+   "rd": "에스따 무이 레호스? 노 끼에로 안다르 두란떼 오라스.",
+   "ko": "많이 멀어? 몇 시간씩 걷고 싶진 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué va. Quince minutos a pie.",
+   "rd": "께 바. 낀쎄 미누또스 아 삐에.",
+   "ko": "아니야. 걸어서 15분.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Eso dices siempre, y después tardamos una hora.",
+   "rd": "에소 디쎄스 시엠쁘레, 이 데스뿌에스 따르다모스 우나 오라.",
+   "ko": "맨날 그렇게 말하고 한 시간 걸리잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Esta vez te lo prometo. Y después te invito a cenar.",
+   "rd": "에스따 베쓰 떼 로 쁘로메또. 이 데스뿌에스 떼 인비또 아 쎄나르.",
+   "ko": "이번엔 약속할게. 끝나고 저녁은 내가 살게.",
+   "note": "",
+   "tags": [
+    "expr:te lo prometo"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Tú invitas? Entonces decido yo el sitio.",
+   "rd": "뚜 인비따스? 엔똔쎄스 데씨도 요 엘 시띠오.",
+   "ko": "네가 사? 그럼 식당은 내가 정한다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Trato hecho. Pero nada demasiado caro, ¿eh?",
+   "rd": "뜨라또 에초. 뻬로 나다 데마시아도 까로, 에?",
+   "ko": "콜. 근데 너무 비싼 데는 안 돼?",
+   "note": "",
+   "tags": [
+    "expr:trato hecho"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Demasiado tarde. Ya tengo mesa.",
+   "rd": "데마시아도 따르데. 야 뗀고 메사.",
+   "ko": "너무 늦었어. 벌써 예약했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

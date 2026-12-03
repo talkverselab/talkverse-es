@@ -1,0 +1,237 @@
+{
+ "id": "l3_love_01",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "title": "밤 산책에서 꿈 이야기",
+ "emoji": "💘",
+ "scene": "밤, 달빛 아래 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "me pongo a soñar",
+  "qué te lo impide",
+  "para qué negarlo",
+  "ojalá fuera tan fácil",
+  "me encanta",
+  "no pierdas la esperanza"
+ ],
+ "expr_notes": [
+  {
+   "es": "me pongo a soñar",
+   "def": "empiezo a imaginar cosas",
+   "ko": "꿈을 꾸게 돼"
+  },
+  {
+   "es": "qué te lo impide",
+   "def": "¿por qué no lo haces?",
+   "ko": "뭐가 막고 있어?"
+  },
+  {
+   "es": "para qué negarlo",
+   "def": "es verdad, no voy a decir que no",
+   "ko": "부정해 봐야 뭐 해"
+  },
+  {
+   "es": "ojalá fuera tan fácil",
+   "def": "me gustaría que fuera así de fácil",
+   "ko": "그렇게 쉬우면 좋겠다"
+  },
+  {
+   "es": "me encanta",
+   "def": "me gusta muchísimo",
+   "ko": "정말 마음에 들어"
+  },
+  {
+   "es": "no pierdas la esperanza",
+   "def": "sigue creyendo que es posible",
+   "ko": "희망을 잃지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mira qué luna. Hace noches así que me pongo a soñar.",
+   "rd": "미라 께 루나. 아쎄 노체스 아시 께 메 뽄고 아 소냐르.",
+   "ko": "달 좀 봐. 이런 밤이면 난 꿈을 꾸게 돼.",
+   "note": "",
+   "tags": [
+    "expr:me pongo a soñar"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Y con qué sueñas tú? Nunca me lo cuentas.",
+   "rd": "이 꼰 께 수에냐스 뚜? 눈까 메 로 꾸엔따스.",
+   "ko": "넌 무슨 꿈을 꾸는데? 한 번도 말 안 해 줬잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Con abrir mi propia tienda. Libros, café y un gato.",
+   "rd": "꼰 아브리르 미 쁘로삐아 띠엔다. 리브로스, 까페 이 운 가또.",
+   "ko": "내 가게를 여는 거. 책이랑 커피, 그리고 고양이 한 마리.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Suena estupendo. ¿Y qué te lo impide?",
+   "rd": "수에나 에스뚜뻰도. 이 께 떼 로 임삐데?",
+   "ko": "멋진데. 뭐가 그걸 막고 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "El dinero. Y que dudo de mí misma, para qué negarlo.",
+   "rd": "엘 디네로. 이 께 두도 데 미 미스마, 빠라 께 네가를로.",
+   "ko": "돈. 그리고 내가 날 못 믿는 거, 부정해 봐야 뭐 해.",
+   "tl_f": "El dinero. Y que dudo de mí mismo, para qué negarlo.",
+   "rd_f": "엘 디네로. 이 께 두도 데 미 미스모, 빠라 께 네가를로.",
+   "note": "",
+   "tags": [
+    "expr:para qué negarlo"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues yo tengo toda la confianza del mundo en ti.",
+   "rd": "뿌에스 요 뗀고 또다 라 꼰피안싸 델 문도 엔 띠.",
+   "ko": "난 세상 누구보다 널 믿어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lo dices porque te has enamorado de mí. No eres objetivo.",
+   "rd": "로 디쎄스 뽀르께 떼 아스 에나모라도 데 미. 노 에레스 오브헤띠보.",
+   "ko": "네가 나한테 반해서 하는 말이잖아. 넌 객관적이지 않아.",
+   "tl_f": "Lo dices porque te has enamorado de mí. No eres objetiva.",
+   "rd_f": "로 디쎄스 뽀르께 떼 아스 에나모라도 데 미. 노 에레스 오브헤띠바.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Es verdad. Pero también lo creo. ¿Compartimos el sueño?",
+   "rd": "에스 베르다드. 뻬로 땀비엔 로 끄레오. 꼼빠르띠모스 엘 수에뇨?",
+   "ko": "맞아. 그래도 진짜 그렇게 생각해. 그 꿈, 같이 꿀까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Qué quieres decir con compartir?",
+   "rd": "께 끼에레스 데씨르 꼰 꼼빠르띠르?",
+   "ko": "같이라는 게 무슨 뜻이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tú pones los libros. Yo, el café. Y el gato lo buscamos juntos.",
+   "rd": "뚜 뽀네스 로스 리브로스. 요, 엘 까페. 이 엘 가또 로 부스까모스 훈또스.",
+   "ko": "넌 책을 맡아. 난 커피. 고양이는 같이 찾자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ojalá fuera tan fácil. Pero me encanta ese detalle del gato.",
+   "rd": "오할라 푸에라 딴 파씰. 뻬로 메 엔깐따 에세 데따예 델 가또.",
+   "ko": "그렇게 쉬우면 좋겠다. 근데 고양이 얘기는 정말 마음에 들어.",
+   "note": "",
+   "tags": [
+    "expr:me encanta"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "No pierdas la esperanza. A lo mejor es nuestro destino.",
+   "rd": "노 삐에르다스 라 에스뻬란싸. 아 로 메호르 에스 누에스뜨로 데스띠노.",
+   "ko": "희망을 잃지 마. 어쩌면 그게 우리 운명일지도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Tengo que confesar una cosa: ya tengo el nombre de la tienda.",
+   "rd": "뗀고 께 꼰페사르 우나 꼬사: 야 뗀고 엘 놈브레 데 라 띠엔다.",
+   "ko": "하나 고백할게. 가게 이름은 이미 정해 뒀어.",
+   "note": "",
+   "tags": [
+    "expr:ya tengo"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿Sí? Dímelo. Te prometo que no me río.",
+   "rd": "시? 디멜로. 떼 쁘로메또 께 노 메 리오.",
+   "ko": "그래? 말해 줘. 안 웃는다고 약속할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

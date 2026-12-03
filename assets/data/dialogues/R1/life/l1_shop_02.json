@@ -1,0 +1,172 @@
+{
+ "id": "l1_shop_02",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "시장에서 값 깎기",
+ "emoji": "🛍️",
+ "scene": "아침, 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vendedor"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "cuánto es",
+  "es mucho",
+  "me voy",
+  "ya está"
+ ],
+ "expr_notes": [
+  {
+   "es": "cuánto es",
+   "def": "¿qué dinero tengo que pagar?",
+   "ko": "얼마예요?"
+  },
+  {
+   "es": "es mucho",
+   "def": "es mucho dinero",
+   "ko": "너무 비싸요"
+  },
+  {
+   "es": "me voy",
+   "def": "salgo de aquí",
+   "ko": "갈게요"
+  },
+  {
+   "es": "ya está",
+   "def": "ya no se puede cambiar, está hecho",
+   "ko": "이미 끝났어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Cuánto es esto?",
+   "rd": "올라. 꾸안또 에스 에스또?",
+   "ko": "안녕하세요. 이거 얼마예요?",
+   "note": "",
+   "tags": [
+    "expr:cuánto es"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Veinte euros. Es muy bueno.",
+   "rd": "베인떼 에우로스. 에스 무이 부에노.",
+   "ko": "20유로. 아주 좋은 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Veinte? Es mucho.",
+   "rd": "베인떼? 에스 무초.",
+   "ko": "20이요? 너무 비싼데요.",
+   "note": "",
+   "tags": [
+    "expr:es mucho"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Para ti, quince.",
+   "rd": "빠라 띠, 낀쎄.",
+   "ko": "손님한테는 15.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tengo diez. Nada más.",
+   "rd": "뗀고 디에쓰. 나다 마스.",
+   "ko": "10 있어요. 그게 다예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Diez? Con diez no como hoy.",
+   "rd": "디에쓰? 꼰 디에쓰 노 꼬모 오이.",
+   "ko": "10이요? 10 받으면 나 오늘 굶어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Bueno. Entonces me voy.",
+   "rd": "부에노. 엔똔쎄스 메 보이.",
+   "ko": "그래요. 그럼 갈게요.",
+   "note": "",
+   "tags": [
+    "expr:me voy"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¡Espera! Vale, diez.",
+   "rd": "에스뻬라! 발레, 디에쓰.",
+   "ko": "잠깐! 알았어요, 10.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. ¿Y cuánto vale de verdad?",
+   "rd": "그라씨아스. 이 꾸안또 발레 데 베르다드?",
+   "ko": "고마워요. 근데 진짜로는 얼마짜리예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Cinco. Pero ya está pagado.",
+   "rd": "씬꼬. 뻬로 야 에스따 빠가도.",
+   "ko": "5. 근데 이미 계산 끝났어요.",
+   "note": "",
+   "tags": [
+    "expr:ya está"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

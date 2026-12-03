@@ -1,0 +1,233 @@
+{
+ "id": "l3_love_02",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "title": "사진을 지워 달라는 부탁",
+ "emoji": "💘",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "me hizo gracia",
+  "no pensé que",
+  "tienes toda la razón",
+  "no me lo puedo creer",
+  "con razón",
+  "me mira así"
+ ],
+ "expr_notes": [
+  {
+   "es": "me hizo gracia",
+   "def": "me pareció divertido",
+   "ko": "웃겨서 그랬어"
+  },
+  {
+   "es": "no pensé que",
+   "def": "no imaginaba que",
+   "ko": "~할 줄 몰랐어"
+  },
+  {
+   "es": "tienes toda la razón",
+   "def": "es totalmente verdad lo que dices",
+   "ko": "전적으로 네 말이 맞아"
+  },
+  {
+   "es": "no me lo puedo creer",
+   "def": "es increíble",
+   "ko": "믿을 수가 없어"
+  },
+  {
+   "es": "con razón",
+   "def": "ahora entiendo por qué",
+   "ko": "그래서 그랬구나"
+  },
+  {
+   "es": "me mira así",
+   "def": "me mira con tanto cariño",
+   "ko": "그렇게 바라봐 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿has subido tú esa foto mía durmiendo?",
+   "rd": "{name}, 아스 수비도 뚜 에사 포또 미아 두르미엔도?",
+   "ko": "{name}, 내가 자는 그 사진 네가 올렸어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí… Es que salías tan tranquila. Me hizo gracia.",
+   "rd": "시… 에스 께 살리아스 딴 뜨란낄라. 메 이쏘 그라씨아.",
+   "ko": "응… 네가 너무 평온해 보여서. 웃겨서 그랬어.",
+   "tl_f": "Sí… Es que salías tan tranquilo. Me hizo gracia.",
+   "rd_f": "시… 에스 께 살리아스 딴 뜨란낄로. 메 이쏘 그라씨아.",
+   "note": "",
+   "tags": [
+    "expr:me hizo gracia"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A mí ninguna. Tengo la boca abierta. Lo ha visto media ciudad.",
+   "rd": "아 미 닌구나. 뗀고 라 보까 아비에르따. 로 아 비스또 메디아 씨우다드.",
+   "ko": "난 하나도 안 웃겨. 입을 벌리고 있잖아. 도시의 절반이 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Perdona. No pensé que te molestara tanto.",
+   "rd": "뻬르도나. 노 뻰세 께 떼 몰레스따라 딴또.",
+   "ko": "미안. 그렇게까지 싫어할 줄 몰랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ese es el problema. No pensaste. Mi imagen es mía.",
+   "rd": "에세 에스 엘 쁘로블레마. 노 뻰사스떼. 미 이마헨 에스 미아.",
+   "ko": "그게 문제야. 생각을 안 한 거. 내 모습은 내 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tienes toda la razón. La borro ahora mismo.",
+   "rd": "띠에네스 또다 라 라쏜. 라 보로 아오라 미스모.",
+   "ko": "전적으로 네 말이 맞아. 지금 바로 지울게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Y la próxima vez, me preguntas antes. ¿De acuerdo?",
+   "rd": "이 라 쁘록시마 베쓰, 메 쁘레군따스 안떼스. 데 아꾸에르도?",
+   "ko": "그리고 다음엔 먼저 물어봐. 알았지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Te lo prometo. Ya está borrada. ¿Me perdonas?",
+   "rd": "떼 로 쁘로메또. 야 에스따 보라다. 메 뻬르도나스?",
+   "ko": "약속할게. 벌써 지웠어. 용서해 줄래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Depende. ¿Cuánta gente la había visto?",
+   "rd": "데뻰데. 꾸안따 헨떼 라 아비아 비스또?",
+   "ko": "글쎄. 몇 명이나 봤는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Doce personas. Y tu madre le dio a \"me gusta\".",
+   "rd": "도쎄 뻬르소나스. 이 뚜 마드레 레 디오 아 \"메 구스따\".",
+   "ko": "열두 명. 그리고 너희 어머니가 \"좋아요\"를 누르셨어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Mi madre? No me lo puedo creer. Con razón me ha llamado.",
+   "rd": "미 마드레? 노 메 로 뿌에도 끄레에르. 꼰 라쏜 메 아 야마도.",
+   "ko": "우리 엄마가? 믿을 수가 없네. 그래서 전화하셨구나.",
+   "note": "",
+   "tags": [
+    "expr:no me lo puedo creer"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Y qué te ha dicho?",
+   "rd": "이 께 떼 아 디초?",
+   "ko": "뭐라고 하셨는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Que por fin tengo a alguien que me mira así mientras duermo.",
+   "rd": "께 뽀르 핀 뗀고 아 알기엔 께 메 미라 아시 미엔뜨라스 두에르모.",
+   "ko": "드디어 내가 잘 때 그렇게 바라봐 주는 사람이 생겼다고.",
+   "note": "",
+   "tags": [
+    "expr:me mira así"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tu madre me cae cada día mejor.",
+   "rd": "뚜 마드레 메 까에 까다 디아 메호르.",
+   "ko": "너희 어머니가 날이 갈수록 더 좋아진다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

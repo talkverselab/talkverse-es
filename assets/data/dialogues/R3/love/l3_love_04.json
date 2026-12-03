@@ -1,0 +1,235 @@
+{
+ "id": "l3_love_04",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "title": "장거리 연애의 시차",
+ "emoji": "💘",
+ "scene": "밤과 아침, 영상 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "quería verte",
+  "acabo de levantarme",
+  "me puse a pensar",
+  "duran una eternidad",
+  "tacho uno",
+  "en realidad"
+ ],
+ "expr_notes": [
+  {
+   "es": "quería verte",
+   "def": "tenía ganas de verte",
+   "ko": "네가 보고 싶었어"
+  },
+  {
+   "es": "acabo de levantarme",
+   "def": "me he levantado hace un momento",
+   "ko": "방금 일어났어"
+  },
+  {
+   "es": "me puse a pensar",
+   "def": "empecé a pensar",
+   "ko": "생각이 많아졌어"
+  },
+  {
+   "es": "duran una eternidad",
+   "def": "no terminan nunca",
+   "ko": "끝도 없이 길어"
+  },
+  {
+   "es": "tacho uno",
+   "def": "quito un día de la lista",
+   "ko": "하나씩 지워"
+  },
+  {
+   "es": "en realidad",
+   "def": "la verdad es que",
+   "ko": "사실은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Buenos días. ¿O son buenas noches para ti?",
+   "rd": "부에노스 디아스. 오 손 부에나스 노체스 빠라 띠?",
+   "ko": "좋은 아침. 아니면 너한텐 좋은 밤인가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Las once de la noche. Estoy agotada, pero quería verte.",
+   "rd": "라스 온쎄 데 라 노체. 에스또이 아고따다, 뻬로 께리아 베르떼.",
+   "ko": "밤 열한 시. 녹초인데, 그래도 네 얼굴이 보고 싶었어.",
+   "tl_f": "Las once de la noche. Estoy agotado, pero quería verte.",
+   "rd_f": "라스 온쎄 데 라 노체. 에스또이 아고따도, 뻬로 께리아 베르떼.",
+   "note": "",
+   "tags": [
+    "expr:quería verte"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yo acabo de levantarme. Qué raro es esto.",
+   "rd": "요 아까보 데 레반따르메. 께 라로 에스 에스또.",
+   "ko": "난 방금 일어났어. 이거 참 이상하다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Qué vas a desayunar? Cuéntamelo, que aquí todo es distinto.",
+   "rd": "께 바스 아 데사유나르? 꾸엔따멜로, 께 아끼 또도 에스 디스띤또.",
+   "ko": "아침은 뭐 먹을 거야? 말해 줘, 여긴 뭐든 다르거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Pan con tomate. Y un café doble, porque anoche no dormí.",
+   "rd": "빤 꼰 또마떼. 이 운 까페 도블레, 뽀르께 아노체 노 도르미.",
+   "ko": "토마토 올린 빵. 그리고 진한 커피, 어젯밤에 못 잤거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Por qué no dormiste?",
+   "rd": "뽀르 께 노 도르미스떼?",
+   "ko": "왜 못 잤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Me quedé esperando tu mensaje. Y luego me puse a pensar.",
+   "rd": "메 께데 에스뻬란도 뚜 멘사헤. 이 루에고 메 뿌세 아 뻰사르.",
+   "ko": "네 메시지를 기다리고 있었어. 그러다 생각이 많아졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perdona. Aquí las reuniones duran una eternidad. ¿En qué pensabas?",
+   "rd": "뻬르도나. 아끼 라스 레우니오네스 두란 우나 에떼르니다드. 엔 께 뻰사바스?",
+   "ko": "미안. 여긴 회의가 끝도 없이 길어. 무슨 생각 했는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "En que faltan veinte días. Los tengo apuntados en la pared.",
+   "rd": "엔 께 팔딴 베인떼 디아스. 로스 뗀고 아뿐따도스 엔 라 빠레드.",
+   "ko": "20일 남았다는 거. 벽에 적어 놨어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿En la pared? ¿Como en la cárcel?",
+   "rd": "엔 라 빠레드? 꼬모 엔 라 까르쎌?",
+   "ko": "벽에? 감옥처럼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Más o menos. Cada mañana tacho uno.",
+   "rd": "마스 오 메노스. 까다 마냐나 따초 우노.",
+   "ko": "대충 그래. 매일 아침 하나씩 지워.",
+   "note": "",
+   "tags": [
+    "expr:tacho uno"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Qué exagerado. Yo los cuento en el móvil. Diecinueve, en realidad.",
+   "rd": "께 엑사헤라도. 요 로스 꾸엔또 엔 엘 모빌. 디에씨누에베, 엔 레알리다드.",
+   "ko": "호들갑은. 난 핸드폰으로 세. 사실은 19일이야.",
+   "tl_f": "Qué exagerada. Yo los cuento en el móvil. Diecinueve, en realidad.",
+   "rd_f": "께 엑사헤라다. 요 로스 꾸엔또 엔 엘 모빌. 디에씨누에베, 엔 레알리다드.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¿Diecinueve? ¿He contado mal?",
+   "rd": "디에씨누에베? 에 꼰따도 말?",
+   "ko": "19일? 내가 잘못 셌나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "No. He cambiado el vuelo. Vuelvo un día antes. Sorpresa.",
+   "rd": "노. 에 깜비아도 엘 부엘로. 부엘보 운 디아 안떼스. 소르쁘레사.",
+   "ko": "아니. 비행기를 바꿨어. 하루 일찍 돌아가. 서프라이즈.",
+   "note": "",
+   "tags": [
+    "expr:sorpresa"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

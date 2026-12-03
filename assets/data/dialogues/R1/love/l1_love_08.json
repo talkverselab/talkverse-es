@@ -1,0 +1,185 @@
+{
+ "id": "l1_love_08",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "아빠가 받은 전화",
+ "emoji": "💘",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Padre"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "somos amigos",
+  "solo hablar",
+  "me da miedo",
+  "desde hace poco"
+ ],
+ "expr_notes": [
+  {
+   "es": "somos amigos",
+   "def": "ella es mi amiga y yo su amigo",
+   "ko": "우리는 친구예요"
+  },
+  {
+   "es": "solo hablar",
+   "def": "nada más que hablar",
+   "ko": "그냥 얘기만"
+  },
+  {
+   "es": "me da miedo",
+   "def": "tengo miedo de él",
+   "ko": "무서워"
+  },
+  {
+   "es": "desde hace poco",
+   "def": "empezó hace poco tiempo",
+   "ko": "얼마 전부터"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Está Marta?",
+   "rd": "올라. 에스따 마르따?",
+   "ko": "여보세요. 마르타 있어요?",
+   "tl_f": "Hola. ¿Está Mateo?",
+   "rd_f": "올라. 에스따 마떼오?",
+   "ko_f": "여보세요. 마테오 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Soy su padre. ¿Quién es?",
+   "rd": "노. 소이 수 빠드레. 끼엔 에스?",
+   "ko": "아니요. 나는 걔 아버지요. 누구시오?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ah… Soy {name}. Un amigo.",
+   "rd": "아… 소이 {name}. 운 아미고.",
+   "ko": "아… {name}입니다. 친구예요.",
+   "tl_f": "Ah… Soy {name}. Una amiga.",
+   "rd_f": "아… 소이 {name}. 우나 아미가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Un amigo? Marta no habla de ningún {name}.",
+   "rd": "운 아미고? 마르따 노 아블라 데 닌군 {name}.",
+   "ko": "친구? 마르타가 {name}라는 사람 얘기는 안 하던데.",
+   "tl_f": "¿Una amiga? Mateo no habla de ninguna {name}.",
+   "rd_f": "우나 아미가? 마떼오 노 아블라 데 닌구나 {name}.",
+   "ko_f": "친구? 마테오가 {name}라는 사람 얘기는 안 하던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿No? Bueno… somos amigos desde hace poco.",
+   "rd": "노? 부에노… 소모스 아미고스 데스데 아쎄 뽀꼬.",
+   "ko": "그래요? 음… 친구 된 지 얼마 안 돼서요.",
+   "note": "",
+   "tags": [
+    "expr:somos amigos"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ya. ¿Y qué quieres de mi hija?",
+   "rd": "야. 이 께 끼에레스 데 미 이하?",
+   "ko": "그렇군. 내 딸한테 무슨 볼일이오?",
+   "tl_f": "Ya. ¿Y qué quieres de mi hijo?",
+   "rd_f": "야. 이 께 끼에레스 데 미 이호?",
+   "ko_f": "그렇군. 내 아들한테 무슨 볼일이오?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Nada malo, señor. Solo hablar.",
+   "rd": "나다 말로, 세뇨르. 솔로 아블라르.",
+   "ko": "나쁜 건 아니에요, 아버님. 그냥 얘기 좀 하려고요.",
+   "note": "",
+   "tags": [
+    "expr:solo hablar"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Papá, ¡dame el móvil! … ¿{name}? Soy yo.",
+   "rd": "빠빠, 다메 엘 모빌! … {name}? 소이 요.",
+   "ko": "아빠, 핸드폰 줘! … {name}? 나야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Marta. Tu padre me da miedo.",
+   "rd": "마르따. 뚜 빠드레 메 다 미에도.",
+   "ko": "마르타. 너희 아버지 무서워.",
+   "tl_f": "Mateo. Tu padre me da miedo.",
+   "rd_f": "마떼오. 뚜 빠드레 메 다 미에도.",
+   "ko_f": "마테오. 너희 아버지 무서워.",
+   "note": "",
+   "tags": [
+    "expr:me da miedo"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tranquilo. Él habla así con todos.",
+   "rd": "뜨란낄로. 엘 아블라 아시 꼰 또도스.",
+   "ko": "걱정 마. 아빠는 누구한테나 그렇게 말해.",
+   "tl_f": "Tranquila. Él habla así con todos.",
+   "rd_f": "뜨란낄라. 엘 아블라 아시 꼰 또도스.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

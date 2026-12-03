@@ -1,0 +1,227 @@
+{
+ "id": "l3_friends_10",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "고민을 들어 주는 밤",
+ "emoji": "🤝",
+ "scene": "밤, 옥상",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "dándole vueltas",
+  "lo peor que puede pasar",
+  "y no pasa nada",
+  "pienso demasiado",
+  "acuérdate de mí",
+  "puede ser"
+ ],
+ "expr_notes": [
+  {
+   "es": "dándole vueltas",
+   "def": "pensando en lo mismo una y otra vez",
+   "ko": "계속 고민 중이야"
+  },
+  {
+   "es": "lo peor que puede pasar",
+   "def": "la cosa más mala posible",
+   "ko": "일어날 수 있는 최악"
+  },
+  {
+   "es": "y no pasa nada",
+   "def": "y todo sigue bien",
+   "ko": "그래도 괜찮아"
+  },
+  {
+   "es": "pienso demasiado",
+   "def": "le doy muchas vueltas a todo",
+   "ko": "생각이 너무 많아"
+  },
+  {
+   "es": "acuérdate de mí",
+   "def": "no me olvides",
+   "ko": "나 잊지 마"
+  },
+  {
+   "es": "puede ser",
+   "def": "a lo mejor",
+   "ko": "그럴지도"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Puedo contarte algo? Llevo días dándole vueltas.",
+   "rd": "뿌에도 꼰따르떼 알고? 예보 디아스 단돌레 부엘따스.",
+   "ko": "얘기 하나 해도 돼? 며칠째 계속 고민 중이야.",
+   "note": "",
+   "tags": [
+    "expr:dándole vueltas"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Claro. Para eso hemos subido aquí. Cuenta.",
+   "rd": "끌라로. 빠라 에소 에모스 수비도 아끼. 꾸엔따.",
+   "ko": "당연하지. 그러려고 여기 올라온 거잖아. 말해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Me han ofrecido dirigir un equipo. Y me da miedo no estar preparada.",
+   "rd": "메 안 오프레씨도 디리히르 운 에끼뽀. 이 메 다 미에도 노 에스따르 쁘레빠라다.",
+   "ko": "팀을 이끌라는 제안을 받았어. 근데 내가 준비가 안 됐을까 봐 겁나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Tú? Si organizas hasta nuestras vacaciones minuto a minuto.",
+   "rd": "뚜? 시 오르가니싸스 아스따 누에스뜨라스 바까씨오네스 미누또 아 미누또.",
+   "ko": "네가? 넌 우리 휴가도 분 단위로 짜잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso es distinto. Aquí habría gente que depende de mí.",
+   "rd": "에소 에스 디스띤또. 아끼 아브리아 헨떼 께 데뻰데 데 미.",
+   "ko": "그건 달라. 여긴 나한테 기대는 사람들이 생기는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y qué es lo peor que puede pasar?",
+   "rd": "이 께 에스 로 뻬오르 께 뿌에데 빠사르?",
+   "ko": "일어날 수 있는 최악이 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Que me equivoque y todos lo vean.",
+   "rd": "께 메 에끼보께 이 또도스 로 베안.",
+   "ko": "내가 실수하고 그걸 다들 보는 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Te vas a equivocar, seguro. Como todo el mundo. Y no pasa nada.",
+   "rd": "떼 바스 아 에끼보까르, 세구로. 꼬모 또도 엘 문도. 이 노 빠사 나다.",
+   "ko": "실수는 할 거야, 분명히. 누구나 그렇듯이. 그래도 괜찮아.",
+   "note": "",
+   "tags": [
+    "expr:y no pasa nada"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué manera de animar tienes.",
+   "rd": "께 마네라 데 아니마르 띠에네스.",
+   "ko": "위로하는 방식 한번 독특하다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es que es verdad. Lo importante es cómo lo arreglas después.",
+   "rd": "에스 께 에스 베르다드. 로 임뽀르딴떼 에스 꼬모 로 아레글라스 데스뿌에스.",
+   "ko": "사실이니까. 중요한 건 그다음에 어떻게 수습하느냐야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Puede ser. Mi madre dice que pienso demasiado.",
+   "rd": "뿌에데 세르. 미 마드레 디쎄 께 삐엔소 데마시아도.",
+   "ko": "그럴지도. 우리 엄마는 내가 생각이 너무 많대.",
+   "note": "",
+   "tags": [
+    "expr:pienso demasiado"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tu madre es sabia. ¿Cuándo tienes que contestar?",
+   "rd": "뚜 마드레 에스 사비아. 꾸안도 띠에네스 께 꼰떼스따르?",
+   "ko": "너희 어머니는 현명하셔. 언제까지 답해야 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "El lunes. Creo que voy a decir que sí.",
+   "rd": "엘 루네스. 끄레오 께 보이 아 데씨르 께 시.",
+   "ko": "월요일. 하겠다고 말할 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Lo sabía. Y cuando seas jefa, acuérdate de mí.",
+   "rd": "로 사비아. 이 꾸안도 세아스 헤파, 아꾸에르다떼 데 미.",
+   "ko": "그럴 줄 알았어. 그리고 팀장 되면 나 잊지 마.",
+   "note": "",
+   "tags": [
+    "expr:acuérdate de mí"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "l2_taste_04",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "왕과 전쟁이 나오는 드라마",
+ "emoji": "🎵",
+ "scene": "밤, 집 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "lo mejor",
+  "un santo",
+  "me he perdido",
+  "presta atención",
+  "hace tres años"
+ ],
+ "expr_notes": [
+  {
+   "es": "lo mejor",
+   "def": "la parte más buena",
+   "ko": "제일 재밌는 부분"
+  },
+  {
+   "es": "un santo",
+   "def": "una persona buenísima",
+   "ko": "천사 같은 사람"
+  },
+  {
+   "es": "me he perdido",
+   "def": "ya no entiendo la historia",
+   "ko": "헷갈린다"
+  },
+  {
+   "es": "presta atención",
+   "def": "mira y escucha bien",
+   "ko": "집중해"
+  },
+  {
+   "es": "hace tres años",
+   "def": "tres años antes de hoy",
+   "ko": "3년 전에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Otra vez con esa serie de reyes y guerras?",
+   "rd": "오뜨라 베쓰 꼰 에사 세리에 데 레예스 이 게라스?",
+   "ko": "또 그 왕이랑 전쟁 나오는 드라마야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Calla, viene lo mejor. El capitán va a salvar a la reina.",
+   "rd": "까야, 비에네 로 메호르. 엘 까삐딴 바 아 살바르 아 라 레이나.",
+   "ko": "조용히 해, 이제 제일 재밌는 데야. 대장이 여왕을 구할 거야.",
+   "note": "",
+   "tags": [
+    "expr:lo mejor"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Y ese soldado que huye? ¿Quién es?",
+   "rd": "이 에세 솔다도 께 우예? 끼엔 에스?",
+   "ko": "도망치는 저 병사는? 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "El asesino del rey. Le disparó en el primer capítulo.",
+   "rd": "엘 아세시노 델 레이. 레 디스빠로 엔 엘 쁘리메르 까삐뚤로.",
+   "ko": "왕을 죽인 자. 1화에서 왕을 쐈어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Cuánta sangre. ¿No había muerte suficiente en las noticias?",
+   "rd": "꾸안따 산그레. 노 아비아 무에르떼 수피씨엔떼 엔 라스 노띠씨아스?",
+   "ko": "피가 엄청나네. 뉴스에 나오는 죽음으로는 모자랐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Esto es distinto. Aquí al menos ganan los buenos.",
+   "rd": "에스또 에스 디스띤또. 아끼 알 메노스 가난 로스 부에노스.",
+   "ko": "이건 달라. 여기선 적어도 착한 쪽이 이겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Seguro? El general tiene cara de malo.",
+   "rd": "세구로? 엘 헤네랄 띠에네 까라 데 말로.",
+   "ko": "확실해? 저 장군은 악당 얼굴인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "El general es un santo. El malo es el del oro.",
+   "rd": "엘 헤네랄 에스 운 산또. 엘 말로 에스 엘 델 오로.",
+   "ko": "장군은 천사 같은 사람이야. 악당은 금을 가진 쪽이야.",
+   "note": "",
+   "tags": [
+    "expr:un santo"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Me he perdido. ¿Y por qué arde ese pueblo?",
+   "rd": "메 에 뻬르디도. 이 뽀르 께 아르데 에세 뿌에블로?",
+   "ko": "헷갈린다. 저 마을은 왜 불타고 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Porque alguien le ha prendido fuego. Presta atención.",
+   "rd": "뽀르께 알기엔 레 아 쁘렌디도 푸에고. 쁘레스따 아뗀씨온.",
+   "ko": "누가 불을 질렀으니까. 집중 좀 해.",
+   "note": "",
+   "tags": [
+    "expr:presta atención"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Vale, vale. Solo un capítulo más y me acuesto.",
+   "rd": "발레, 발레. 솔로 운 까삐뚤로 마스 이 메 아꾸에스또.",
+   "ko": "알았어, 알았어. 한 편만 더 보고 잘게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Eso dije yo hace tres años.",
+   "rd": "에소 디헤 요 아쎄 뜨레스 아뇨스.",
+   "ko": "나도 3년 전에 그렇게 말했지.",
+   "note": "",
+   "tags": [
+    "expr:hace tres años"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

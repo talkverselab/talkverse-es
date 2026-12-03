@@ -1,0 +1,170 @@
+{
+ "id": "l1_taste_03",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "영화 고르기",
+ "emoji": "🎵",
+ "scene": "밤, 집 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "me da igual",
+  "elige tú",
+  "una de miedo",
+  "perfecto"
+ ],
+ "expr_notes": [
+  {
+   "es": "me da igual",
+   "def": "para mí es lo mismo",
+   "ko": "난 상관없어"
+  },
+  {
+   "es": "elige tú",
+   "def": "di tú cuál quieres",
+   "ko": "네가 골라"
+  },
+  {
+   "es": "una de miedo",
+   "def": "una película que da miedo",
+   "ko": "공포 영화"
+  },
+  {
+   "es": "perfecto",
+   "def": "muy bien",
+   "ko": "완벽해, 딱 좋아"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Qué vemos hoy?",
+   "rd": "께 베모스 오이?",
+   "ko": "오늘 뭐 볼까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Me da igual. Elige tú.",
+   "rd": "메 다 이구알. 엘리헤 뚜.",
+   "ko": "난 상관없어. 네가 골라.",
+   "note": "",
+   "tags": [
+    "expr:me da igual"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Vale. ¿Una de amor?",
+   "rd": "발레. 우나 데 아모르?",
+   "ko": "그래. 로맨스 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No, de amor no.",
+   "rd": "노, 데 아모르 노.",
+   "ko": "아니, 로맨스는 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Una de miedo?",
+   "rd": "우나 데 미에도?",
+   "ko": "공포 영화는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Uf, no. Después no duermo.",
+   "rd": "우프, 노. 데스뿌에스 노 두에르모.",
+   "ko": "으, 싫어. 보고 나면 잠 못 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No te daba igual?",
+   "rd": "노 떼 다바 이구알?",
+   "ko": "상관없다며?",
+   "note": "",
+   "tags": [
+    "expr:te daba igual"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Me da igual… menos esas dos.",
+   "rd": "메 다 이구알… 메노스 에사스 도스.",
+   "ko": "상관없어… 그 두 개만 빼고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vale. Entonces, una de niños.",
+   "rd": "발레. 엔똔쎄스, 우나 데 니뇨스.",
+   "ko": "알았어. 그럼 어린이 영화.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Perfecto. Esa sí me gusta.",
+   "rd": "뻬르페끄또. 에사 시 메 구스따.",
+   "ko": "완벽해. 그건 좋아.",
+   "note": "",
+   "tags": [
+    "expr:perfecto"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "l1_work_01",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "시험 전날",
+ "emoji": "💼",
+ "scene": "밤, 도서관 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "no sé nada",
+  "toma",
+  "saqué un dos",
+  "mejor"
+ ],
+ "expr_notes": [
+  {
+   "es": "no sé nada",
+   "def": "no sé ninguna cosa",
+   "ko": "아무것도 몰라"
+  },
+  {
+   "es": "toma",
+   "def": "aquí lo tienes",
+   "ko": "여기, 받아"
+  },
+  {
+   "es": "saqué un dos",
+   "def": "mi nota fue un dos (muy mala)",
+   "ko": "2점 받았어"
+  },
+  {
+   "es": "mejor",
+   "def": "es más bueno así",
+   "ko": "~하는 게 낫겠다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Ya lo sabes todo?",
+   "rd": "야 로 사베스 또도?",
+   "ko": "이제 다 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Todo? No sé nada.",
+   "rd": "또도? 노 세 나다.",
+   "ko": "다? 아무것도 몰라.",
+   "note": "",
+   "tags": [
+    "expr:no sé nada"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tranquilo. El examen es fácil.",
+   "rd": "뜨란낄로. 엘 엑사멘 에스 파씰.",
+   "ko": "걱정 마. 시험 쉬워.",
+   "tl_f": "Tranquila. El examen es fácil.",
+   "rd_f": "뜨란낄라. 엘 엑사멘 에스 파씰.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Cómo lo sabes?",
+   "rd": "꼬모 로 사베스?",
+   "ko": "그걸 어떻게 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Porque siempre es igual.",
+   "rd": "뽀르께 시엠쁘레 에스 이구알.",
+   "ko": "맨날 똑같으니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Igual? ¿Tienes el del año pasado?",
+   "rd": "이구알? 띠에네스 엘 델 아뇨 빠사도?",
+   "ko": "똑같아? 작년 거 갖고 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Sí. Toma. Pero hay un problema.",
+   "rd": "시. 또마. 뻬로 아이 운 쁘로블레마.",
+   "ko": "응. 여기. 근데 문제가 하나 있어.",
+   "note": "",
+   "tags": [
+    "expr:toma"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Qué problema?",
+   "rd": "께 쁘로블레마?",
+   "ko": "무슨 문제?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El año pasado saqué un dos.",
+   "rd": "엘 아뇨 빠사도 사께 운 도스.",
+   "ko": "나 작년에 2점 받았어.",
+   "note": "",
+   "tags": [
+    "expr:saqué un dos"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces… mejor no lo miro.",
+   "rd": "엔똔쎄스… 메호르 노 로 미로.",
+   "ko": "그럼… 안 보는 게 낫겠다.",
+   "note": "",
+   "tags": [
+    "expr:mejor"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "l3_shop_01",
+ "free": true,
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "공항에서 짐이 무거움",
+ "emoji": "🛍️",
+ "scene": "아침, 공항 탑승 수속대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agente"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "espero que",
+  "de más",
+  "le hace mucha ilusión",
+  "lo ha conseguido",
+  "al fondo, a la derecha",
+  "ahí dentro"
+ ],
+ "expr_notes": [
+  {
+   "es": "espero que",
+   "def": "ojalá, quiero que sea así",
+   "ko": "~면 좋겠어요"
+  },
+  {
+   "es": "de más",
+   "def": "por encima de lo que se permite",
+   "ko": "초과로"
+  },
+  {
+   "es": "le hace mucha ilusión",
+   "def": "lo espera con muchas ganas",
+   "ko": "엄청 기대하고 계세요"
+  },
+  {
+   "es": "lo ha conseguido",
+   "def": "ha podido hacerlo",
+   "ko": "해내셨네요"
+  },
+  {
+   "es": "al fondo, a la derecha",
+   "def": "hasta el final y luego a la derecha",
+   "ko": "끝까지 가서 오른쪽"
+  },
+  {
+   "es": "ahí dentro",
+   "def": "en ese sitio cerrado",
+   "ko": "그 안에서"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Ponga la maleta aquí, por favor.",
+   "rd": "부에노스 디아스. 뽄가 라 말레따 아끼, 뽀르 파보르.",
+   "ko": "안녕하세요. 가방을 여기 올려 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Aquí tiene. Espero que no pese demasiado.",
+   "rd": "아끼 띠에네. 에스뻬로 께 노 뻬세 데마시아도.",
+   "ko": "여기요. 너무 무겁지 않으면 좋겠네요.",
+   "note": "",
+   "tags": [
+    "expr:espero que"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Veintiséis kilos. El peso máximo es veintitrés.",
+   "rd": "베인띠세이스 낄로스. 엘 뻬소 막시모 에스 베인띠뜨레스.",
+   "ko": "26킬로네요. 최대 무게는 23킬로입니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Tres kilos de más? ¿Y qué puedo hacer?",
+   "rd": "뜨레스 낄로스 데 마스? 이 께 뿌에도 아쎄르?",
+   "ko": "3킬로 초과요? 어떻게 해야 하죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pagar cincuenta euros, o sacar algo y llevarlo en la mano.",
+   "rd": "빠가르 씬꾸엔따 에우로스, 오 사까르 알고 이 예바를로 엔 라 마노.",
+   "ko": "50유로를 내시거나, 뭘 꺼내서 손에 들고 타셔야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Cincuenta es mucho. A ver qué saco… Son regalos para mi familia.",
+   "rd": "씬꾸엔따 에스 무초. 아 베르 께 사꼬… 손 레갈로스 빠라 미 파밀리아.",
+   "ko": "50은 너무 비싸네요. 뭘 꺼낼지 봅시다… 가족 선물들이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Lleva algo de comida? En el control no pasan ciertas cosas.",
+   "rd": "예바 알고 데 꼬미다? 엔 엘 꼰뜨롤 노 빠산 씨에르따스 꼬사스.",
+   "ko": "음식 있으세요? 검색대에서 통과 안 되는 것들이 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Un jamón entero. Es para mi padre. Le hace mucha ilusión.",
+   "rd": "운 하몬 엔떼로. 에스 빠라 미 빠드레. 레 아쎄 무차 일루시온.",
+   "ko": "하몬 한 덩이요. 아버지 드릴 거예요. 엄청 기대하고 계세요.",
+   "note": "",
+   "tags": [
+    "expr:le hace mucha ilusión"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El jamón puede ir. Pero tres kilos son tres kilos.",
+   "rd": "엘 하몬 뿌에데 이르. 뻬로 뜨레스 낄로스 손 뜨레스 낄로스.",
+   "ko": "하몬은 괜찮아요. 하지만 3킬로는 3킬로죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vale. Me pongo dos abrigos y cuelgo las botas del cuello.",
+   "rd": "발레. 메 뽄고 도스 아브리고스 이 꾸엘고 라스 보따스 델 꾸에요.",
+   "ko": "알겠어요. 코트 두 벌을 입고 부츠는 목에 걸게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "… Veintitrés exactos. Lo ha conseguido. Su salida es por la línea verde.",
+   "rd": "… 베인띠뜨레스 엑사끄또스. 로 아 꼰세기도. 수 살리다 에스 뽀르 라 리네아 베르데.",
+   "ko": "… 정확히 23킬로. 해내셨네요. 출구는 초록색 선을 따라가세요.",
+   "note": "",
+   "tags": [
+    "expr:lo ha conseguido"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Gracias. ¿La dirección de la puerta, por favor?",
+   "rd": "그라씨아스. 라 디레끄씨온 데 라 뿌에르따, 뽀르 파보르?",
+   "ko": "감사합니다. 탑승구 방향이 어디죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Al fondo, a la derecha. Y suerte con el calor ahí dentro.",
+   "rd": "알 폰도, 아 라 데레차. 이 수에르떼 꼰 엘 깔로르 아이 덴뜨로.",
+   "ko": "끝까지 가서 오른쪽이요. 그 차림으로 안에서 더위 조심하세요.",
+   "note": "",
+   "tags": [
+    "expr:ahí dentro"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

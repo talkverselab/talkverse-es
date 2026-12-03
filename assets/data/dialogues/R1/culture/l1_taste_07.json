@@ -1,0 +1,169 @@
+{
+ "id": "l1_taste_07",
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "뭐든 좋다는 친구",
+ "emoji": "🎵",
+ "scene": "저녁, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "me muero de hambre",
+  "donde tú quieras",
+  "solo hay",
+  "pues ese"
+ ],
+ "expr_notes": [
+  {
+   "es": "me muero de hambre",
+   "def": "tengo muchísima hambre",
+   "ko": "배고파 죽겠어"
+  },
+  {
+   "es": "donde tú quieras",
+   "def": "en el sitio que tú digas",
+   "ko": "네가 원하는 데서"
+  },
+  {
+   "es": "solo hay",
+   "def": "no hay más que",
+   "ko": "~밖에 없어"
+  },
+  {
+   "es": "pues ese",
+   "def": "entonces vamos a ese",
+   "ko": "그럼 거기로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Dónde comemos? ¿Tienes alguna idea?",
+   "rd": "돈데 꼬메모스? 띠에네스 알구나 이데아?",
+   "ko": "어디서 먹을까? 좋은 생각 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Donde tú quieras. Me muero de hambre.",
+   "rd": "돈데 뚜 끼에라스. 메 무에로 데 암브레.",
+   "ko": "네가 가고 싶은 데. 배고파 죽겠어.",
+   "note": "",
+   "tags": [
+    "expr:me muero de hambre"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Entramos aquí? Parece bueno.",
+   "rd": "엔뜨라모스 아끼? 빠레쎄 부에노.",
+   "ko": "여기 들어갈까? 괜찮아 보이는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No, ahí no. Ahí comí mal una vez.",
+   "rd": "노, 아이 노. 아이 꼬미 말 우나 베쓰.",
+   "ko": "아니, 거긴 말고. 거기서 한 번 별로였어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. ¿Y ese otro?",
+   "rd": "발레. 이 에세 오뜨로?",
+   "ko": "알았어. 그럼 저 집은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tampoco. Te ponen muy poco.",
+   "rd": "땀뽀꼬. 떼 뽀넨 무이 뽀꼬.",
+   "ko": "거기도 말고. 양이 너무 적어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No decías \"donde tú quieras\"?",
+   "rd": "노 데씨아스 \"돈데 뚜 끼에라스\"?",
+   "ko": "\"네가 가고 싶은 데\"라며?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sí… pero en esta parte de la calle.",
+   "rd": "시… 뻬로 엔 에스따 빠르떼 데 라 까예.",
+   "ko": "응… 근데 길 이쪽에서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "En esta parte solo hay uno.",
+   "rd": "엔 에스따 빠르떼 솔로 아이 우노.",
+   "ko": "이쪽엔 딱 한 군데뿐인데.",
+   "note": "",
+   "tags": [
+    "expr:solo hay"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Pues ese. Qué bien eliges.",
+   "rd": "뿌에스 에세. 께 비엔 엘리헤스.",
+   "ko": "그럼 거기. 넌 참 잘 골라.",
+   "note": "",
+   "tags": [
+    "expr:pues ese"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

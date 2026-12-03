@@ -1,0 +1,205 @@
+{
+ "id": "l2_work_05",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "새 회사 첫 발표",
+ "emoji": "💼",
+ "scene": "아침, 회의실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jefa"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "cuando quiera",
+  "adelante",
+  "me hago responsable",
+  "punto por punto",
+  "está claro",
+  "con probar me basta"
+ ],
+ "expr_notes": [
+  {
+   "es": "cuando quiera",
+   "def": "en el momento que usted elija",
+   "ko": "준비되면, 원하실 때"
+  },
+  {
+   "es": "adelante",
+   "def": "empiece, siga",
+   "ko": "시작하세요"
+  },
+  {
+   "es": "me hago responsable",
+   "def": "si sale mal, la culpa es mía",
+   "ko": "제가 책임지겠습니다"
+  },
+  {
+   "es": "punto por punto",
+   "def": "una cosa después de otra, con orden",
+   "ko": "항목별로"
+  },
+  {
+   "es": "está claro",
+   "def": "¿lo ha entendido?",
+   "ko": "알겠죠?"
+  },
+  {
+   "es": "con probar me basta",
+   "def": "solo quiero intentarlo",
+   "ko": "해 보는 것만으로 충분해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Puede comenzar cuando quiera.",
+   "rd": "부에노스 디아스. 뿌에데 꼬멘싸르 꾸안도 끼에라.",
+   "ko": "좋은 아침이에요. 준비되면 시작하세요.",
+   "note": "",
+   "tags": [
+    "expr:cuando quiera"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias. Voy a presentar una idea para la empresa.",
+   "rd": "그라씨아스. 보이 아 쁘레센따르 우나 이데아 빠라 라 엠쁘레사.",
+   "ko": "감사합니다. 회사를 위한 아이디어를 발표하겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Adelante. Tenemos veinte minutos.",
+   "rd": "아델란떼. 떼네모스 베인떼 미누또스.",
+   "ko": "시작하세요. 20분 있습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Quiero crear un servicio nuevo para clientes jóvenes.",
+   "rd": "끼에로 끄레아르 운 세르비씨오 누에보 빠라 끌리엔떼스 호베네스.",
+   "ko": "젊은 고객을 위한 새 서비스를 만들고 싶습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Y cuánto cuesta? Porque este negocio no tiene un millón.",
+   "rd": "이 꾸안또 꾸에스따? 뽀르께 에스떼 네고씨오 노 띠에네 운 미욘.",
+   "ko": "비용은요? 우리 사업에 백만 유로는 없으니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Muy poco. Solo necesito información y dos personas.",
+   "rd": "무이 뽀꼬. 솔로 네쎄시또 인포르마씨온 이 도스 뻬르소나스.",
+   "ko": "아주 적습니다. 정보와 사람 둘만 있으면 됩니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Quién responde si sale mal?",
+   "rd": "끼엔 레스뽄데 시 살레 말?",
+   "ko": "잘못되면 누가 책임지죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yo. Es una decisión personal. Me hago responsable.",
+   "rd": "요. 에스 우나 데씨시온 뻬르소날. 메 아고 레스뽄사블레.",
+   "ko": "접니다. 제 개인적인 결정입니다. 제가 책임지겠습니다.",
+   "note": "",
+   "tags": [
+    "expr:me hago responsable"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Y la seguridad de los datos? Hay que mantenerla.",
+   "rd": "이 라 세구리다드 데 로스 다또스? 아이 께 만떼네를라.",
+   "ko": "데이터 보안은요? 유지해야 합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Está pensado. Aquí tiene el plan, punto por punto.",
+   "rd": "에스따 뻰사도. 아끼 띠에네 엘 쁠란, 뿐또 뽀르 뿐또.",
+   "ko": "생각해 뒀습니다. 여기 계획이 항목별로 있습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bien. Me gusta. Pero cobra usted lo mismo, ¿está claro?",
+   "rd": "비엔. 메 구스따. 뻬로 꼬브라 우스떼드 로 미스모, 에스따 끌라로?",
+   "ko": "좋아요. 마음에 드네요. 하지만 월급은 그대로예요, 알겠죠?",
+   "note": "",
+   "tags": [
+    "expr:¿está claro?"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Clarísimo. Con probar me basta.",
+   "rd": "끌라리시모. 꼰 쁘로바르 메 바스따.",
+   "ko": "아주 잘 알겠습니다. 해 볼 수 있는 것만으로 충분합니다.",
+   "note": "",
+   "tags": [
+    "expr:con probar"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "l3_work_01",
+ "free": true,
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "계약서 쓰는 날",
+ "emoji": "💼",
+ "scene": "아침, 회사 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Directora"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "llevo días",
+  "le aviso",
+  "me alegra oírlo",
+  "no me asusta",
+  "la verdad",
+  "bienvenido"
+ ],
+ "expr_notes": [
+  {
+   "es": "llevo días",
+   "def": "hace varios días que",
+   "ko": "며칠째 ~하고 있어요"
+  },
+  {
+   "es": "le aviso",
+   "def": "se lo digo antes para que lo sepa",
+   "ko": "미리 말해 둘게요"
+  },
+  {
+   "es": "me alegra oírlo",
+   "def": "me pone contento que lo diga",
+   "ko": "그 말씀 들으니 기뻐요"
+  },
+  {
+   "es": "no me asusta",
+   "def": "no me da miedo",
+   "ko": "겁나지 않아요"
+  },
+  {
+   "es": "la verdad",
+   "def": "para ser sincero",
+   "ko": "솔직히"
+  },
+  {
+   "es": "bienvenido",
+   "def": "lo dices a alguien que llega",
+   "ko": "환영해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Pase a mi despacho, {name}. Tengo el contrato preparado.",
+   "rd": "빠세 아 미 데스빠초, {name}. 뗀고 엘 꼰뜨라또 쁘레빠라도.",
+   "ko": "제 사무실로 들어오세요, {name}. 계약서 준비해 뒀어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias, directora. Llevo días esperando esta cita.",
+   "rd": "그라씨아스, 디레끄또라. 예보 디아스 에스뻬란도 에스따 씨따.",
+   "ko": "감사합니다, 이사님. 이 약속을 며칠이나 기다렸어요.",
+   "note": "",
+   "tags": [
+    "expr:llevo días"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "He revisado su informe y su experiencia. Me gusta su carrera.",
+   "rd": "에 레비사도 수 인포르메 이 수 엑스뻬리엔씨아. 메 구스따 수 까레라.",
+   "ko": "보고서와 경력을 검토했어요. 걸어온 길이 마음에 드네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Me alegra oírlo. ¿Cuál sería mi cargo exactamente?",
+   "rd": "메 알레그라 오이를로. 꾸알 세리아 미 까르고 엑사끄따멘떼?",
+   "ko": "그 말씀 들으니 기쁩니다. 제 직책은 정확히 뭔가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ayudante del programa nuevo. Con una lista larga de tareas, le aviso.",
+   "rd": "아유단떼 델 쁘로그라마 누에보. 꼰 우나 리스따 라르가 데 따레아스, 레 아비소.",
+   "ko": "새 프로그램의 보조예요. 할 일 목록이 길다는 건 미리 말해 두죠.",
+   "note": "",
+   "tags": [
+    "expr:le aviso"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No me asusta el trabajo. ¿Y el horario?",
+   "rd": "노 메 아수스따 엘 뜨라바호. 이 엘 오라리오?",
+   "ko": "일은 겁나지 않습니다. 근무 시간은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "De nueve a seis. Los lunes nos reunimos todos temprano.",
+   "rd": "데 누에베 아 세이스. 로스 루네스 노스 레우니모스 또도스 뗌쁘라노.",
+   "ko": "아홉 시부터 여섯 시. 월요일엔 다 같이 일찍 모여요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. ¿Puedo preguntar por el sueldo?",
+   "rd": "엔뗀디도. 뿌에도 쁘레군따르 뽀르 엘 수엘도?",
+   "ko": "알겠습니다. 급여를 여쭤봐도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Está en la segunda página. La compañía no discute esa cantidad.",
+   "rd": "에스따 엔 라 세군다 빠히나. 라 꼼빠니아 노 디스꾸떼 에사 깐띠다드.",
+   "ko": "둘째 쪽에 있어요. 회사는 그 금액은 협상하지 않아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Me parece correcto. Más de lo que esperaba, la verdad.",
+   "rd": "메 빠레쎄 꼬레끄또. 마스 데 로 께 에스뻬라바, 라 베르다드.",
+   "ko": "적절하네요. 솔직히 기대한 것보다 많습니다.",
+   "note": "",
+   "tags": [
+    "expr:la verdad"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Entonces firme aquí. Y aquí. Y en la última, también.",
+   "rd": "엔똔쎄스 피르메 아끼. 이 아끼. 이 엔 라 울띠마, 땀비엔.",
+   "ko": "그럼 여기 서명하세요. 여기도. 마지막 장에도요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Listo. ¿Cuándo empiezo?",
+   "rd": "리스또. 꾸안도 엠삐에쏘?",
+   "ko": "됐습니다. 언제부터 시작하죠?",
+   "tl_f": "Lista. ¿Cuándo empiezo?",
+   "rd_f": "리스따. 꾸안도 엠삐에쏘?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Hace diez minutos. Bienvenido a la compañía.",
+   "rd": "아쎄 디에쓰 미누또스. 비엔베니도 아 라 꼼빠니아.",
+   "ko": "10분 전부터요. 우리 회사에 온 걸 환영해요.",
+   "tl_f": "Hace diez minutos. Bienvenida a la compañía.",
+   "rd_f": "아쎄 디에쓰 미누또스. 비엔베니다 아 라 꼼빠니아.",
+   "note": "",
+   "tags": [
+    "expr:bienvenido"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

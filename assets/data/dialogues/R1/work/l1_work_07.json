@@ -1,0 +1,171 @@
+{
+ "id": "l1_work_07",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "일 끝나고 녹초",
+ "emoji": "💼",
+ "scene": "밤, 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "estoy muerto",
+  "no puedo más",
+  "Dios mío",
+  "hasta el lunes"
+ ],
+ "expr_notes": [
+  {
+   "es": "estoy muerto",
+   "def": "estoy muy, muy cansado",
+   "ko": "죽겠어, 녹초야"
+  },
+  {
+   "es": "no puedo más",
+   "def": "ya no tengo fuerzas",
+   "ko": "더는 못 하겠어"
+  },
+  {
+   "es": "Dios mío",
+   "def": "lo dices cuando algo te sorprende",
+   "ko": "세상에"
+  },
+  {
+   "es": "hasta el lunes",
+   "def": "solo antes del lunes",
+   "ko": "월요일까지는"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Qué tal el día?",
+   "rd": "올라. 께 딸 엘 디아?",
+   "ko": "왔어? 오늘 어땠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Estoy muerto. No puedo más.",
+   "rd": "에스또이 무에르또. 노 뿌에도 마스.",
+   "ko": "죽겠어. 더는 못 하겠어.",
+   "tl_f": "Estoy muerta. No puedo más.",
+   "rd_f": "에스또이 무에르따. 노 뿌에도 마스.",
+   "note": "",
+   "tags": [
+    "expr:estoy muerto"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Tanto trabajo?",
+   "rd": "딴또 뜨라바호?",
+   "ko": "일이 그렇게 많았어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Mucho. Y mi jefe me mata.",
+   "rd": "무초. 이 미 헤페 메 마따.",
+   "ko": "많았어. 팀장이 날 죽이려 들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Quítate eso y échate un rato.",
+   "rd": "끼따떼 에소 이 에차떼 운 라또.",
+   "ko": "그거 벗고 좀 누워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No. Si me caigo ahí, no me levanto.",
+   "rd": "노. 시 메 까이고 아이, 노 메 레반또.",
+   "ko": "안 돼. 침대에 쓰러지면 못 일어나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y qué? Mañana es sábado.",
+   "rd": "이 께? 마냐나 에스 사바도.",
+   "ko": "그게 뭐? 내일 토요일인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Sábado? Dios mío, es verdad.",
+   "rd": "사바도? 디오스 미오, 에스 베르다드.",
+   "ko": "토요일? 세상에, 맞다.",
+   "note": "",
+   "tags": [
+    "expr:dios mío"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Ves? El mundo no es tan malo.",
+   "rd": "베스? 엘 문도 노 에스 딴 말로.",
+   "ko": "봐. 세상이 그렇게 나쁘진 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hasta el lunes, no.",
+   "rd": "아스따 엘 루네스, 노.",
+   "ko": "월요일까지는 그렇지.",
+   "note": "",
+   "tags": [
+    "expr:hasta el lunes"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

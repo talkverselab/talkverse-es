@@ -1,0 +1,229 @@
+{
+ "id": "l3_friends_08",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "고향이 그리운 친구와 통화",
+ "emoji": "🤝",
+ "scene": "밤, 영상 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "os extraño",
+  "dale tiempo",
+  "el nuevo",
+  "tengo que verlo",
+  "ya lo verás",
+  "vale la pena"
+ ],
+ "expr_notes": [
+  {
+   "es": "os extraño",
+   "def": "me pone triste no veros",
+   "ko": "너희가 그리워"
+  },
+  {
+   "es": "dale tiempo",
+   "def": "espera, las cosas cambian",
+   "ko": "시간을 줘 봐"
+  },
+  {
+   "es": "el nuevo",
+   "def": "la persona que acaba de llegar",
+   "ko": "새로 온 사람"
+  },
+  {
+   "es": "tengo que verlo",
+   "def": "quiero verlo sí o sí",
+   "ko": "꼭 봐야겠다"
+  },
+  {
+   "es": "ya lo verás",
+   "def": "estoy segura de que va a pasar",
+   "ko": "두고 봐"
+  },
+  {
+   "es": "vale la pena",
+   "def": "es bueno aunque cueste",
+   "ko": "그럴 만해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Lucía! Por fin te veo la cara. ¿Cómo va la vida nueva?",
+   "rd": "루씨아! 뽀르 핀 떼 베오 라 까라. 꼬모 바 라 비다 누에바?",
+   "ko": "루시아! 드디어 얼굴 보네. 새 생활은 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bien, pero os extraño muchísimo a todos.",
+   "rd": "비엔, 뻬로 오스 엑스뜨라뇨 무치시모 아 또도스.",
+   "ko": "좋아, 근데 너희 모두가 너무 그리워.",
+   "note": "",
+   "tags": [
+    "expr:os extraño"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Nosotros también. La casa de Javi no es igual sin ti.",
+   "rd": "노소뜨로스 땀비엔. 라 까사 데 하비 노 에스 이구알 신 띠.",
+   "ko": "우리도 그래. 하비네 집이 너 없으니까 예전 같지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Sigue igual de sucia o alguien la ha limpiado?",
+   "rd": "시게 이구알 데 수씨아 오 알기엔 라 아 림삐아도?",
+   "ko": "여전히 더러워, 아니면 누가 치웠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Limpia no ha estado nunca. Eso sería destruir su espíritu.",
+   "rd": "림삐아 노 아 에스따도 눈까. 에소 세리아 데스뜨루이르 수 에스삐리뚜.",
+   "ko": "깨끗했던 적은 한 번도 없어. 그러면 그 집의 영혼이 사라지지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Cuánto me pesa estar tan lejos. Aquí no conozco a nadie.",
+   "rd": "꾸안또 메 뻬사 에스따르 딴 레호스. 아끼 노 꼬노쓰꼬 아 나디에.",
+   "ko": "이렇게 멀리 있는 게 얼마나 힘든지. 여기선 아는 사람이 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Dale tiempo. Al principio todos somos el nuevo.",
+   "rd": "달레 띠엠뽀. 알 쁘린씨삐오 또도스 소모스 엘 누에보.",
+   "ko": "시간을 줘 봐. 처음엔 누구나 새로 온 사람이야.",
+   "note": "",
+   "tags": [
+    "expr:el nuevo"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya. Tú lo sabes mejor que nadie. ¿Cómo lo hiciste?",
+   "rd": "야. 뚜 로 사베스 메호르 께 나디에. 꼬모 로 이씨스떼?",
+   "ko": "그래. 그건 네가 누구보다 잘 알지. 넌 어떻게 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dije que sí a todo. Cenas, clases, hasta un club de teatro.",
+   "rd": "디헤 께 시 아 또도. 쎄나스, 끌라세스, 아스따 운 끌루브 데 떼아뜨로.",
+   "ko": "뭐든 좋다고 했어. 저녁 식사, 수업, 연극 동아리까지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Tú en un club de teatro? Eso tengo que verlo.",
+   "rd": "뚜 엔 운 끌루브 데 떼아뜨로? 에소 뗀고 께 베를로.",
+   "ko": "네가 연극 동아리에? 그건 꼭 봐야겠다.",
+   "note": "",
+   "tags": [
+    "expr:tengo que verlo"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Hay un vídeo. Pero no lo vas a ver nunca.",
+   "rd": "아이 운 비데오. 뻬로 노 로 바스 아 베르 눈까.",
+   "ko": "영상이 있어. 근데 넌 절대 못 볼 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Javi me lo manda en cinco minutos, ya lo verás.",
+   "rd": "하비 메 로 만다 엔 씬꼬 미누또스, 야 로 베라스.",
+   "ko": "하비가 5분 안에 보내 줄걸, 두고 봐.",
+   "note": "",
+   "tags": [
+    "expr:ya lo verás"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Traidor. Bueno, si te hace reír, vale la pena.",
+   "rd": "뜨라이도르. 부에노, 시 떼 아쎄 레이르, 발레 라 뻬나.",
+   "ko": "배신자. 뭐, 네가 웃을 수 있다면 그럴 만하지.",
+   "note": "",
+   "tags": [
+    "expr:vale la pena"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Ya me río. Gracias. Me hacía mucha falta esta llamada.",
+   "rd": "야 메 리오. 그라씨아스. 메 아씨아 무차 팔따 에스따 야마다.",
+   "ko": "벌써 웃고 있어. 고마워. 이 통화가 정말 필요했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "l3_taste_02",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "헬스장 등록",
+ "emoji": "🎵",
+ "scene": "저녁, 헬스장 안내 데스크",
+ "speakers": {
+  "A": "{name}",
+  "B": "Monitor"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "has elegido",
+  "no lo tengo claro",
+  "mes a mes",
+  "lo dejas y en paz",
+  "eso me convence",
+  "hazme caso"
+ ],
+ "expr_notes": [
+  {
+   "es": "has elegido",
+   "def": "has tomado esta opción",
+   "ko": "골랐네요"
+  },
+  {
+   "es": "no lo tengo claro",
+   "def": "todavía no estoy seguro",
+   "ko": "아직 확실하지 않아요"
+  },
+  {
+   "es": "mes a mes",
+   "def": "pagas cada mes, sin contrato largo",
+   "ko": "한 달씩"
+  },
+  {
+   "es": "lo dejas y en paz",
+   "def": "terminas y no pasa nada",
+   "ko": "그만두면 그만이에요"
+  },
+  {
+   "es": "eso me convence",
+   "def": "con eso digo que sí",
+   "ko": "그건 마음에 들어요"
+  },
+  {
+   "es": "hazme caso",
+   "def": "haz lo que te digo",
+   "ko": "내 말 들어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Vienes a apuntarte? Has elegido el mejor día.",
+   "rd": "올라! 비에네스 아 아뿐따르떼? 아스 엘레히도 엘 메호르 디아.",
+   "ko": "안녕하세요! 등록하러 왔어요? 날을 정말 잘 골랐네요.",
+   "note": "",
+   "tags": [
+    "expr:has elegido"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vengo a preguntar. Todavía no lo tengo claro.",
+   "rd": "벤고 아 쁘레군따르. 또다비아 노 로 뗀고 끌라로.",
+   "ko": "물어보러 왔어요. 아직 확실히 정하진 않았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Cuál es tu objetivo? ¿Perder peso, ganar fuerza?",
+   "rd": "꾸알 에스 뚜 오브헤띠보? 뻬르데르 뻬소, 가나르 푸에르싸?",
+   "ko": "목표가 뭐예요? 살 빼기, 근력 키우기?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Subir las escaleras de mi casa sin morirme.",
+   "rd": "수비르 라스 에스깔레라스 데 미 까사 신 모리르메.",
+   "ko": "우리 집 계단을 죽지 않고 올라가는 거요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ja. Objetivo aceptado. ¿Has hecho deporte antes?",
+   "rd": "하. 오브헤띠보 아쎄쁘따도. 아스 에초 데뽀르떼 안떼스?",
+   "ko": "하. 목표 접수. 전에 운동해 본 적 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "De niño. Desde entonces, solamente camino hasta el metro.",
+   "rd": "데 니뇨. 데스데 엔똔쎄스, 솔라멘떼 까미노 아스따 엘 메뜨로.",
+   "ko": "어릴 때요. 그 뒤로는 지하철역까지 걷는 게 전부예요.",
+   "tl_f": "De niña. Desde entonces, solamente camino hasta el metro.",
+   "rd_f": "데 니냐. 데스데 엔똔쎄스, 솔라멘떼 까미노 아스따 엘 메뜨로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "No pasa nada. Empezamos con poco peso y mucha calma.",
+   "rd": "노 빠사 나다. 엠뻬싸모스 꼰 뽀꼬 뻬소 이 무차 깔마.",
+   "ko": "괜찮아요. 가벼운 무게로 아주 천천히 시작하면 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y cuánto cuesta al mes?",
+   "rd": "이 꾸안또 꾸에스따 알 메스?",
+   "ko": "한 달에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Treinta euros. Con clases incluidas. La primera semana es gratis.",
+   "rd": "뜨레인따 에우로스. 꼰 끌라세스 인끌루이다스. 라 쁘리메라 세마나 에스 그라띠스.",
+   "ko": "30유로. 수업 포함이에요. 첫 주는 무료고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Hay que firmar por un año entero?",
+   "rd": "아이 께 피르마르 뽀르 운 아뇨 엔떼로?",
+   "ko": "1년 통째로 계약해야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "No. Mes a mes. Si no te gusta, lo dejas y en paz.",
+   "rd": "노. 메스 아 메스. 시 노 떼 구스따, 로 데하스 이 엔 빠쓰.",
+   "ko": "아뇨. 한 달씩이에요. 마음에 안 들면 그만두면 그만이죠.",
+   "note": "",
+   "tags": [
+    "expr:lo dejas"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eso me convence. Lo de la semana gratis, sobre todo.",
+   "rd": "에소 메 꼰벤쎄. 로 데 라 세마나 그라띠스, 소브레 또도.",
+   "ko": "그건 마음에 드네요. 특히 무료 한 주가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Estupendo. Mañana a las siete. Y no cenes mucho, hazme caso.",
+   "rd": "에스뚜뻰도. 마냐나 아 라스 시에떼. 이 노 쎄네스 무초, 아쓰메 까소.",
+   "ko": "좋아요. 내일 일곱 시. 그리고 저녁은 많이 먹지 마요, 내 말 들어요.",
+   "note": "",
+   "tags": [
+    "expr:hazme caso"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿A las siete de la mañana? Ya empiezo a arrepentirme.",
+   "rd": "아 라스 시에떼 데 라 마냐나? 야 엠삐에쏘 아 아레뻰띠르메.",
+   "ko": "아침 일곱 시요? 벌써 후회되기 시작하네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  }
+ ]
+}

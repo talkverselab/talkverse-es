@@ -1,0 +1,208 @@
+{
+ "id": "l2_love_14",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "언니 결혼식에서",
+ "emoji": "💘",
+ "scene": "낮, 성당 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "ya era hora",
+  "lo demás",
+  "te acuerdas de",
+  "anda",
+  "no ha terminado"
+ ],
+ "expr_notes": [
+  {
+   "es": "ya era hora",
+   "def": "tenía que pasar hace tiempo",
+   "ko": "진작 했어야지"
+  },
+  {
+   "es": "lo demás",
+   "def": "las otras cosas",
+   "ko": "나머지"
+  },
+  {
+   "es": "te acuerdas de",
+   "def": "¿lo recuerdas?",
+   "ko": "기억해?"
+  },
+  {
+   "es": "anda",
+   "def": "venga, vamos",
+   "ko": "자, 어서"
+  },
+  {
+   "es": "no ha terminado",
+   "def": "vamos a seguir hablando de esto",
+   "ko": "아직 안 끝났어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Has visto a mi hermana? Nunca la he visto tan feliz.",
+   "rd": "아스 비스또 아 미 에르마나? 눈까 라 에 비스또 딴 펠리쓰.",
+   "ko": "우리 언니 봤어? 저렇게 행복해하는 건 처음 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Está hermosa. Y su marido no deja de mirarla.",
+   "rd": "에스따 에르모사. 이 수 마리도 노 데하 데 미라를라.",
+   "ko": "정말 아름다우시다. 형부가 눈을 못 떼시네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Llevan diez años de pareja. Ya era hora.",
+   "rd": "예반 디에쓰 아뇨스 데 빠레하. 야 에라 오라.",
+   "ko": "사귄 지 10년이야. 진작 했어야지.",
+   "note": "",
+   "tags": [
+    "expr:ya era hora"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "La iglesia también es preciosa. ¿Tú te casarías aquí?",
+   "rd": "라 이글레시아 땀비엔 에스 쁘레씨오사. 뚜 떼 까사리아스 아끼?",
+   "ko": "성당도 정말 예쁘다. 넌 여기서 결혼할 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "No sé. Yo no pienso tanto en el futuro.",
+   "rd": "노 세. 요 노 삐엔소 딴또 엔 엘 푸뚜로.",
+   "ko": "글쎄. 난 미래를 그렇게 많이 생각 안 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues yo sí. Me gusta imaginar cosas.",
+   "rd": "뿌에스 요 시. 메 구스따 이마히나르 꼬사스.",
+   "ko": "난 하는데. 이것저것 상상하는 게 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Qué cosas? ¿Una esposa, un bebé, un perro?",
+   "rd": "께 꼬사스? 우나 에스뽀사, 운 베베, 운 뻬로?",
+   "ko": "뭘? 아내, 아기, 강아지?",
+   "tl_f": "¿Qué cosas? ¿Un marido, un bebé, un perro?",
+   "rd_f": "께 꼬사스? 운 마리도, 운 베베, 운 뻬로?",
+   "ko_f": "뭘? 남편, 아기, 강아지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "El perro, seguro. Lo demás, depende de alguien.",
+   "rd": "엘 뻬로, 세구로. 로 데마스, 데뻰데 데 알기엔.",
+   "ko": "강아지는 확실해. 나머지는 누군가한테 달렸지.",
+   "note": "",
+   "tags": [
+    "expr:lo demás"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Recuerdo que el día que nos conocimos dijiste lo mismo.",
+   "rd": "레꾸에르도 께 엘 디아 께 노스 꼬노씨모스 디히스떼 로 미스모.",
+   "ko": "우리 처음 만난 날에도 똑같은 말 한 거 기억나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Te acuerdas de eso? Ha pasado mucho tiempo.",
+   "rd": "떼 아꾸에르다스 데 에소? 아 빠사도 무초 띠엠뽀.",
+   "ko": "그걸 기억해? 꽤 오래됐는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Me acuerdo de todo. Anda, vamos, que empieza la fiesta.",
+   "rd": "메 아꾸에르도 데 또도. 안다, 바모스, 께 엠삐에싸 라 피에스따.",
+   "ko": "난 다 기억해. 자, 가자, 파티 시작한다.",
+   "note": "",
+   "tags": [
+    "expr:anda"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Voy. Pero esta conversación no ha terminado.",
+   "rd": "보이. 뻬로 에스따 꼰베르사씨온 노 아 떼르미나도.",
+   "ko": "갈게. 근데 이 얘기 아직 안 끝났어.",
+   "note": "",
+   "tags": [
+    "expr:no ha terminado"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

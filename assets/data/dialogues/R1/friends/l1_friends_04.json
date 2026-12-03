@@ -1,0 +1,161 @@
+{
+ "id": "l1_friends_04",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "친구의 새 연인",
+ "emoji": "🤝",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "tengo algo que contarte",
+  "qué bien",
+  "no me lo creo",
+  "tampoco"
+ ],
+ "expr_notes": [
+  {
+   "es": "tengo algo que contarte",
+   "def": "quiero decirte una cosa",
+   "ko": "너한테 할 말 있어"
+  },
+  {
+   "es": "qué bien",
+   "def": "lo dices cuando algo te gusta",
+   "ko": "잘됐다"
+  },
+  {
+   "es": "no me lo creo",
+   "def": "no puedo creerlo",
+   "ko": "못 믿겠어"
+  },
+  {
+   "es": "tampoco",
+   "def": "también no",
+   "ko": "~도 아니다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, quiero… tengo algo que contarte.",
+   "rd": "{name}, 끼에로… 뗀고 알고 께 꼰따르떼.",
+   "ko": "{name}, 너한테 할 말 있어.",
+   "note": "",
+   "tags": [
+    "expr:tengo algo que contarte"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Es algo bueno o malo?",
+   "rd": "에스 알고 부에노 오 말로?",
+   "ko": "좋은 거야, 나쁜 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Muy bueno. Estoy saliendo con alguien.",
+   "rd": "무이 부에노. 에스또이 살리엔도 꼰 알기엔.",
+   "ko": "엄청 좋은 거. 나 남자친구 생겼어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¡Qué bien! ¿Lo conozco yo?",
+   "rd": "께 비엔! 로 꼬노쓰꼬 요?",
+   "ko": "잘됐다! 내가 아는 사람이야?",
+   "note": "",
+   "tags": [
+    "expr:¡qué bien!"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí... Ya lo conoces bien.",
+   "rd": "시... 야 로 꼬노쎄스 비엔.",
+   "ko": "응… 엄청 잘 알지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Quién es? ¡Cuéntame!",
+   "rd": "끼엔 에스? 꾸엔따메!",
+   "ko": "누군데? 말해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Es Javi.",
+   "rd": "에스 하비.",
+   "ko": "하비야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Javi? ¿El Javi de siempre? No me lo creo.",
+   "rd": "하비? 엘 하비 데 시엠쁘레? 노 메 로 끄레오.",
+   "ko": "하비? 우리 하비? 못 믿겠어.",
+   "note": "",
+   "tags": [
+    "expr:no me lo creo"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Pues sí. Y él tampoco se lo cree.",
+   "rd": "뿌에스 시. 이 엘 땀뽀꼬 세 로 끄레에.",
+   "ko": "응 맞아. 걔도 못 믿겠대.",
+   "note": "",
+   "tags": [
+    "expr:tampoco"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

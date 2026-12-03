@@ -1,0 +1,171 @@
+{
+ "id": "l1_meet_06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "언어교류 앱 첫 통화",
+ "emoji": "👋",
+ "scene": "밤, 언어교류 앱 음성 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "qué nervios",
+  "es verdad",
+  "no te preocupes",
+  "a la misma hora"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué nervios",
+   "def": "estoy nervioso, tengo un poco de miedo",
+   "ko": "떨린다"
+  },
+  {
+   "es": "es verdad",
+   "def": "tienes razón",
+   "ko": "맞다, 그렇네"
+  },
+  {
+   "es": "no te preocupes",
+   "def": "tranquilo, no pasa nada",
+   "ko": "걱정 마"
+  },
+  {
+   "es": "a la misma hora",
+   "def": "a esta hora también",
+   "ko": "같은 시간에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Hola? ¿Me oyes?",
+   "rd": "올라? 메 오예스?",
+   "ko": "여보세요? 내 말 들려?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, te oigo. Hola.",
+   "rd": "시, 떼 오이고. 올라.",
+   "ko": "응, 들려. 안녕.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Qué bien! Soy Lucía. ¿Y tú?",
+   "rd": "께 비엔! 소이 루씨아. 이 뚜?",
+   "ko": "잘됐다! 난 루시아. 넌?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. Es mi primera llamada.",
+   "rd": "{name}. 에스 미 쁘리메라 야마다.",
+   "ko": "{name}. 나 통화는 이번이 처음이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La mía también. Qué nervios.",
+   "rd": "라 미아 땀비엔. 께 네르비오스.",
+   "ko": "나도 처음이야. 떨린다.",
+   "note": "",
+   "tags": [
+    "expr:qué nervios"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Tú también? Pero hablas muy bien.",
+   "rd": "뚜 땀비엔? 뻬로 아블라스 무이 비엔.",
+   "ko": "너도? 근데 말 엄청 잘하는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Claro. Es mi idioma.",
+   "rd": "끌라로. 에스 미 이디오마.",
+   "ko": "당연하지. 내 나라 말인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ah… es verdad. Perdona.",
+   "rd": "아… 에스 베르다드. 뻬르도나.",
+   "ko": "아… 맞다. 미안.",
+   "note": "",
+   "tags": [
+    "expr:es verdad"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No te preocupes. ¿Hablamos mañana otra vez?",
+   "rd": "노 떼 쁘레오꾸뻬스. 아블라모스 마냐나 오뜨라 베쓰?",
+   "ko": "괜찮아. 내일 또 통화할까?",
+   "note": "",
+   "tags": [
+    "expr:no te preocupes"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sí. A la misma hora.",
+   "rd": "시. 아 라 미스마 오라.",
+   "ko": "응. 같은 시간에.",
+   "note": "",
+   "tags": [
+    "expr:a la misma hora"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "l1_friends_02",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "연락 끊겼던 친구",
+ "emoji": "🤝",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "de verdad",
+  "qué pasa",
+  "no puede ser",
+  "vas a verme"
+ ],
+ "expr_notes": [
+  {
+   "es": "de verdad",
+   "def": "lo dices para decir que es verdad",
+   "ko": "진짜로"
+  },
+  {
+   "es": "qué pasa",
+   "def": "¿hay algún problema?",
+   "ko": "무슨 일이야?"
+  },
+  {
+   "es": "no puede ser",
+   "def": "no lo puedo creer",
+   "ko": "말도 안 돼"
+  },
+  {
+   "es": "vas a verme",
+   "def": "me vas a ver",
+   "ko": "나를 보게 될 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿{name}? Soy Lucía, ¿qué tal?",
+   "rd": "{name}? 소이 루씨아, 께 딸?",
+   "ko": "{name}? 나야, 루시아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¡Lucía! Llevas un mes sin llamar.",
+   "rd": "루씨아! 예바스 운 메스 신 야마르.",
+   "ko": "루시아! 한 달 동안 전화도 없더니.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lo sé. Perdóname, de verdad.",
+   "rd": "로 세. 뻬르도나메, 데 베르다드.",
+   "ko": "알아. 미안해, 진짜로.",
+   "note": "",
+   "tags": [
+    "expr:de verdad"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Todo bien? ¿Qué ha pasado?",
+   "rd": "또도 비엔? 께 아 빠사도?",
+   "ko": "괜찮아? 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nada malo. Me han dado un trabajo.",
+   "rd": "나다 말로. 메 안 다도 운 뜨라바호.",
+   "ko": "나쁜 일은 아니야. 새 일을 구했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Qué bien! ¿Y dónde es?",
+   "rd": "께 비엔! 이 돈데 에스?",
+   "ko": "잘됐다! 어디서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "En tu misma calle. Empiezo mañana.",
+   "rd": "엔 뚜 미스마 까예. 엠삐에쏘 마냐나.",
+   "ko": "너희 동네에서. 내일부터야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En mi calle? ¡No puede ser, no me lo creo!",
+   "rd": "엔 미 까예? 노 뿌에데 세르, 노 메 로 끄레오!",
+   "ko": "우리 동네? 말도 안 돼!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí. Ahora vas a verme cada día.",
+   "rd": "시. 아오라 바스 아 베르메 까다 디아.",
+   "ko": "응. 이제 나 매일 보게 될걸.",
+   "note": "",
+   "tags": [
+    "expr:vas a verme"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Un mes sin saber de ti… y ahora esto.",
+   "rd": "운 메스 신 사베르 데 띠… 이 아오라 에스또.",
+   "ko": "한 달은 없더니… 이제는 이거네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

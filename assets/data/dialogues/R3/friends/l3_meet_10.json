@@ -1,0 +1,227 @@
+{
+ "id": "l3_meet_10",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "도서관 회원증 만들기",
+ "emoji": "👋",
+ "scene": "오후, 동네 도서관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bibliotecaria"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "a la vez",
+  "se puede renovar",
+  "me viene muy bien",
+  "hay que hablar bajo",
+  "no se preocupe antes de tiempo",
+  "en voz alta"
+ ],
+ "expr_notes": [
+  {
+   "es": "a la vez",
+   "def": "al mismo tiempo",
+   "ko": "한 번에"
+  },
+  {
+   "es": "se puede renovar",
+   "def": "puede tenerlo más tiempo",
+   "ko": "연장할 수 있어요"
+  },
+  {
+   "es": "me viene muy bien",
+   "def": "es justo lo que necesito",
+   "ko": "저한테 딱 좋아요"
+  },
+  {
+   "es": "hay que hablar bajo",
+   "def": "no se puede subir la voz",
+   "ko": "작게 말해야 해요"
+  },
+  {
+   "es": "no se preocupe antes de tiempo",
+   "def": "no piense en problemas que no han pasado",
+   "ko": "미리 걱정하지 마세요"
+  },
+  {
+   "es": "en voz alta",
+   "def": "hablando para que se oiga",
+   "ko": "소리 내서"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Qué necesito para sacar libros?",
+   "rd": "올라. 께 네쎄시또 빠라 사까르 리브로스?",
+   "ko": "안녕하세요. 책을 빌리려면 뭐가 필요해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Solamente un documento y una dirección en la ciudad.",
+   "rd": "솔라멘떼 운 도꾸멘또 이 우나 디레끄씨온 엔 라 씨우다드.",
+   "ko": "신분증이랑 시내 주소만 있으면 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Aquí tiene. ¿Cuántos libros puedo llevarme a la vez?",
+   "rd": "아끼 띠에네. 꾸안또스 리브로스 뿌에도 예바르메 아 라 베쓰?",
+   "ko": "여기요. 한 번에 몇 권 가져갈 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Cinco, durante tres semanas. Si no ha terminado, se puede renovar.",
+   "rd": "씬꼬, 두란떼 뜨레스 세마나스. 시 노 아 떼르미나도, 세 뿌에데 레노바르.",
+   "ko": "다섯 권, 3주 동안요. 다 못 읽으셨으면 연장할 수 있어요.",
+   "note": "",
+   "tags": [
+    "expr:se puede renovar"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Perfecto. Estoy aprendiendo español. ¿Tienen libros fáciles?",
+   "rd": "뻬르페끄또. 에스또이 아쁘렌디엔도 에스빠뇰. 띠에넨 리브로스 파씰레스?",
+   "ko": "좋네요. 스페인어를 배우는 중인데, 쉬운 책 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Una sala entera. Lecturas cortas, cuentos, y con la grabación incluida.",
+   "rd": "우나 살라 엔떼라. 레끄뚜라스 꼬르따스, 꾸엔또스, 이 꼰 라 그라바씨온 인끌루이다.",
+   "ko": "방 하나가 통째로 있어요. 짧은 읽을거리, 동화, 녹음까지 포함해서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Con grabación? Eso me viene muy bien para repetir en voz alta.",
+   "rd": "꼰 그라바씨온? 에소 메 비에네 무이 비엔 빠라 레뻬띠르 엔 보쓰 알따.",
+   "ko": "녹음까지요? 소리 내서 따라 하기에 딱 좋겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Para eso tenemos una habitación aparte. Aquí hay que hablar bajo.",
+   "rd": "빠라 에소 떼네모스 우나 아비따씨온 아빠르떼. 아끼 아이 께 아블라르 바호.",
+   "ko": "그러라고 따로 방이 있어요. 여기선 작게 말해야 하거든요.",
+   "note": "",
+   "tags": [
+    "expr:hay que hablar bajo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Perdón. Me he puesto contento y he subido la voz.",
+   "rd": "뻬르돈. 메 에 뿌에스또 꼰뗀또 이 에 수비도 라 보쓰.",
+   "ko": "죄송해요. 신이 나서 목소리가 커졌네요.",
+   "tl_f": "Perdón. Me he puesto contenta y he subido la voz.",
+   "rd_f": "뻬르돈. 메 에 뿌에스또 꼰뗀따 이 에 수비도 라 보쓰.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No pasa nada. Es bonito ver a alguien con tantas ganas.",
+   "rd": "노 빠사 나다. 에스 보니또 베르 아 알기엔 꼰 딴따스 가나스.",
+   "ko": "괜찮아요. 이렇게 의욕 넘치는 사람을 보니 좋네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Y si pierdo un libro?",
+   "rd": "이 시 삐에르도 운 리브로?",
+   "ko": "책을 잃어버리면요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Lo paga o trae otro igual. Pero no se preocupe antes de tiempo.",
+   "rd": "로 빠가 오 뜨라에 오뜨로 이구알. 뻬로 노 세 쁘레오꾸뻬 안떼스 데 띠엠뽀.",
+   "ko": "변상하거나 같은 책을 가져오시면 돼요. 근데 미리 걱정하진 마세요.",
+   "note": "",
+   "tags": [
+    "expr:no se preocupe antes de tiempo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Tiene razón. ¿Cuál me recomienda para empezar?",
+   "rd": "띠에네 라쏜. 꾸알 메 레꼬미엔다 빠라 엠뻬싸르?",
+   "ko": "맞아요. 처음엔 뭘 추천하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Este. Un niño, su perro y un final que hace llorar.",
+   "rd": "에스떼. 운 니뇨, 수 뻬로 이 운 피날 께 아쎄 요라르.",
+   "ko": "이거요. 한 아이와 강아지, 그리고 눈물 나는 결말.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

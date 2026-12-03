@@ -1,0 +1,218 @@
+{
+ "id": "l3_friends_02",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "친구에게 솔직한 조언",
+ "emoji": "🤝",
+ "scene": "저녁, 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "va en serio",
+  "me falta",
+  "para eso estás",
+  "está todo pensado",
+  "tiene sentido",
+  "ahí está el problema"
+ ],
+ "expr_notes": [
+  {
+   "es": "va en serio",
+   "def": "no es una broma",
+   "ko": "진심이야"
+  },
+  {
+   "es": "me falta",
+   "def": "no tengo suficiente",
+   "ko": "모자라"
+  },
+  {
+   "es": "para eso estás",
+   "def": "ese es tu papel de amigo",
+   "ko": "그러라고 네가 있는 거지"
+  },
+  {
+   "es": "está todo pensado",
+   "def": "ya lo he pensado todo",
+   "ko": "다 생각해 뒀어"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "es lógico",
+   "ko": "말이 돼"
+  },
+  {
+   "es": "ahí está el problema",
+   "def": "ese es el punto difícil",
+   "ko": "그게 문제야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo una idea de negocio. Esta vez va en serio.",
+   "rd": "뗀고 우나 이데아 데 네고씨오. 에스따 베쓰 바 엔 세리오.",
+   "ko": "사업 아이디어가 있어. 이번엔 진짜야.",
+   "note": "",
+   "tags": [
+    "expr:esta vez va en serio"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La última vez dijiste lo mismo. ¿Cuál es?",
+   "rd": "라 울띠마 베쓰 디히스떼 로 미스모. 꾸알 에스?",
+   "ko": "지난번에도 똑같이 말했잖아. 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Un bar donde solo se sirve pan con cosas.",
+   "rd": "운 바르 돈데 솔로 세 시르베 빤 꼰 꼬사스.",
+   "ko": "빵에 이것저것 얹은 것만 파는 바.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Javi, eso ya existe. Hay uno en cada calle.",
+   "rd": "하비, 에소 야 엑시스떼. 아이 우노 엔 까다 까예.",
+   "ko": "하비, 그거 이미 있어. 골목마다 하나씩 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pero el mío abre de noche. Para la gente que sale del trabajo tarde.",
+   "rd": "뻬로 엘 미오 아브레 데 노체. 빠라 라 헨떼 께 살레 델 뜨라바호 따르데.",
+   "ko": "근데 내 건 밤에 열어. 늦게 퇴근하는 사람들을 위해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale, eso es distinto. ¿Y el dinero?",
+   "rd": "발레, 에소 에스 디스띤또. 이 엘 디네로?",
+   "ko": "그래, 그건 다르네. 돈은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ahí está el problema. Me falta casi todo.",
+   "rd": "아이 에스따 엘 쁘로블레마. 메 팔따 까시 또도.",
+   "ko": "그게 문제야. 거의 다 모자라.",
+   "note": "",
+   "tags": [
+    "expr:me falta"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Quieres mi opinión de verdad, o prefieres que te anime?",
+   "rd": "끼에레스 미 오삐니온 데 베르다드, 오 쁘레피에레스 께 떼 아니메?",
+   "ko": "진짜 내 의견을 듣고 싶어, 아니면 응원해 주길 바라?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "La verdad. Para eso estás.",
+   "rd": "라 베르다드. 빠라 에소 에스따스.",
+   "ko": "진짜 의견. 그러라고 네가 있는 거지.",
+   "note": "",
+   "tags": [
+    "expr:para eso estás"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "La idea no es mala. Pero tú no te levantas antes de las doce.",
+   "rd": "라 이데아 노 에스 말라. 뻬로 뚜 노 떼 레반따스 안떼스 데 라스 도쎄.",
+   "ko": "아이디어는 나쁘지 않아. 근데 넌 열두 시 전에 못 일어나잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¡Por eso abre de noche! Está todo pensado.",
+   "rd": "뽀르 에소 아브레 데 노체! 에스따 또도 뻰사도.",
+   "ko": "그래서 밤에 여는 거지! 다 생각해 둔 거야.",
+   "note": "",
+   "tags": [
+    "expr:está todo pensado"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Tengo que reconocer que tiene sentido.",
+   "rd": "뗀고 께 레꼬노쎄르 께 띠에네 센띠도.",
+   "ko": "말이 된다는 건 인정해야겠네.",
+   "note": "",
+   "tags": [
+    "expr:tiene sentido"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¿Ves? Entonces, ¿cuánto pones tú?",
+   "rd": "베스? 엔똔쎄스, 꾸안또 뽀네스 뚜?",
+   "ko": "봐. 그럼 넌 얼마 낼래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

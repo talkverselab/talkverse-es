@@ -1,0 +1,202 @@
+{
+ "id": "l2_meet_01",
+ "free": true,
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "동네를 안내해 주는 이웃",
+ "emoji": "👋",
+ "scene": "아침, 동네 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "bienvenido",
+  "dile que vas de mi parte",
+  "llama a mi puerta",
+  "es usted muy amable",
+  "para lo bueno y para lo malo"
+ ],
+ "expr_notes": [
+  {
+   "es": "bienvenido",
+   "def": "lo dices a alguien que acaba de llegar",
+   "ko": "환영해요"
+  },
+  {
+   "es": "dile que vas de mi parte",
+   "def": "di que te mando yo",
+   "ko": "내 소개로 왔다고 해요"
+  },
+  {
+   "es": "llama a mi puerta",
+   "def": "ven a mi casa cuando quieras",
+   "ko": "우리 집 문을 두드려요"
+  },
+  {
+   "es": "es usted muy amable",
+   "def": "usted es muy buena persona",
+   "ko": "정말 친절하시네요"
+  },
+  {
+   "es": "para lo bueno y para lo malo",
+   "def": "en todo, guste o no",
+   "ko": "좋든 나쁘든"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenido al barrio, hijo. ¿Ya lo conoces un poco?",
+   "rd": "비엔베니도 알 바리오, 이호. 야 로 꼬노쎄스 운 뽀꼬?",
+   "ko": "우리 동네에 온 걸 환영해요. 좀 둘러봤어요?",
+   "tl_f": "Bienvenida al barrio, hija. ¿Ya lo conoces un poco?",
+   "rd_f": "비엔베니다 알 바리오, 이하. 야 로 꼬노쎄스 운 뽀꼬?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Casi nada. Solo sé dónde está el centro.",
+   "rd": "까시 나다. 솔로 세 돈데 에스따 엘 쎈뜨로.",
+   "ko": "거의 못 봤어요. 시내가 어디인지만 알아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues mira. Calle arriba tienes el mercado. Abierto hasta las dos.",
+   "rd": "뿌에스 미라. 까예 아리바 띠에네스 엘 메르까도. 아비에르또 아스따 라스 도스.",
+   "ko": "그럼 봐요. 길 위쪽으로 가면 시장이 있어요. 두 시까지 열어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y calle abajo?",
+   "rd": "이 까예 아바호?",
+   "ko": "아래쪽은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "El bar de mi primo. Dile que vas de mi parte.",
+   "rd": "엘 바르 데 미 쁘리모. 딜레 께 바스 데 미 빠르떼.",
+   "ko": "내 사촌이 하는 바. 내 소개로 왔다고 해요.",
+   "note": "",
+   "tags": [
+    "expr:dile que vas de mi parte"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Gracias. ¿Y los vecinos? ¿Son tranquilos?",
+   "rd": "그라씨아스. 이 로스 베씨노스? 손 뜨란낄로스?",
+   "ko": "고맙습니다. 이웃들은요? 조용한 편인가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Bastante. Menos el joven del cuarto, que canta por las noches.",
+   "rd": "바스딴떼. 메노스 엘 호벤 델 꾸아르또, 께 깐따 뽀르 라스 노체스.",
+   "ko": "꽤요. 밤마다 노래하는 4층 젊은이만 빼고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vaya. Yo vivo justo encima de él.",
+   "rd": "바야. 요 비보 후스또 엔씨마 데 엘.",
+   "ko": "저런. 제가 바로 그 위층에 살아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Pobre. Si no puedes dormir, llama a mi puerta.",
+   "rd": "뽀브레. 시 노 뿌에데스 도르미르, 야마 아 미 뿌에르따.",
+   "ko": "딱해라. 잠이 안 오면 우리 집 문을 두드려요.",
+   "note": "",
+   "tags": [
+    "expr:llama a mi puerta"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es usted muy amable. Aquí todo es diferente a mi ciudad.",
+   "rd": "에스 우스떼드 무이 아마블레. 아끼 또도 에스 디페렌떼 아 미 씨우다드.",
+   "ko": "정말 친절하시네요. 여긴 제가 살던 도시랑 다 달라요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Aquí nos conocemos todos. Para lo bueno y para lo malo.",
+   "rd": "아끼 노스 꼬노쎄모스 또도스. 빠라 로 부에노 이 빠라 로 말로.",
+   "ko": "여긴 다들 아는 사이예요. 좋든 나쁘든.",
+   "note": "",
+   "tags": [
+    "expr:para lo bueno y para lo malo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Me quedo con lo bueno. Estoy muy contento de vivir aquí.",
+   "rd": "메 께도 꼰 로 부에노. 에스또이 무이 꼰뗀또 데 비비르 아끼.",
+   "ko": "좋은 쪽만 가질게요. 여기 살게 돼서 정말 기뻐요.",
+   "tl_f": "Me quedo con lo bueno. Estoy muy contenta de vivir aquí.",
+   "rd_f": "메 께도 꼰 로 부에노. 에스또이 무이 꼰뗀따 데 비비르 아끼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

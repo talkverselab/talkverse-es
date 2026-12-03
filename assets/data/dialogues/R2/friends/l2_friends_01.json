@@ -1,0 +1,198 @@
+{
+ "id": "l2_friends_01",
+ "free": true,
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "친구가 비밀을 털어놓음",
+ "emoji": "🤝",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "soy una tumba",
+  "o sea",
+  "me alegro por ti",
+  "me da pena",
+  "va a pedir"
+ ],
+ "expr_notes": [
+  {
+   "es": "soy una tumba",
+   "def": "no se lo cuento a nadie",
+   "ko": "나 입 무거워"
+  },
+  {
+   "es": "o sea",
+   "def": "es decir",
+   "ko": "그러니까"
+  },
+  {
+   "es": "me alegro por ti",
+   "def": "estoy feliz porque a ti te va bien",
+   "ko": "잘됐다, 내가 다 기쁘다"
+  },
+  {
+   "es": "me da pena",
+   "def": "me pone triste",
+   "ko": "서운해, 슬퍼"
+  },
+  {
+   "es": "va a pedir",
+   "def": "después quiere tener",
+   "ko": "달라고 할 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo que contarte un secreto. Pero prométeme una cosa.",
+   "rd": "뗀고 께 꼰따르떼 운 세끄레또. 뻬로 쁘로메떼메 우나 꼬사.",
+   "ko": "비밀 하나 말해 줄게. 근데 하나만 약속해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Soy una tumba. Cuenta.",
+   "rd": "소이 우나 뚬바. 꾸엔따.",
+   "ko": "나 입 무거워. 말해.",
+   "note": "",
+   "tags": [
+    "expr:soy una tumba"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Me han dado el trabajo en la otra ciudad.",
+   "rd": "메 안 다도 엘 뜨라바호 엔 라 오뜨라 씨우다드.",
+   "ko": "다른 도시에 있는 그 일자리, 나 됐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¡Pero eso es una noticia increíble!",
+   "rd": "뻬로 에소 에스 우나 노띠씨아 인끄레이블레!",
+   "ko": "그거 엄청난 소식이잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Sí. Empiezo el mes próximo. Y me voy a vivir allí.",
+   "rd": "시. 엠삐에쏘 엘 메스 쁘록시모. 이 메 보이 아 비비르 아이.",
+   "ko": "응. 다음 달부터야. 거기 가서 살 거고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ah. O sea, que te vas.",
+   "rd": "아. 오 세아, 께 떼 바스.",
+   "ko": "아. 그러니까, 떠난다는 거네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Por eso no sabía cómo decírtelo.",
+   "rd": "뽀르 에소 노 사비아 꼬모 데씨르뗄로.",
+   "ko": "그래서 너한테 어떻게 말할지 몰랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Me alegro por ti, de verdad. Aunque me da pena.",
+   "rd": "메 알레그로 뽀르 띠, 데 베르다드. 아운께 메 다 뻬나.",
+   "ko": "진심으로 잘됐다. 서운하긴 하지만.",
+   "note": "",
+   "tags": [
+    "expr:me alegro por ti"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Está a dos horas en tren. No es tan lejos.",
+   "rd": "에스따 아 도스 오라스 엔 뜨렌. 노 에스 딴 레호스.",
+   "ko": "기차로 두 시간이야. 그렇게 멀진 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ya. Y Javi, ¿lo sabe?",
+   "rd": "야. 이 하비, 로 사베?",
+   "ko": "그래. 하비는 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Aún no. Se va a poner a llorar.",
+   "rd": "아운 노. 세 바 아 뽀네르 아 요라르.",
+   "ko": "아직. 걔 울 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Seguro. Y después va a pedir tu habitación.",
+   "rd": "세구로. 이 데스뿌에스 바 아 뻬디르 뚜 아비따씨온.",
+   "ko": "당연하지. 그러고는 네 방 달라고 할걸.",
+   "note": "",
+   "tags": [
+    "expr:va a pedir"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "l1_meet_07",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "엘리베이터에 갇힘",
+ "emoji": "👋",
+ "scene": "낮, 멈춘 엘리베이터 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vecino"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "otra vez",
+  "más o menos",
+  "por si acaso",
+  "aquí nos conocemos todos"
+ ],
+ "expr_notes": [
+  {
+   "es": "otra vez",
+   "def": "una vez más",
+   "ko": "또"
+  },
+  {
+   "es": "más o menos",
+   "def": "no es seguro, pero casi",
+   "ko": "대충, ~쯤"
+  },
+  {
+   "es": "por si acaso",
+   "def": "porque puede pasar algo",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "aquí nos conocemos todos",
+   "def": "aquí todos sabemos quién es quién",
+   "ko": "여기선 다들 아는 사이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Qué pasa? No se mueve.",
+   "rd": "께 빠사? 노 세 무에베.",
+   "ko": "무슨 일이죠? 안 움직여요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Otra vez. Pasa todos los meses.",
+   "rd": "오뜨라 베쓰. 빠사 또도스 로스 메세스.",
+   "ko": "또 이러네. 매달 이래요.",
+   "note": "",
+   "tags": [
+    "expr:otra vez"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Y qué hacemos?",
+   "rd": "이 께 아쎄모스?",
+   "ko": "그럼 어떡해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Esperar. Diez minutos, más o menos.",
+   "rd": "에스뻬라르. 디에쓰 미누또스, 마스 오 메노스.",
+   "ko": "기다려야죠. 10분쯤.",
+   "note": "",
+   "tags": [
+    "expr:más o menos"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Diez minutos aquí?",
+   "rd": "디에쓰 미누또스 아끼?",
+   "ko": "여기서 10분이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tranquilo. Tengo comida. ¿Quieres?",
+   "rd": "뜨란낄로. 뗀고 꼬미다. 끼에레스?",
+   "ko": "걱정 마요. 먹을 거 있어요. 드실래요?",
+   "tl_f": "Tranquila. Tengo comida. ¿Quieres?",
+   "rd_f": "뜨란낄라. 뗀고 꼬미다. 끼에레스?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Siempre llevas comida?",
+   "rd": "시엠쁘레 예바스 꼬미다?",
+   "ko": "항상 음식을 갖고 다녀요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "En esta casa, sí. Por si acaso.",
+   "rd": "엔 에스따 까사, 시. 뽀르 시 아까소.",
+   "ko": "이 건물에선 그래요. 혹시 몰라서.",
+   "note": "",
+   "tags": [
+    "expr:por si acaso"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias. Soy {name}, del segundo.",
+   "rd": "그라씨아스. 소이 {name}, 델 세군도.",
+   "ko": "고마워요. 2층 사는 {name}예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ya lo sé. Aquí nos conocemos todos así.",
+   "rd": "야 로 세. 아끼 노스 꼬노쎄모스 또도스 아시.",
+   "ko": "알아요. 여기선 다들 이렇게 알게 돼요.",
+   "note": "",
+   "tags": [
+    "expr:aquí nos conocemos todos"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "l2_shop_01",
+ "free": true,
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "호텔 방이 예약과 다름",
+ "emoji": "🛍️",
+ "scene": "밤, 호텔 프런트 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Recepcionista"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "disculpe",
+  "en qué puedo ayudarle",
+  "me sirve",
+  "sin coste",
+  "a usted"
+ ],
+ "expr_notes": [
+  {
+   "es": "disculpe",
+   "def": "perdone (a un cliente)",
+   "ko": "죄송합니다"
+  },
+  {
+   "es": "en qué puedo ayudarle",
+   "def": "¿qué necesita?",
+   "ko": "뭘 도와드릴까요?"
+  },
+  {
+   "es": "me sirve",
+   "def": "está bien para mí",
+   "ko": "그거면 돼요"
+  },
+  {
+   "es": "sin coste",
+   "def": "no tiene que pagar más",
+   "ko": "추가 비용 없이"
+  },
+  {
+   "es": "a usted",
+   "def": "soy yo quien le da las gracias",
+   "ko": "제가 감사하죠"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, llamo de la habitación doce. Hay un problema.",
+   "rd": "올라, 야모 데 라 아비따씨온 도쎄. 아이 운 쁘로블레마.",
+   "ko": "여보세요, 12호실인데요. 문제가 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dígame. ¿En qué puedo ayudarle?",
+   "rd": "디가메. 엔 께 뿌에도 아유다를레?",
+   "ko": "말씀하세요. 뭘 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Pedí una cama grande, y aquí hay dos pequeñas.",
+   "rd": "뻬디 우나 까마 그란데, 이 아끼 아이 도스 뻬께냐스.",
+   "ko": "큰 침대 하나를 부탁했는데, 여긴 작은 침대가 둘이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Disculpe. Ahora lo miro. Un momento.",
+   "rd": "디스꿀뻬. 아오라 로 미로. 운 모멘또.",
+   "ko": "죄송합니다. 지금 확인해 보겠습니다. 잠시만요.",
+   "note": "",
+   "tags": [
+    "expr:disculpe"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Además, la ventana no se puede cerrar.",
+   "rd": "아데마스, 라 벤따나 노 세 뿌에데 쎄라르.",
+   "ko": "게다가 창문이 안 닫혀요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vaya. Lo siento muchísimo.",
+   "rd": "바야. 로 시엔또 무치시모.",
+   "ko": "저런. 정말 죄송합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Puede cambiarme de habitación?",
+   "rd": "뿌에데 깜비아르메 데 아비따씨온?",
+   "ko": "방을 바꿔 주실 수 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Esta noche el hotel está lleno. Solo queda una.",
+   "rd": "에스따 노체 엘 오뗄 에스따 예노. 솔로 께다 우나.",
+   "ko": "오늘 밤은 호텔이 꽉 찼어요. 딱 하나 남았습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Me sirve. ¿Cuál es?",
+   "rd": "메 시르베. 꾸알 에스?",
+   "ko": "그거면 돼요. 어떤 방이죠?",
+   "note": "",
+   "tags": [
+    "expr:me sirve"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "La más grande. Sin coste, por supuesto.",
+   "rd": "라 마스 그란데. 신 꼬스떼, 뽀르 수뿌에스또.",
+   "ko": "가장 큰 방입니다. 물론 추가 비용 없이요.",
+   "note": "",
+   "tags": [
+    "expr:sin coste"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En serio? Entonces, gracias por la ventana rota.",
+   "rd": "엔 세리오? 엔똔쎄스, 그라씨아스 뽀르 라 벤따나 로따.",
+   "ko": "정말요? 그럼 고장 난 창문한테 고맙네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "A usted. Enseguida le suben las llaves.",
+   "rd": "아 우스떼드. 엔세기다 레 수벤 라스 야베스.",
+   "ko": "저희가 감사하죠. 바로 열쇠 올려 보내겠습니다.",
+   "note": "",
+   "tags": [
+    "expr:a usted"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

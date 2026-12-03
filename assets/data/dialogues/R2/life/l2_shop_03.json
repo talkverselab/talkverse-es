@@ -1,0 +1,199 @@
+{
+ "id": "l2_shop_03",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "잃어버린 지갑을 찾음",
+ "emoji": "🛍️",
+ "scene": "오후, 지하철 분실물 센터",
+ "speakers": {
+  "A": "{name}",
+  "B": "Guardia"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "son las normas",
+  "es la suya",
+  "no sé cómo agradecérselo",
+  "queda gente buena",
+  "tenga más cuidado"
+ ],
+ "expr_notes": [
+  {
+   "es": "son las normas",
+   "def": "así hay que hacerlo aquí",
+   "ko": "규정이에요"
+  },
+  {
+   "es": "es la suya",
+   "def": "esta cosa es de usted",
+   "ko": "본인 것입니다"
+  },
+  {
+   "es": "no sé cómo agradecérselo",
+   "def": "muchísimas gracias",
+   "ko": "어떻게 감사드려야 할지"
+  },
+  {
+   "es": "queda gente buena",
+   "def": "todavía hay personas buenas",
+   "ko": "아직 좋은 사람들이 있어"
+  },
+  {
+   "es": "tenga más cuidado",
+   "def": "ponga más atención",
+   "ko": "좀 더 조심하세요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone. Esta mañana desapareció mi cartera en el metro.",
+   "rd": "뻬르도네. 에스따 마냐나 데사빠레씨오 미 까르떼라 엔 엘 메뜨로.",
+   "ko": "실례합니다. 오늘 아침에 지하철에서 지갑이 없어졌어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Quieto ahí un momento. ¿De qué color es?",
+   "rd": "끼에또 아이 운 모멘또. 데 께 꼴로르 에스?",
+   "ko": "거기 잠깐 계세요. 무슨 색이죠?",
+   "tl_f": "Quieta ahí un momento. ¿De qué color es?",
+   "rd_f": "끼에따 아이 운 모멘또. 데 께 꼴로르 에스?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Negra. Dentro hay una foto de un perro.",
+   "rd": "네그라. 덴뜨로 아이 우나 포또 데 운 뻬로.",
+   "ko": "검은색요. 안에 강아지 사진이 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "A ver… Un muchacho entregó una negra hace una hora.",
+   "rd": "아 베르… 운 무차초 엔뜨레고 우나 네그라 아쎄 우나 오라.",
+   "ko": "어디 보자… 한 시간 전에 어떤 청년이 검은 걸 하나 맡겼어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Me la puede mostrar?",
+   "rd": "엔 세리오? 메 라 뿌에데 모스뜨라르?",
+   "ko": "정말요? 보여 주실 수 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Primero tiene que decirme su nombre. Son las normas.",
+   "rd": "쁘리메로 띠에네 께 데씨르메 수 놈브레. 손 라스 노르마스.",
+   "ko": "먼저 성함을 말씀하셔야 해요. 규정입니다.",
+   "note": "",
+   "tags": [
+    "expr:son las normas"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "{name}. Y el perro de la foto se llama Coco.",
+   "rd": "{name}. 이 엘 뻬로 데 라 포또 세 야마 꼬꼬.",
+   "ko": "{name}입니다. 사진 속 강아지 이름은 코코고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Correcto. Es la suya. Firme aquí para recogerla.",
+   "rd": "꼬레끄또. 에스 라 수야. 피르메 아끼 빠라 레꼬헤를라.",
+   "ko": "맞네요. 본인 것입니다. 찾아가시려면 여기 서명하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No sé cómo agradecérselo. ¿Está todo el dinero?",
+   "rd": "노 세 꼬모 아그라데쎄르셀로. 에스따 또도 엘 디네로?",
+   "ko": "어떻게 감사드려야 할지 모르겠어요. 돈은 다 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Todo. El chaval no quiso ni dejar su teléfono.",
+   "rd": "또도. 엘 차발 노 끼소 니 데하르 수 뗄레포노.",
+   "ko": "전부요. 그 청년은 전화번호도 안 남기려 했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Qué pena. Quería darle las gracias. Queda gente buena.",
+   "rd": "께 뻬나. 께리아 다를레 라스 그라씨아스. 께다 헨떼 부에나.",
+   "ko": "아쉽네요. 고맙다고 하고 싶었는데. 아직 좋은 사람들이 있네요.",
+   "note": "",
+   "tags": [
+    "expr:queda gente buena"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Más de la que parece. Y tenga más cuidado la próxima vez.",
+   "rd": "마스 데 라 께 빠레쎄. 이 뗀가 마스 꾸이다도 라 쁘록시마 베쓰.",
+   "ko": "생각보다 많아요. 그리고 다음엔 좀 더 조심하세요.",
+   "note": "",
+   "tags": [
+    "expr:tenga más cuidado"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

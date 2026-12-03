@@ -1,0 +1,229 @@
+{
+ "id": "l3_friends_03",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "귀신이 나온다는 집",
+ "emoji": "🤝",
+ "scene": "밤, 셰어하우스 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "vuelve a la cama",
+  "te lo digo en serio",
+  "no tiene gracia",
+  "no te pueden hacer nada",
+  "misterio resuelto",
+  "será el viento"
+ ],
+ "expr_notes": [
+  {
+   "es": "vuelve a la cama",
+   "def": "ve a dormir otra vez",
+   "ko": "다시 가서 자"
+  },
+  {
+   "es": "te lo digo en serio",
+   "def": "no es broma",
+   "ko": "진지하게 말하는 거야"
+  },
+  {
+   "es": "no tiene gracia",
+   "def": "no es divertido",
+   "ko": "안 웃겨"
+  },
+  {
+   "es": "no te pueden hacer nada",
+   "def": "no pueden hacerte daño",
+   "ko": "너한텐 아무 짓도 못 해"
+  },
+  {
+   "es": "misterio resuelto",
+   "def": "ya sabemos qué era",
+   "ko": "수수께끼 해결"
+  },
+  {
+   "es": "será el viento",
+   "def": "seguro que es el viento",
+   "ko": "바람이겠지"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿estás despierto? He oído algo en el pasillo.",
+   "rd": "{name}, 에스따스 데스삐에르또? 에 오이도 알고 엔 엘 빠시요.",
+   "ko": "{name}, 깨어 있어? 복도에서 무슨 소리가 났어.",
+   "tl_f": "{name}, ¿estás despierta? He oído algo en el pasillo.",
+   "rd_f": "{name}, 에스따스 데스삐에르따? 에 오이도 알고 엔 엘 빠시요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Será el viento. Vuelve a la cama.",
+   "rd": "세라 엘 비엔또. 부엘베 아 라 까마.",
+   "ko": "바람이겠지. 다시 가서 자.",
+   "note": "",
+   "tags": [
+    "expr:vuelve a la cama"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "El viento no abre puertas. Te lo digo en serio.",
+   "rd": "엘 비엔또 노 아브레 뿌에르따스. 떼 로 디고 엔 세리오.",
+   "ko": "바람은 문을 안 열어. 진지하게 말하는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diego, es una casa antigua. Todo hace ruido.",
+   "rd": "디에고, 에스 우나 까사 안띠구아. 또도 아쎄 루이도.",
+   "ko": "디에고, 오래된 집이잖아. 뭐든 소리가 나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La vecina dice que aquí vivía un maestro que desapareció.",
+   "rd": "라 베씨나 디쎄 께 아끼 비비아 운 마에스뜨로 께 데사빠레씨오.",
+   "ko": "옆집 아주머니가 그러는데 여기 살던 선생님이 사라졌대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "La vecina también dice que tú cantas bien.",
+   "rd": "라 베씨나 땀비엔 디쎄 께 뚜 깐따스 비엔.",
+   "ko": "그 아주머니는 네가 노래 잘한다고도 하시잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "No tiene gracia. Escucha… ¿Lo oyes?",
+   "rd": "노 띠에네 그라씨아. 에스꾸차… 로 오예스?",
+   "ko": "안 웃겨. 들어 봐… 들려?",
+   "note": "",
+   "tags": [
+    "expr:no tiene gracia"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "… Vale. Eso sí lo he oído. Viene de la cocina.",
+   "rd": "… 발레. 에소 시 로 에 오이도. 비에네 데 라 꼬씨나.",
+   "ko": "… 그래. 그건 나도 들었어. 부엌에서 나는 소리야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Vamos juntos? Yo llevo la luz. Tú vas delante.",
+   "rd": "바모스 훈또스? 요 예보 라 루쓰. 뚜 바스 델란떼.",
+   "ko": "같이 갈까? 내가 불 들게. 네가 앞장서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y por qué voy yo delante?",
+   "rd": "이 뽀르 께 보이 요 델란떼?",
+   "ko": "왜 내가 앞장서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Porque tú no crees en fantasmas. No te pueden hacer nada.",
+   "rd": "뽀르께 뚜 노 끄레에스 엔 판따스마스. 노 떼 뿌에덴 아쎄르 나다.",
+   "ko": "넌 귀신 안 믿잖아. 너한텐 아무 짓도 못 해.",
+   "note": "",
+   "tags": [
+    "expr:no te pueden hacer nada"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Qué lógica más rara… Espera. Mira eso.",
+   "rd": "께 로히까 마스 라라… 에스뻬라. 미라 에소.",
+   "ko": "무슨 논리가 그래… 잠깐. 저것 좀 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡El gato de la vecina! ¡Se está comiendo mi cena!",
+   "rd": "엘 가또 데 라 베씨나! 세 에스따 꼬미엔도 미 쎄나!",
+   "ko": "옆집 고양이잖아! 내 저녁을 먹고 있어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Misterio resuelto. Buenas noches, Diego.",
+   "rd": "미스떼리오 레수엘또. 부에나스 노체스, 디에고.",
+   "ko": "수수께끼 해결. 잘 자, 디에고.",
+   "note": "",
+   "tags": [
+    "expr:misterio resuelto"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

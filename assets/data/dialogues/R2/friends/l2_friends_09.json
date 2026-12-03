@@ -1,0 +1,197 @@
+{
+ "id": "l2_friends_09",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "길 잃은 아이 돕기",
+ "emoji": "🤝",
+ "scene": "낮, 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "se soltó",
+  "vamos a acercarnos",
+  "pido ayuda",
+  "se me escapa",
+  "todo arreglado"
+ ],
+ "expr_notes": [
+  {
+   "es": "se soltó",
+   "def": "dejó de ir de la mano",
+   "ko": "손을 놓쳤어"
+  },
+  {
+   "es": "vamos a acercarnos",
+   "def": "vamos más cerca",
+   "ko": "다가가 보자"
+  },
+  {
+   "es": "pido ayuda",
+   "def": "busco a alguien que nos ayude",
+   "ko": "도움을 청할게"
+  },
+  {
+   "es": "se me escapa",
+   "def": "no puedo tenerlo quieto",
+   "ko": "자꾸 빠져나가"
+  },
+  {
+   "es": "todo arreglado",
+   "def": "ya no hay problema",
+   "ko": "다 해결됐어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mira aquel niño. Está solo y parece perdido.",
+   "rd": "미라 아껠 니뇨. 에스따 솔로 이 빠레쎄 뻬르디도.",
+   "ko": "저 아이 좀 봐. 혼자 있는데 길 잃은 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Vamos a acercarnos, pero despacio, para no asustarlo.",
+   "rd": "바모스 아 아쎄르까르노스, 뻬로 데스빠씨오, 빠라 노 아수스따를로.",
+   "ko": "다가가 보자, 근데 천천히, 놀라지 않게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hola, cariño. ¿Con quién has venido?",
+   "rd": "올라, 까리뇨. 꼰 끼엔 아스 베니도?",
+   "ko": "안녕, 얘야. 누구랑 왔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Dice que con su abuela. Y que se soltó de su mano.",
+   "rd": "디쎄 께 꼰 수 아부엘라. 이 께 세 솔또 데 수 마노.",
+   "ko": "할머니랑 왔대. 그리고 손을 놓쳤대.",
+   "note": "",
+   "tags": [
+    "expr:se soltó"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pobre ángel. ¿Adónde iba tu abuela, lo sabes?",
+   "rd": "뽀브레 안헬. 아돈데 이바 뚜 아부엘라, 로 사베스?",
+   "ko": "가엾어라. 할머니가 어디로 가셨는지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Señala hacia la fuente. Vamos por ese camino.",
+   "rd": "세냘라 아씨아 라 푸엔떼. 바모스 뽀르 에세 까미노.",
+   "ko": "분수 쪽을 가리키네. 저 길로 가 보자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Espera. Si nos marchamos, quizás ella regresa y no lo encuentra.",
+   "rd": "에스뻬라. 시 노스 마르차모스, 끼싸스 에야 레그레사 이 노 로 엔꾸엔뜨라.",
+   "ko": "잠깐. 우리가 여길 떠나면, 할머니가 돌아왔을 때 애를 못 찾을 수도 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tienes razón. Tú te quedas con él. Yo pido ayuda.",
+   "rd": "띠에네스 라쏜. 뚜 떼 께다스 꼰 엘. 요 삐도 아유다.",
+   "ko": "네 말이 맞아. 넌 애랑 있어. 내가 도움을 청할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Date prisa. Es más alto de lo normal y se me escapa.",
+   "rd": "다떼 쁘리사. 에스 마스 알또 데 로 노르말 이 세 메 에스까빠.",
+   "ko": "서둘러. 얘 또래보다 크고 자꾸 도망가려고 해.",
+   "note": "",
+   "tags": [
+    "expr:se me escapa"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¡Mira! Una señora mayor viene corriendo.",
+   "rd": "미라! 우나 세뇨라 마요르 비에네 꼬리엔도.",
+   "ko": "봐! 어떤 할머니가 뛰어오셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¡Es ella! Menos mal. El niño ya sonríe.",
+   "rd": "에스 에야! 메노스 말. 엘 니뇨 야 손리에.",
+   "ko": "그분이야! 다행이다. 애가 벌써 웃네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Todo arreglado. Hemos hecho un gran equipo.",
+   "rd": "또도 아레글라도. 에모스 에초 운 그란 에끼뽀.",
+   "ko": "다 해결됐네. 우리 팀워크 대단했다.",
+   "note": "",
+   "tags": [
+    "expr:hemos hecho"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

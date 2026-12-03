@@ -1,0 +1,218 @@
+{
+ "id": "l3_friends_09",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "군대 이야기하는 삼촌",
+ "emoji": "🤝",
+ "scene": "낮, 친구네 집 식탁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tío"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "algo me dijo",
+  "mandaba más",
+  "cómo es posible",
+  "tiene sentido",
+  "se le pasó",
+  "llegará lejos"
+ ],
+ "expr_notes": [
+  {
+   "es": "algo me dijo",
+   "def": "me contó un poco",
+   "ko": "조금 들었어요"
+  },
+  {
+   "es": "mandaba más",
+   "def": "tenía más poder",
+   "ko": "더 큰소리쳤어"
+  },
+  {
+   "es": "cómo es posible",
+   "def": "¿cómo puede ser?",
+   "ko": "어떻게 가능해요?"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "es lógico",
+   "ko": "말이 돼요"
+  },
+  {
+   "es": "se le pasó",
+   "def": "dejó de quejarse",
+   "ko": "잠잠해졌어"
+  },
+  {
+   "es": "llegará lejos",
+   "def": "va a tener mucho éxito",
+   "ko": "크게 될 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Siéntate, hombre. ¿Javi te ha contado que estuve en el ejército?",
+   "rd": "시엔따떼, 옴브레. 하비 떼 아 꼰따도 께 에스뚜베 엔 엘 에헤르씨또?",
+   "ko": "앉아요. 하비가 내가 군대에 있었다는 얘기 했어요?",
+   "tl_f": "Siéntate, mujer. ¿Javi te ha contado que estuve en el ejército?",
+   "rd_f": "시엔따떼, 무헤르. 하비 떼 아 꼰따도 께 에스뚜베 엔 엘 에헤르씨또?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Algo me dijo. Que era usted oficial, ¿no?",
+   "rd": "알고 메 디호. 께 에라 우스떼드 오피씨알, 노?",
+   "ko": "조금 들었어요. 장교셨다면서요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Qué va. Cocinero. Pero mandaba más que el coronel.",
+   "rd": "께 바. 꼬씨네로. 뻬로 만다바 마스 께 엘 꼬로넬.",
+   "ko": "무슨. 취사병이었지. 그래도 대령보다 내가 더 큰소리쳤어요.",
+   "note": "",
+   "tags": [
+    "expr:mandaba más"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y eso cómo es posible?",
+   "rd": "엔 세리오? 이 에소 꼬모 에스 뽀시블레?",
+   "ko": "정말요? 그게 어떻게 가능해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Muy fácil. El que controla la comida, controla la paz.",
+   "rd": "무이 파씰. 엘 께 꼰뜨롤라 라 꼬미다, 꼰뜨롤라 라 빠쓰.",
+   "ko": "아주 쉽지. 밥을 쥔 사람이 평화를 쥐는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tiene sentido. ¿Y cuál fue su misión más difícil?",
+   "rd": "띠에네 센띠도. 이 꾸알 푸에 수 미시온 마스 디피씰?",
+   "ko": "말이 되네요. 가장 어려웠던 임무는 뭐였어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Dar de comer a doscientos hombres con cien huevos.",
+   "rd": "다르 데 꼬메르 아 도스씨엔또스 옴브레스 꼰 씨엔 우에보스.",
+   "ko": "달걀 백 개로 이백 명을 먹이는 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y lo consiguió?",
+   "rd": "이 로 꼰시기오?",
+   "ko": "해내셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hice una sopa. Mucha agua, mucho valor y un poco de suerte.",
+   "rd": "이쎄 우나 소빠. 무차 아구아, 무초 발로르 이 운 뽀꼬 데 수에르떼.",
+   "ko": "수프를 끓였지. 물 많이, 용기 많이, 그리고 운 조금.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y nadie se quejó?",
+   "rd": "이 나디에 세 께호?",
+   "ko": "아무도 불평 안 했어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Uno. Lo puse a pelar patatas un mes. Se le pasó.",
+   "rd": "우노. 로 뿌세 아 뻴라르 빠따따스 운 메스. 세 레 빠소.",
+   "ko": "한 명. 한 달 동안 감자 껍질을 벗기게 했지. 그러니까 잠잠해지더군.",
+   "note": "",
+   "tags": [
+    "expr:se le pasó"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Recuérdeme que nunca me queje de su comida.",
+   "rd": "레꾸에르데메 께 눈까 메 께헤 데 수 꼬미다.",
+   "ko": "삼촌 음식에 절대 불평하지 말라고 저한테 일깨워 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Chico listo. Javi, este amigo tuyo llegará lejos.",
+   "rd": "치꼬 리스또. 하비, 에스떼 아미고 뚜요 예가라 레호스.",
+   "ko": "똑똑한 친구네. 하비, 네 친구는 크게 될 거야.",
+   "tl_f": "Chica lista. Javi, esta amiga tuya llegará lejos.",
+   "rd_f": "치까 리스따. 하비, 에스따 아미가 뚜야 예가라 레호스.",
+   "note": "",
+   "tags": [
+    "expr:llegará lejos"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

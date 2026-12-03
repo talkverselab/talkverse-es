@@ -1,0 +1,176 @@
+{
+ "id": "l1_love_01",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "커피 한잔 청하기",
+ "emoji": "💘",
+ "scene": "오후, 헌책방 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "es que",
+  "te apetece",
+  "otro día",
+  "aquí estaré"
+ ],
+ "expr_notes": [
+  {
+   "es": "es que",
+   "def": "lo dices para explicar por qué",
+   "ko": "그게 말이야, 왜냐면"
+  },
+  {
+   "es": "te apetece",
+   "def": "¿quieres…?",
+   "ko": "~할래? ~ 어때?"
+  },
+  {
+   "es": "otro día",
+   "def": "hoy no, pero después sí",
+   "ko": "다음에"
+  },
+  {
+   "es": "aquí estaré",
+   "def": "voy a estar aquí",
+   "ko": "여기 있을게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. Paso mucho por aquí.",
+   "rd": "올라. 빠소 무초 뽀르 아끼.",
+   "ko": "안녕. 나 여기 자주 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ya lo sé. Vienes cada día.",
+   "rd": "야 로 세. 비에네스 까다 디아.",
+   "ko": "알아. 매일 오잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es que... me gusta este sitio.",
+   "rd": "에스 께... 메 구스따 에스떼 시띠오.",
+   "ko": "그게… 이 가게가 좋아서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿El sitio? Si nunca compras nada.",
+   "rd": "엘 시띠오? 시 눈까 꼼쁘라스 나다.",
+   "ko": "가게가? 한 번도 뭘 산 적이 없는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bueno. ¿Te apetece tomar un café?",
+   "rd": "부에노. 떼 아뻬떼쎄 또마르 운 까페?",
+   "ko": "그래. 커피 한잔 할래?",
+   "note": "",
+   "tags": [
+    "expr:te apetece"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Ahora mismo? Estoy trabajando.",
+   "rd": "아오라 미스모? 에스또이 뜨라바한도.",
+   "ko": "지금? 나 일하는 중인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Claro, lo siento. Otro día entonces.",
+   "rd": "끌라로, 로 시엔또. 오뜨로 디아 엔똔쎄스.",
+   "ko": "그렇지, 미안. 다음에.",
+   "note": "",
+   "tags": [
+    "expr:otro día"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Acabo de trabajar a las seis.",
+   "rd": "아까보 데 뜨라바하르 아 라스 세이스.",
+   "ko": "나 여섯 시에 끝나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿A las seis? Pues aquí estaré.",
+   "rd": "아 라스 세이스? 뿌에스 아끼 에스따레.",
+   "ko": "여섯 시? 여기 있을게.",
+   "note": "",
+   "tags": [
+    "expr:aquí estaré"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Lo sé. Siempre estás por aquí.",
+   "rd": "로 세. 시엠쁘레 에스따스 뽀르 아끼.",
+   "ko": "알아. 넌 항상 여기 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

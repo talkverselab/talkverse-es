@@ -1,0 +1,205 @@
+{
+ "id": "l2_love_15",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "관계에 대한 불안",
+ "emoji": "💘",
+ "scene": "밤, 강가",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "te escucho",
+  "a ver si lo entiendo",
+  "quitarme el peso",
+  "has hecho bien",
+  "lo demás"
+ ],
+ "expr_notes": [
+  {
+   "es": "te escucho",
+   "def": "dime, pongo atención",
+   "ko": "듣고 있어"
+  },
+  {
+   "es": "a ver si lo entiendo",
+   "def": "quiero estar seguro de que te entiendo",
+   "ko": "내가 이해한 게 맞나 보자"
+  },
+  {
+   "es": "quitarme el peso",
+   "def": "sentirme mejor después de decirlo",
+   "ko": "마음의 짐을 덜다"
+  },
+  {
+   "es": "has hecho bien",
+   "def": "es bueno que lo hayas dicho",
+   "ko": "잘했어"
+  },
+  {
+   "es": "lo demás",
+   "def": "todo lo otro",
+   "ko": "나머지"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Puedo decirte algo sin que te asustes?",
+   "rd": "뿌에도 데씨르떼 알고 신 께 떼 아수스떼스?",
+   "ko": "놀라지 말고 들어 줄래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Depende. Pero dime. Te escucho.",
+   "rd": "데뻰데. 뻬로 디메. 떼 에스꾸초.",
+   "ko": "들어 봐야 알지. 그래도 말해. 듣고 있어.",
+   "note": "",
+   "tags": [
+    "expr:te escucho"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A veces tengo dudas sobre nuestra relación.",
+   "rd": "아 베쎄스 뗀고 두다스 소브레 누에스뜨라 렐라씨온.",
+   "ko": "가끔 우리 관계에 확신이 안 설 때가 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Dudas? ¿Te he hecho daño con algo?",
+   "rd": "두다스? 떼 에 에초 다뇨 꼰 알고?",
+   "ko": "확신이 안 선다고? 내가 너한테 상처 준 일이 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "No. Al contrario. Temo que todo vaya demasiado bien.",
+   "rd": "노. 알 꼰뜨라리오. 떼모 께 또도 바야 데마시아도 비엔.",
+   "ko": "아니. 그 반대야. 모든 게 너무 잘돼서 겁나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "A ver si lo entiendo. ¿Te da miedo ser feliz?",
+   "rd": "아 베르 시 로 엔띠엔도. 떼 다 미에도 세르 펠리쓰?",
+   "ko": "내가 이해한 게 맞나 보자. 행복한 게 무서워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Un poco. La última vez que confié en alguien, me abandonó.",
+   "rd": "운 뽀꼬. 라 울띠마 베쓰 께 꼰피에 엔 알기엔, 메 아반도노.",
+   "ko": "조금. 지난번에 누군가를 믿었을 때, 그 사람은 날 떠났어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yo no soy él. Y no pienso irme a ningún sitio.",
+   "rd": "요 노 소이 엘. 이 노 삐엔소 이르메 아 닌군 시띠오.",
+   "ko": "난 그 사람이 아니야. 그리고 난 어디에도 안 가.",
+   "tl_f": "Yo no soy ella. Y no pienso irme a ningún sitio.",
+   "rd_f": "요 노 소이 에야. 이 노 삐엔소 이르메 아 닌군 시띠오.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Lo sé. Pero es necesario decirlo, para quitarme el peso.",
+   "rd": "로 세. 뻬로 에스 네쎄사리오 데씨를로, 빠라 끼따르메 엘 뻬소.",
+   "ko": "알아. 그래도 말은 해야 했어, 마음의 짐을 덜려면.",
+   "note": "",
+   "tags": [
+    "expr:quitarme el peso"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Has hecho bien. Prefiero esto a pelear por tonterías.",
+   "rd": "아스 에초 비엔. 쁘레피에로 에스또 아 뻴레아르 뽀르 똔떼리아스.",
+   "ko": "잘했어. 사소한 걸로 싸우는 것보다 이게 훨씬 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Entonces, ¿no odias esta situación tan seria?",
+   "rd": "엔똔쎄스, 노 오디아스 에스따 시뚜아씨온 딴 세리아?",
+   "ko": "그럼, 이런 진지한 분위기 싫지 않아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Odio el frío que hace. Lo demás me gusta. Ven, acércate.",
+   "rd": "오디오 엘 프리오 께 아쎄. 로 데마스 메 구스따. 벤, 아쎄르까떼.",
+   "ko": "싫은 건 이 추위뿐이야. 나머진 좋아. 이리 와, 가까이.",
+   "note": "",
+   "tags": [
+    "expr:lo demás"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

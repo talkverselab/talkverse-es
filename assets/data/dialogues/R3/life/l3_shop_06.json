@@ -1,0 +1,227 @@
+{
+ "id": "l3_shop_06",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "자전거 수리점",
+ "emoji": "🛍️",
+ "scene": "낮, 자전거 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mecánico"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "desde cuándo",
+  "la uso para todo",
+  "te dura",
+  "piden cambio",
+  "ya decía yo",
+  "hace falta"
+ ],
+ "expr_notes": [
+  {
+   "es": "desde cuándo",
+   "def": "¿cuándo empezó?",
+   "ko": "언제부터?"
+  },
+  {
+   "es": "la uso para todo",
+   "def": "voy con ella a todas partes",
+   "ko": "뭐든 이걸로 다녀요"
+  },
+  {
+   "es": "te dura",
+   "def": "sigue funcionando (ese tiempo)",
+   "ko": "~는 더 가요"
+  },
+  {
+   "es": "piden cambio",
+   "def": "hay que cambiarlos",
+   "ko": "갈아야 해요"
+  },
+  {
+   "es": "ya decía yo",
+   "def": "yo ya lo pensaba",
+   "ko": "내 그럴 줄 알았어"
+  },
+  {
+   "es": "hace falta",
+   "def": "¿es necesario?",
+   "ko": "꼭 필요해요?"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. La bici hace un ruido raro cuando subo cuestas.",
+   "rd": "올라. 라 비씨 아쎄 운 루이도 라로 꾸안도 수보 꾸에스따스.",
+   "ko": "안녕하세요. 오르막을 오를 때 자전거에서 이상한 소리가 나요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Déjame verla. ¿Desde cuándo lo hace?",
+   "rd": "데하메 베를라. 데스데 꾸안도 로 아쎄?",
+   "ko": "어디 봐요. 언제부터 그랬어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Desde que me caí la semana pasada. Fue un golpe tonto.",
+   "rd": "데스데 께 메 까이 라 세마나 빠사다. 푸에 운 골뻬 똔또.",
+   "ko": "지난주에 넘어진 뒤로요. 별것 아닌 충격이었는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Aquí está. La cadena está suelta y esta pieza, torcida.",
+   "rd": "아끼 에스따. 라 까데나 에스따 수엘따 이 에스따 삐에싸, 또르씨다.",
+   "ko": "여기 있네요. 체인이 느슨하고 이 부품은 휘었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Es grave? No puedo quedarme sin ella. La uso para todo.",
+   "rd": "에스 그라베? 노 뿌에도 께다르메 신 에야. 라 우소 빠라 또도.",
+   "ko": "심각해요? 자전거 없이 못 지내요. 뭐든 이걸로 다니거든요.",
+   "note": "",
+   "tags": [
+    "expr:la uso para todo"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Grave no. Media hora de trabajo. ¿Puedes esperar?",
+   "rd": "그라베 노. 메디아 오라 데 뜨라바호. 뿌에데스 에스뻬라르?",
+   "ko": "심각하진 않아요. 30분이면 돼요. 기다릴 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sí. ¿Cuánto me va a costar?",
+   "rd": "시. 꾸안또 메 바 아 꼬스따르?",
+   "ko": "네. 얼마 들까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Veinte euros. Si cambio la pieza por una nueva, cuarenta.",
+   "rd": "베인떼 에우로스. 시 깜비오 라 삐에싸 뽀르 우나 누에바, 꾸아렌따.",
+   "ko": "20유로요. 부품을 새 걸로 바꾸면 40이고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Hace falta cambiarla?",
+   "rd": "아쎄 팔따 깜비아를라?",
+   "ko": "꼭 바꿔야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Sinceramente, no. La arreglo y te dura un par de años.",
+   "rd": "신쎄라멘떼, 노. 라 아레글로 이 떼 두라 운 빠르 데 아뇨스.",
+   "ko": "솔직히 아니요. 고쳐 쓰면 2년은 더 가요.",
+   "note": "",
+   "tags": [
+    "expr:te dura"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gracias por no venderme lo que no necesito.",
+   "rd": "그라씨아스 뽀르 노 벤데르메 로 께 노 네쎄시또.",
+   "ko": "필요 없는 걸 안 팔아 줘서 고마워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Prefiero que vuelvas. Los frenos, por ejemplo, piden cambio pronto.",
+   "rd": "쁘레피에로 께 부엘바스. 로스 프레노스, 뽀르 에헴쁠로, 삐덴 깜비오 쁘론또.",
+   "ko": "다시 와 주는 게 더 좋으니까요. 예를 들어 브레이크는 곧 갈아야 해요.",
+   "note": "",
+   "tags": [
+    "expr:piden cambio"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Ya decía yo que había trampa.",
+   "rd": "야 데씨아 요 께 아비아 뜨람빠.",
+   "ko": "내 그럴 줄 알았어요, 뭔가 있다 했더니.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "No es trampa, es cariño. Con frenos malos no vuelves.",
+   "rd": "노 에스 뜨람빠, 에스 까리뇨. 꼰 프레노스 말로스 노 부엘베스.",
+   "ko": "꼼수가 아니라 애정이에요. 브레이크가 나쁘면 다시 못 오잖아요.",
+   "note": "",
+   "tags": [
+    "expr:no vuelves"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

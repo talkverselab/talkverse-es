@@ -1,0 +1,201 @@
+{
+ "id": "l2_work_03",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "서류에 실수함",
+ "emoji": "💼",
+ "scene": "오후, 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "he cometido un error",
+  "me he equivocado",
+  "tiene arreglo",
+  "se da cuenta",
+  "por ejemplo",
+  "yo te ayudo"
+ ],
+ "expr_notes": [
+  {
+   "es": "he cometido un error",
+   "def": "he hecho algo mal",
+   "ko": "실수를 했어"
+  },
+  {
+   "es": "me he equivocado",
+   "def": "lo he hecho mal sin querer",
+   "ko": "잘못했어, 틀렸어"
+  },
+  {
+   "es": "tiene arreglo",
+   "def": "se puede arreglar",
+   "ko": "해결할 수 있어"
+  },
+  {
+   "es": "se da cuenta",
+   "def": "lo nota, lo ve",
+   "ko": "눈치채다"
+  },
+  {
+   "es": "por ejemplo",
+   "def": "para que lo entiendas",
+   "ko": "예를 들면"
+  },
+  {
+   "es": "yo te ayudo",
+   "def": "lo hacemos juntos",
+   "ko": "내가 도와줄게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Marta, creo que he cometido un error muy grande.",
+   "rd": "마르따, 끄레오 께 에 꼬메띠도 운 에로르 무이 그란데.",
+   "ko": "마르타, 나 엄청 큰 실수를 한 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "A ver, respira. ¿Qué ha pasado?",
+   "rd": "아 베르, 레스삐라. 께 아 빠사도?",
+   "ko": "자, 숨 쉬고. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me he equivocado en los papeles del banco.",
+   "rd": "메 에 에끼보까도 엔 로스 빠뻴레스 델 반꼬.",
+   "ko": "은행 서류를 잘못 썼어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Los que tenía que firmar el jefe?",
+   "rd": "로스 께 떼니아 께 피르마르 엘 헤페?",
+   "ko": "팀장님이 서명해야 했던 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Esos. Y ya los ha firmado. Sin mirar.",
+   "rd": "에소스. 이 야 로스 아 피르마도. 신 미라르.",
+   "ko": "그거. 근데 벌써 서명하셨어. 보지도 않고.",
+   "note": "",
+   "tags": [
+    "expr:sin mirar"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Típico. ¿Y ya los has enviado?",
+   "rd": "띠삐꼬. 이 야 로스 아스 엔비아도?",
+   "ko": "딱 그분답네. 벌써 보냈어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Todavía no. Están encima de su mesa.",
+   "rd": "또다비아 노. 에스딴 엔씨마 데 수 메사.",
+   "ko": "아직. 팀장님 책상 위에 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Entonces tiene arreglo. Los preparas otra vez y los cambias.",
+   "rd": "엔똔쎄스 띠에네 아레글로. 로스 쁘레빠라스 오뜨라 베쓰 이 로스 깜비아스.",
+   "ko": "그럼 해결할 수 있어. 다시 준비해서 바꿔 놔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y si se da cuenta? Me grita delante del grupo.",
+   "rd": "이 시 세 다 꾸엔따? 메 그리따 델란떼 델 그루뽀.",
+   "ko": "눈치채면? 팀 전체 앞에서 나한테 소리 지를 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No se da cuenta de nada. Por ejemplo, yo salgo antes.",
+   "rd": "노 세 다 꾸엔따 데 나다. 뽀르 에헴쁠로, 요 살고 안떼스.",
+   "ko": "아무것도 눈치 못 채셔. 예를 들면, 난 일찍 퇴근해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y funciona?",
+   "rd": "엔 세리오? 이 푼씨오나?",
+   "ko": "진짜? 그게 통해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Hasta hoy, sí. Venga, yo te ayudo con los papeles.",
+   "rd": "아스따 오이, 시. 벤가, 요 떼 아유도 꼰 로스 빠뻴레스.",
+   "ko": "오늘까진. 자, 서류는 내가 도와줄게.",
+   "note": "",
+   "tags": [
+    "expr:yo te ayudo"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

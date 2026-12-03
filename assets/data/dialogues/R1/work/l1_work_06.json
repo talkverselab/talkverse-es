@@ -1,0 +1,171 @@
+{
+ "id": "l1_work_06",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "수업 첫날 자기소개",
+ "emoji": "💼",
+ "scene": "아침, 어학원 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Profesora"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "me gusta mucho",
+  "en especial",
+  "hace calor",
+  "buenos días"
+ ],
+ "expr_notes": [
+  {
+   "es": "me gusta mucho",
+   "def": "para mí es muy bueno",
+   "ko": "아주 좋아해요"
+  },
+  {
+   "es": "en especial",
+   "def": "una persona o cosa más que las otras",
+   "ko": "특별히"
+  },
+  {
+   "es": "hace calor",
+   "def": "el día está caliente",
+   "ko": "더워요"
+  },
+  {
+   "es": "buenos días",
+   "def": "lo dices por la mañana",
+   "ko": "좋은 아침"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. ¿Cómo te llamas?",
+   "rd": "부에노스 디아스. 꼬모 떼 야마스?",
+   "ko": "좋은 아침이에요. 이름이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Me llamo {name}. Buenos días.",
+   "rd": "메 야모 {name}. 부에노스 디아스.",
+   "ko": "{name}입니다. 안녕하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Muy bien, {name}. ¿Por qué estudias español?",
+   "rd": "무이 비엔, {name}. 뽀르 께 에스뚜디아스 에스빠뇰?",
+   "ko": "좋아요, {name}. 스페인어를 왜 공부해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Porque… me gusta mucho.",
+   "rd": "뽀르께… 메 구스따 무초.",
+   "ko": "그게… 아주 좋아해서요.",
+   "note": "",
+   "tags": [
+    "expr:me gusta mucho"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Qué te gusta? ¿La comida? ¿La música?",
+   "rd": "께 떼 구스따? 라 꼬미다? 라 무시까?",
+   "ko": "뭐가 좋아요? 음식? 음악?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Todo. Y la gente de aquí.",
+   "rd": "또도. 이 라 헨떼 데 아끼.",
+   "ko": "전부요. 여기 사람들도요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Alguien en especial?",
+   "rd": "알기엔 엔 에스뻬씨알?",
+   "ko": "특별히 누가 있어요?",
+   "note": "",
+   "tags": [
+    "expr:en especial"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No, no. Nadie.",
+   "rd": "노, 노. 나디에.",
+   "ko": "아뇨, 아뇨. 아무도요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Estás rojo, {name}.",
+   "rd": "에스따스 로호, {name}.",
+   "ko": "얼굴 빨개졌어요, {name}.",
+   "tl_f": "Estás roja, {name}.",
+   "rd_f": "에스따스 로하, {name}.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Es que… hace calor aquí, ¿no?",
+   "rd": "에스 께… 아쎄 깔로르 아끼, 노?",
+   "ko": "그게… 여기 좀 덥지 않아요?",
+   "note": "",
+   "tags": [
+    "expr:hace calor"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "l3_work_04",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "동료와 업무 분담",
+ "emoji": "💼",
+ "scene": "오후, 회의실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "cómo lo repartimos",
+  "se me da bien",
+  "a mí me pasó lo mismo",
+  "sin falta",
+  "de última hora",
+  "nos enrollamos"
+ ],
+ "expr_notes": [
+  {
+   "es": "cómo lo repartimos",
+   "def": "¿qué parte hace cada uno?",
+   "ko": "어떻게 나눌까?"
+  },
+  {
+   "es": "se me da bien",
+   "def": "lo hago bien sin esfuerzo",
+   "ko": "그건 내가 잘해"
+  },
+  {
+   "es": "a mí me pasó lo mismo",
+   "def": "yo viví eso también",
+   "ko": "나도 똑같이 당했어"
+  },
+  {
+   "es": "sin falta",
+   "def": "seguro, sin excusas",
+   "ko": "꼭"
+  },
+  {
+   "es": "de última hora",
+   "def": "justo antes del final",
+   "ko": "막판의"
+  },
+  {
+   "es": "nos enrollamos",
+   "def": "hablamos demasiado",
+   "ko": "말이 늘어져"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tenemos que entregar el informe el viernes. ¿Cómo lo repartimos?",
+   "rd": "떼네모스 께 엔뜨레가르 엘 인포르메 엘 비에르네스. 꼬모 로 레빠르띠모스?",
+   "ko": "금요일에 보고서를 내야 해. 어떻게 나눌까?",
+   "note": "",
+   "tags": [
+    "expr:¿cómo lo repartimos?"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Yo puedo hacer la parte de los números. Se me da bien.",
+   "rd": "요 뿌에도 아쎄르 라 빠르떼 데 로스 누메로스. 세 메 다 비엔.",
+   "ko": "숫자 부분은 내가 할 수 있어. 그건 내가 잘해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Perfecto, porque yo los odio. Yo escribo el texto.",
+   "rd": "뻬르페끄또, 뽀르께 요 로스 오디오. 요 에스끄리보 엘 떽스또.",
+   "ko": "잘됐다, 난 숫자가 싫거든. 글은 내가 쓸게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y las imágenes? Alguien tiene que buscarlas.",
+   "rd": "이 라스 이마헤네스? 알기엔 띠에네 께 부스까를라스.",
+   "ko": "그림 자료는? 누가 찾아야 하는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Eso se lo pedimos al nuevo. Así aprende.",
+   "rd": "에소 세 로 뻬디모스 알 누에보. 아시 아쁘렌데.",
+   "ko": "그건 새로 온 사람한테 부탁하자. 그래야 배우지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pobre. Lleva dos días y ya le cargamos trabajo.",
+   "rd": "뽀브레. 예바 도스 디아스 이 야 레 까르가모스 뜨라바호.",
+   "ko": "불쌍해. 온 지 이틀 됐는데 벌써 일을 떠넘기네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A mí me pasó lo mismo. Es una tradición de la oficina.",
+   "rd": "아 미 메 빠소 로 미스모. 에스 우나 뜨라디씨온 데 라 오피씨나.",
+   "ko": "나도 똑같이 당했어. 이 사무실 전통이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vale. ¿Cuándo nos reunimos para juntarlo todo?",
+   "rd": "발레. 꾸안도 노스 레우니모스 빠라 훈따를로 또도?",
+   "ko": "알았어. 다 합치려면 언제 모일까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "El jueves por la tarde. Sin falta. No quiero sorpresas de última hora.",
+   "rd": "엘 후에베스 뽀르 라 따르데. 신 팔따. 노 끼에로 소르쁘레사스 데 울띠마 오라.",
+   "ko": "목요일 오후. 꼭이야. 막판에 깜짝 놀랄 일은 싫어.",
+   "note": "",
+   "tags": [
+    "expr:sin falta"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "De acuerdo. ¿Y quién lo presenta ante el director?",
+   "rd": "데 아꾸에르도. 이 끼엔 로 쁘레센따 안떼 엘 디레끄또르?",
+   "ko": "좋아. 이사님 앞에서 발표는 누가 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tú. Hablas mejor en público que yo.",
+   "rd": "뚜. 아블라스 메호르 엔 뿌블리꼬 께 요.",
+   "ko": "네가. 사람들 앞에선 네가 나보다 말을 잘해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Yo? Pero si es mi segundo idioma.",
+   "rd": "요? 뻬로 시 에스 미 세군도 이디오마.",
+   "ko": "내가? 나한텐 외국어인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Por eso. Hablas claro y corto. Nosotros nos enrollamos.",
+   "rd": "뽀르 에소. 아블라스 끌라로 이 꼬르또. 노소뜨로스 노스 엔로야모스.",
+   "ko": "그래서야. 넌 분명하고 짧게 말해. 우리는 말이 늘어져.",
+   "note": "",
+   "tags": [
+    "expr:nos enrollamos"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Nunca lo había visto así. Vale, lo presento yo.",
+   "rd": "눈까 로 아비아 비스또 아시. 발레, 로 쁘레센또 요.",
+   "ko": "그렇게 생각해 본 적 없는데. 좋아, 내가 발표할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

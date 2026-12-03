@@ -133,7 +133,7 @@ void main() {
 
   testWidgets('커리큘럼 화면: 단계 → 추천으로 채우기, 좁은 칸(300)·폰·태블릿 폭에서 넘치지 않음', (t) async {
     SharedPreferences.setMockInitialValues({});
-    CurriculumService.instance.plan = CurriculumPlan.forTest(fetch: (_) async => null); // 앱 안 기본값(5단계)
+    CurriculumService.instance.plan = CurriculumPlan.forTest(fetch: (_) async => null); // 앱 안 기본값(4단계)
     t.view.devicePixelRatio = 1;
     t.view.physicalSize = const Size(300, 900);
     addTearDown(t.view.reset);
@@ -143,7 +143,7 @@ void main() {
       await t.pump();
     }
     expect(find.text('단계를 골라요'), findsOneWidget);
-    expect(find.text('5단계'), findsOneWidget);
+    expect(find.text('4단계'), findsOneWidget);
     await t.tap(find.text('1단계'));
     for (var i = 0; i < 3; i++) {
       await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));

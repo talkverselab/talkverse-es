@@ -1,0 +1,207 @@
+{
+ "id": "l3_meet_02",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "이웃의 소음 항의",
+ "emoji": "👋",
+ "scene": "밤, 현관문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "perdone que le moleste",
+  "ya sé quién es",
+  "tiene usted toda la razón",
+  "se lo agradezco",
+  "no es nada personal",
+  "acepto encantado"
+ ],
+ "expr_notes": [
+  {
+   "es": "perdone que le moleste",
+   "def": "siento venir en mal momento",
+   "ko": "실례가 많습니다"
+  },
+  {
+   "es": "ya sé quién es",
+   "def": "ahora entiendo qué persona es",
+   "ko": "누군지 알겠어요"
+  },
+  {
+   "es": "tiene usted toda la razón",
+   "def": "lo que dice es totalmente verdad",
+   "ko": "전적으로 맞는 말씀이에요"
+  },
+  {
+   "es": "se lo agradezco",
+   "def": "le doy las gracias",
+   "ko": "감사드려요"
+  },
+  {
+   "es": "no es nada personal",
+   "def": "no tengo nada contra usted",
+   "ko": "개인적인 감정은 아니에요"
+  },
+  {
+   "es": "acepto encantado",
+   "def": "digo que sí con mucho gusto",
+   "ko": "기꺼이 받아들일게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenas noches. Perdone que le moleste a estas horas.",
+   "rd": "부에나스 노체스. 뻬르도네 께 레 몰레스떼 아 에스따스 오라스.",
+   "ko": "안녕하세요. 이 시간에 실례가 많아요.",
+   "note": "",
+   "tags": [
+    "expr:perdone que le moleste"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No se preocupe, Carmen. ¿Ha pasado algo?",
+   "rd": "노 세 쁘레오꾸뻬, 까르멘. 아 빠사도 알고?",
+   "ko": "괜찮습니다, 카르멘 아주머니. 무슨 일 있으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Es por la música. Se oye muchísimo desde mi salón.",
+   "rd": "에스 뽀르 라 무시까. 세 오예 무치시모 데스데 미 살론.",
+   "ko": "음악 때문에요. 우리 거실에서 엄청 크게 들려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿La música? Pero si yo no tengo nada puesto.",
+   "rd": "라 무시까? 뻬로 시 요 노 뗀고 나다 뿌에스또.",
+   "ko": "음악요? 저 아무것도 안 틀어 놨는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pues alguien está tocando la guitarra. Y cantando. Bastante mal.",
+   "rd": "뿌에스 알기엔 에스따 또깐도 라 기따라. 이 깐딴도. 바스딴떼 말.",
+   "ko": "그런데 누가 기타를 치고 있어요. 노래도 하고요. 꽤 못 불러요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ah… Ya sé quién es. Es mi compañero de piso.",
+   "rd": "아… 야 세 끼엔 에스. 에스 미 꼼빠녜로 데 삐소.",
+   "ko": "아… 누군지 알겠네요. 제 룸메이트예요.",
+   "note": "",
+   "tags": [
+    "expr:ya sé quién es"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y no puede dedicar las noches a dormir, como todo el mundo?",
+   "rd": "이 노 뿌에데 데디까르 라스 노체스 아 도르미르, 꼬모 또도 엘 문도?",
+   "ko": "밤에는 남들처럼 잠 좀 잘 수 없대요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tiene usted toda la razón. Ahora mismo hablo con él.",
+   "rd": "띠에네 우스떼드 또다 라 라쏜. 아오라 미스모 아블로 꼰 엘.",
+   "ko": "전적으로 맞는 말씀이세요. 지금 바로 얘기할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Se lo agradezco. No es nada personal, ¿eh?",
+   "rd": "세 로 아그라데쓰꼬. 노 에스 나다 뻬르소날, 에?",
+   "ko": "고마워요. 개인적인 감정은 아니에요, 알죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Lo sé. De hecho, yo tampoco lo soporto.",
+   "rd": "로 세. 데 에초, 요 땀뽀꼬 로 소뽀르또.",
+   "ko": "알아요. 사실 저도 못 참겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Pobre. Si quiere, suba a mi casa. Tengo bizcocho.",
+   "rd": "뽀브레. 시 끼에레, 수바 아 미 까사. 뗀고 비쓰꼬초.",
+   "ko": "딱해라. 괜찮으면 우리 집에 올라와요. 케이크 있어요.",
+   "note": "",
+   "tags": [
+    "expr:pobre"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Acepto encantado. Y a él no le decimos nada.",
+   "rd": "아쎄쁘또 엔깐따도. 이 아 엘 노 레 데씨모스 나다.",
+   "ko": "기꺼이 갈게요. 그리고 걔한테는 아무 말 안 하는 걸로요.",
+   "tl_f": "Acepto encantada. Y a él no le decimos nada.",
+   "rd_f": "아쎄쁘또 엔깐따다. 이 아 엘 노 레 데씨모스 나다.",
+   "note": "",
+   "tags": [
+    "expr:acepto encantado"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "l1_shop_06",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "약국에서",
+ "emoji": "🛍️",
+ "scene": "저녁, 약국",
+ "speakers": {
+  "A": "{name}",
+  "B": "Farmacéutica"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "no me encuentro bien",
+  "me duele la cabeza",
+  "desde cuándo",
+  "necesitas"
+ ],
+ "expr_notes": [
+  {
+   "es": "no me encuentro bien",
+   "def": "estoy un poco malo",
+   "ko": "몸이 안 좋아요"
+  },
+  {
+   "es": "me duele la cabeza",
+   "def": "tengo dolor en la cabeza",
+   "ko": "머리가 아파요"
+  },
+  {
+   "es": "desde cuándo",
+   "def": "¿cuándo empezó?",
+   "ko": "언제부터?"
+  },
+  {
+   "es": "necesitas",
+   "def": "tienes que tener",
+   "ko": "~가 필요해요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. No me encuentro bien.",
+   "rd": "올라. 노 메 엔꾸엔뜨로 비엔.",
+   "ko": "안녕하세요. 몸이 좀 안 좋아요.",
+   "note": "",
+   "tags": [
+    "expr:no me encuentro bien"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Qué te pasa?",
+   "rd": "께 떼 빠사?",
+   "ko": "어디가 안 좋아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me duele la cabeza. Mucho.",
+   "rd": "메 두엘레 라 까베싸. 무초.",
+   "ko": "머리가 아파요. 많이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Desde cuándo?",
+   "rd": "데스데 꾸안도?",
+   "ko": "언제부터요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Desde esta mañana.",
+   "rd": "데스데 에스따 마냐나.",
+   "ko": "오늘 아침부터요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Has dormido bien?",
+   "rd": "아스 도르미도 비엔?",
+   "ko": "잠은 잘 잤어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "No mucho. Dos horas.",
+   "rd": "노 무초. 도스 오라스.",
+   "ko": "별로요. 두 시간요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Y has comido algo?",
+   "rd": "이 아스 꼬미도 알고?",
+   "ko": "뭐 좀 먹었어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Tampoco. Solo tres cafés.",
+   "rd": "땀뽀꼬. 솔로 뜨레스 까페스.",
+   "ko": "그것도 아니요. 커피만 세 잔요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Entonces no necesitas esto. Necesitas una cama.",
+   "rd": "엔똔쎄스 노 네쎄시따스 에스또. 네쎄시따스 우나 까마.",
+   "ko": "그럼 약이 필요한 게 아니네요. 침대가 필요하네요.",
+   "note": "",
+   "tags": [
+    "expr:necesitas"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "l3_love_03",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "title": "요리를 망친 기념일 저녁",
+ "emoji": "💘",
+ "scene": "밤, 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "tengo todo bajo control",
+  "huele a quemado",
+  "por si acaso",
+  "lo que vale es el detalle",
+  "se ha salvado",
+  "eso tiene arreglo"
+ ],
+ "expr_notes": [
+  {
+   "es": "tengo todo bajo control",
+   "def": "no hay ningún problema (o eso digo)",
+   "ko": "다 내 통제 아래 있어"
+  },
+  {
+   "es": "huele a quemado",
+   "def": "el olor dice que algo se ha quemado",
+   "ko": "탄 냄새가 나"
+  },
+  {
+   "es": "por si acaso",
+   "def": "para estar seguro",
+   "ko": "혹시 몰라서"
+  },
+  {
+   "es": "lo que vale es el detalle",
+   "def": "lo importante es que has pensado en mí",
+   "ko": "중요한 건 그 마음이야"
+  },
+  {
+   "es": "se ha salvado",
+   "def": "no se ha estropeado",
+   "ko": "살아남았어"
+  },
+  {
+   "es": "eso tiene arreglo",
+   "def": "eso se puede arreglar",
+   "ko": "그건 해결할 수 있어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Huele a quemado desde la escalera. ¿Va todo bien?",
+   "rd": "우엘레 아 께마도 데스데 라 에스깔레라. 바 또도 비엔?",
+   "ko": "계단에서부터 탄 냄새가 나. 다 괜찮은 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No entres todavía. Tengo todo bajo control. Más o menos.",
+   "rd": "노 엔뜨레스 또다비아. 뗀고 또도 바호 꼰뜨롤. 마스 오 메노스.",
+   "ko": "아직 들어오지 마. 다 내 통제 아래 있어. 대충은.",
+   "note": "",
+   "tags": [
+    "expr:tengo todo bajo control"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Hay humo saliendo por debajo de la puerta.",
+   "rd": "아이 우모 살리엔도 뽀르 데바호 데 라 뿌에르따.",
+   "ko": "문 아래로 연기가 나오는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale, entra. Pero no mires hacia la cocina.",
+   "rd": "발레, 엔뜨라. 뻬로 노 미레스 아씨아 라 꼬씨나.",
+   "ko": "알았어, 들어와. 근데 부엌 쪽은 보지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Qué era eso negro antes de quemarse?",
+   "rd": "께 에라 에소 네그로 안떼스 데 께마르세?",
+   "ko": "저 까만 건 타기 전에 뭐였어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Una carne al horno. La receta decía una hora. Yo le di dos, por si acaso.",
+   "rd": "우나 까르네 알 오르노. 라 레쎄따 데씨아 우나 오라. 요 레 디 도스, 뽀르 시 아까소.",
+   "ko": "오븐에 구운 고기. 레시피엔 한 시간이라고 돼 있었어. 난 혹시 몰라서 두 시간 했고.",
+   "note": "",
+   "tags": [
+    "expr:por si acaso"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ay, {name}. ¿Y todo esto es por nuestro aniversario?",
+   "rd": "아이, {name}. 이 또도 에스또 에스 뽀르 누에스뜨로 아니베르사리오?",
+   "ko": "아이고, {name}. 이게 다 우리 기념일 때문이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Quería hacerte algo especial con mis propias manos.",
+   "rd": "께리아 아쎄르떼 알고 에스뻬씨알 꼰 미스 쁘로삐아스 마노스.",
+   "ko": "내 손으로 직접 너한테 특별한 걸 해 주고 싶었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Y lo has hecho. Nadie había destruido una cocina por mí.",
+   "rd": "이 로 아스 에초. 나디에 아비아 데스뜨루이도 우나 꼬씨나 뽀르 미.",
+   "ko": "해 줬잖아. 날 위해 부엌을 초토화한 사람은 아무도 없었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "No te rías. Estoy muy enfadado conmigo.",
+   "rd": "노 떼 리아스. 에스또이 무이 엔파다도 꼰미고.",
+   "ko": "웃지 마. 나 나한테 엄청 화났어.",
+   "tl_f": "No te rías. Estoy muy enfadada conmigo.",
+   "rd_f": "노 떼 리아스. 에스또이 무이 엔파다다 꼰미고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Ven aquí. Lo que vale es el detalle. Y la ensalada se ha salvado.",
+   "rd": "벤 아끼. 로 께 발레 에스 엘 데따예. 이 라 엔살라다 세 아 살바도.",
+   "ko": "이리 와. 중요한 건 그 마음이야. 그리고 샐러드는 살아남았네.",
+   "note": "",
+   "tags": [
+    "expr:se ha salvado"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "La ensalada la compré hecha.",
+   "rd": "라 엔살라다 라 꼼쁘레 에차.",
+   "ko": "샐러드는 다 된 걸 사 온 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Pues está perfecta. Pedimos una pizza y cenamos a la luz de las velas.",
+   "rd": "뿌에스 에스따 뻬르페끄따. 뻬디모스 우나 삐짜 이 쎄나모스 아 라 루쓰 데 라스 벨라스.",
+   "ko": "그럼 완벽하네. 피자 시켜서 촛불 켜고 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Las velas también se me han caído. Pero eso tiene arreglo.",
+   "rd": "라스 벨라스 땀비엔 세 메 안 까이도. 뻬로 에소 띠에네 아레글로.",
+   "ko": "초도 떨어뜨렸어. 근데 그건 해결할 수 있어.",
+   "note": "",
+   "tags": [
+    "expr:eso tiene arreglo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

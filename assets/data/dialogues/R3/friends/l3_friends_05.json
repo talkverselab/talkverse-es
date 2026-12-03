@@ -1,0 +1,218 @@
+{
+ "id": "l3_friends_05",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "고향 음식이 그리운 날",
+ "emoji": "🤝",
+ "scene": "저녁, 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "echo de menos",
+  "tú mandas",
+  "le hace ilusión",
+  "improvisamos",
+  "ya me siento mejor",
+  "para eso están"
+ ],
+ "expr_notes": [
+  {
+   "es": "echo de menos",
+   "def": "me pone triste no tener",
+   "ko": "~가 그리워"
+  },
+  {
+   "es": "tú mandas",
+   "def": "tú dices qué hay que hacer",
+   "ko": "네가 시켜"
+  },
+  {
+   "es": "le hace ilusión",
+   "def": "se pone muy contenta",
+   "ko": "좋아하실 거야"
+  },
+  {
+   "es": "improvisamos",
+   "def": "lo hacemos sin plan",
+   "ko": "대충 해 보자"
+  },
+  {
+   "es": "ya me siento mejor",
+   "def": "ahora estoy menos triste",
+   "ko": "벌써 기분이 나아졌어"
+  },
+  {
+   "es": "para eso están",
+   "def": "ese es su papel",
+   "ko": "그러라고 있는 거야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Qué cara. ¿Te han dado una mala noticia?",
+   "rd": "께 까라. 떼 안 다도 우나 말라 노띠씨아?",
+   "ko": "표정이 왜 그래. 안 좋은 소식 들었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No. Es que hoy echo de menos mi casa.",
+   "rd": "노. 에스 께 오이 에초 데 메노스 미 까사.",
+   "ko": "아니. 그냥 오늘은 집이 그립네.",
+   "note": "",
+   "tags": [
+    "expr:echo de menos"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Es normal. ¿Qué es lo que más extrañas?",
+   "rd": "에스 노르말. 께 에스 로 께 마스 엑스뜨라냐스?",
+   "ko": "당연하지. 뭐가 제일 그리워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "La comida de mi madre. Y cenar todos juntos.",
+   "rd": "라 꼬미다 데 미 마드레. 이 쎄나르 또도스 훈또스.",
+   "ko": "엄마 음식. 그리고 다 같이 저녁 먹던 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Pues la cena la podemos arreglar. ¿Qué cocinaba tu madre?",
+   "rd": "뿌에스 라 쎄나 라 뽀데모스 아레글라르. 께 꼬씨나바 뚜 마드레?",
+   "ko": "저녁은 우리가 어떻게 해 볼 수 있지. 어머니가 뭘 해 주셨는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Una sopa con carne y verduras. Tardaba horas.",
+   "rd": "우나 소빠 꼰 까르네 이 베르두라스. 따르다바 오라스.",
+   "ko": "고기랑 채소가 들어간 국. 몇 시간씩 걸렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tengo carne y tengo tiempo. Tú mandas, yo corto.",
+   "rd": "뗀고 까르네 이 뗀고 띠엠뽀. 뚜 만다스, 요 꼬르또.",
+   "ko": "고기도 있고 시간도 있어. 네가 시켜, 내가 썰게.",
+   "note": "",
+   "tags": [
+    "expr:tú mandas"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿En serio? No me acuerdo bien de cómo se hace.",
+   "rd": "엔 세리오? 노 메 아꾸에르도 비엔 데 꼬모 세 아쎄.",
+   "ko": "진짜? 어떻게 만드는지 잘 기억이 안 나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Llama a tu madre. Seguro que le hace ilusión.",
+   "rd": "야마 아 뚜 마드레. 세구로 께 레 아쎄 일루시온.",
+   "ko": "어머니한테 전화해. 분명 좋아하실 거야.",
+   "note": "",
+   "tags": [
+    "expr:le hace ilusión"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Son las tres de la mañana allí.",
+   "rd": "손 라스 뜨레스 데 라 마냐나 아이.",
+   "ko": "거긴 지금 새벽 세 시야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vaya. Entonces improvisamos. Peor que mi arroz no puede salir.",
+   "rd": "바야. 엔똔쎄스 임쁘로비사모스. 뻬오르 께 미 아로쓰 노 뿌에데 살리르.",
+   "ko": "저런. 그럼 대충 해 보자. 내 밥보다 맛없게 나올 순 없어.",
+   "note": "",
+   "tags": [
+    "expr:improvisamos"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eso es verdad. Gracias, Diego. Ya me siento mejor.",
+   "rd": "에소 에스 베르다드. 그라씨아스, 디에고. 야 메 시엔또 메호르.",
+   "ko": "그건 맞아. 고마워, 디에고. 벌써 기분이 나아졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Para eso están los compañeros de piso. Pásame el cuchillo.",
+   "rd": "빠라 에소 에스딴 로스 꼼빠녜로스 데 삐소. 빠사메 엘 꾸치요.",
+   "ko": "룸메이트가 그러라고 있는 거지. 칼 좀 줘.",
+   "note": "",
+   "tags": [
+    "expr:para eso están"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

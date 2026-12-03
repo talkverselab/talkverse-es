@@ -1,0 +1,215 @@
+{
+ "id": "l2_love_06",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "기념일을 잊음",
+ "emoji": "💘",
+ "scene": "저녁, 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "no te sigo",
+  "madre mía",
+  "se me ha pasado volando",
+  "dame una oportunidad",
+  "con mis propias manos",
+  "salimos a cenar"
+ ],
+ "expr_notes": [
+  {
+   "es": "no te sigo",
+   "def": "no entiendo qué quieres decir",
+   "ko": "무슨 말인지 모르겠어"
+  },
+  {
+   "es": "madre mía",
+   "def": "lo dices cuando algo te sorprende mucho",
+   "ko": "세상에"
+  },
+  {
+   "es": "se me ha pasado volando",
+   "def": "el tiempo ha ido muy rápido",
+   "ko": "눈 깜짝할 새였어"
+  },
+  {
+   "es": "dame una oportunidad",
+   "def": "déjame probar otra vez",
+   "ko": "기회를 줘"
+  },
+  {
+   "es": "con mis propias manos",
+   "def": "lo hago yo, sin ayuda",
+   "ko": "내 손으로 직접"
+  },
+  {
+   "es": "salimos a cenar",
+   "def": "cenamos fuera de casa",
+   "ko": "나가서 저녁 먹자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Estás muy seria. ¿He hecho algo?",
+   "rd": "에스따스 무이 세리아. 에 에초 알고?",
+   "ko": "표정이 굳었네. 내가 뭐 잘못했어?",
+   "tl_f": "Estás muy serio. ¿He hecho algo?",
+   "rd_f": "에스따스 무이 세리오. 에 에초 알고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Justo eso. No has hecho nada.",
+   "rd": "노. 후스또 에소. 노 아스 에초 나다.",
+   "ko": "아니. 바로 그거야. 넌 아무것도 안 했어.",
+   "note": "",
+   "tags": [
+    "expr:no has hecho nada"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No te sigo. ¿Qué día es hoy?",
+   "rd": "노 떼 시고. 께 디아 에스 오이?",
+   "ko": "무슨 말인지 모르겠어. 오늘 무슨 날이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Piensa un rato. Yo espero sentada.",
+   "rd": "삐엔사 운 라또. 요 에스뻬로 센따다.",
+   "ko": "좀 생각해 봐. 난 앉아서 기다릴게.",
+   "tl_f": "Piensa un rato. Yo espero sentado.",
+   "rd_f": "삐엔사 운 라또. 요 에스뻬로 센따도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No es tu cumpleaños… ¿Nuestro primer mes?",
+   "rd": "노 에스 뚜 꿈쁠레아뇨스… 누에스뜨로 쁘리메르 메스?",
+   "ko": "네 생일은 아니고… 우리 한 달째?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Seis meses, {name}. Medio año.",
+   "rd": "세이스 메세스, {name}. 메디오 아뇨.",
+   "ko": "여섯 달이야, {name}. 반년.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Madre mía. ¿Tanto? Se me ha pasado volando.",
+   "rd": "마드레 미아. 딴또? 세 메 아 빠사도 볼란도.",
+   "ko": "세상에. 그렇게 됐어? 눈 깜짝할 새였네.",
+   "note": "",
+   "tags": [
+    "expr:madre mía"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qué bonito. Pero sigo esperando.",
+   "rd": "께 보니또. 뻬로 시고 에스뻬란도.",
+   "ko": "말은 예쁘네. 근데 나 아직 기다리는 중이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dame una oportunidad. Una hora, nada más.",
+   "rd": "다메 우나 오뽀르뚜니다드. 우나 오라, 나다 마스.",
+   "ko": "기회를 줘. 한 시간만.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Para qué? ¿Para comprar algo corriendo?",
+   "rd": "빠라 께? 빠라 꼼쁘라르 알고 꼬리엔도?",
+   "ko": "뭐 하게? 허겁지겁 뭐 사 오게?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Para cocinar yo. Con mis propias manos.",
+   "rd": "빠라 꼬씨나르 요. 꼰 미스 쁘로삐아스 마노스.",
+   "ko": "내가 요리하려고. 내 손으로 직접.",
+   "note": "",
+   "tags": [
+    "expr:con mis propias manos"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Uf. Entonces mejor salimos a cenar.",
+   "rd": "우프. 엔똔쎄스 메호르 살리모스 아 쎄나르.",
+   "ko": "으. 그럼 그냥 나가서 먹자.",
+   "note": "",
+   "tags": [
+    "expr:salimos a cenar"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

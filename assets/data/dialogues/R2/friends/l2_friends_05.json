@@ -1,0 +1,199 @@
+{
+ "id": "l2_friends_05",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "빌려준 옷이 돌아오지 않음",
+ "emoji": "🤝",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "te acuerdas de",
+  "te la iba a devolver",
+  "está de viaje",
+  "si no",
+  "hecho"
+ ],
+ "expr_notes": [
+  {
+   "es": "te acuerdas de",
+   "def": "¿recuerdas…?",
+   "ko": "~ 기억나?"
+  },
+  {
+   "es": "te la iba a devolver",
+   "def": "pensaba dártela otra vez",
+   "ko": "돌려주려고 했어"
+  },
+  {
+   "es": "está de viaje",
+   "def": "está lejos, de un sitio a otro",
+   "ko": "여행 중이야"
+  },
+  {
+   "es": "si no",
+   "def": "si no lo haces",
+   "ko": "안 그러면"
+  },
+  {
+   "es": "hecho",
+   "def": "vale, de acuerdo",
+   "ko": "알았어, 콜"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Oye, ¿te acuerdas de mi chaqueta negra?",
+   "rd": "오예, 떼 아꾸에르다스 데 미 차께따 네그라?",
+   "ko": "있잖아, 내 검은 재킷 기억나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Cuál? ¿La que me dejaste para la boda?",
+   "rd": "꾸알? 라 께 메 데하스떼 빠라 라 보다?",
+   "ko": "어떤 거? 결혼식 때 빌려준 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Esa. Hace tres meses.",
+   "rd": "에사. 아쎄 뜨레스 메세스.",
+   "ko": "그거. 석 달 전에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ah, sí. Te la iba a devolver esta semana.",
+   "rd": "아, 시. 떼 라 이바 아 데볼베르 에스따 세마나.",
+   "ko": "아, 맞다. 이번 주에 돌려주려고 했어.",
+   "note": "",
+   "tags": [
+    "expr:te la iba a devolver"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Eso dijiste el mes pasado.",
+   "rd": "에소 디히스떼 엘 메스 빠사도.",
+   "ko": "지난달에도 그렇게 말했잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es que hay un pequeño problema.",
+   "rd": "에스 께 아이 운 뻬께뇨 쁘로블레마.",
+   "ko": "그게, 작은 문제가 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Qué problema? No me asustes.",
+   "rd": "께 쁘로블레마? 노 메 아수스떼스.",
+   "ko": "무슨 문제? 겁주지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Se la presté a mi hermana. Y ella a una amiga.",
+   "rd": "세 라 쁘레스떼 아 미 에르마나. 이 에야 아 우나 아미가.",
+   "ko": "내 동생한테 빌려줬어. 걔는 또 친구한테.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "O sea, que mi chaqueta está de viaje.",
+   "rd": "오 세아, 께 미 차께따 에스따 데 비아헤.",
+   "ko": "그러니까, 내 재킷이 여행 중이네.",
+   "note": "",
+   "tags": [
+    "expr:está de viaje"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Un poco. Pero la consigo, te lo juro.",
+   "rd": "운 뽀꼬. 뻬로 라 꼰시고, 떼 로 후로.",
+   "ko": "조금. 근데 꼭 찾아올게, 맹세해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Tienes hasta el viernes. Si no, me quedo con tu bici.",
+   "rd": "띠에네스 아스따 엘 비에르네스. 시 노, 메 께도 꼰 뚜 비씨.",
+   "ko": "금요일까지야. 안 그러면 네 자전거 내가 가진다.",
+   "note": "",
+   "tags": [
+    "expr:si no"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¡Con la bici no! Hecho, el viernes.",
+   "rd": "꼰 라 비씨 노! 에초, 엘 비에르네스.",
+   "ko": "자전거는 안 돼! 알았어, 금요일.",
+   "note": "",
+   "tags": [
+    "expr:hecho"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  }
+ ]
+}

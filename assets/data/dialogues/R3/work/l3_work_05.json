@@ -1,0 +1,227 @@
+{
+ "id": "l3_work_05",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "아르바이트 첫날 실수",
+ "emoji": "💼",
+ "scene": "저녁, 카페 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jefe"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "la he liado",
+  "de más o de menos",
+  "se lo devolvemos",
+  "de todo se sale",
+  "eso vale oro",
+  "pensaba que"
+ ],
+ "expr_notes": [
+  {
+   "es": "la he liado",
+   "def": "he hecho algo mal y hay un problema",
+   "ko": "사고 쳤어요"
+  },
+  {
+   "es": "de más o de menos",
+   "def": "¿mucho o poco?",
+   "ko": "더 받았어, 덜 받았어?"
+  },
+  {
+   "es": "se lo devolvemos",
+   "def": "le damos otra vez su dinero",
+   "ko": "돌려드리자"
+  },
+  {
+   "es": "de todo se sale",
+   "def": "todos los problemas pasan",
+   "ko": "뭐든 지나가게 돼 있어"
+  },
+  {
+   "es": "eso vale oro",
+   "def": "eso es muy bueno, tiene mucho valor",
+   "ko": "그게 금보다 귀해"
+  },
+  {
+   "es": "pensaba que",
+   "def": "yo creía que",
+   "ko": "~인 줄 알았어요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Jefe, creo que la he liado. Le he cobrado mal a un cliente.",
+   "rd": "헤페, 끄레오 께 라 에 리아도. 레 에 꼬브라도 말 아 운 끌리엔떼.",
+   "ko": "사장님, 제가 사고 친 것 같아요. 손님한테 계산을 잘못했어요.",
+   "note": "",
+   "tags": [
+    "expr:la he liado"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "A ver, tranquilo. ¿De más o de menos?",
+   "rd": "아 베르, 뜨란낄로. 데 마스 오 데 메노스?",
+   "ko": "자, 진정해. 더 받았어, 덜 받았어?",
+   "tl_f": "A ver, tranquila. ¿De más o de menos?",
+   "rd_f": "아 베르, 뜨란낄라. 데 마스 오 데 메노스?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "De más. Le cobré dos cafés y solo tomó uno.",
+   "rd": "데 마스. 레 꼬브레 도스 까페스 이 솔로 또모 우노.",
+   "ko": "더 받았어요. 커피 두 잔 값을 받았는데 한 잔만 마셨어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Y se ha ido ya?",
+   "rd": "이 세 아 이도 야?",
+   "ko": "벌써 갔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hace cinco minutos. Era un señor mayor con un perro blanco.",
+   "rd": "아쎄 씬꼬 미누또스. 에라 운 세뇨르 마요르 꼰 운 뻬로 블란꼬.",
+   "ko": "5분 전에요. 흰 강아지를 데리고 온 할아버지였어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ah, don Antonio. Viene cada mañana. Mañana se lo devolvemos.",
+   "rd": "아, 돈 안또니오. 비에네 까다 마냐나. 마냐나 세 로 데볼베모스.",
+   "ko": "아, 안토니오 어르신. 매일 아침 오셔. 내일 돌려드리면 돼.",
+   "note": "",
+   "tags": [
+    "expr:se lo devolvemos"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No está enfadado conmigo?",
+   "rd": "노 에스따 엔파다도 꼰미고?",
+   "ko": "저한테 화 안 나셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Por dos euros? El primer día yo tiré una bandeja entera encima de una boda.",
+   "rd": "뽀르 도스 에우로스? 엘 쁘리메르 디아 요 띠레 우나 반데하 엔떼라 엔씨마 데 우나 보다.",
+   "ko": "2유로 때문에? 난 첫날 결혼식 손님들 위로 쟁반을 통째로 엎었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿En serio? ¿Y qué pasó?",
+   "rd": "엔 세리오? 이 께 빠소?",
+   "ko": "정말요? 그래서 어떻게 됐어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Que la novia se rió y me dieron propina. De todo se sale.",
+   "rd": "께 라 노비아 세 리오 이 메 디에론 쁘로삐나. 데 또도 세 살레.",
+   "ko": "신부가 웃었고 난 팁을 받았지. 뭐든 지나가게 돼 있어.",
+   "note": "",
+   "tags": [
+    "expr:de todo se sale"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Gracias. Pensaba que me iba a despedir.",
+   "rd": "그라씨아스. 뻰사바 께 메 이바 아 데스뻬디르.",
+   "ko": "감사합니다. 저 잘리는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Despedirte? Si has venido a decírmelo tú. Eso vale oro.",
+   "rd": "데스뻬디르떼? 시 아스 베니도 아 데씨르멜로 뚜. 에소 발레 오로.",
+   "ko": "자른다고? 네가 먼저 와서 말했잖아. 그게 금보다 귀한 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Mañana le invito yo al café a don Antonio.",
+   "rd": "마냐나 레 인비또 요 알 까페 아 돈 안또니오.",
+   "ko": "내일 안토니오 어르신 커피는 제가 살게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Buena idea. Pero cóbrate bien esta vez, ¿eh?",
+   "rd": "부에나 이데아. 뻬로 꼬브라떼 비엔 에스따 베쓰, 에?",
+   "ko": "좋은 생각이야. 대신 이번엔 계산 똑바로 해, 알았지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

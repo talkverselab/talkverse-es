@@ -1,0 +1,171 @@
+{
+ "id": "l1_taste_06",
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "강아지와 고양이",
+ "emoji": "🎵",
+ "scene": "낮, 공원 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "se llama",
+  "prefiero",
+  "te quiere",
+  "como Javi"
+ ],
+ "expr_notes": [
+  {
+   "es": "se llama",
+   "def": "su nombre es",
+   "ko": "이름은 ~야"
+  },
+  {
+   "es": "prefiero",
+   "def": "me gusta más",
+   "ko": "~가 더 좋아"
+  },
+  {
+   "es": "te quiere",
+   "def": "le gustas mucho",
+   "ko": "널 좋아해"
+  },
+  {
+   "es": "como Javi",
+   "def": "igual que Javi",
+   "ko": "하비처럼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Qué bonito! ¿Es tuyo?",
+   "rd": "께 보니또! 에스 뚜요?",
+   "ko": "귀엽다! 네 강아지야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Se llama Coco.",
+   "rd": "시. 세 야마 꼬꼬.",
+   "ko": "응. 이름은 코코야.",
+   "note": "",
+   "tags": [
+    "expr:se llama"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Hola, Coco. ¿Cuántos años tiene?",
+   "rd": "올라, 꼬꼬. 꾸안또스 아뇨스 띠에네?",
+   "ko": "안녕, 코코. 몇 살이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Dos. ¿Tú tienes perro?",
+   "rd": "도스. 뚜 띠에네스 뻬로?",
+   "ko": "두 살. 넌 강아지 키워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No. Prefiero los gatos.",
+   "rd": "노. 쁘레피에로 로스 가또스.",
+   "ko": "아니. 난 고양이가 더 좋아.",
+   "note": "",
+   "tags": [
+    "expr:prefiero"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Los gatos? No hacen nada.",
+   "rd": "로스 가또스? 노 아쎈 나다.",
+   "ko": "고양이? 걔넨 아무것도 안 하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Por eso. Son como yo.",
+   "rd": "뽀르 에소. 손 꼬모 요.",
+   "ko": "그러니까. 나랑 똑같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Mira, Coco te quiere.",
+   "rd": "미라, 꼬꼬 떼 끼에레.",
+   "ko": "봐, 코코가 널 좋아해.",
+   "note": "",
+   "tags": [
+    "expr:te quiere"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No. Quiere mi comida.",
+   "rd": "노. 끼에레 미 꼬미다.",
+   "ko": "아니야. 내 음식을 좋아하는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bueno. Entonces es como Javi.",
+   "rd": "부에노. 엔똔쎄스 에스 꼬모 하비.",
+   "ko": "그래. 그럼 하비랑 똑같네.",
+   "note": "",
+   "tags": [
+    "expr:como javi"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

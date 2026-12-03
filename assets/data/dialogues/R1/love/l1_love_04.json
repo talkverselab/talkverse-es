@@ -1,0 +1,180 @@
+{
+ "id": "l1_love_04",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "답이 없던 사흘",
+ "emoji": "💘",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "por fin",
+  "no entiendo nada",
+  "ay, no",
+  "no tenía"
+ ],
+ "expr_notes": [
+  {
+   "es": "por fin",
+   "def": "después de esperar mucho",
+   "ko": "드디어"
+  },
+  {
+   "es": "no entiendo nada",
+   "def": "no sé qué pasa",
+   "ko": "하나도 모르겠어"
+  },
+  {
+   "es": "ay, no",
+   "def": "lo dices cuando pasa algo malo",
+   "ko": "아, 안 돼"
+  },
+  {
+   "es": "no tenía",
+   "def": "antes no tenía",
+   "ko": "없었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Por fin! Tres días sin noticias.",
+   "rd": "뽀르 핀! 뜨레스 디아스 신 노띠씨아스.",
+   "ko": "드디어! 사흘 동안 소식도 없더니.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Perdona. No tenía el móvil.",
+   "rd": "뻬르도나. 노 떼니아 엘 모빌.",
+   "ko": "미안. 핸드폰이 없었어.",
+   "note": "",
+   "tags": [
+    "expr:no tenía"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Tres días sin móvil?",
+   "rd": "뜨레스 디아스 신 모빌?",
+   "ko": "사흘 동안 핸드폰이 없었다고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sí. Lo tiene mi madre.",
+   "rd": "시. 로 띠에네 미 마드레.",
+   "ko": "응. 엄마가 갖고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Tu madre? No entiendo nada.",
+   "rd": "뚜 마드레? 노 엔띠엔도 나다.",
+   "ko": "너희 엄마가? 하나도 이해가 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:no entiendo nada"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Lo dejé en su casa.",
+   "rd": "로 데헤 엔 수 까사.",
+   "ko": "엄마 집에 두고 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale. Entonces, ¿quién me escribe \"hola\"?",
+   "rd": "발레. 엔똔쎄스, 끼엔 메 에스끄리베 \"올라\"?",
+   "ko": "그래. 그럼 나한테 \"안녕\" 보낸 건 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ay, no… Es mi madre.",
+   "rd": "아이, 노… 에스 미 마드레.",
+   "ko": "아, 안 돼… 우리 엄마야.",
+   "note": "",
+   "tags": [
+    "expr:ay, no"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Pues dice que soy muy guapo.",
+   "rd": "뿌에스 디쎄 께 소이 무이 구아뽀.",
+   "ko": "근데 나보고 엄청 잘생겼대.",
+   "tl_f": "Pues dice que soy muy guapa.",
+   "rd_f": "뿌에스 디쎄 께 소이 무이 구아빠.",
+   "ko_f": "근데 나보고 엄청 예쁘대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¡Mamá!",
+   "rd": "마마!",
+   "ko": "엄마!",
+   "note": "",
+   "tags": [
+    "expr:¡mamá!"
+   ],
+   "new": [],
+   "emotion": "shout"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "l1_friends_06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "생일을 잊은 날",
+ "emoji": "🤝",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "qué más",
+  "déjalo",
+  "abre la puerta",
+  "felicidades"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué más",
+   "def": "¿hay otra cosa?",
+   "ko": "그리고 또?"
+  },
+  {
+   "es": "déjalo",
+   "def": "no importa, no hablamos más de eso",
+   "ko": "됐어, 그만두자"
+  },
+  {
+   "es": "abre la puerta",
+   "def": "quiero entrar, abre",
+   "ko": "문 열어"
+  },
+  {
+   "es": "felicidades",
+   "def": "lo dices en un cumpleaños",
+   "ko": "축하해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Sabes a qué día estamos?",
+   "rd": "올라. 사베스 아 께 디아 에스따모스?",
+   "ko": "여보세요. 오늘 무슨 날인지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Hoy? Es martes, ¿verdad?",
+   "rd": "오이? 에스 마르떼스, 베르다드?",
+   "ko": "오늘? 화요일 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí, martes. ¿Pero qué más?",
+   "rd": "시, 마르떼스. 뻬로 께 마스?",
+   "ko": "응, 화요일. 그리고 또?",
+   "note": "",
+   "tags": [
+    "expr:qué más"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No lo sé… ¿Pasa algo?",
+   "rd": "노 로 세… 빠사 알고?",
+   "ko": "모르겠는데… 뭐 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Nada. Déjalo. No importa.",
+   "rd": "나다. 데할로. 노 임뽀르따.",
+   "ko": "아니야. 아니야. 됐어.",
+   "note": "",
+   "tags": [
+    "expr:déjalo"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Espera… ¡Que hoy es tu cumpleaños!",
+   "rd": "에스뻬라… 께 오이 에스 뚜 꿈쁠레아뇨스!",
+   "ko": "잠깐… 네 생일이잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah, ¿ahora te acuerdas?",
+   "rd": "아, 아오라 떼 아꾸에르다스?",
+   "ko": "아, 이제야 생각나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Lo siento. Abre la puerta, por favor.",
+   "rd": "로 시엔또. 아브레 라 뿌에르따, 뽀르 파보르.",
+   "ko": "미안. 문 열어 봐.",
+   "note": "",
+   "tags": [
+    "expr:abre la puerta"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Que abra la puerta? ¿Para qué?",
+   "rd": "께 아브라 라 뿌에르따? 빠라 께?",
+   "ko": "문? 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Porque estamos todos esperándote. ¡Felicidades!",
+   "rd": "뽀르께 에스따모스 또도스 에스뻬란도떼. 펠리씨다데스!",
+   "ko": "우리 다 여기 있거든. 생일 축하해!",
+   "note": "",
+   "tags": [
+    "expr:¡felicidades!"
+   ],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "l1_shop_03",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "자리 없는 식당",
+ "emoji": "🛍️",
+ "scene": "저녁, 식당 입구",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarero"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "está todo lleno",
+  "en la barra",
+  "está bien",
+  "ya tienes"
+ ],
+ "expr_notes": [
+  {
+   "es": "está todo lleno",
+   "def": "no hay sitio",
+   "ko": "꽉 찼어요"
+  },
+  {
+   "es": "en la barra",
+   "def": "el sitio largo del bar donde se come de pie",
+   "ko": "바 자리에서"
+  },
+  {
+   "es": "está bien",
+   "def": "vale, no hay problema",
+   "ko": "괜찮아요"
+  },
+  {
+   "es": "ya tienes",
+   "def": "ahora sí tienes",
+   "ko": "이제 있네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Hay sitio para dos?",
+   "rd": "올라. 아이 시띠오 빠라 도스?",
+   "ko": "안녕하세요. 두 명 자리 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ahora no. Está todo lleno.",
+   "rd": "아오라 노. 에스따 또도 예노.",
+   "ko": "지금은 없어요. 꽉 찼어요.",
+   "note": "",
+   "tags": [
+    "expr:está todo lleno"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Cuánto tenemos que esperar?",
+   "rd": "꾸안또 떼네모스 께 에스뻬라르?",
+   "ko": "얼마나 기다려야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Una hora. O más.",
+   "rd": "우나 오라. 오 마스.",
+   "ko": "한 시간. 아니면 더.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Uf. ¿Y en la barra?",
+   "rd": "우프. 이 엔 라 바라?",
+   "ko": "휴. 바 자리는요?",
+   "note": "",
+   "tags": [
+    "expr:en la barra"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En la barra sí. Pero de pie.",
+   "rd": "엔 라 바라 시. 뻬로 데 삐에.",
+   "ko": "바는 돼요. 근데 서서 드셔야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale. De pie está bien.",
+   "rd": "발레. 데 삐에 에스따 비엔.",
+   "ko": "좋아요. 서서도 괜찮아요.",
+   "note": "",
+   "tags": [
+    "expr:está bien"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Perfecto. ¿Y tu amigo?",
+   "rd": "뻬르페끄또. 이 뚜 아미고?",
+   "ko": "좋습니다. 일행분은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Viene en una hora. Siempre llega tarde.",
+   "rd": "비에네 엔 우나 오라. 시엠쁘레 예가 따르데.",
+   "ko": "한 시간 뒤에 와요. 맨날 늦거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Entonces… ya tienes mesa.",
+   "rd": "엔똔쎄스… 야 띠에네스 메사.",
+   "ko": "그럼… 그때면 테이블 나겠네요.",
+   "note": "",
+   "tags": [
+    "expr:ya tienes"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

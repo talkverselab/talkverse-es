@@ -1,0 +1,230 @@
+{
+ "id": "l3_taste_01",
+ "free": true,
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "연극 동아리 첫 연습",
+ "emoji": "🎵",
+ "scene": "저녁, 동아리 연습실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "solo mirábamos",
+  "esa es la idea",
+  "qué papel me toca",
+  "dale tu toque personal",
+  "has nacido para esto",
+  "me sale solo"
+ ],
+ "expr_notes": [
+  {
+   "es": "solo mirábamos",
+   "def": "no hacíamos nada, solo ver",
+   "ko": "구경만 하는"
+  },
+  {
+   "es": "esa es la idea",
+   "def": "justo eso queremos",
+   "ko": "바로 그거야"
+  },
+  {
+   "es": "qué papel me toca",
+   "def": "¿qué persona tengo que ser?",
+   "ko": "내 역할은 뭐야?"
+  },
+  {
+   "es": "dale tu toque personal",
+   "def": "hazlo a tu manera",
+   "ko": "너만의 색깔을 넣어 봐"
+  },
+  {
+   "es": "has nacido para esto",
+   "def": "lo haces muy bien sin aprender",
+   "ko": "넌 이걸 위해 태어났어"
+  },
+  {
+   "es": "me sale solo",
+   "def": "lo hago sin querer",
+   "ko": "저절로 나와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenidos al club. Hoy vamos a actuar. Un cuento corto.",
+   "rd": "비엔베니도스 알 끌루브. 오이 바모스 아 아끄뚜아르. 운 꾸엔또 꼬르또.",
+   "ko": "동아리에 온 걸 환영해. 오늘은 짧은 이야기 하나를 연기할 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Actuar? Yo pensaba que hoy solo mirábamos.",
+   "rd": "아끄뚜아르? 요 뻰사바 께 오이 솔로 미라바모스.",
+   "ko": "연기? 난 오늘은 구경만 하는 줄 알았는데.",
+   "note": "",
+   "tags": [
+    "expr:solo mirábamos"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aquí nadie mira. El arte se aprende con el cuerpo.",
+   "rd": "아끼 나디에 미라. 엘 아르떼 세 아쁘렌데 꼰 엘 꾸에르뽀.",
+   "ko": "여기선 아무도 구경 안 해. 예술은 몸으로 배우는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es que me siento ridículo delante de la gente.",
+   "rd": "에스 께 메 시엔또 리디꿀로 델란떼 데 라 헨떼.",
+   "ko": "사람들 앞에 서면 내가 우스꽝스럽게 느껴져서.",
+   "tl_f": "Es que me siento ridícula delante de la gente.",
+   "rd_f": "에스 께 메 시엔또 리디꿀라 델란떼 데 라 헨떼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Esa es la idea. Aquí venimos a perder la vergüenza.",
+   "rd": "에사 에스 라 이데아. 아끼 베니모스 아 뻬르데르 라 베르구엔싸.",
+   "ko": "바로 그거야. 여긴 부끄러움을 버리러 오는 곳이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. ¿Y qué papel me toca?",
+   "rd": "발레. 이 께 빠뻴 메 또까?",
+   "ko": "알았어. 내 역할은 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Eres un rey que ha perdido la memoria.",
+   "rd": "에레스 운 레이 께 아 뻬르디도 라 메모리아.",
+   "ko": "넌 기억을 잃은 왕이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Estupendo. Así no tengo que aprender el texto.",
+   "rd": "에스뚜뻰도. 아시 노 뗀고 께 아쁘렌데르 엘 떽스또.",
+   "ko": "멋진데. 그럼 대사를 안 외워도 되잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué gracioso. Lo vamos a grabar, para que veas tu imagen.",
+   "rd": "께 그라씨오소. 로 바모스 아 그라바르, 빠라 께 베아스 뚜 이마헨.",
+   "ko": "재밌기도 하네. 네 모습을 볼 수 있게 녹화할 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Grabar? Eso no estaba en el trato.",
+   "rd": "그라바르? 에소 노 에스따바 엔 엘 뜨라또.",
+   "ko": "녹화? 그건 약속에 없었는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tranquilo, es solo para nosotros. Dale tu toque personal.",
+   "rd": "뜨란낄로, 에스 솔로 빠라 노소뜨로스. 달레 뚜 또께 뻬르소날.",
+   "ko": "걱정 마, 우리끼리만 볼 거야. 너만의 색깔을 넣어 봐.",
+   "tl_f": "Tranquila, es solo para nosotros. Dale tu toque personal.",
+   "rd_f": "뜨란낄라, 에스 솔로 빠라 노소뜨로스. 달레 뚜 또께 뻬르소날.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "\"¿Quién soy? ¿Dónde está mi caballo?\" ¿Así?",
+   "rd": "\"끼엔 소이? 돈데 에스따 미 까바요?\" 아시?",
+   "ko": "\"나는 누구인가? 내 말은 어디 있는가?\" 이렇게?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡Maravilloso! Exacto. Es puro teatro. Has nacido para esto.",
+   "rd": "마라비요소! 엑사끄또. 에스 뿌로 떼아뜨로. 아스 나씨도 빠라 에스또.",
+   "ko": "멋져! 바로 그거야. 완전 연극 그 자체야. 넌 이걸 위해 태어났어.",
+   "note": "",
+   "tags": [
+    "expr:has nacido para esto"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "O sea, que lo ridículo me sale solo.",
+   "rd": "오 세아, 께 로 리디꿀로 메 살레 솔로.",
+   "ko": "그러니까, 우스꽝스러운 건 저절로 나온다는 거네.",
+   "note": "",
+   "tags": [
+    "expr:me sale solo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

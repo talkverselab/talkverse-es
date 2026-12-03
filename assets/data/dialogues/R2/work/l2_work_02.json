@@ -1,0 +1,197 @@
+{
+ "id": "l2_work_02",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "영어 수업 대신 맡기",
+ "emoji": "💼",
+ "scene": "낮, 학교 복도",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "necesito un favor",
+  "no sé enseñar",
+  "cuenta conmigo",
+  "vale por diez",
+  "ya me estoy arrepintiendo"
+ ],
+ "expr_notes": [
+  {
+   "es": "necesito un favor",
+   "def": "quiero pedirte ayuda",
+   "ko": "부탁이 있어"
+  },
+  {
+   "es": "no sé enseñar",
+   "def": "no soy capaz de dar clase",
+   "ko": "가르칠 줄 몰라"
+  },
+  {
+   "es": "cuenta conmigo",
+   "def": "yo te ayudo, seguro",
+   "ko": "나만 믿어"
+  },
+  {
+   "es": "vale por diez",
+   "def": "él solo es como diez",
+   "ko": "열 명 몫을 해"
+  },
+  {
+   "es": "ya me estoy arrepintiendo",
+   "def": "empiezo a pensar que fue mala idea",
+   "ko": "벌써 후회돼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, necesito un favor muy grande.",
+   "rd": "{name}, 네쎄시또 운 파보르 무이 그란데.",
+   "ko": "{name}, 엄청 큰 부탁이 있어.",
+   "note": "",
+   "tags": [
+    "expr:necesito un favor"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Miedo me das. ¿Qué favor?",
+   "rd": "미에도 메 다스. 께 파보르?",
+   "ko": "겁난다. 무슨 부탁?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Puedes dar mi clase de inglés esta tarde?",
+   "rd": "뿌에데스 다르 미 끌라세 데 인글레스 에스따 따르데?",
+   "ko": "오늘 오후에 내 영어 수업 좀 해 줄 수 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Yo? ¿A los niños? No sé enseñar.",
+   "rd": "요? 아 로스 니뇨스? 노 세 엔세냐르.",
+   "ko": "내가? 애들한테? 나 가르칠 줄 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Es muy fácil. Cantan una canción y juegan.",
+   "rd": "에스 무이 파씰. 깐딴 우나 깐씨온 이 후에간.",
+   "ko": "엄청 쉬워. 노래 하나 부르고 놀면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y por qué no puedes tú?",
+   "rd": "이 뽀르 께 노 뿌에데스 뚜?",
+   "ko": "넌 왜 못 하는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tengo que acompañar a mi madre al hospital.",
+   "rd": "뗀고 께 아꼼빠냐르 아 미 마드레 알 오스삐딸.",
+   "ko": "엄마 모시고 병원에 가야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ah, entonces cuenta conmigo. ¿Está bien tu madre?",
+   "rd": "아, 엔똔쎄스 꾸엔따 꼰미고. 에스따 비엔 뚜 마드레?",
+   "ko": "아, 그럼 나만 믿어. 어머니는 괜찮으셔?",
+   "note": "",
+   "tags": [
+    "expr:cuenta conmigo"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí, es una prueba normal. Gracias, de verdad.",
+   "rd": "시, 에스 우나 쁘루에바 노르말. 그라씨아스, 데 베르다드.",
+   "ko": "응, 그냥 일반 검사야. 정말 고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Cuántos niños son?",
+   "rd": "꾸안또스 니뇨스 손?",
+   "ko": "애들이 몇 명이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Veinte. Pero uno vale por diez. Se llama Hugo.",
+   "rd": "베인떼. 뻬로 우노 발레 뽀르 디에쓰. 세 야마 우고.",
+   "ko": "스무 명. 근데 한 명이 열 명 몫을 해. 이름은 우고야.",
+   "note": "",
+   "tags": [
+    "expr:vale por diez"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ya me estoy arrepintiendo.",
+   "rd": "야 메 에스또이 아레삔띠엔도.",
+   "ko": "벌써 후회되기 시작했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  }
+ ]
+}

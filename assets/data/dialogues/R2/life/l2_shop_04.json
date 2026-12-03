@@ -1,0 +1,197 @@
+{
+ "id": "l2_shop_04",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "진료실에서",
+ "emoji": "🛍️",
+ "scene": "아침, 동네 병원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Doctora"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "qué le trae por aquí",
+  "dese la vuelta",
+  "ahí lo tiene",
+  "se lo digo en serio",
+  "desde hace días"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué le trae por aquí",
+   "def": "¿por qué ha venido?",
+   "ko": "어떻게 오셨어요?"
+  },
+  {
+   "es": "dese la vuelta",
+   "def": "mire hacia el otro lado",
+   "ko": "돌아서 보세요"
+  },
+  {
+   "es": "ahí lo tiene",
+   "def": "esa es la razón",
+   "ko": "바로 그거예요"
+  },
+  {
+   "es": "se lo digo en serio",
+   "def": "no es una broma",
+   "ko": "진지하게 하는 말이에요"
+  },
+  {
+   "es": "desde hace días",
+   "def": "empezó hace varios días",
+   "ko": "며칠 전부터"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Adelante, siéntese. ¿Qué le trae por aquí?",
+   "rd": "아델란떼, 시엔떼세. 께 레 뜨라에 뽀르 아끼?",
+   "ko": "들어와서 앉으세요. 어디가 불편해서 오셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Tengo un dolor aquí atrás desde hace días.",
+   "rd": "뗀고 운 돌로르 아끼 아뜨라스 데스데 아쎄 디아스.",
+   "ko": "여기 뒤쪽이 며칠째 아파요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A ver. Abra la boca… No, es broma. Dese la vuelta.",
+   "rd": "아 베르. 아브라 라 보까… 노, 에스 브로마. 데세 라 부엘따.",
+   "ko": "어디 봅시다. 입 벌려 보세요… 농담이에요. 돌아서 보세요.",
+   "note": "",
+   "tags": [
+    "expr:dese la vuelta"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Es grave, doctora? No me deja dormir.",
+   "rd": "에스 그라베, 도끄또라? 노 메 데하 도르미르.",
+   "ko": "심각한가요, 선생님? 잠을 못 자겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Cuántas horas pasa sentado al día?",
+   "rd": "꾸안따스 오라스 빠사 센따도 알 디아?",
+   "ko": "하루에 몇 시간 앉아 계세요?",
+   "tl_f": "¿Cuántas horas pasa sentada al día?",
+   "rd_f": "꾸안따스 오라스 빠사 센따다 알 디아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Diez. A veces más. Trabajo con el ordenador.",
+   "rd": "디에쓰. 아 베쎄스 마스. 뜨라바호 꼰 엘 오르데나도르.",
+   "ko": "열 시간요. 가끔 더요. 컴퓨터로 일해서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ahí lo tiene. Tiene que caminar. Un paso hacia la salud.",
+   "rd": "아이 로 띠에네. 띠에네 께 까미나르. 운 빠소 아씨아 라 살루드.",
+   "ko": "바로 그거예요. 걸으셔야 해요. 건강을 향한 한 걸음이죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿No me va a dar nada para el dolor?",
+   "rd": "노 메 바 아 다르 나다 빠라 엘 돌로르?",
+   "ko": "통증에 쓸 약은 안 주세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí. Pero si no cambia, regresa en un mes.",
+   "rd": "시. 뻬로 시 노 깜비아, 레그레사 엔 운 메스.",
+   "ko": "드릴게요. 하지만 생활을 안 바꾸면 한 달 뒤에 또 오실 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y el sueño? Me acuesto tarde y duermo fatal.",
+   "rd": "이 엘 수에뇨? 메 아꾸에스또 따르데 이 두에르모 파딸.",
+   "ko": "잠은요? 늦게 자고 엄청 못 자요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tire el móvil lejos de la cama. Se lo digo en serio.",
+   "rd": "띠레 엘 모빌 레호스 데 라 까마. 세 로 디고 엔 세리오.",
+   "ko": "핸드폰을 침대에서 멀리 던져 두세요. 진지하게 하는 말이에요.",
+   "note": "",
+   "tags": [
+    "expr:se lo digo en serio"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Eso duele más que la espalda, doctora.",
+   "rd": "에소 두엘레 마스 께 라 에스빨다, 도끄또라.",
+   "ko": "그건 허리보다 더 아프네요, 선생님.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

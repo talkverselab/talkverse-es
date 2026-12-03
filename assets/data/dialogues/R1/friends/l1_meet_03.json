@@ -1,0 +1,161 @@
+{
+ "id": "l1_meet_03",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "길 묻는 관광객",
+ "emoji": "👋",
+ "scene": "낮, 광장 앞 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Señor"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "perdone",
+  "¿verdad?",
+  "la verdad",
+  "vamos"
+ ],
+ "expr_notes": [
+  {
+   "es": "perdone",
+   "def": "lo dices antes de preguntar algo a un señor",
+   "ko": "실례합니다"
+  },
+  {
+   "es": "¿verdad?",
+   "def": "lo dices al final para preguntar \"¿sí o no?\"",
+   "ko": "그렇죠?"
+  },
+  {
+   "es": "la verdad",
+   "def": "lo dices antes de contar algo de verdad",
+   "ko": "사실은"
+  },
+  {
+   "es": "vamos",
+   "def": "lo dices para ir con alguien",
+   "ko": "가자, 갑시다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Perdone, ¿dónde está la plaza?",
+   "rd": "뻬르도네, 돈데 에스따 라 쁠라싸?",
+   "ko": "실례합니다, 광장이 어디죠?",
+   "note": "",
+   "tags": [
+    "expr:perdone"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿La plaza? Está muy cerca.",
+   "rd": "라 쁠라싸? 에스따 무이 쎄르까.",
+   "ko": "광장요? 아주 가까워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Por aquí o por allí?",
+   "rd": "뽀르 아끼 오 뽀르 아이?",
+   "ko": "이쪽인가요, 저쪽인가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Por allí. Después, a la derecha.",
+   "rd": "뽀르 아이. 데스뿌에스, 아 라 데레차.",
+   "ko": "저쪽이요. 그다음에 오른쪽으로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gracias. Usted vive aquí, ¿verdad?",
+   "rd": "그라씨아스. 우스떼드 비베 아끼, 베르다드?",
+   "ko": "고마워요. 여기 사시는 분이죠?",
+   "note": "",
+   "tags": [
+    "expr:¿verdad?"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bueno… vivo aquí desde el lunes.",
+   "rd": "부에노… 비보 아끼 데스데 엘 루네스.",
+   "ko": "음… 월요일부터 살긴 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Desde el lunes? ¡Pero lo sabe todo!",
+   "rd": "데스데 엘 루네스? 뻬로 로 사베 또도!",
+   "ko": "월요일부터요? 근데 다 아시네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "La verdad, yo también busco la plaza.",
+   "rd": "라 베르다드, 요 땀비엔 부스꼬 라 쁠라싸.",
+   "ko": "사실은요, 저도 광장 찾는 중이에요.",
+   "note": "",
+   "tags": [
+    "expr:la verdad"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¡Pues vamos juntos!",
+   "rd": "뿌에스 바모스 훈또스!",
+   "ko": "그럼 같이 갑시다!",
+   "note": "",
+   "tags": [
+    "expr:vamos"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

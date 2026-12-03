@@ -1,0 +1,172 @@
+{
+ "id": "l1_shop_01",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "옷 바꾸러 가기",
+ "emoji": "🛍️",
+ "scene": "낮, 옷가게 계산대",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dependienta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "me queda",
+  "a ver",
+  "alegre",
+  "te queda muy bien"
+ ],
+ "expr_notes": [
+  {
+   "es": "me queda",
+   "def": "para mi cuerpo es (grande, pequeño, bien)",
+   "ko": "나한테 (크다·작다·맞다)"
+  },
+  {
+   "es": "a ver",
+   "def": "déjame mirar",
+   "ko": "어디 보자"
+  },
+  {
+   "es": "alegre",
+   "def": "con mucho color",
+   "ko": "화사한, 밝은"
+  },
+  {
+   "es": "te queda muy bien",
+   "def": "estás muy bien con eso",
+   "ko": "잘 어울려"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. Quiero cambiar esto.",
+   "rd": "올라. 끼에로 깜비아르 에스또.",
+   "ko": "안녕하세요. 이거 바꾸고 싶은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Claro. ¿Qué le pasa?",
+   "rd": "끌라로. 께 레 빠사?",
+   "ko": "네. 뭐가 문제예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Me queda pequeño.",
+   "rd": "메 께다 뻬께뇨.",
+   "ko": "저한테 작아요.",
+   "note": "",
+   "tags": [
+    "expr:me queda"
+   ],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Quieres uno más grande?",
+   "rd": "끼에레스 우노 마스 그란데?",
+   "ko": "더 큰 걸로 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sí, por favor.",
+   "rd": "시, 뽀르 파보르.",
+   "ko": "네, 부탁해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "A ver… No, ya no hay.",
+   "rd": "아 베르… 노, 야 노 아이.",
+   "ko": "어디 보자… 아, 이제 없네요.",
+   "note": "",
+   "tags": [
+    "expr:a ver"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Y en otro color?",
+   "rd": "이 엔 오뜨로 꼴로르?",
+   "ko": "다른 색은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Solo queda uno. Muy… alegre.",
+   "rd": "솔로 께다 우노. 무이… 알레그레.",
+   "ko": "딱 하나 남았어요. 아주… 화사한 걸로.",
+   "note": "",
+   "tags": [
+    "expr:alegre"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Uf. ¿No hay nada más?",
+   "rd": "우프. 노 아이 나다 마스?",
+   "ko": "어우. 다른 건 없어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No. Pero te queda muy bien.",
+   "rd": "노. 뻬로 떼 께다 무이 비엔.",
+   "ko": "없어요. 근데 진짜 잘 어울려요.",
+   "note": "",
+   "tags": [
+    "expr:te queda muy bien"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

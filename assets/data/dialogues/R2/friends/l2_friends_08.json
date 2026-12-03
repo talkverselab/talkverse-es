@@ -1,0 +1,197 @@
+{
+ "id": "l2_friends_08",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "자전거 벌금",
+ "emoji": "🤝",
+ "scene": "낮, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "no te lo vas a creer",
+  "es la ley",
+  "tengo derecho a",
+  "algo se puede hacer",
+  "me debes una"
+ ],
+ "expr_notes": [
+  {
+   "es": "no te lo vas a creer",
+   "def": "es increíble lo que te voy a contar",
+   "ko": "못 믿을걸"
+  },
+  {
+   "es": "es la ley",
+   "def": "hay que hacerlo así, lo dice la norma",
+   "ko": "법이 그래"
+  },
+  {
+   "es": "tengo derecho a",
+   "def": "nadie me lo puede negar",
+   "ko": "난 ~할 권리가 있어"
+  },
+  {
+   "es": "algo se puede hacer",
+   "def": "hay alguna manera de arreglarlo",
+   "ko": "방법이 있을 거야"
+  },
+  {
+   "es": "me debes una",
+   "def": "yo te ayudo hoy, tú otro día",
+   "ko": "너 나한테 하나 빚졌어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "No te lo vas a creer. Me ha pillado un guardia.",
+   "rd": "노 떼 로 바스 아 끄레에르. 메 아 삐야도 운 구아르디아.",
+   "ko": "못 믿을걸. 나 단속 경찰한테 걸렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Por qué? ¿Qué has hecho ahora?",
+   "rd": "뽀르 께? 께 아스 에초 아오라?",
+   "ko": "왜? 이번엔 또 뭘 했는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nada. Ir en bici por donde no se permite.",
+   "rd": "나다. 이르 엔 비씨 뽀르 돈데 노 세 뻬르미떼.",
+   "ko": "아무것도. 다니면 안 되는 데서 자전거 탔을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "O sea, que sí has hecho algo. Es la ley.",
+   "rd": "오 세아, 께 시 아스 에초 알고. 에스 라 레이.",
+   "ko": "그러니까, 뭘 하긴 했네. 법이 그래.",
+   "note": "",
+   "tags": [
+    "expr:es la ley"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¡Pero no había ninguna señal! Tengo derecho a saberlo.",
+   "rd": "뻬로 노 아비아 닌구나 세냘! 뗀고 데레초 아 사베를로.",
+   "ko": "근데 표지판이 하나도 없었어! 난 알 권리가 있다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Se lo has dicho así al guardia?",
+   "rd": "세 로 아스 디초 아시 알 구아르디아?",
+   "ko": "경찰한테 그렇게 말했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Con respeto. Pero él lo negaba todo.",
+   "rd": "꼰 레스뻬또. 뻬로 엘 로 네가바 또도.",
+   "ko": "정중하게. 근데 다 아니라고 하더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y cuánto tienes que pagar?",
+   "rd": "이 꾸안또 띠에네스 께 빠가르?",
+   "ko": "얼마 내야 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cien euros. Ni que fuera un asunto de cárcel.",
+   "rd": "씨엔 에우로스. 니 께 푸에라 운 아순또 데 까르쎌.",
+   "ko": "100유로. 무슨 감옥 갈 일도 아니고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tranquilo. Mi prima es abogada. Algo se puede hacer.",
+   "rd": "뜨란낄로. 미 쁘리마 에스 아보가다. 알고 세 뿌에데 아쎄르.",
+   "ko": "걱정 마. 내 사촌이 변호사야. 뭔가 방법이 있을 거야.",
+   "note": "",
+   "tags": [
+    "expr:algo se puede hacer"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Y me va a defender ante un juez por una bici?",
+   "rd": "이 메 바 아 데펜데르 안떼 운 후에쓰 뽀르 우나 비씨?",
+   "ko": "자전거 하나 때문에 판사 앞에서 날 변호해 준다고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "No. Pero sabe reconocer una multa mal puesta. Me debes una.",
+   "rd": "노. 뻬로 사베 레꼬노쎄르 우나 물따 말 뿌에스따. 메 데베스 우나.",
+   "ko": "아니. 근데 절차가 잘못된 벌금은 알아봐. 너 나한테 하나 빚졌다.",
+   "note": "",
+   "tags": [
+    "expr:me debes una"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

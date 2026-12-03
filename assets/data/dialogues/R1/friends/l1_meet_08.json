@@ -1,0 +1,171 @@
+{
+ "id": "l1_meet_08",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "이름을 잘못 들은 이웃",
+ "emoji": "👋",
+ "scene": "아침, 건물 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Don Luis"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "mucho gusto",
+  "no importa",
+  "como usted quiera",
+  "ya tengo"
+ ],
+ "expr_notes": [
+  {
+   "es": "mucho gusto",
+   "def": "lo dices cuando conoces a alguien",
+   "ko": "반갑습니다"
+  },
+  {
+   "es": "no importa",
+   "def": "da igual, no pasa nada",
+   "ko": "상관없어요"
+  },
+  {
+   "es": "como usted quiera",
+   "def": "lo que usted diga está bien",
+   "ko": "편하신 대로요"
+  },
+  {
+   "es": "ya tengo",
+   "def": "desde ahora tengo",
+   "ko": "이제 ~가 있네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenos días. Usted es el nuevo, ¿no?",
+   "rd": "부에노스 디아스. 우스떼드 에스 엘 누에보, 노?",
+   "ko": "좋은 아침이오. 새로 온 분이죠?",
+   "tl_f": "Buenos días. Usted es la nueva, ¿no?",
+   "rd_f": "부에노스 디아스. 우스떼드 에스 라 누에바, 노?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí, señor. Vivo en el segundo.",
+   "rd": "시, 세뇨르. 비보 엔 엘 세군도.",
+   "ko": "네, 어르신. 2층에 살아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yo soy don Luis. ¿Y su nombre?",
+   "rd": "요 소이 돈 루이스. 이 수 놈브레?",
+   "ko": "난 루이스요. 이름이 뭐요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "{name}. Mucho gusto, don Luis.",
+   "rd": "{name}. 무초 구스또, 돈 루이스.",
+   "ko": "{name}입니다. 반갑습니다, 루이스 어르신.",
+   "note": "",
+   "tags": [
+    "expr:mucho gusto"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Cómo? No oigo bien. ¿Elena?",
+   "rd": "꼬모? 노 오이고 비엔. 엘레나?",
+   "ko": "뭐요? 내가 귀가 좀 어두워서. 엘레나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No, no. {name}.",
+   "rd": "노, 노. {name}.",
+   "ko": "아뇨, 아뇨. {name}요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah, Elena. Bonito nombre.",
+   "rd": "아, 엘레나. 보니또 놈브레.",
+   "ko": "아, 엘레나. 예쁜 이름이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… no importa. Como usted quiera.",
+   "rd": "부에노… 노 임뽀르따. 꼬모 우스떼드 끼에라.",
+   "ko": "음… 상관없어요. 편하신 대로요.",
+   "note": "",
+   "tags": [
+    "expr:no importa"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Mi mujer va a estar encantada, Elena.",
+   "rd": "미 무헤르 바 아 에스따르 엔깐따다, 엘레나.",
+   "ko": "우리 집사람이 아주 좋아하겠어, 엘레나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Entonces ya tengo dos nombres.",
+   "rd": "엔똔쎄스 야 뗀고 도스 놈브레스.",
+   "ko": "그럼 저 이제 이름이 두 개네요.",
+   "note": "",
+   "tags": [
+    "expr:ya tengo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

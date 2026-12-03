@@ -1,0 +1,209 @@
+{
+ "id": "l2_love_12",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "장난으로 한 거짓말",
+ "emoji": "💘",
+ "scene": "저녁, 공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "no pasa nada",
+  "lo demás",
+  "era una broma",
+  "con el corazón no se juega",
+  "menos mal"
+ ],
+ "expr_notes": [
+  {
+   "es": "no pasa nada",
+   "def": "no hay problema",
+   "ko": "괜찮아"
+  },
+  {
+   "es": "lo demás",
+   "def": "todas las otras cosas",
+   "ko": "나머지"
+  },
+  {
+   "es": "era una broma",
+   "def": "no lo decía en serio",
+   "ko": "장난이었어"
+  },
+  {
+   "es": "con el corazón no se juega",
+   "def": "no hagas bromas con el amor",
+   "ko": "마음 갖고 장난치는 거 아니야"
+  },
+  {
+   "es": "menos mal",
+   "def": "qué suerte",
+   "ko": "다행이다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Tengo que decirte algo. No quiero mentirte más.",
+   "rd": "뗀고 께 데씨르떼 알고. 노 끼에로 멘띠르떼 마스.",
+   "ko": "너한테 할 말이 있어. 더는 거짓말하고 싶지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Mentirme? Me estás asustando.",
+   "rd": "멘띠르메? 메 에스따스 아수스딴도.",
+   "ko": "거짓말? 무섭게 왜 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Antes de conocerte, estuve casada.",
+   "rd": "안떼스 데 꼬노쎄르떼, 에스뚜베 까사다.",
+   "ko": "널 만나기 전에, 나 결혼했었어.",
+   "tl_f": "Antes de conocerte, estuve casado.",
+   "rd_f": "안떼스 데 꼬노쎄르떼, 에스뚜베 까사도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Casada? ¿Tú? Jamás lo habría imaginado.",
+   "rd": "까사다? 뚜? 하마스 로 아브리아 이마히나도.",
+   "ko": "결혼? 네가? 상상도 못 했어.",
+   "tl_f": "¿Casado? ¿Tú? Jamás lo habría imaginado.",
+   "rd_f": "까사도? 뚜? 하마스 로 아브리아 이마히나도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Fue un matrimonio corto. Discutíamos por todo.",
+   "rd": "푸에 운 마뜨리모니오 꼬르또. 디스꾸띠아모스 뽀르 또도.",
+   "ko": "짧은 결혼이었어. 뭐든 가지고 싸웠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bueno… no pasa nada. Eso ya es pasado.",
+   "rd": "부에노… 노 빠사 나다. 에소 야 에스 빠사도.",
+   "ko": "음… 괜찮아. 다 지난 일이잖아.",
+   "note": "",
+   "tags": [
+    "expr:no pasa nada"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿De verdad no te importa?",
+   "rd": "데 베르다드 노 떼 임뽀르따?",
+   "ko": "정말 상관없어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Me importa que estés aquí, conmigo. Lo demás, no.",
+   "rd": "메 임뽀르따 께 에스떼스 아끼, 꼰미고. 로 데마스, 노.",
+   "ko": "네가 여기 나랑 있다는 게 중요해. 나머진 아니야.",
+   "note": "",
+   "tags": [
+    "expr:lo demás"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "… Era una broma. Nunca me he casado.",
+   "rd": "… 에라 우나 브로마. 눈까 메 에 까사도.",
+   "ko": "… 장난이었어. 나 결혼한 적 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Qué? ¿Me has engañado? ¡Con el corazón no se juega!",
+   "rd": "께? 메 아스 엔가냐도? 꼰 엘 꼬라쏜 노 세 후에가!",
+   "ko": "뭐? 날 속였어? 사람 마음 갖고 장난치는 거 아니야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Quería saber qué decías. Y me ha gustado mucho.",
+   "rd": "께리아 사베르 께 데씨아스. 이 메 아 구스따도 무초.",
+   "ko": "네가 뭐라고 할지 알고 싶었어. 그리고 아주 마음에 들었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Estás loca. Menos mal que estoy enamorado. Dame un beso.",
+   "rd": "에스따스 로까. 메노스 말 께 에스또이 에나모라도. 다메 운 베소.",
+   "ko": "너 미쳤구나. 내가 널 사랑해서 다행인 줄 알아. 뽀뽀해 줘.",
+   "tl_f": "Estás loco. Menos mal que estoy enamorada. Dame un beso.",
+   "rd_f": "에스따스 로꼬. 메노스 말 께 에스또이 에나모라다. 다메 운 베소.",
+   "note": "",
+   "tags": [
+    "expr:menos mal"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

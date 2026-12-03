@@ -1,0 +1,214 @@
+{
+ "id": "l3_shop_02",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "식당에서 메뉴 묻기",
+ "emoji": "🛍️",
+ "scene": "밤, 작은 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "te vale",
+  "es mi primera vez",
+  "lo mejor de la casa",
+  "me sienta fatal",
+  "no vale mucho",
+  "sale con asco"
+ ],
+ "expr_notes": [
+  {
+   "es": "te vale",
+   "def": "¿te parece bien?",
+   "ko": "괜찮아요?"
+  },
+  {
+   "es": "es mi primera vez",
+   "def": "nunca he venido antes",
+   "ko": "처음이에요"
+  },
+  {
+   "es": "lo mejor de la casa",
+   "def": "el plato más bueno de aquí",
+   "ko": "이 집 최고 메뉴"
+  },
+  {
+   "es": "me sienta fatal",
+   "def": "mi cuerpo lo lleva muy mal",
+   "ko": "나한테 잘 안 맞아요"
+  },
+  {
+   "es": "no vale mucho",
+   "def": "no es muy bueno",
+   "ko": "별로예요"
+  },
+  {
+   "es": "sale con asco",
+   "def": "se va muy poco contento",
+   "ko": "불쾌하게 나가다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Tenéis mesa adentro? Afuera hace bastante frío.",
+   "rd": "올라. 떼네이스 메사 아덴뜨로? 아푸에라 아쎄 바스딴떼 프리오.",
+   "ko": "안녕하세요. 안에 자리 있어요? 밖은 꽤 춥네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Solamente esa del fondo, cerca de la cocina. ¿Te vale?",
+   "rd": "솔라멘떼 에사 델 폰도, 쎄르까 데 라 꼬씨나. 떼 발레?",
+   "ko": "저 안쪽 부엌 옆자리뿐이에요. 괜찮아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Perfecta. ¿Qué me recomiendas? Es mi primera vez aquí.",
+   "rd": "뻬르페끄따. 께 메 레꼬미엔다스? 에스 미 쁘리메라 베쓰 아끼.",
+   "ko": "딱 좋아요. 뭘 추천해요? 여긴 처음이라서요.",
+   "note": "",
+   "tags": [
+    "expr:es mi primera vez"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "La pasta con cerdo es lo mejor de la casa.",
+   "rd": "라 빠스따 꼰 쎄르도 에스 로 메호르 데 라 까사.",
+   "ko": "돼지고기 파스타가 우리 집 최고 메뉴예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿El cerdo es curado o fresco?",
+   "rd": "엘 쎄르도 에스 꾸라도 오 프레스꼬?",
+   "ko": "돼지고기는 숙성한 거예요, 생고기예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Curado. Lo utilizamos cortado muy fino. Un corte especial.",
+   "rd": "꾸라도. 로 우띨리싸모스 꼬르따도 무이 피노. 운 꼬르떼 에스뻬씨알.",
+   "ko": "숙성한 거요. 아주 얇게 썰어서 써요. 특별한 부위죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Suena bien. ¿Y lleva algo picante? Me sienta fatal.",
+   "rd": "수에나 비엔. 이 예바 알고 삐깐떼? 메 시엔따 파딸.",
+   "ko": "좋네요. 매운 게 들어가요? 전 매운 게 잘 안 받아서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Nada. Si quieres, quito el pimiento de tu plato.",
+   "rd": "나다. 시 끼에레스, 끼또 엘 삐미엔또 데 뚜 쁠라또.",
+   "ko": "전혀요. 원하면 고추는 접시에서 뺄게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Gracias por el trato. ¿Y de postre?",
+   "rd": "그라씨아스 뽀르 엘 뜨라또. 이 데 뽀스뜨레?",
+   "ko": "신경 써 줘서 고마워요. 디저트는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Sinceramente, el postre de hoy no vale mucho. Mejor un café.",
+   "rd": "신쎄라멘떼, 엘 뽀스뜨레 데 오이 노 발레 무초. 메호르 운 까페.",
+   "ko": "솔직히 오늘 디저트는 별로예요. 커피가 낫죠.",
+   "note": "",
+   "tags": [
+    "expr:no vale mucho"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Qué honesta. No es normal oír eso en un restaurante.",
+   "rd": "께 오네스따. 노 에스 노르말 오이르 에소 엔 운 레스따우란떼.",
+   "ko": "정말 솔직하시네요. 식당에서 그런 말 듣기 쉽지 않은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Prefiero un cliente que vuelve a uno que sale con asco.",
+   "rd": "쁘레피에로 운 끌리엔떼 께 부엘베 아 우노 께 살레 꼰 아스꼬.",
+   "ko": "불쾌하게 나가는 손님보다 다시 오는 손님이 더 좋거든요.",
+   "note": "",
+   "tags": [
+    "expr:sale con asco"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Pues ya tienes uno que vuelve. La pasta, entonces.",
+   "rd": "뿌에스 야 띠에네스 우노 께 부엘베. 라 빠스따, 엔똔쎄스.",
+   "ko": "그럼 다시 올 손님 하나 생겼네요. 파스타로 할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -21,10 +21,10 @@ void main() {
   });
   tearDown(() => Entitlement.premiumOverride = null);
 
-  test('앱 안 커리큘럼은 rev 4 — 1단계만 free, 언어감각 무료 S1~S5', () {
+  test('앱 안 커리큘럼은 rev 5(L1~L4 네 단계) — 1단계만 free, 언어감각 무료 S1~S5', () {
     final p = CurriculumService.instance.plan;
-    expect(p.rev, 4);
-    expect(CurriculumService.instance.stages.map((s) => s.free), [true, false, false, false, false]);
+    expect(p.rev, 5);
+    expect(CurriculumService.instance.stages.map((s) => s.free), [true, false, false, false]);
     expect(p.freeSenseLevels, 5);
   });
 
@@ -47,11 +47,11 @@ void main() {
   test('이용권 없음: 단계의 편은 열 수 있는 편만 — 고르기·완료·시험을 이 편들로 센다. 이용권이 있으면 전편', () {
     final svc = CurriculumService.instance;
     Entitlement.premiumOverride = false;
-    expect(svc.levelList('1').length, 10);
+    expect(svc.levelList('1').length, 23);
     expect(svc.levelList('2').length, 5);
     expect(svc.levelList('1').any(Entitlement.dialogueLocked), isFalse);
     Entitlement.premiumOverride = true;
-    expect(svc.levelList('1').length, 19);
+    expect(svc.levelList('1').length, 46);
   });
 
   testWidgets('잠긴 편은 여는 화면에서 막힌다 — 회화 화면·카드·커리큘럼 연습 어느 길로 들어가도 본문 대신 자물쇠 안내', (t) async {
@@ -66,7 +66,7 @@ void main() {
 
   test('이용권 있음: 모두 열림', () {
     Entitlement.premiumOverride = true;
-    expect(['1', '2', '5'].any(Entitlement.levelLocked), isFalse);
+    expect(['1', '2', '4'].any(Entitlement.levelLocked), isFalse);
     final all = DialogueService.instance.list();
     expect(all.any(Entitlement.dialogueLocked), isFalse);
     expect(Entitlement.senseLevelLocked(9), isFalse);

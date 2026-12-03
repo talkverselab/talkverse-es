@@ -1,0 +1,209 @@
+{
+ "id": "l2_love_10",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "부모님께 소개하는 날",
+ "emoji": "💘",
+ "scene": "낮, 부모님 집 문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "sin parar",
+  "ni se te ocurra",
+  "entendido",
+  "una cosa más",
+  "si me dan miedo"
+ ],
+ "expr_notes": [
+  {
+   "es": "sin parar",
+   "def": "todo el tiempo",
+   "ko": "쉬지 않고"
+  },
+  {
+   "es": "ni se te ocurra",
+   "def": "no lo hagas de ninguna manera",
+   "ko": "꿈도 꾸지 마"
+  },
+  {
+   "es": "entendido",
+   "def": "vale, lo he entendido",
+   "ko": "알았어"
+  },
+  {
+   "es": "una cosa más",
+   "def": "hay otra cosa",
+   "ko": "하나 더"
+  },
+  {
+   "es": "si me dan miedo",
+   "def": "(para protestar) ¡pero tengo miedo de…!",
+   "ko": "~ 무서워하는데!"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Estás listo? Mi padre es un poco serio.",
+   "rd": "에스따스 리스또? 미 빠드레 에스 운 뽀꼬 세리오.",
+   "ko": "준비됐어? 우리 아빠 좀 무뚝뚝해.",
+   "tl_f": "¿Estás lista? Mi padre es un poco serio.",
+   "rd_f": "에스따스 리스따? 미 빠드레 에스 운 뽀꼬 세리오.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Listo. ¿De qué hablo con él?",
+   "rd": "리스또. 데 께 아블로 꼰 엘?",
+   "ko": "됐어. 아버님이랑 무슨 얘기 하지?",
+   "tl_f": "Lista. ¿De qué hablo con él?",
+   "rd_f": "리스따. 데 께 아블로 꼰 엘?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "De fútbol, no. De su huerto, sí.",
+   "rd": "데 푸뜨볼, 노. 데 수 우에르또, 시.",
+   "ko": "축구는 안 돼. 텃밭 얘기는 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale. ¿Y con tu madre?",
+   "rd": "발레. 이 꼰 뚜 마드레?",
+   "ko": "알았어. 어머님이랑은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mi madre te va a dar de comer sin parar.",
+   "rd": "미 마드레 떼 바 아 다르 데 꼬메르 신 빠라르.",
+   "ko": "엄마는 너한테 쉬지 않고 음식을 주실 거야.",
+   "note": "",
+   "tags": [
+    "expr:sin parar"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Eso no es ningún problema.",
+   "rd": "에소 노 에스 닌군 쁘로블레마.",
+   "ko": "그건 전혀 문제없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ni se te ocurra decir que estás lleno.",
+   "rd": "니 세 떼 오꾸라 데씨르 께 에스따스 예노.",
+   "ko": "배부르다는 말은 꿈도 꾸지 마.",
+   "tl_f": "Ni se te ocurra decir que estás llena.",
+   "rd_f": "니 세 떼 오꾸라 데씨르 께 에스따스 예나.",
+   "note": "",
+   "tags": [
+    "expr:ni se te ocurra"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. Como todo y sonrío.",
+   "rd": "엔뗀디도. 꼬모 또도 이 손리오.",
+   "ko": "알았어. 다 먹고 웃을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Y una cosa más. No les digas cómo nos conocimos.",
+   "rd": "이 우나 꼬사 마스. 노 레스 디가스 꼬모 노스 꼬노씨모스.",
+   "ko": "그리고 하나 더. 우리가 어떻게 만났는지 말하지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Por qué? Fue en tu tienda.",
+   "rd": "뽀르 께? 푸에 엔 뚜 띠엔다.",
+   "ko": "왜? 너희 가게에서였잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Porque les conté que me salvaste de un perro.",
+   "rd": "뽀르께 레스 꼰떼 께 메 살바스떼 데 운 뻬로.",
+   "ko": "네가 개한테서 날 구해 줬다고 말했거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Yo? ¡Si me dan miedo los perros!",
+   "rd": "요? 시 메 단 미에도 로스 뻬로스!",
+   "ko": "내가? 나 개 무서워하는데!",
+   "note": "",
+   "tags": [
+    "expr:¡si me dan miedo"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "l1_friends_07",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "비 오는 날 약속",
+ "emoji": "🤝",
+ "scene": "오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "está lloviendo",
+  "quedamos",
+  "qué pena",
+  "voy para allá"
+ ],
+ "expr_notes": [
+  {
+   "es": "está lloviendo",
+   "def": "cae agua del cielo",
+   "ko": "비가 와"
+  },
+  {
+   "es": "quedamos",
+   "def": "dijimos que nos vemos",
+   "ko": "만나기로 했잖아"
+  },
+  {
+   "es": "qué pena",
+   "def": "me pone triste",
+   "ko": "아쉽네"
+  },
+  {
+   "es": "voy para allá",
+   "def": "salgo ahora y voy donde estás tú",
+   "ko": "지금 그리로 갈게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Javi, ¿ya estás saliendo?",
+   "rd": "하비, 야 에스따스 살리엔도?",
+   "ko": "하비, 이제 나와?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Salir? Si está lloviendo.",
+   "rd": "살리르? 시 에스따 요비엔도.",
+   "ko": "나가? 비 오잖아.",
+   "note": "",
+   "tags": [
+    "expr:está lloviendo"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Solo un poco.",
+   "rd": "솔로 운 뽀꼬.",
+   "ko": "조금 오는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Un poco? Mira cómo llueve.",
+   "rd": "운 뽀꼬? 미라 꼬모 유에베.",
+   "ko": "조금? 창밖 좀 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale, llueve mucho. Pero quedamos, ¿no?",
+   "rd": "발레, 유에베 무초. 뻬로 께다모스, 노?",
+   "ko": "그래, 많이 오네. 그래도 만나기로 했잖아?",
+   "note": "",
+   "tags": [
+    "expr:quedamos"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sí, pero mejor otro día. Hoy no.",
+   "rd": "시, 뻬로 메호르 오뜨로 디아. 오이 노.",
+   "ko": "응, 근데 다음에. 오늘은 안 되겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué pena. Tengo lo que más te gusta.",
+   "rd": "께 뻬나. 뗀고 로 께 마스 떼 구스따.",
+   "ko": "아쉽네. 네가 제일 좋아하는 음식 있는데.",
+   "note": "",
+   "tags": [
+    "expr:qué pena"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Cuál es?",
+   "rd": "꾸알 에스?",
+   "ko": "뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "La que hace mi madre. Hay mucha.",
+   "rd": "라 께 아쎄 미 마드레. 아이 무차.",
+   "ko": "우리 엄마가 한 거. 엄청 많아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Voy para allá ahora mismo. Cinco minutos.",
+   "rd": "보이 빠라 아야 아오라 미스모. 씬꼬 미누또스.",
+   "ko": "지금 그리로 갈게. 5분.",
+   "note": "",
+   "tags": [
+    "expr:voy para allá"
+   ],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "l3_friends_01",
+ "free": true,
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "깜짝 생일 파티 준비",
+ "emoji": "🤝",
+ "scene": "오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "no tiene ni idea",
+  "te encargas de",
+  "ni un minuto antes",
+  "mientras",
+  "cruza los dedos",
+  "no metas la pata"
+ ],
+ "expr_notes": [
+  {
+   "es": "no tiene ni idea",
+   "def": "no sabe nada",
+   "ko": "전혀 몰라"
+  },
+  {
+   "es": "te encargas de",
+   "def": "eso es tu trabajo",
+   "ko": "네가 ~를 맡아"
+  },
+  {
+   "es": "ni un minuto antes",
+   "def": "exactamente a esa hora",
+   "ko": "1분도 일찍은 안 돼"
+  },
+  {
+   "es": "mientras",
+   "def": "durante el tiempo que",
+   "ko": "~하는 동안은"
+  },
+  {
+   "es": "cruza los dedos",
+   "def": "espera que salga bien",
+   "ko": "행운을 빌어"
+  },
+  {
+   "es": "no metas la pata",
+   "def": "no digas nada que lo estropee",
+   "ko": "실수하지 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "A ver, repasamos. El sábado es el cumpleaños de Javi.",
+   "rd": "아 베르, 레빠사모스. 엘 사바도 에스 엘 꿈쁠레아뇨스 데 하비.",
+   "ko": "자, 다시 확인하자. 토요일이 하비 생일이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Y él no tiene ni idea de la fiesta.",
+   "rd": "시. 이 엘 노 띠에네 니 이데아 데 라 피에스따.",
+   "ko": "응. 걔는 파티에 대해 전혀 몰라.",
+   "note": "",
+   "tags": [
+    "expr:no tiene ni idea"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Perfecto. Yo organizo la comida. Tú te encargas de traerlo.",
+   "rd": "뻬르페끄또. 요 오르가니쏘 라 꼬미다. 뚜 떼 엔까르가스 데 뜨라에를로.",
+   "ko": "완벽해. 음식은 내가 준비할게. 넌 걔를 데려오는 걸 맡아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y cómo lo convenzo? No sale de casa los sábados.",
+   "rd": "이 꼬모 로 꼰벤쏘? 노 살레 데 까사 로스 사바도스.",
+   "ko": "어떻게 설득해? 걔 토요일엔 집 밖에 안 나오잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Invéntate algo. Dile que hay un partido en mi casa.",
+   "rd": "인벤따떼 알고. 딜레 께 아이 운 빠르띠도 엔 미 까사.",
+   "ko": "뭐든 지어내. 우리 집에서 경기 본다고 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Eso funciona. ¿A qué hora lo llevo?",
+   "rd": "에소 푼씨오나. 아 께 오라 로 예보?",
+   "ko": "그건 통하겠다. 몇 시에 데려가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A las nueve en punto. Ni un minuto antes.",
+   "rd": "아 라스 누에베 엔 뿐또. 니 운 미누또 안떼스.",
+   "ko": "아홉 시 정각. 1분도 일찍은 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:ni un minuto antes"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. ¿Y si sospecha algo?",
+   "rd": "엔뗀디도. 이 시 소스뻬차 알고?",
+   "ko": "알았어. 걔가 눈치채면?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Javi no sospecha nada mientras haya comida delante.",
+   "rd": "하비 노 소스뻬차 나다 미엔뜨라스 아야 꼬미다 델란떼.",
+   "ko": "하비는 눈앞에 음식만 있으면 아무것도 의심 안 해.",
+   "note": "",
+   "tags": [
+    "expr:mientras"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "También es verdad. ¿Quién compra la tarta?",
+   "rd": "땀비엔 에스 베르다드. 끼엔 꼼쁘라 라 따르따?",
+   "ko": "그것도 맞네. 케이크는 누가 사?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Marta. Bueno, eso dijo. Cruza los dedos.",
+   "rd": "마르따. 부에노, 에소 디호. 끄루싸 로스 데도스.",
+   "ko": "마르타가. 뭐, 그렇게 말하긴 했어. 행운을 빌어.",
+   "note": "",
+   "tags": [
+    "expr:cruza los dedos"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Lucía… Javi me está llamando ahora mismo.",
+   "rd": "루씨아… 하비 메 에스따 야만도 아오라 미스모.",
+   "ko": "루시아… 하비가 지금 나한테 전화하고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡Cógelo! Y, por favor, no metas la pata.",
+   "rd": "꼬헬로! 이, 뽀르 파보르, 노 메따스 라 빠따.",
+   "ko": "받아! 그리고 제발, 실수하지 마.",
+   "note": "",
+   "tags": [
+    "expr:no metas la pata"
+   ],
+   "new": [],
+   "emotion": "shout"
+  }
+ ]
+}

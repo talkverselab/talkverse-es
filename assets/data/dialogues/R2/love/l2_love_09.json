@@ -1,0 +1,205 @@
+{
+ "id": "l2_love_09",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "같이 살자는 말",
+ "emoji": "💘",
+ "scene": "아침, 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "al contrario",
+  "miedo me das",
+  "del todo",
+  "olvídalo",
+  "lo que sea"
+ ],
+ "expr_notes": [
+  {
+   "es": "al contrario",
+   "def": "no, es justo lo otro",
+   "ko": "그 반대야"
+  },
+  {
+   "es": "miedo me das",
+   "def": "lo que vas a decir me asusta",
+   "ko": "너 무섭다"
+  },
+  {
+   "es": "del todo",
+   "def": "para siempre, completamente",
+   "ko": "아예, 완전히"
+  },
+  {
+   "es": "olvídalo",
+   "def": "no pienses más en eso",
+   "ko": "잊어버려"
+  },
+  {
+   "es": "lo que sea",
+   "def": "cualquier cosa",
+   "ko": "뭐든지"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Oye, ¿cuántas noches duermes aquí a la semana?",
+   "rd": "오예, 꾸안따스 노체스 두에르메스 아끼 아 라 세마나?",
+   "ko": "있잖아, 일주일에 여기서 며칠 자?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No sé. Cuatro o cinco. ¿Molesto?",
+   "rd": "노 세. 꾸아뜨로 오 씬꼬. 몰레스또?",
+   "ko": "몰라. 네다섯 번. 나 방해돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Al contrario. Estaba pensando una cosa.",
+   "rd": "알 꼰뜨라리오. 에스따바 뻰산도 우나 꼬사.",
+   "ko": "그 반대야. 생각한 게 하나 있어.",
+   "note": "",
+   "tags": [
+    "expr:al contrario"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Miedo me das cuando piensas.",
+   "rd": "미에도 메 다스 꾸안도 삐엔사스.",
+   "ko": "네가 생각하면 난 겁나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tienes aquí tu ropa, tus libros, hasta tu taza.",
+   "rd": "띠에네스 아끼 뚜 로빠, 뚜스 리브로스, 아스따 뚜 따싸.",
+   "ko": "여기 네 옷도 있고, 책도 있고, 컵까지 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es que tu casa está más cerca de mi trabajo.",
+   "rd": "에스 께 뚜 까사 에스따 마스 쎄르까 데 미 뜨라바호.",
+   "ko": "그게, 너희 집이 내 직장에서 더 가까워서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ya. ¿Y si te quedas del todo?",
+   "rd": "야. 이 시 떼 께다스 델 또도?",
+   "ko": "그래. 아예 여기 있으면 어때?",
+   "note": "",
+   "tags": [
+    "expr:del todo"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Me estás pidiendo que vivamos juntos?",
+   "rd": "메 에스따스 삐디엔도 께 비바모스 훈또스?",
+   "ko": "지금 같이 살자고 하는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sí. Pero si es demasiado pronto, olvídalo.",
+   "rd": "시. 뻬로 시 에스 데마시아도 쁘론또, 올비달로.",
+   "ko": "응. 근데 너무 이르면 잊어버려.",
+   "note": "",
+   "tags": [
+    "expr:olvídalo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No es pronto. Pero tengo una condición.",
+   "rd": "노 에스 쁘론또. 뻬로 뗀고 우나 꼰디씨온.",
+   "ko": "이르지 않아. 근데 조건이 하나 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dime. Lo que sea.",
+   "rd": "디메. 로 께 세아.",
+   "ko": "말해. 뭐든지.",
+   "note": "",
+   "tags": [
+    "expr:lo que sea"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "El baño es mío por las mañanas.",
+   "rd": "엘 바뇨 에스 미오 뽀르 라스 마냐나스.",
+   "ko": "아침엔 욕실은 내 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

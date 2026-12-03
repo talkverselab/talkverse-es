@@ -1,0 +1,218 @@
+{
+ "id": "l3_meet_06",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "친구 가족의 일요일 점심",
+ "emoji": "👋",
+ "scene": "낮, 친구 부모님 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Madre"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "hay que celebrarlo",
+  "enhorabuena",
+  "le pido disculpas",
+  "en su nombre",
+  "se acaba",
+  "toma nota"
+ ],
+ "expr_notes": [
+  {
+   "es": "hay que celebrarlo",
+   "def": "es una razón para hacer una fiesta",
+   "ko": "축하해야 해요"
+  },
+  {
+   "es": "enhorabuena",
+   "def": "lo dices cuando pasa algo muy bueno",
+   "ko": "축하드려요"
+  },
+  {
+   "es": "le pido disculpas",
+   "def": "le pido perdón",
+   "ko": "사과드릴게요"
+  },
+  {
+   "es": "en su nombre",
+   "def": "por ella, en su lugar",
+   "ko": "그 사람을 대신해서"
+  },
+  {
+   "es": "se acaba",
+   "def": "termina",
+   "ko": "끝나요"
+  },
+  {
+   "es": "toma nota",
+   "def": "recuerda bien esto",
+   "ko": "잘 적어 둬"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Pasa, pasa. Una visita siempre es un honor en esta casa.",
+   "rd": "빠사, 빠사. 우나 비시따 시엠쁘레 에스 운 오노르 엔 에스따 까사.",
+   "ko": "들어와요. 손님은 이 집에서 언제나 반가워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Muchas gracias por invitarme. Perdone, he llegado un poco temprano.",
+   "rd": "무차스 그라씨아스 뽀르 인비따르메. 뻬르도네, 에 예가도 운 뽀꼬 뗌쁘라노.",
+   "ko": "초대해 주셔서 감사합니다. 죄송해요, 조금 일찍 왔네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mejor. Así me ayudas. Hoy viene hasta el cura del pueblo.",
+   "rd": "메호르. 아시 메 아유다스. 오이 비에네 아스따 엘 꾸라 델 뿌에블로.",
+   "ko": "더 좋지. 날 좀 도와줘요. 오늘은 동네 신부님까지 오세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Es una comida familiar muy grande?",
+   "rd": "에스 우나 꼬미다 파밀리아르 무이 그란데?",
+   "ko": "가족 식사가 아주 큰가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Quince. Mi hija mayor está embarazada y hay que celebrarlo.",
+   "rd": "낀쎄. 미 이하 마요르 에스따 엠바라싸다 이 아이 께 쎌레브라를로.",
+   "ko": "열다섯 명. 큰딸이 임신해서 축하해야 하거든.",
+   "note": "",
+   "tags": [
+    "expr:hay que celebrarlo"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Enhorabuena! No lo sabía. Lucía no me dijo nada.",
+   "rd": "엔오라부에나! 노 로 사비아. 루씨아 노 메 디호 나다.",
+   "ko": "축하드려요! 몰랐어요. 루시아가 아무 말도 안 했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lucía está siempre ocupada. No tiene tiempo ni de llamar a su madre.",
+   "rd": "루씨아 에스따 시엠쁘레 오꾸빠다. 노 띠에네 띠엠뽀 니 데 야마르 아 수 마드레.",
+   "ko": "루시아는 맨날 바쁘지. 엄마한테 전화할 시간도 없대요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Le pido disculpas en su nombre. Trabaja demasiado.",
+   "rd": "레 삐도 디스꿀빠스 엔 수 놈브레. 뜨라바하 데마시아도.",
+   "ko": "제가 대신 사과드릴게요. 걔가 일을 너무 많이 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué educado. Tus padres te han enseñado a respetar a los mayores.",
+   "rd": "께 에두까도. 뚜스 빠드레스 떼 안 엔세냐도 아 레스뻬따르 아 로스 마요레스.",
+   "ko": "예의도 바르지. 부모님이 어른 공경하는 법을 잘 가르치셨네.",
+   "tl_f": "Qué educada. Tus padres te han enseñado a respetar a los mayores.",
+   "rd_f": "께 에두까다. 뚜스 빠드레스 떼 안 엔세냐도 아 레스뻬따르 아 로스 마요레스.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Lo intentan. ¿Cuánto suele durar la comida?",
+   "rd": "로 인뗀딴. 꾸안또 수엘레 두라르 라 꼬미다?",
+   "ko": "노력은 하셨죠. 식사는 보통 얼마나 걸려요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Hasta la cena. Aquí la libertad se acaba en la puerta.",
+   "rd": "아스따 라 쎄나. 아끼 라 리베르따드 세 아까바 엔 라 뿌에르따.",
+   "ko": "저녁때까지. 여기선 자유가 문 앞에서 끝나요.",
+   "note": "",
+   "tags": [
+    "expr:se acaba"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces he hecho bien en no desayunar.",
+   "rd": "엔똔쎄스 에 에초 비엔 엔 노 데사유나르.",
+   "ko": "그럼 아침을 안 먹고 오길 잘했네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Chico listo. Toma nota: el que no repite, no vuelve.",
+   "rd": "치꼬 리스또. 또마 노따: 엘 께 노 레삐떼, 노 부엘베.",
+   "ko": "똑똑하네. 잘 적어 둬요. 두 그릇 안 먹는 사람은 다시 못 와요.",
+   "tl_f": "Chica lista. Toma nota: la que no repite, no vuelve.",
+   "rd_f": "치까 리스따. 또마 노따: 라 께 노 레삐떼, 노 부엘베.",
+   "note": "",
+   "tags": [
+    "expr:no vuelve"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "l1_taste_02",
+ "free": true,
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "title": "요즘 듣는 음악",
+ "emoji": "🎵",
+ "scene": "낮, 버스 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "a ver",
+  "te gusta",
+  "está muy bien",
+  "digo"
+ ],
+ "expr_notes": [
+  {
+   "es": "a ver",
+   "def": "quiero ver, déjame mirar",
+   "ko": "어디 보자"
+  },
+  {
+   "es": "te gusta",
+   "def": "para ti es bueno",
+   "ko": "좋아하는구나"
+  },
+  {
+   "es": "está muy bien",
+   "def": "es bueno",
+   "ko": "괜찮네"
+  },
+  {
+   "es": "digo",
+   "def": "perdón, quiero decir otra cosa",
+   "ko": "아니, 그러니까"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Qué escuchas?",
+   "rd": "께 에스꾸차스?",
+   "ko": "뭐 들어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nada. Una cosa nueva.",
+   "rd": "나다. 우나 꼬사 누에바.",
+   "ko": "아무것도. 새로 나온 거.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A ver… ¡Pero esto es para niños!",
+   "rd": "아 베르… 뻬로 에스또 에스 빠라 니뇨스!",
+   "ko": "어디 보자… 이거 애들 노래잖아!",
+   "note": "",
+   "tags": [
+    "expr:a ver"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es para aprender. Hablan muy claro.",
+   "rd": "에스 빠라 아쁘렌데르. 아블란 무이 끌라로.",
+   "ko": "공부하려고. 말을 아주 또박또박 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya, ya. Te gusta, ¿no?",
+   "rd": "야, 야. 떼 구스따, 노?",
+   "ko": "그래, 그래. 좋아하는 거지?",
+   "note": "",
+   "tags": [
+    "expr:te gusta"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un poco. ¿Y qué?",
+   "rd": "운 뽀꼬. 이 께?",
+   "ko": "조금. 그게 뭐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Nada, nada. Está muy bien.",
+   "rd": "나다, 나다. 에스따 무이 비엔.",
+   "ko": "아니야, 아니야. 괜찮은데 뭐.",
+   "note": "",
+   "tags": [
+    "expr:está muy bien"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mira. Esta es mi favorita.",
+   "rd": "미라. 에스따 에스 미 파보리따.",
+   "ko": "봐. 이게 내 최애야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¡Esa la canto en casa! Sola… digo, nunca.",
+   "rd": "에사 라 깐또 엔 까사! 솔라… 디고, 눈까.",
+   "ko": "그거 나 집에서 불러! 혼자… 아니, 안 불러.",
+   "note": "",
+   "tags": [
+    "expr:digo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

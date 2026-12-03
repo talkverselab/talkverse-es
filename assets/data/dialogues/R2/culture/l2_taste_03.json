@@ -1,0 +1,207 @@
+{
+ "id": "l2_taste_03",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "할아버지의 시골 마을",
+ "emoji": "🎵",
+ "scene": "낮, 시골길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "qué te parece",
+  "sin prisa",
+  "ni loco",
+  "qué maravilla",
+  "te lo dije",
+  "empiezo a echar de menos"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué te parece",
+   "def": "¿qué piensas de esto?",
+   "ko": "어때?"
+  },
+  {
+   "es": "sin prisa",
+   "def": "con calma, sin correr",
+   "ko": "서두르지 않고"
+  },
+  {
+   "es": "ni loco",
+   "def": "de ninguna manera",
+   "ko": "절대 안 해"
+  },
+  {
+   "es": "qué maravilla",
+   "def": "es precioso",
+   "ko": "정말 멋지다"
+  },
+  {
+   "es": "te lo dije",
+   "def": "yo ya te había avisado",
+   "ko": "내가 말했잖아"
+  },
+  {
+   "es": "empiezo a echar de menos",
+   "def": "ya quiero volver a",
+   "ko": "그리워지기 시작했어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bienvenido al pueblo de mi abuelo. ¿Qué te parece?",
+   "rd": "비엔베니도 알 뿌에블로 데 미 아부엘로. 께 떼 빠레쎄?",
+   "ko": "우리 할아버지 마을에 온 걸 환영해. 어때?",
+   "tl_f": "Bienvenida al pueblo de mi abuelo. ¿Qué te parece?",
+   "rd_f": "비엔베니다 알 뿌에블로 데 미 아부엘로. 께 떼 빠레쎄?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Precioso. El aire es diferente. Y cuánto sol.",
+   "rd": "쁘레씨오소. 엘 아이레 에스 디페렌떼. 이 꾸안또 솔.",
+   "ko": "너무 예쁘다. 공기가 달라. 햇빛도 엄청나고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aquí la gente vive libre. Sin prisa, sin ruido.",
+   "rd": "아끼 라 헨떼 비베 리브레. 신 쁘리사, 신 루이도.",
+   "ko": "여기 사람들은 자유롭게 살아. 서두르지도 않고, 시끄럽지도 않고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y esos animales? ¿Son de tu abuelo?",
+   "rd": "이 에소스 아니말레스? 손 데 뚜 아부엘로?",
+   "ko": "저 동물들은? 너희 할아버지 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Los caballos sí. Si quieres, puedes montar en uno.",
+   "rd": "로스 까바요스 시. 시 끼에레스, 뿌에데스 몬따르 엔 우노.",
+   "ko": "말들은 맞아. 원하면 타 봐도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Yo? Ni loco. Prefiero caminar por el campo.",
+   "rd": "요? 니 로꼬. 쁘레피에로 까미나르 뽀르 엘 깜뽀.",
+   "ko": "내가? 절대 안 타. 그냥 들판을 걷는 게 좋아.",
+   "tl_f": "¿Yo? Ni loca. Prefiero caminar por el campo.",
+   "rd_f": "요? 니 로까. 쁘레피에로 까미나르 뽀르 엘 깜뽀.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vale. Bajamos hasta el río, que el agua está muy buena.",
+   "rd": "발레. 바하모스 아스따 엘 리오, 께 엘 아구아 에스따 무이 부에나.",
+   "ko": "좋아. 강까지 내려가자, 물이 아주 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Mira cuántas flores. Y el cielo, qué maravilla.",
+   "rd": "미라 꾸안따스 플로레스. 이 엘 씨엘로, 께 마라비야.",
+   "ko": "꽃 좀 봐. 하늘도, 정말 멋지다.",
+   "note": "",
+   "tags": [
+    "expr:qué maravilla"
+   ],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cuidado dónde pones el pie. Esta tierra tiene sorpresas.",
+   "rd": "꾸이다도 돈데 뽀네스 엘 삐에. 에스따 띠에라 띠에네 소르쁘레사스.",
+   "ko": "발 디딜 때 조심해. 이 땅엔 깜짝 선물이 있거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Qué sorpresas? … Ay, no. Ya la he pisado.",
+   "rd": "께 소르쁘레사스? … 아이, 노. 야 라 에 삐사도.",
+   "ko": "무슨 선물? … 아, 안 돼. 벌써 밟았어.",
+   "note": "",
+   "tags": [
+    "expr:ya la he pisado"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Te lo dije. Regalo de los caballos.",
+   "rd": "떼 로 디헤. 레갈로 데 로스 까바요스.",
+   "ko": "내가 말했잖아. 말들이 준 선물이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Empiezo a echar de menos la ciudad.",
+   "rd": "엠삐에쏘 아 에차르 데 메노스 라 씨우다드.",
+   "ko": "도시가 그리워지기 시작했어.",
+   "note": "",
+   "tags": [
+    "expr:empiezo a echar de menos"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  }
+ ]
+}

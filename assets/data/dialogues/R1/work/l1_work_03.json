@@ -1,0 +1,174 @@
+{
+ "id": "l1_work_03",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "새 동료 첫날",
+ "emoji": "💼",
+ "scene": "아침, 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "encantado",
+  "al lado",
+  "cómo es",
+  "hay alguien"
+ ],
+ "expr_notes": [
+  {
+   "es": "encantado",
+   "def": "mucho gusto",
+   "ko": "반갑습니다"
+  },
+  {
+   "es": "al lado",
+   "def": "muy cerca, aquí mismo",
+   "ko": "바로 옆에"
+  },
+  {
+   "es": "cómo es",
+   "def": "dime cosas de esa persona",
+   "ko": "어떤 사람이야?"
+  },
+  {
+   "es": "hay alguien",
+   "def": "hay una persona",
+   "ko": "누가 있어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Tú eres el nuevo?",
+   "rd": "올라. 뚜 에레스 엘 누에보?",
+   "ko": "안녕하세요. 새로 오신 분이죠?",
+   "tl_f": "Hola. ¿Tú eres la nueva?",
+   "rd_f": "올라. 뚜 에레스 라 누에바?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Soy {name}. Encantado.",
+   "rd": "시. 소이 {name}. 엔깐따도.",
+   "ko": "네. {name}예요. 반갑습니다.",
+   "tl_f": "Sí. Soy {name}. Encantada.",
+   "rd_f": "시. 소이 {name}. 엔깐따다.",
+   "note": "",
+   "tags": [
+    "expr:encantado"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yo soy Marta. Trabajo aquí, al lado.",
+   "rd": "요 소이 마르따. 뜨라바호 아끼, 알 라도.",
+   "ko": "난 마르타. 여기 옆자리에서 일해요.",
+   "note": "",
+   "tags": [
+    "expr:al lado"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y el jefe? ¿Cómo es?",
+   "rd": "이 엘 헤페? 꼬모 에스?",
+   "ko": "팀장님은요? 어떤 분이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿El jefe? Uf. Habla mucho.",
+   "rd": "엘 헤페? 우프. 아블라 무초.",
+   "ko": "팀장님? 휴. 말이 많아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Mucho?",
+   "rd": "무초?",
+   "ko": "많아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mucho. Y nunca dice nada.",
+   "rd": "무초. 이 눈까 디쎄 나다.",
+   "ko": "엄청. 근데 알맹이는 하나도 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vale. ¿Y dónde está ahora?",
+   "rd": "발레. 이 돈데 에스따 아오라?",
+   "ko": "그렇군요. 지금 어디 계세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No sé. ¿Por qué?",
+   "rd": "노 세. 뽀르 께?",
+   "ko": "몰라요. 왜요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Porque hay alguien detrás de ti.",
+   "rd": "뽀르께 아이 알기엔 데뜨라스 데 띠.",
+   "ko": "뒤에 누가 계셔서요.",
+   "note": "",
+   "tags": [
+    "expr:hay alguien"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  }
+ ]
+}

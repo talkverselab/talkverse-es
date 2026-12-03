@@ -1,0 +1,216 @@
+{
+ "id": "l3_friends_04",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "친구가 약속을 또 취소",
+ "emoji": "🤝",
+ "scene": "낮, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "me ha salido",
+  "a última hora",
+  "cómo dices eso",
+  "no lo parece",
+  "dame diez minutos",
+  "por una vez"
+ ],
+ "expr_notes": [
+  {
+   "es": "me ha salido",
+   "def": "ha aparecido algo que no esperaba",
+   "ko": "갑자기 생겼어"
+  },
+  {
+   "es": "a última hora",
+   "def": "justo al final, sin tiempo",
+   "ko": "막판에"
+  },
+  {
+   "es": "cómo dices eso",
+   "def": "no digas eso, no es verdad",
+   "ko": "어떻게 그런 말을 해"
+  },
+  {
+   "es": "no lo parece",
+   "def": "no se ve así",
+   "ko": "그렇게 안 보여"
+  },
+  {
+   "es": "dame diez minutos",
+   "def": "espera un poco",
+   "ko": "10분만 줘"
+  },
+  {
+   "es": "por una vez",
+   "def": "aunque sea solo hoy",
+   "ko": "한 번쯤은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, no me mates. Hoy tampoco puedo quedar.",
+   "rd": "{name}, 노 메 마떼스. 오이 땀뽀꼬 뿌에도 께다르.",
+   "ko": "{name}, 날 죽이진 마. 오늘도 못 만나겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Otra vez? Es la tercera vez este mes, Lucía.",
+   "rd": "오뜨라 베쓰? 에스 라 떼르쎄라 베쓰 에스떼 메스, 루씨아.",
+   "ko": "또? 이번 달에만 세 번째야, 루시아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Lo sé, lo sé. Me ha salido una reunión a última hora.",
+   "rd": "로 세, 로 세. 메 아 살리도 우나 레우니온 아 울띠마 오라.",
+   "ko": "알아, 알아. 막판에 회의가 생겼어.",
+   "note": "",
+   "tags": [
+    "expr:me ha salido"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Siempre te sale algo. Empiezo a pensar que me evitas.",
+   "rd": "시엠쁘레 떼 살레 알고. 엠삐에쏘 아 뻰사르 께 메 에비따스.",
+   "ko": "넌 맨날 뭐가 생기더라. 날 피하는 것 같다는 생각이 들기 시작했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Cómo dices eso? Eres la persona que más quiero ver.",
+   "rd": "꼬모 디쎄스 에소? 에레스 라 뻬르소나 께 마스 끼에로 베르.",
+   "ko": "어떻게 그런 말을 해? 넌 내가 제일 보고 싶은 사람이야.",
+   "note": "",
+   "tags": [
+    "expr:¿cómo dices eso?"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues no lo parece. Llevo una semana con las entradas.",
+   "rd": "뿌에스 노 로 빠레쎄. 예보 우나 세마나 꼰 라스 엔뜨라다스.",
+   "ko": "근데 그렇게 안 보여. 표를 일주일째 들고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Qué entradas?",
+   "rd": "께 엔뜨라다스?",
+   "ko": "무슨 표?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Las del teatro. Era una sorpresa. Ya no importa.",
+   "rd": "라스 델 떼아뜨로. 에라 우나 소르쁘레사. 야 노 임뽀르따.",
+   "ko": "연극 표. 깜짝 선물이었어. 이젠 상관없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Espera, espera. ¿Para hoy? ¿A qué hora?",
+   "rd": "에스뻬라, 에스뻬라. 빠라 오이? 아 께 오라?",
+   "ko": "잠깐, 잠깐. 오늘 거야? 몇 시?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "A las ocho. Pero tranquila, se lo digo a Javi.",
+   "rd": "아 라스 오초. 뻬로 뜨란낄라, 세 로 디고 아 하비.",
+   "ko": "여덟 시. 근데 걱정 마, 하비한테 말할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¡Ni se te ocurra! Javi se duerme en el teatro. Dame diez minutos.",
+   "rd": "니 세 떼 오꾸라! 하비 세 두에르메 엔 엘 떼아뜨로. 다메 디에쓰 미누또스.",
+   "ko": "꿈도 꾸지 마! 하비는 극장에서 자. 10분만 줘.",
+   "note": "",
+   "tags": [
+    "expr:dame diez minutos"
+   ],
+   "new": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Y la reunión?",
+   "rd": "이 라 레우니온?",
+   "ko": "회의는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Que la haga mi jefe solo. Por una vez, que trabaje él.",
+   "rd": "께 라 아가 미 헤페 솔로. 뽀르 우나 베쓰, 께 뜨라바헤 엘.",
+   "ko": "팀장 혼자 하라 그래. 한 번쯤은 그 사람이 일해야지.",
+   "note": "",
+   "tags": [
+    "expr:por una vez"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "l1_love_05",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "질투 아닌 척하기",
+ "emoji": "💘",
+ "scene": "저녁, 바 테이블",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "para nada",
+  "espera",
+  "un poco de",
+  "contigo"
+ ],
+ "expr_notes": [
+  {
+   "es": "para nada",
+   "def": "no, nada",
+   "ko": "전혀"
+  },
+  {
+   "es": "espera",
+   "def": "no te vayas, un momento",
+   "ko": "잠깐만"
+  },
+  {
+   "es": "un poco de",
+   "def": "no mucho",
+   "ko": "조금"
+  },
+  {
+   "es": "contigo",
+   "def": "con + tú",
+   "ko": "너랑"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Quién es esa chica?",
+   "rd": "끼엔 에스 에사 치까?",
+   "ko": "저 여자 누구야?",
+   "tl_f": "¿Quién es ese chico?",
+   "rd_f": "끼엔 에스 에세 치꼬?",
+   "ko_f": "저 남자 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Quién? Ah, es una amiga.",
+   "rd": "끼엔? 아, 에스 우나 아미가.",
+   "ko": "누구? 아, 친구야.",
+   "tl_f": "¿Quién? Ah, es un amigo.",
+   "rd_f": "끼엔? 아, 에스 운 아미고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Te mira mucho.",
+   "rd": "떼 미라 무초.",
+   "ko": "너를 많이 쳐다보네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Estás celosa?",
+   "rd": "에스따스 쎌로사?",
+   "ko": "질투해?",
+   "tl_f": "¿Estás celoso?",
+   "rd_f": "에스따스 쎌로소?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Yo? Para nada.",
+   "rd": "요? 빠라 나다.",
+   "ko": "내가? 전혀.",
+   "note": "",
+   "tags": [
+    "expr:para nada"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. Entonces voy a hablar con ella.",
+   "rd": "발레. 엔똔쎄스 보이 아 아블라르 꼰 에야.",
+   "ko": "알았어. 그럼 가서 얘기 좀 하고 올게.",
+   "tl_f": "Vale. Entonces voy a hablar con él.",
+   "rd_f": "발레. 엔똔쎄스 보이 아 아블라르 꼰 엘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Espera. ¿Ahora?",
+   "rd": "에스뻬라. 아오라?",
+   "ko": "잠깐. 지금?",
+   "note": "",
+   "tags": [
+    "expr:espera"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Ves? Estás celosa.",
+   "rd": "베스? 에스따스 쎌로사.",
+   "ko": "봐. 질투하네.",
+   "tl_f": "¿Ves? Estás celoso.",
+   "rd_f": "베스? 에스따스 쎌로소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "No. Solo tengo… un poco de frío.",
+   "rd": "노. 솔로 뗀고… 운 뽀꼬 데 프리오.",
+   "ko": "아니야. 그냥… 좀 추워서 그래.",
+   "note": "",
+   "tags": [
+    "expr:un poco de"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Claro. Yo me quedo aquí. Contigo.",
+   "rd": "끌라로. 요 메 께도 아끼. 꼰띠고.",
+   "ko": "그렇구나. 나 여기 있을게. 너랑.",
+   "note": "",
+   "tags": [
+    "expr:contigo"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

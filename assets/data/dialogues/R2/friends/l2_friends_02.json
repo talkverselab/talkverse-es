@@ -1,0 +1,199 @@
+{
+ "id": "l2_friends_02",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "열쇠를 잃어버린 밤",
+ "emoji": "🤝",
+ "scene": "밤, 집 문 앞에서 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "es urgente",
+  "cómo que no",
+  "no me hagas esto",
+  "a estas horas",
+  "ve la tele"
+ ],
+ "expr_notes": [
+  {
+   "es": "es urgente",
+   "def": "no puede esperar",
+   "ko": "급해"
+  },
+  {
+   "es": "cómo que no",
+   "def": "¿por qué dices que no?",
+   "ko": "없다니, 아니라니?"
+  },
+  {
+   "es": "no me hagas esto",
+   "def": "por favor, no me dejes así",
+   "ko": "나한테 이러지 마"
+  },
+  {
+   "es": "a estas horas",
+   "def": "tan tarde",
+   "ko": "이 시간에"
+  },
+  {
+   "es": "ve la tele",
+   "def": "mira la televisión",
+   "ko": "텔레비전을 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Diego, ¿estás despierto? Es urgente.",
+   "rd": "디에고, 에스따스 데스삐에르또? 에스 우르헨떼.",
+   "ko": "디에고, 깨어 있어? 급해.",
+   "note": "",
+   "tags": [
+    "expr:es urgente"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ahora sí. ¿Qué ha pasado?",
+   "rd": "아오라 시. 께 아 빠사도?",
+   "ko": "이제 깼지. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "He perdido las llaves. Estoy en la puerta.",
+   "rd": "에 뻬르디도 라스 야베스. 에스또이 엔 라 뿌에르따.",
+   "ko": "열쇠를 잃어버렸어. 문 앞이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Otra vez? Es la segunda vez este mes.",
+   "rd": "오뜨라 베쓰? 에스 라 세군다 베쓰 에스떼 메스.",
+   "ko": "또? 이번 달에만 두 번째야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lo sé. Ábreme, por favor. Hace un frío horrible.",
+   "rd": "로 세. 아브레메, 뽀르 파보르. 아쎄 운 프리오 오리블레.",
+   "ko": "알아. 문 좀 열어 줘, 제발. 엄청 추워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "No puedo. No estoy en casa.",
+   "rd": "노 뿌에도. 노 에스또이 엔 까사.",
+   "ko": "못 해. 나 집에 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Cómo que no? ¿Dónde estás a estas horas?",
+   "rd": "꼬모 께 노? 돈데 에스따스 아 에스따스 오라스?",
+   "ko": "없다니? 이 시간에 어디 있는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "En casa de mi hermana. Vuelvo mañana por la tarde.",
+   "rd": "엔 까사 데 미 에르마나. 부엘보 마냐나 뽀르 라 따르데.",
+   "ko": "누나네 집. 내일 오후에 돌아가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No me hagas esto. ¿Y ahora qué hago?",
+   "rd": "노 메 아가스 에스또. 이 아오라 께 아고?",
+   "ko": "나한테 이러지 마. 이제 어떡해?",
+   "note": "",
+   "tags": [
+    "expr:no me hagas esto"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Llama a la vecina. Tiene una copia.",
+   "rd": "야마 아 라 베씨나. 띠에네 우나 꼬삐아.",
+   "ko": "옆집 아주머니한테 전화해. 복사 열쇠 갖고 계셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿A las dos de la mañana? Me mata.",
+   "rd": "아 라스 도스 데 라 마냐나? 메 마따.",
+   "ko": "새벽 두 시에? 날 죽이실걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tranquilo. A esta hora ve la tele. Siempre.",
+   "rd": "뜨란낄로. 아 에스따 오라 베 라 뗄레. 시엠쁘레.",
+   "ko": "걱정 마. 이 시간엔 텔레비전 보고 계셔. 항상.",
+   "tl_f": "Tranquila. A esta hora ve la tele. Siempre.",
+   "rd_f": "뜨란낄라. 아 에스따 오라 베 라 뗄레. 시엠쁘레.",
+   "note": "",
+   "tags": [
+    "expr:ve la tele"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

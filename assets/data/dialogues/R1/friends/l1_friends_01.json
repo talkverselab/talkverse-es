@@ -1,0 +1,172 @@
+{
+ "id": "l1_friends_01",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "심심해서 건 전화",
+ "emoji": "🤝",
+ "scene": "일요일 오후, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "me aburro",
+  "vale",
+  "qué cara tienes",
+  "trae"
+ ],
+ "expr_notes": [
+  {
+   "es": "me aburro",
+   "def": "no tengo nada que hacer",
+   "ko": "심심해"
+  },
+  {
+   "es": "vale",
+   "def": "sí, de acuerdo",
+   "ko": "좋아, 알았어"
+  },
+  {
+   "es": "qué cara tienes",
+   "def": "lo dices a alguien que pide mucho y no da nada",
+   "ko": "너 참 뻔뻔하다"
+  },
+  {
+   "es": "trae",
+   "def": "ven con una cosa en la mano",
+   "ko": "가져와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Javi. ¿Qué cuentas?",
+   "rd": "올라, 하비. 께 꾸엔따스?",
+   "ko": "여보세요, 하비. 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nada, ¿tú qué?",
+   "rd": "나다, 뚜 께?",
+   "ko": "아무것도. 넌?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Igual, que me aburro.",
+   "rd": "이구알, 께 메 아부로.",
+   "ko": "나도 아무것도. 심심해.",
+   "note": "",
+   "tags": [
+    "expr:me aburro"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yo igual. ¿Quedamos?",
+   "rd": "요 이구알. 께다모스?",
+   "ko": "나도. 나갈까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. ¿Dónde nos encontramos?",
+   "rd": "발레. 돈데 노스 엔꼰뜨라모스?",
+   "ko": "좋아. 어디서 볼까?",
+   "note": "",
+   "tags": [
+    "expr:vale"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "En mi casa, que hay comida.",
+   "rd": "엔 미 까사, 께 아이 꼬미다.",
+   "ko": "우리 집에서. 먹을 거 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Eso no cuenta como salir, Javi.",
+   "rd": "에소 노 꾸엔따 꼬모 살리르, 하비.",
+   "ko": "그건 나가는 게 아니잖아, 하비.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Para ti sí, que sales de casa.",
+   "rd": "빠라 띠 시, 께 살레스 데 까사.",
+   "ko": "넌 나가는 거지. 넌 집에서 나오잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Qué cara tienes. Voy ya.",
+   "rd": "께 까라 띠에네스. 보이 야.",
+   "ko": "너 진짜 뻔뻔하다. 지금 갈게.",
+   "note": "",
+   "tags": [
+    "expr:qué cara tienes"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Trae algo para beber.",
+   "rd": "뜨라에 알고 빠라 베베르.",
+   "ko": "마실 것 좀 가져와.",
+   "note": "",
+   "tags": [
+    "expr:trae"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

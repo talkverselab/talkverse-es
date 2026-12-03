@@ -1,0 +1,165 @@
+{
+ "id": "l1_meet_04",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "친구의 친구와 인사",
+ "emoji": "👋",
+ "scene": "저녁, 친구 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "meet"
+ ],
+ "domain": [
+  "meet"
+ ],
+ "expressions": [
+  "qué fuerte",
+  "tranquilo",
+  "tengo hambre",
+  "ya somos amigos"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué fuerte",
+   "def": "lo dices cuando algo te parece increíble",
+   "ko": "헐, 대박"
+  },
+  {
+   "es": "tranquilo",
+   "def": "no te preocupes",
+   "ko": "걱정 마, 진정해"
+  },
+  {
+   "es": "tengo hambre",
+   "def": "quiero comer",
+   "ko": "배고파"
+  },
+  {
+   "es": "ya somos amigos",
+   "def": "desde ahora somos amigos",
+   "ko": "이제 우리 친구다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola, soy Javi. ¿Y tú quién eres?",
+   "rd": "올라, 소이 하비. 이 뚜 끼엔 에레스?",
+   "ko": "안녕, 난 하비. 넌 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Soy {name}, amigo de Lucía.",
+   "rd": "소이 {name}, 아미고 데 루씨아.",
+   "ko": "난 {name}, 루시아 친구야.",
+   "tl_f": "Soy {name}, amiga de Lucía.",
+   "rd_f": "소이 {name}, 아미가 데 루씨아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Ah, {name}! Lucía habla mucho de ti.",
+   "rd": "아, {name}! 루씨아 아블라 무초 데 띠.",
+   "ko": "아, {name}! 루시아가 네 얘기 많이 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿De mí? ¿Y qué dice?",
+   "rd": "데 미? 이 께 디쎄?",
+   "ko": "내 얘기? 뭐라고 하는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Que comes mucho. Como yo.",
+   "rd": "께 꼬메스 무초. 꼬모 요.",
+   "ko": "많이 먹는대. 나처럼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Qué fuerte! No es verdad.",
+   "rd": "께 푸에르떼! 노 에스 베르다드.",
+   "ko": "헐! 그거 아니야.",
+   "note": "",
+   "tags": [
+    "expr:¡qué fuerte!"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tranquilo. Aquí hay comida para todos.",
+   "rd": "뜨란낄로. 아끼 아이 꼬미다 빠라 또도스.",
+   "ko": "걱정 마. 여기 음식 다 같이 먹고도 남아.",
+   "tl_f": "Tranquila. Aquí hay comida para todos.",
+   "rd_f": "뜨란낄라. 아끼 아이 꼬미다 빠라 또도스.",
+   "note": "",
+   "tags": [
+    "expr:tranquilo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Bueno… tengo hambre, la verdad.",
+   "rd": "부에노… 뗀고 암브레, 라 베르다드.",
+   "ko": "음… 사실 배고프긴 해.",
+   "note": "",
+   "tags": [
+    "expr:tengo hambre"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Ves? Ya somos amigos.",
+   "rd": "베스? 야 소모스 아미고스.",
+   "ko": "봐. 우리 벌써 친구네.",
+   "note": "",
+   "tags": [
+    "expr:ya somos amigos"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

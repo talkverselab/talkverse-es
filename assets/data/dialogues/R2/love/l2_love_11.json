@@ -1,0 +1,212 @@
+{
+ "id": "l2_love_11",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "병문안",
+ "emoji": "💘",
+ "scene": "낮, 병원 병실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "me enteré",
+  "no es nada grave",
+  "no pude parar",
+  "qué poca vergüenza",
+  "vale la pena"
+ ],
+ "expr_notes": [
+  {
+   "es": "me enteré",
+   "def": "lo supe, me lo dijeron",
+   "ko": "소식 들었어"
+  },
+  {
+   "es": "no es nada grave",
+   "def": "no es un problema serio",
+   "ko": "심각한 건 아니야"
+  },
+  {
+   "es": "no pude parar",
+   "def": "fue imposible parar",
+   "ko": "멈출 수 없었어"
+  },
+  {
+   "es": "qué poca vergüenza",
+   "def": "hace cosas malas y le da igual",
+   "ko": "뻔뻔하기는"
+  },
+  {
+   "es": "vale la pena",
+   "def": "lo malo se paga con lo bueno",
+   "ko": "그럴 만해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¡Marta! ¿Cómo estás? Me enteré anoche del accidente.",
+   "rd": "마르따! 꼬모 에스따스? 메 엔떼레 아노체 델 아끄씨덴떼.",
+   "ko": "마르타! 괜찮아? 어젯밤에 사고 소식 들었어.",
+   "tl_f": "¡Mateo! ¿Cómo estás? Me enteré anoche del accidente.",
+   "rd_f": "마떼오! 꼬모 에스따스? 메 엔떼레 아노체 델 아끄씨덴떼.",
+   "ko_f": "마테오! 괜찮아? 어젯밤에 사고 소식 들었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Tranquilo, no es nada grave. Me caí de la bici.",
+   "rd": "뜨란낄로, 노 에스 나다 그라베. 메 까이 데 라 비씨.",
+   "ko": "걱정 마, 심각한 건 아니야. 자전거에서 넘어졌어.",
+   "tl_f": "Tranquila, no es nada grave. Me caí de la bici.",
+   "rd_f": "뜨란낄라, 노 에스 나다 그라베. 메 까이 데 라 비씨.",
+   "note": "",
+   "tags": [
+    "expr:no es nada grave"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Te has roto algo? ¿El brazo, la pierna?",
+   "rd": "떼 아스 로또 알고? 엘 브라쏘, 라 삐에르나?",
+   "ko": "어디 부러졌어? 팔, 다리?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "La pierna. El médico dice que un mes sin caminar.",
+   "rd": "라 삐에르나. 엘 메디꼬 디쎄 께 운 메스 신 까미나르.",
+   "ko": "다리. 의사가 한 달은 걷지 말래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Y te duele mucho?",
+   "rd": "이 떼 두엘레 무초?",
+   "ko": "많이 아파?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ahora no. Al despertar sí, me dolía todo el cuerpo.",
+   "rd": "아오라 노. 알 데스뻬르따르 시, 메 돌리아 또도 엘 꾸에르뽀.",
+   "ko": "지금은 아니야. 깼을 땐 온몸이 아팠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tenías que ir con más cuidado, mujer.",
+   "rd": "떼니아스 께 이르 꼰 마스 꾸이다도, 무헤르.",
+   "ko": "좀 더 조심했어야지.",
+   "tl_f": "Tenías que ir con más cuidado, hombre.",
+   "rd_f": "떼니아스 께 이르 꼰 마스 꾸이다도, 옴브레.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Fue por un gato. Apareció delante y no pude parar.",
+   "rd": "푸에 뽀르 운 가또. 아빠레씨오 델란떼 이 노 뿌데 빠라르.",
+   "ko": "고양이 때문이었어. 앞에 나타났는데 멈출 수가 없었어.",
+   "note": "",
+   "tags": [
+    "expr:no pude parar"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y el gato? ¿Está bien?",
+   "rd": "이 엘 가또? 에스따 비엔?",
+   "ko": "고양이는? 괜찮아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Perfectamente. Ni se movió. Qué poca vergüenza.",
+   "rd": "뻬르페끄따멘떼. 니 세 모비오. 께 뽀까 베르구엔싸.",
+   "ko": "아주 멀쩡해. 꿈쩍도 안 했어. 뻔뻔하기는.",
+   "note": "",
+   "tags": [
+    "expr:qué poca vergüenza"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Bueno. Lo importante es tu salud. Vengo todos los días.",
+   "rd": "부에노. 로 임뽀르딴떼 에스 뚜 살루드. 벤고 또도스 로스 디아스.",
+   "ko": "그래. 중요한 건 네 건강이야. 매일 올게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Todos? Entonces casi vale la pena.",
+   "rd": "또도스? 엔똔쎄스 까시 발레 라 뻬나.",
+   "ko": "매일? 그럼 다칠 만했네.",
+   "note": "",
+   "tags": [
+    "expr:vale la pena"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

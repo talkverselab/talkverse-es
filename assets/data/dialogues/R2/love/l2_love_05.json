@@ -1,0 +1,205 @@
+{
+ "id": "l2_love_05",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "멀리 떠나기 전날",
+ "emoji": "💘",
+ "scene": "밤, 공항 가는 길 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "se pasa rápido",
+  "es más elegante",
+  "casi",
+  "buen viaje",
+  "aprovecho"
+ ],
+ "expr_notes": [
+  {
+   "es": "se pasa rápido",
+   "def": "el tiempo corre",
+   "ko": "금방 지나가"
+  },
+  {
+   "es": "es más elegante",
+   "def": "queda mejor",
+   "ko": "그게 더 우아해"
+  },
+  {
+   "es": "casi",
+   "def": "no todo, pero cerca",
+   "ko": "거의"
+  },
+  {
+   "es": "buen viaje",
+   "def": "lo dices a alguien que se va lejos",
+   "ko": "잘 다녀와"
+  },
+  {
+   "es": "aprovecho",
+   "def": "lo hago ahora porque es buen momento",
+   "ko": "이때다 하고 한다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Mañana a esta hora ya estoy en el avión.",
+   "rd": "마냐나 아 에스따 오라 야 에스또이 엔 엘 아비온.",
+   "ko": "내일 이 시간이면 벌써 비행기 안이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Lo sé. Un mes es mucho tiempo.",
+   "rd": "로 세. 운 메스 에스 무초 띠엠뽀.",
+   "ko": "알아. 한 달은 길다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Se pasa rápido. Tú tienes tu trabajo y tus clases.",
+   "rd": "세 빠사 라삐도. 뚜 띠에네스 뚜 뜨라바호 이 뚜스 끌라세스.",
+   "ko": "금방 가. 넌 일도 있고 수업도 있잖아.",
+   "note": "",
+   "tags": [
+    "expr:se pasa rápido"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ya. Pero la ciudad sin ti es otra cosa.",
+   "rd": "야. 뻬로 라 씨우다드 신 띠 에스 오뜨라 꼬사.",
+   "ko": "그래. 근데 너 없는 도시는 다른 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "No digas eso, que al final lloro.",
+   "rd": "노 디가스 에소, 께 알 피날 요로.",
+   "ko": "그런 말 하지 마, 결국 울겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Tú? Si nunca lloras.",
+   "rd": "뚜? 시 눈까 요라스.",
+   "ko": "네가? 넌 절대 안 울잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Lloro por dentro. Es más elegante.",
+   "rd": "요로 뽀르 덴뜨로. 에스 마스 엘레간떼.",
+   "ko": "속으로 울어. 그게 더 우아하거든.",
+   "note": "",
+   "tags": [
+    "expr:es más elegante"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Me vas a llamar todos los días?",
+   "rd": "메 바스 아 야마르 또도스 로스 디아스?",
+   "ko": "매일 전화할 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Todos no. Pero casi todos.",
+   "rd": "또도스 노. 뻬로 까시 또도스.",
+   "ko": "매일은 아니고. 거의 매일.",
+   "note": "",
+   "tags": [
+    "expr:casi"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Con eso me basta. Buen viaje, cariño.",
+   "rd": "꼰 에소 메 바스따. 부엔 비아헤, 까리뇨.",
+   "ko": "그거면 충분해. 잘 다녀와, 자기야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Es la primera vez que me llamas así.",
+   "rd": "에스 라 쁘리메라 베쓰 께 메 야마스 아시.",
+   "ko": "그렇게 부르는 거 처음이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Aprovecho que no me puedes ver la cara.",
+   "rd": "아쁘로베초 께 노 메 뿌에데스 베르 라 까라.",
+   "ko": "내 얼굴 안 보일 때를 노렸지.",
+   "note": "",
+   "tags": [
+    "expr:aprovecho"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

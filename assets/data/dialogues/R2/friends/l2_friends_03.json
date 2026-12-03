@@ -1,0 +1,199 @@
+{
+ "id": "l2_friends_03",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "헤어진 친구 달래기",
+ "emoji": "🤝",
+ "scene": "저녁, 친구 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "abre",
+  "me dejó",
+  "un desastre",
+  "a tu manera",
+  "ya te ríes"
+ ],
+ "expr_notes": [
+  {
+   "es": "abre",
+   "def": "quita la llave de la puerta, déjame entrar",
+   "ko": "문 열어"
+  },
+  {
+   "es": "me dejó",
+   "def": "ya no quiere ser mi novia",
+   "ko": "날 떠났어"
+  },
+  {
+   "es": "un desastre",
+   "def": "alguien que lo hace todo mal",
+   "ko": "엉망진창"
+  },
+  {
+   "es": "a tu manera",
+   "def": "como eres tú, diferente",
+   "ko": "네 방식대로"
+  },
+  {
+   "es": "ya te ríes",
+   "def": "ahora estás un poco más alegre",
+   "ko": "이제 웃네"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Javi, abre. Sé que estás ahí.",
+   "rd": "하비, 아브레. 세 께 에스따스 아이.",
+   "ko": "하비, 문 열어. 안에 있는 거 알아.",
+   "note": "",
+   "tags": [
+    "expr:abre"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No quiero ver a nadie.",
+   "rd": "노 끼에로 베르 아 나디에.",
+   "ko": "아무도 보고 싶지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Traigo comida. Mucha.",
+   "rd": "뜨라이고 꼬미다. 무차.",
+   "ko": "음식 가져왔어. 많이.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "… Pasa. Pero no me preguntes nada.",
+   "rd": "… 빠사. 뻬로 노 메 쁘레군떼스 나다.",
+   "ko": "… 들어와. 근데 아무것도 묻지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No pregunto. ¿Cuánto llevas sin salir?",
+   "rd": "노 쁘레군또. 꾸안또 예바스 신 살리르?",
+   "ko": "안 물어. 안 나간 지 얼마나 됐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tres días. Desde que me dejó.",
+   "rd": "뜨레스 디아스. 데스데 께 메 데호.",
+   "ko": "사흘. 걔가 날 찬 뒤로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Lo siento mucho. ¿Quieres hablar de ella?",
+   "rd": "로 시엔또 무초. 끼에레스 아블라르 데 에야?",
+   "ko": "진짜 안됐다. 걔 얘기 하고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Dijo que soy un desastre. Y tiene razón.",
+   "rd": "디호 께 소이 운 데사스뜨레. 이 띠에네 라쏜.",
+   "ko": "내가 엉망진창이래. 맞는 말이지.",
+   "note": "",
+   "tags": [
+    "expr:un desastre"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No eres un desastre. Eres… a tu manera.",
+   "rd": "노 에레스 운 데사스뜨레. 에레스… 아 뚜 마네라.",
+   "ko": "너 엉망 아니야. 넌… 네 방식대로인 거지.",
+   "note": "",
+   "tags": [
+    "expr:a tu manera"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Eso es lo mismo, pero dicho con cariño.",
+   "rd": "에소 에스 로 미스모, 뻬로 디초 꼰 까리뇨.",
+   "ko": "그게 그 말이잖아, 다정하게 말했을 뿐이지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Mira, por lo menos ya te ríes.",
+   "rd": "미라, 뽀르 로 메노스 야 떼 리에스.",
+   "ko": "봐, 적어도 이제 웃네.",
+   "note": "",
+   "tags": [
+    "expr:ya te ríes"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Un poco. Pásame la comida, anda.",
+   "rd": "운 뽀꼬. 빠사메 라 꼬미다, 안다.",
+   "ko": "조금. 음식이나 줘 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

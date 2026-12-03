@@ -1,0 +1,175 @@
+{
+ "id": "l1_love_07",
+ "region": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "집 앞까지 바래다주기",
+ "emoji": "💘",
+ "scene": "밤, 집 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "qué cerca",
+  "gracias por venir",
+  "al otro lado",
+  "quería"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué cerca",
+   "def": "está a muy pocos minutos",
+   "ko": "엄청 가깝네"
+  },
+  {
+   "es": "gracias por venir",
+   "def": "gracias porque has venido",
+   "ko": "와 줘서 고마워"
+  },
+  {
+   "es": "al otro lado",
+   "def": "en el lado contrario",
+   "ko": "반대쪽에"
+  },
+  {
+   "es": "quería",
+   "def": "antes tenía ganas de",
+   "ko": "~하고 싶었어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Bueno. Esta es mi casa.",
+   "rd": "부에노. 에스따 에스 미 까사.",
+   "ko": "자. 여기가 우리 집이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Ya? Qué cerca.",
+   "rd": "야? 께 쎄르까.",
+   "ko": "벌써? 엄청 가깝네.",
+   "note": "",
+   "tags": [
+    "expr:qué cerca"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí. Gracias por venir conmigo.",
+   "rd": "시. 그라씨아스 뽀르 베니르 꼰미고.",
+   "ko": "응. 같이 와 줘서 고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "De nada. Entonces… buenas noches.",
+   "rd": "데 나다. 엔똔쎄스… 부에나스 노체스.",
+   "ko": "뭘. 그럼… 잘 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Buenas noches.",
+   "rd": "부에나스 노체스.",
+   "ko": "잘 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Pues eso… buenas noches.",
+   "rd": "뿌에스 에소… 부에나스 노체스.",
+   "ko": "그러니까… 잘 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿No te vas?",
+   "rd": "노 떼 바스?",
+   "ko": "안 가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sí, sí. Ya me voy.",
+   "rd": "시, 시. 야 메 보이.",
+   "ko": "가, 가. 이제 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "{name}. Tu casa está al otro lado.",
+   "rd": "{name}. 뚜 까사 에스따 알 오뜨로 라도.",
+   "ko": "{name}. 너희 집은 반대쪽이잖아.",
+   "note": "",
+   "tags": [
+    "expr:al otro lado"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Lo sé. Quería estar más tiempo contigo.",
+   "rd": "로 세. 께리아 에스따르 마스 띠엠뽀 꼰띠고.",
+   "ko": "알아. 너랑 더 오래 있고 싶었어.",
+   "note": "",
+   "tags": [
+    "expr:quería"
+   ],
+   "new": [],
+   "emotion": "shy"
+  }
+ ]
+}

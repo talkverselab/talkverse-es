@@ -1,0 +1,171 @@
+{
+ "id": "l1_friends_05",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "이사 도와 달라기",
+ "emoji": "🤝",
+ "scene": "토요일 아침, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "me ayudas",
+  "cuatro cosas",
+  "ni hablar",
+  "hecho"
+ ],
+ "expr_notes": [
+  {
+   "es": "me ayudas",
+   "def": "¿puedes ayudarme?",
+   "ko": "도와줄래?"
+  },
+  {
+   "es": "cuatro cosas",
+   "def": "muy pocas cosas",
+   "ko": "몇 개 안 되는 것"
+  },
+  {
+   "es": "ni hablar",
+   "def": "no, de ninguna manera",
+   "ko": "절대 안 돼"
+  },
+  {
+   "es": "hecho",
+   "def": "vale, de acuerdo",
+   "ko": "콜, 그러자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenas. ¿Qué haces este sábado?",
+   "rd": "부에나스. 께 아쎄스 에스떼 사바도?",
+   "ko": "여보세요. 토요일에 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Nada especial. ¿Por qué?",
+   "rd": "나다 에스뻬씨알. 뽀르 께?",
+   "ko": "아무것도. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Cambio de piso. ¿Me ayudas?",
+   "rd": "깜비오 데 삐소. 메 아유다스?",
+   "ko": "나 이사해. 좀 도와줄래?",
+   "note": "",
+   "tags": [
+    "expr:me ayudas"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Llevas muchas cosas?",
+   "rd": "예바스 무차스 꼬사스?",
+   "ko": "짐 많아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Para nada. Solo cuatro cosas.",
+   "rd": "빠라 나다. 솔로 꾸아뜨로 꼬사스.",
+   "ko": "아니, 아니. 몇 개 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:cuatro cosas"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. ¿A qué hora sería?",
+   "rd": "발레. 아 께 오라 세리아?",
+   "ko": "알았어. 몇 시에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "A las siete, muy pronto.",
+   "rd": "아 라스 시에떼, 무이 쁘론또.",
+   "ko": "아침 일곱 시.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿A las siete? Ni hablar, de ninguna manera.",
+   "rd": "아 라스 시에떼? 니 아블라르, 데 닌구나 마네라.",
+   "ko": "일곱 시? 절대 안 돼.",
+   "note": "",
+   "tags": [
+    "expr:ni hablar"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Después yo pago la comida.",
+   "rd": "데스뿌에스 요 빠고 라 꼬미다.",
+   "ko": "끝나고 밥은 내가 살게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Hecho. Pero comeré mucho, ¿eh?",
+   "rd": "에초. 뻬로 꼬메레 무초, 에?",
+   "ko": "콜. 근데 나 많이 먹는다?",
+   "note": "",
+   "tags": [
+    "expr:hecho"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

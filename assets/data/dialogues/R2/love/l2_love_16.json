@@ -1,0 +1,205 @@
+{
+ "id": "l2_love_16",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "비 오는 밤, 집 앞의 고백",
+ "emoji": "💘",
+ "scene": "밤, 집 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "sin avisar",
+  "pasa",
+  "no consigo",
+  "qué quieres decir",
+  "ahora sí"
+ ],
+ "expr_notes": [
+  {
+   "es": "sin avisar",
+   "def": "sin decir antes que venía",
+   "ko": "연락도 없이"
+  },
+  {
+   "es": "pasa",
+   "def": "entra",
+   "ko": "들어와"
+  },
+  {
+   "es": "no consigo",
+   "def": "no soy capaz de",
+   "ko": "~할 수가 없어"
+  },
+  {
+   "es": "qué quieres decir",
+   "def": "explícame qué significa",
+   "ko": "무슨 말이야?"
+  },
+  {
+   "es": "ahora sí",
+   "def": "ya es el momento",
+   "ko": "이제 됐어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdona que venga sin avisar. Necesitaba verte.",
+   "rd": "뻬르도나 께 벤가 신 아비사르. 네쎄시따바 베르떼.",
+   "ko": "연락도 없이 와서 미안. 널 봐야 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Estás empapado. Pasa, que te vas a poner malo.",
+   "rd": "에스따스 엠빠빠도. 빠사, 께 떼 바스 아 뽀네르 말로.",
+   "ko": "다 젖었네. 들어와, 감기 걸리겠다.",
+   "tl_f": "Estás empapada. Pasa, que te vas a poner mala.",
+   "rd_f": "에스따스 엠빠빠다. 빠사, 께 떼 바스 아 뽀네르 말라.",
+   "note": "",
+   "tags": [
+    "expr:pasa"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No, espera. Si me siento ahí dentro, no lo digo.",
+   "rd": "노, 에스뻬라. 시 메 시엔또 아이 덴뜨로, 노 로 디고.",
+   "ko": "아니, 잠깐. 안에 들어가 앉으면 말 못 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Me estás asustando. Cálmate y dime qué pasa.",
+   "rd": "메 에스따스 아수스딴도. 깔마떼 이 디메 께 빠사.",
+   "ko": "무섭게 왜 그래. 진정하고 무슨 일인지 말해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Llevo días con un lío enorme en la cabeza.",
+   "rd": "예보 디아스 꼰 운 리오 에노르메 엔 라 까베싸.",
+   "ko": "며칠째 머릿속이 엄청 복잡했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Un lío por mí?",
+   "rd": "운 리오 뽀르 미?",
+   "ko": "나 때문에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sí. No consigo pensar en otra cosa. Ni trabajar, ni dormir.",
+   "rd": "시. 노 꼰시고 뻰사르 엔 오뜨라 꼬사. 니 뜨라바하르, 니 도르미르.",
+   "ko": "응. 다른 생각을 할 수가 없어. 일도, 잠도 안 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "{name}… ¿Qué quieres decir?",
+   "rd": "{name}… 께 끼에레스 데씨르?",
+   "ko": "{name}… 무슨 말을 하려는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Que no eres solo una amiga, sino la persona que quiero.",
+   "rd": "께 노 에레스 솔로 우나 아미가, 시노 라 뻬르소나 께 끼에로.",
+   "ko": "넌 그냥 친구가 아니라 내가 사랑하는 사람이라는 거.",
+   "tl_f": "Que no eres solo un amigo, sino la persona que quiero.",
+   "rd_f": "께 노 에레스 솔로 운 아미고, 시노 라 뻬르소나 께 끼에로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Has tardado. Yo lo sé desde que me agarraste la mano.",
+   "rd": "아스 따르다도. 요 로 세 데스데 께 메 아가라스떼 라 마노.",
+   "ko": "오래 걸렸네. 난 네가 내 손을 잡았을 때부터 알았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Y por qué no dijiste nada?",
+   "rd": "이 뽀르 께 노 디히스떼 나다?",
+   "ko": "근데 왜 아무 말 안 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Porque quería oírlo. Ahora sí, pasa. Y bésame de una vez.",
+   "rd": "뽀르께 께리아 오이를로. 아오라 시, 빠사. 이 베사메 데 우나 베쓰.",
+   "ko": "듣고 싶었으니까. 이제 됐어, 들어와. 그리고 얼른 키스해 줘.",
+   "note": "",
+   "tags": [
+    "expr:ahora sí"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "l1_work_05",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "회의에 늦은 아침",
+ "emoji": "💼",
+ "scene": "아침, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "ya llego",
+  "dile que",
+  "me debes una",
+  "guárdame"
+ ],
+ "expr_notes": [
+  {
+   "es": "ya llego",
+   "def": "llego en muy poco tiempo",
+   "ko": "다 왔어, 금방 도착해"
+  },
+  {
+   "es": "dile que",
+   "def": "habla con él y di esto",
+   "ko": "~라고 전해 줘"
+  },
+  {
+   "es": "me debes una",
+   "def": "yo te ayudo hoy, tú me ayudas otro día",
+   "ko": "너 나한테 하나 빚졌어"
+  },
+  {
+   "es": "guárdame",
+   "def": "ten esto para mí",
+   "ko": "내 것 좀 맡아 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Dónde estás? Ya empezamos.",
+   "rd": "돈데 에스따스? 야 엠뻬싸모스.",
+   "ko": "어디야? 벌써 시작했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ya llego. Estoy muy cerca.",
+   "rd": "야 예고. 에스또이 무이 쎄르까.",
+   "ko": "다 왔어. 엄청 가까워.",
+   "note": "",
+   "tags": [
+    "expr:ya llego"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Cerca? Oigo el mar.",
+   "rd": "쎄르까? 오이고 엘 마르.",
+   "ko": "가깝다고? 바다 소리 들리는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "No es el mar. Es… el baño.",
+   "rd": "노 에스 엘 마르. 에스… 엘 바뇨.",
+   "ko": "바다 아니야. 이건… 화장실이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Estás en casa?",
+   "rd": "에스따스 엔 까사?",
+   "ko": "집이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Un poco. Salgo ahora mismo.",
+   "rd": "운 뽀꼬. 살고 아오라 미스모.",
+   "ko": "살짝. 지금 바로 나가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "El jefe pregunta por ti.",
+   "rd": "엘 헤페 쁘레군따 뽀르 띠.",
+   "ko": "팀장님이 너 찾으셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Dile que estoy con un cliente.",
+   "rd": "딜레 께 에스또이 꼰 운 끌리엔떼.",
+   "ko": "고객이랑 있다고 해 줘.",
+   "note": "",
+   "tags": [
+    "expr:dile que"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vale. Pero me debes una.",
+   "rd": "발레. 뻬로 메 데베스 우나.",
+   "ko": "알았어. 근데 너 나한테 하나 빚졌다.",
+   "note": "",
+   "tags": [
+    "expr:me debes una"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Dos. Guárdame un café también.",
+   "rd": "도스. 구아르다메 운 까페 땀비엔.",
+   "ko": "두 개. 커피도 하나 맡아 줘.",
+   "note": "",
+   "tags": [
+    "expr:guárdame"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

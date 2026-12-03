@@ -1,0 +1,174 @@
+{
+ "id": "l1_work_04",
+ "free": true,
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "title": "상사에게 휴가 말하기",
+ "emoji": "💼",
+ "scene": "오후, 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jefa"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "tiene un momento",
+  "se lo prometo",
+  "de acuerdo",
+  "yo también"
+ ],
+ "expr_notes": [
+  {
+   "es": "tiene un momento",
+   "def": "¿puede hablar conmigo ahora?",
+   "ko": "잠깐 시간 되세요?"
+  },
+  {
+   "es": "se lo prometo",
+   "def": "le digo que lo voy a hacer, seguro",
+   "ko": "약속드립니다"
+  },
+  {
+   "es": "de acuerdo",
+   "def": "vale, está bien",
+   "ko": "좋아요, 알겠어요"
+  },
+  {
+   "es": "yo también",
+   "def": "yo igual",
+   "ko": "나도"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone. ¿Tiene un momento?",
+   "rd": "뻬르도네. 띠에네 운 모멘또?",
+   "ko": "실례합니다. 잠깐 시간 되세요?",
+   "note": "",
+   "tags": [
+    "expr:tiene un momento"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Uno. ¿Qué pasa?",
+   "rd": "우노. 께 빠사?",
+   "ko": "딱 잠깐. 무슨 일이죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Quiero pedir unos días.",
+   "rd": "끼에로 뻬디르 우노스 디아스.",
+   "ko": "며칠 쉬고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Cuántos días?",
+   "rd": "꾸안또스 디아스?",
+   "ko": "며칠이나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tres. El mes que viene.",
+   "rd": "뜨레스. 엘 메스 께 비에네.",
+   "ko": "사흘이요. 다음 달에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Y el trabajo? ¿Quién lo hace?",
+   "rd": "이 엘 뜨라바호? 끼엔 로 아쎄?",
+   "ko": "일은요? 누가 하죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Lo dejo todo hecho. Se lo prometo.",
+   "rd": "로 데호 또도 에초. 세 로 쁘로메또.",
+   "ko": "다 해 놓고 가겠습니다. 약속드려요.",
+   "note": "",
+   "tags": [
+    "expr:se lo prometo"
+   ],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Bueno. De acuerdo. ¿Dónde va?",
+   "rd": "부에노. 데 아꾸에르도. 돈데 바?",
+   "ko": "좋아요. 그렇게 해요. 어디 가요?",
+   "note": "",
+   "tags": [
+    "expr:de acuerdo"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "A ningún sitio. Solo quiero dormir.",
+   "rd": "아 닌군 시띠오. 솔로 끼에로 도르미르.",
+   "ko": "아무 데도요. 그냥 자고 싶어서요.",
+   "note": "",
+   "tags": [
+    "expr:solo quiero dormir"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Ay… Yo también.",
+   "rd": "아이… 요 땀비엔.",
+   "ko": "아… 나도요.",
+   "note": "",
+   "tags": [
+    "expr:yo también"
+   ],
+   "new": [],
+   "emotion": "sad"
+  }
+ ]
+}

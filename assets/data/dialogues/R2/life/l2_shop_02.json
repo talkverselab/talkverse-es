@@ -1,0 +1,199 @@
+{
+ "id": "l2_shop_02",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "바에서 타파스 고르기",
+ "emoji": "🛍️",
+ "scene": "밤, 동네 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarera"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "qué os pongo",
+  "huele que alimenta",
+  "sin discutir",
+  "para llevar",
+  "te regalo"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué os pongo",
+   "def": "¿qué queréis tomar?",
+   "ko": "뭐 드릴까요?"
+  },
+  {
+   "es": "huele que alimenta",
+   "def": "huele muy, muy bien",
+   "ko": "냄새가 끝내줘요"
+  },
+  {
+   "es": "sin discutir",
+   "def": "y no se habla más",
+   "ko": "토 달지 말고"
+  },
+  {
+   "es": "para llevar",
+   "def": "para comer en otro sitio",
+   "ko": "포장으로"
+  },
+  {
+   "es": "te regalo",
+   "def": "te lo doy sin pagar",
+   "ko": "그냥 줄게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Buenas noches. ¿Qué os pongo?",
+   "rd": "부에나스 노체스. 께 오스 뽄고?",
+   "ko": "안녕하세요. 뭐 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No sé. ¿Qué nos ofreces hoy?",
+   "rd": "노 세. 께 노스 오프레쎄스 오이?",
+   "ko": "글쎄요. 오늘 뭐가 좋아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Tenemos tortilla recién hecha. Huele que alimenta.",
+   "rd": "떼네모스 또르띠야 레씨엔 에차. 우엘레 께 알리멘따.",
+   "ko": "방금 만든 토르티야 있어요. 냄새만 맡아도 배불러요.",
+   "note": "",
+   "tags": [
+    "expr:huele"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Suena bien. ¿Lleva huevo y patata, nada más?",
+   "rd": "수에나 비엔. 예바 우에보 이 빠따따, 나다 마스?",
+   "ko": "좋네요. 달걀이랑 감자만 들어가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Y cebolla. Aquí siempre con cebolla. Sin discutir.",
+   "rd": "이 쎄보야. 아끼 시엠쁘레 꼰 쎄보야. 신 디스꾸띠르.",
+   "ko": "양파도요. 여긴 무조건 양파 넣어요. 토 달지 말고요.",
+   "note": "",
+   "tags": [
+    "expr:sin discutir"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Acepto. ¿Cuánto cuesta la media?",
+   "rd": "아쎄쁘또. 꾸안또 꾸에스따 라 메디아?",
+   "ko": "좋아요. 반 접시는 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Cuatro euros la mitad. La entera, siete.",
+   "rd": "꾸아뜨로 에우로스 라 미따드. 라 엔떼라, 시에떼.",
+   "ko": "반은 4유로. 한 판은 7유로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "La mitad es bastante. Y dos cañas, por favor.",
+   "rd": "라 미따드 에스 바스딴떼. 이 도스 까냐스, 뽀르 파보르.",
+   "ko": "반이면 충분해요. 그리고 생맥주 두 잔요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Hecho. ¿Os corto un poco de pan?",
+   "rd": "에초. 오스 꼬르또 운 뽀꼬 데 빤?",
+   "ko": "알겠어요. 빵 좀 잘라 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Sí, gracias. Oye, ¿vendéis la tortilla para llevar?",
+   "rd": "시, 그라씨아스. 오예, 벤데이스 라 또르띠야 빠라 예바르?",
+   "ko": "네, 고마워요. 저기, 토르티야 포장도 팔아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Pruébala primero. Si te gusta, te regalo un trozo.",
+   "rd": "쁘루에발라 쁘리메로. 시 떼 구스따, 떼 레갈로 운 뜨로쏘.",
+   "ko": "먼저 먹어 봐요. 맛있으면 한 조각 그냥 줄게요.",
+   "note": "",
+   "tags": [
+    "expr:te regalo"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces ya me gusta.",
+   "rd": "엔똔쎄스 야 메 구스따.",
+   "ko": "그럼 벌써 맛있네요.",
+   "note": "",
+   "tags": [
+    "expr:ya me gusta"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

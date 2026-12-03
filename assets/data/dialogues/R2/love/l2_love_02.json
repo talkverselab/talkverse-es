@@ -1,0 +1,209 @@
+{
+ "id": "l2_love_02",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "좋아한다고 말하기 직전",
+ "emoji": "💘",
+ "scene": "밤, 강가 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "me da miedo",
+  "dilo como puedas",
+  "mal carácter",
+  "depende del día",
+  "eso es un sí"
+ ],
+ "expr_notes": [
+  {
+   "es": "me da miedo",
+   "def": "tengo miedo de",
+   "ko": "~가 겁나"
+  },
+  {
+   "es": "dilo como puedas",
+   "def": "no importa cómo, pero dilo",
+   "ko": "되는 대로 말해"
+  },
+  {
+   "es": "mal carácter",
+   "def": "una persona que se enfada mucho",
+   "ko": "성격이 나쁜"
+  },
+  {
+   "es": "depende del día",
+   "def": "unos días sí y otros no",
+   "ko": "날마다 달라"
+  },
+  {
+   "es": "eso es un sí",
+   "def": "con eso quieres decir que sí",
+   "ko": "그건 좋다는 뜻이야"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Estás muy callado hoy. ¿Te pasa algo?",
+   "rd": "에스따스 무이 까야도 오이. 떼 빠사 알고?",
+   "ko": "오늘 엄청 조용하네. 무슨 일 있어?",
+   "tl_f": "Estás muy callada hoy. ¿Te pasa algo?",
+   "rd_f": "에스따스 무이 까야다 오이. 떼 빠사 알고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No, nada. Estoy pensando en una cosa.",
+   "rd": "노, 나다. 에스또이 뻰산도 엔 우나 꼬사.",
+   "ko": "아니, 아무것도. 뭐 좀 생각하느라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Es algo difícil de explicar?",
+   "rd": "에스 알고 디피씰 데 엑스쁠리까르?",
+   "ko": "설명하기 어려운 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Un poco. Me da miedo decirlo mal.",
+   "rd": "운 뽀꼬. 메 다 미에도 데씨를로 말.",
+   "ko": "조금. 잘못 말할까 봐 겁나.",
+   "note": "",
+   "tags": [
+    "expr:me da miedo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Dilo como puedas. Yo te entiendo.",
+   "rd": "딜로 꼬모 뿌에다스. 요 떼 엔띠엔도.",
+   "ko": "되는 대로 말해. 난 알아들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vale. Desde hace tiempo… me gusta alguien.",
+   "rd": "발레. 데스데 아쎄 띠엠뽀… 메 구스따 알기엔.",
+   "ko": "그래. 얼마 전부터… 좋아하는 사람이 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ah. ¿Y la conozco?",
+   "rd": "아. 이 라 꼬노쓰꼬?",
+   "ko": "아. 내가 아는 사람이야?",
+   "tl_f": "Ah. ¿Y lo conozco?",
+   "rd_f": "아. 이 로 꼬노쓰꼬?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Muy bien. Trabaja con libros viejos.",
+   "rd": "무이 비엔. 뜨라바하 꼰 리브로스 비에호스.",
+   "ko": "엄청 잘 알지. 헌책 다루는 일을 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "… ¿Y tiene el pelo corto y mal carácter?",
+   "rd": "… 이 띠에네 엘 뻴로 꼬르또 이 말 까라끄떼르?",
+   "ko": "… 머리 짧고 성격 나쁘고?",
+   "note": "",
+   "tags": [
+    "expr:mal carácter"
+   ],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "El pelo, sí. Lo del carácter depende del día.",
+   "rd": "엘 뻴로, 시. 로 델 까라끄떼르 데뻰데 델 디아.",
+   "ko": "머리는 맞아. 성격은 날마다 달라.",
+   "note": "",
+   "tags": [
+    "expr:depende del día"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Idiota. Has tardado muchísimo en decirlo.",
+   "rd": "이디오따. 아스 따르다도 무치시모 엔 데씨를로.",
+   "ko": "바보. 말하는 데 엄청 오래 걸렸네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces… ¿eso es un sí?",
+   "rd": "엔똔쎄스… 에소 에스 운 시?",
+   "ko": "그럼… 그거 좋다는 뜻이야?",
+   "note": "",
+   "tags": [
+    "expr:eso es un sí"
+   ],
+   "new": [],
+   "emotion": "excited"
+  }
+ ]
+}

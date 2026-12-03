@@ -1,0 +1,206 @@
+{
+ "id": "l2_love_13",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "잘못 보낸 음성 메시지",
+ "emoji": "💘",
+ "scene": "밤, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "speakers_f": {
+  "B": "Mateo"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "genders_f": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "me he equivocado de persona",
+  "bórralo",
+  "te lo puedo explicar",
+  "me hace falta",
+  "me gusta más"
+ ],
+ "expr_notes": [
+  {
+   "es": "me he equivocado de persona",
+   "def": "se lo he mandado a quien no era",
+   "ko": "사람을 잘못 골랐어"
+  },
+  {
+   "es": "bórralo",
+   "def": "quítalo del teléfono",
+   "ko": "지워 줘"
+  },
+  {
+   "es": "te lo puedo explicar",
+   "def": "déjame contarte por qué",
+   "ko": "설명할 수 있어"
+  },
+  {
+   "es": "me hace falta",
+   "def": "necesito",
+   "ko": "나는 ~가 필요해"
+  },
+  {
+   "es": "me gusta más",
+   "def": "es mejor para mí",
+   "ko": "더 마음에 들어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Oye, acabo de recibir un mensaje de voz tuyo.",
+   "rd": "오예, 아까보 데 레씨비르 운 멘사헤 데 보쓰 뚜요.",
+   "ko": "있잖아, 방금 네 음성 메시지 받았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¿Mío? Yo no te he enviado nada.",
+   "rd": "미오? 요 노 떼 에 엔비아도 나다.",
+   "ko": "내 거? 나 너한테 아무것도 안 보냈는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues suena tu voz. Y dices cosas muy extrañas.",
+   "rd": "뿌에스 수에나 뚜 보쓰. 이 디쎄스 꼬사스 무이 엑스뜨라냐스.",
+   "ko": "근데 네 목소리가 나와. 그리고 되게 이상한 말을 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Ay, no. Era para Javi. Me he equivocado de persona.",
+   "rd": "아이, 노. 에라 빠라 하비. 메 에 에끼보까도 데 뻬르소나.",
+   "ko": "아, 안 돼. 그거 하비한테 보낸 거야. 사람을 잘못 골랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ya lo supongo. Dices: \"No sé qué regalarle a Marta\".",
+   "rd": "야 로 수뽄고. 디쎄스: \"노 세 께 레갈라를레 아 마르따\".",
+   "ko": "그런 것 같더라. \"마르타한테 뭘 선물할지 모르겠어\"라고 하던데.",
+   "tl_f": "Ya lo supongo. Dices: \"No sé qué regalarle a Mateo\".",
+   "rd_f": "야 로 수뽄고. 디쎄스: \"노 세 께 레갈라를레 아 마떼오\".",
+   "ko_f": "그런 것 같더라. \"마테오한테 뭘 선물할지 모르겠어\"라고 하던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Bórralo, por favor. No lo escuches más.",
+   "rd": "보랄로, 뽀르 파보르. 노 로 에스꾸체스 마스.",
+   "ko": "지워 줘, 제발. 더 듣지 마.",
+   "note": "",
+   "tags": [
+    "expr:bórralo"
+   ],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Demasiado tarde. También dices: \"Cualquier cosa le parece poco\".",
+   "rd": "데마시아도 따르데. 땀비엔 디쎄스: \"꾸알끼에르 꼬사 레 빠레쎄 뽀꼬\".",
+   "ko": "너무 늦었어. \"뭘 줘도 성에 안 차 한다\"는 말도 하던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Eso no significa lo que parece. Te lo puedo explicar.",
+   "rd": "에소 노 시그니피까 로 께 빠레쎄. 떼 로 뿌에도 엑스쁠리까르.",
+   "ko": "그건 들리는 그런 뜻이 아니야. 설명할 수 있어.",
+   "note": "",
+   "tags": [
+    "expr:te lo puedo explicar"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Realmente, me hace falta una explicación, sí.",
+   "rd": "레알멘떼, 메 아쎄 팔따 우나 엑스쁠리까씨온, 시.",
+   "ko": "솔직히 설명이 좀 필요하긴 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Quería decir que mereces algo mejor que lo que encuentro.",
+   "rd": "께리아 데씨르 께 메레쎄스 알고 메호르 께 로 께 엔꾸엔뜨로.",
+   "ko": "내가 찾는 것보다 넌 더 좋은 걸 받을 자격이 있다는 뜻이었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Vale. Esa forma de decirlo me gusta más.",
+   "rd": "발레. 에사 포르마 데 데씨를로 메 구스따 마스.",
+   "ko": "그래. 그렇게 말하니까 더 마음에 드네.",
+   "note": "",
+   "tags": [
+    "expr:me gusta más"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Entonces cojo el teléfono y apunto: regalo, tiempo conmigo.",
+   "rd": "엔똔쎄스 꼬호 엘 뗄레포노 이 아뿐또: 레갈로, 띠엠뽀 꼰미고.",
+   "ko": "그럼 핸드폰 꺼내서 적을게. 선물은 나랑 보내는 시간.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

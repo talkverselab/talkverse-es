@@ -1,0 +1,203 @@
+{
+ "id": "l2_work_04",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "학교 대항 경기",
+ "emoji": "💼",
+ "scene": "오후, 학교 운동장",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "soy capaz",
+  "nadie toca",
+  "seamos realistas",
+  "pase lo que pase",
+  "vamos allá"
+ ],
+ "expr_notes": [
+  {
+   "es": "soy capaz",
+   "def": "puedo hacerlo",
+   "ko": "할 수 있어"
+  },
+  {
+   "es": "nadie toca",
+   "def": "no dejo que nadie haga daño",
+   "ko": "아무도 못 건드려"
+  },
+  {
+   "es": "seamos realistas",
+   "def": "miremos las cosas como son",
+   "ko": "현실적으로 보자"
+  },
+  {
+   "es": "pase lo que pase",
+   "def": "no importa qué ocurra",
+   "ko": "무슨 일이 있어도"
+  },
+  {
+   "es": "vamos allá",
+   "def": "empecemos",
+   "ko": "가 보자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Preparado? El siguiente partido es contra la otra escuela.",
+   "rd": "쁘레빠라도? 엘 시기엔떼 빠르띠도 에스 꼰뜨라 라 오뜨라 에스꾸엘라.",
+   "ko": "준비됐어? 다음 경기는 다른 학교랑이야.",
+   "tl_f": "¿Preparada? El siguiente partido es contra la otra escuela.",
+   "rd_f": "쁘레빠라다? 엘 시기엔떼 빠르띠도 에스 꼰뜨라 라 오뜨라 에스꾸엘라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No sé si soy capaz. Son muy fuertes.",
+   "rd": "노 세 시 소이 까빠쓰. 손 무이 푸에르떼스.",
+   "ko": "내가 할 수 있을지 모르겠어. 걔네 엄청 세.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Nosotros tenemos menos fuerza, pero más equipo.",
+   "rd": "노소뜨로스 떼네모스 메노스 푸에르싸, 뻬로 마스 에끼뽀.",
+   "ko": "우린 힘은 덜하지만, 팀워크는 더 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "El año pasado nos ganaron por diez.",
+   "rd": "엘 아뇨 빠사도 노스 가나론 뽀르 디에쓰.",
+   "ko": "작년엔 10점 차로 졌잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Por eso hoy hay que luchar hasta el final.",
+   "rd": "뽀르 에소 오이 아이 께 루차르 아스따 엘 피날.",
+   "ko": "그러니까 오늘은 끝까지 싸워야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y si recibo otro golpe en la cara?",
+   "rd": "이 시 레씨보 오뜨로 골뻬 엔 라 까라?",
+   "ko": "얼굴에 또 한 대 맞으면?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Te defiendo yo. Nadie toca a mi amigo.",
+   "rd": "떼 데피엔도 요. 나디에 또까 아 미 아미고.",
+   "ko": "내가 지켜 줄게. 내 친구는 아무도 못 건드려.",
+   "tl_f": "Te defiendo yo. Nadie toca a mi amiga.",
+   "rd_f": "떼 데피엔도 요. 나디에 또까 아 미 아미가.",
+   "note": "",
+   "tags": [
+    "expr:nadie toca"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Gracias. Pero ganar es imposible, seamos realistas.",
+   "rd": "그라씨아스. 뻬로 가나르 에스 임뽀시블레, 세아모스 레알리스따스.",
+   "ko": "고마워. 근데 이기는 건 불가능해, 현실적으로 보자.",
+   "note": "",
+   "tags": [
+    "expr:seamos realistas"
+   ],
+   "new": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Imposible, no. Difícil. Si lo logramos, celebramos toda la noche.",
+   "rd": "임뽀시블레, 노. 디피씰. 시 로 로그라모스, 쎌레브라모스 또다 라 노체.",
+   "ko": "불가능은 아니야. 어려운 거지. 해내면 밤새 축하하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y si perdemos?",
+   "rd": "이 시 뻬르데모스?",
+   "ko": "지면?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Celebramos igual. Hay que continuar. Pase lo que pase.",
+   "rd": "쎌레브라모스 이구알. 아이 께 꼰띠누아르. 빠세 로 께 빠세.",
+   "ko": "그래도 축하해. 계속 가야지. 무슨 일이 있어도.",
+   "note": "",
+   "tags": [
+    "expr:pase lo que pase"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Con esa actitud, vamos allá.",
+   "rd": "꼰 에사 아끄띠뚜드, 바모스 아야.",
+   "ko": "그런 마음가짐이라면, 가 보자.",
+   "note": "",
+   "tags": [
+    "expr:vamos allá"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

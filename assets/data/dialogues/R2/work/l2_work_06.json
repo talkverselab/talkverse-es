@@ -1,0 +1,199 @@
+{
+ "id": "l2_work_06",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "뉴스 얘기하는 점심",
+ "emoji": "💼",
+ "scene": "낮, 회사 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "te has enterado de",
+  "me ponen de mal humor",
+  "hay truco",
+  "fíjate",
+  "llega tarde"
+ ],
+ "expr_notes": [
+  {
+   "es": "te has enterado de",
+   "def": "¿has oído la noticia de…?",
+   "ko": "~ 소식 들었어?"
+  },
+  {
+   "es": "me ponen de mal humor",
+   "def": "me hacen estar enfadado",
+   "ko": "기분이 나빠져"
+  },
+  {
+   "es": "hay truco",
+   "def": "hay algo escondido, no es tan bueno",
+   "ko": "꿍꿍이가 있어"
+  },
+  {
+   "es": "fíjate",
+   "def": "mira bien",
+   "ko": "잘 봐"
+  },
+  {
+   "es": "llega tarde",
+   "def": "no llega a su hora",
+   "ko": "지각해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Te has enterado de lo que ha dicho el presidente?",
+   "rd": "떼 아스 엔떼라도 데 로 께 아 디초 엘 쁘레시덴떼?",
+   "ko": "대통령이 한 말 들었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "No. Evito las noticias. Me ponen de mal humor.",
+   "rd": "노. 에비또 라스 노띠씨아스. 메 뽀넨 데 말 우모르.",
+   "ko": "아니. 난 뉴스 피해. 기분만 나빠져.",
+   "note": "",
+   "tags": [
+    "expr:me ponen"
+   ],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Pues el gobierno va a cambiar el horario de trabajo.",
+   "rd": "뿌에스 엘 고비에르노 바 아 깜비아르 엘 오라리오 데 뜨라바호.",
+   "ko": "정부가 근무 시간을 바꾼대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿A mejor o a peor? Porque siempre es a peor.",
+   "rd": "아 메호르 오 아 뻬오르? 뽀르께 시엠쁘레 에스 아 뻬오르.",
+   "ko": "더 좋게, 아니면 더 나쁘게? 맨날 나쁜 쪽이니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "A mejor. Quien quiera, puede salir a las tres.",
+   "rd": "아 메호르. 끼엔 끼에라, 뿌에데 살리르 아 라스 뜨레스.",
+   "ko": "좋게. 원하는 사람은 세 시에 퇴근할 수 있대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿En serio? En realidad, seguro que hay truco.",
+   "rd": "엔 세리오? 엔 레알리다드, 세구로 께 아이 뜨루꼬.",
+   "ko": "진짜? 실제로는 분명 꿍꿍이가 있을걸.",
+   "note": "",
+   "tags": [
+    "expr:hay truco"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Claro que lo hay. Se entra a las siete.",
+   "rd": "끌라로 께 로 아이. 세 엔뜨라 아 라스 시에떼.",
+   "ko": "당연히 있지. 일곱 시에 출근해야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ya decía yo. No existe nada gratis en este país.",
+   "rd": "야 데씨아 요. 노 엑시스떼 나다 그라띠스 엔 에스떼 빠이스.",
+   "ko": "내 그럴 줄 알았어. 이 나라에 공짜는 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Yo lo voy a pedir. Así recupero mis tardes.",
+   "rd": "요 로 보이 아 뻬디르. 아시 레꾸뻬로 미스 따르데스.",
+   "ko": "난 신청할 거야. 그래야 내 오후를 되찾지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y cuánto tiempo vas a aguantar levantarte a las seis?",
+   "rd": "이 꾸안또 띠엠뽀 바스 아 아구안따르 레반따르떼 아 라스 세이스?",
+   "ko": "여섯 시에 일어나는 걸 얼마나 버틸 수 있을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Cuanto haga falta. Fíjate en mi cara: estoy decidida.",
+   "rd": "꾸안또 아가 팔따. 피하떼 엔 미 까라: 에스또이 데씨디다.",
+   "ko": "필요한 만큼. 내 얼굴 봐. 나 결심했어.",
+   "note": "",
+   "tags": [
+    "expr:fíjate"
+   ],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Me fijo. Parece la cara de alguien que mañana llega tarde.",
+   "rd": "메 피호. 빠레쎄 라 까라 데 알기엔 께 마냐나 예가 따르데.",
+   "ko": "보고 있어. 내일 지각할 사람 얼굴 같은데.",
+   "note": "",
+   "tags": [
+    "expr:llega tarde"
+   ],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}

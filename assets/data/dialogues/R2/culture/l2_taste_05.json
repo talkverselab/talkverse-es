@@ -1,0 +1,199 @@
+{
+ "id": "l2_taste_05",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "연극을 보고 나서",
+ "emoji": "🎵",
+ "scene": "밤, 극장 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "purpose": [
+  "taste"
+ ],
+ "domain": [
+  "taste"
+ ],
+ "expressions": [
+  "qué te ha parecido",
+  "tiene sentido",
+  "las dos cosas",
+  "te lo cuento antes",
+  "me la explicas"
+ ],
+ "expr_notes": [
+  {
+   "es": "qué te ha parecido",
+   "def": "¿te ha gustado o no?",
+   "ko": "어땠어?"
+  },
+  {
+   "es": "tiene sentido",
+   "def": "ahora se entiende",
+   "ko": "말이 돼"
+  },
+  {
+   "es": "las dos cosas",
+   "def": "una y también la otra",
+   "ko": "둘 다"
+  },
+  {
+   "es": "te lo cuento antes",
+   "def": "te digo de qué va antes de entrar",
+   "ko": "미리 얘기해 줄게"
+  },
+  {
+   "es": "me la explicas",
+   "def": "me dices qué pasa en la obra",
+   "ko": "네가 설명해 줘"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Qué te ha parecido la obra?",
+   "rd": "께 떼 아 빠레씨도 라 오브라?",
+   "ko": "연극 어땠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "La verdad, no he comprendido ni la mitad.",
+   "rd": "라 베르다드, 노 에 꼼쁘렌디도 니 라 미따드.",
+   "ko": "솔직히 절반도 이해 못 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿No? Si era una historia real, muy sencilla.",
+   "rd": "노? 시 에라 우나 이스또리아 레알, 무이 센씨야.",
+   "ko": "그래? 실화에다가 아주 단순한 얘기였는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Al principio sí. Pero el resto… ¿por qué lloraba la actriz?",
+   "rd": "알 쁘린씨삐오 시. 뻬로 엘 레스또… 뽀르 께 요라바 라 아끄뜨리쓰?",
+   "ko": "처음엔 그랬지. 근데 나머지는… 그 여배우는 왜 울었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Porque descubre que su verdadero padre era el vecino.",
+   "rd": "뽀르께 데스꾸브레 께 수 베르다데로 빠드레 에라 엘 베씨노.",
+   "ko": "진짜 아버지가 이웃이었다는 걸 알게 되니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¡Ah! Ahora todo tiene sentido. Yo pensaba que era su novio.",
+   "rd": "아! 아오라 또도 띠에네 센띠도. 요 뻰사바 께 에라 수 노비오.",
+   "ko": "아! 이제 다 말이 되네. 난 남자친구인 줄 알았어.",
+   "note": "",
+   "tags": [
+    "expr:tiene sentido"
+   ],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Madre mía. Has visto una obra distinta a la mía.",
+   "rd": "마드레 미아. 아스 비스또 우나 오브라 디스띤따 아 라 미아.",
+   "ko": "세상에. 넌 나랑 다른 연극을 봤구나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Pero la actriz es una estrella, eso sí lo vi.",
+   "rd": "뻬로 라 아끄뜨리쓰 에스 우나 에스뜨레야, 에소 시 로 비.",
+   "ko": "근데 그 배우가 스타라는 건, 그건 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Te interesa el teatro o solo has venido por mí?",
+   "rd": "떼 인떼레사 엘 떼아뜨로 오 솔로 아스 베니도 뽀르 미?",
+   "ko": "연극에 관심이 있는 거야, 아니면 나 때문에 온 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Las dos cosas. Bueno… más por ti.",
+   "rd": "라스 도스 꼬사스. 부에노… 마스 뽀르 띠.",
+   "ko": "둘 다. 음… 너 때문인 게 더 커.",
+   "note": "",
+   "tags": [
+    "expr:las dos cosas"
+   ],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Qué lindo. La próxima vez te lo cuento antes.",
+   "rd": "께 린도. 라 쁘록시마 베쓰 떼 로 꾸엔또 안떼스.",
+   "ko": "귀엽네. 다음엔 미리 얘기해 줄게.",
+   "note": "",
+   "tags": [
+    "expr:te lo cuento antes"
+   ],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "O repetimos esta, y me la explicas al fondo de la sala.",
+   "rd": "오 레뻬띠모스 에스따, 이 메 라 엑스쁠리까스 알 폰도 데 라 살라.",
+   "ko": "아니면 이걸 한 번 더 보자, 맨 뒷자리에서 네가 설명해 주고.",
+   "note": "",
+   "tags": [
+    "expr:me la explicas"
+   ],
+   "new": [],
+   "emotion": "teasing"
+  }
+ ]
+}

@@ -97,6 +97,7 @@ class Dialogue {
     if (female) ((j['speakers_f'] as Map?) ?? const {}).forEach((k, v) => sp['$k'] = '$v');
     final g = <String, String>{};
     ((j['genders'] as Map?) ?? const {}).forEach((k, v) => g['$k'] = '$v');
+    if (female) ((j['genders_f'] as Map?) ?? const {}).forEach((k, v) => g['$k'] = '$v'); // 여성판에서 상대가 바뀌면 목소리 성별도
     return Dialogue(
       id: j['id'] as String,
       region: j['region'] as String? ?? 'R1',

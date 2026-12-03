@@ -1,0 +1,197 @@
+{
+ "id": "l2_shop_05",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "탄 음식과 식당의 사과",
+ "emoji": "🛍️",
+ "scene": "저녁, 식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camarero"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "purpose": [
+  "shop"
+ ],
+ "domain": [
+  "shop"
+ ],
+ "expressions": [
+  "cuánto lo siento",
+  "me encargo yo",
+  "invita la casa",
+  "es un placer",
+  "volvemos seguro"
+ ],
+ "expr_notes": [
+  {
+   "es": "cuánto lo siento",
+   "def": "lo siento muchísimo",
+   "ko": "정말 죄송합니다"
+  },
+  {
+   "es": "me encargo yo",
+   "def": "lo hago yo, es cosa mía",
+   "ko": "제가 처리하겠습니다"
+  },
+  {
+   "es": "invita la casa",
+   "def": "el restaurante lo paga",
+   "ko": "가게에서 대접합니다"
+  },
+  {
+   "es": "es un placer",
+   "def": "lo hago con gusto",
+   "ko": "저희가 좋아서요"
+  },
+  {
+   "es": "volvemos seguro",
+   "def": "vamos a venir otra vez",
+   "ko": "꼭 다시 올게요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Perdone, caballero. ¿Puede venir un momento?",
+   "rd": "뻬르도네, 까바예로. 뿌에데 베니르 운 모멘또?",
+   "ko": "저기요. 잠깐 와 주시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Por supuesto. ¿Desea alguna cosa más?",
+   "rd": "뽀르 수뿌에스또. 데세아 알구나 꼬사 마스?",
+   "ko": "물론이죠. 더 필요한 게 있으신가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Es por la carne. Está quemada por un lado.",
+   "rd": "에스 뽀르 라 까르네. 에스따 께마다 뽀르 운 라도.",
+   "ko": "고기 때문에요. 한쪽이 탔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Vaya, cuánto lo siento. Ahora mismo la cambio.",
+   "rd": "바야, 꾸안또 로 시엔또. 아오라 미스모 라 깜비오.",
+   "ko": "저런, 정말 죄송합니다. 지금 바로 바꿔 드리겠습니다.",
+   "note": "",
+   "tags": [
+    "expr:cuánto lo siento"
+   ],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No se preocupe. Estas cosas suceden.",
+   "rd": "노 세 쁘레오꾸뻬. 에스따스 꼬사스 수쎄덴.",
+   "ko": "괜찮아요. 이런 일도 있죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Aquí no deberían suceder. Me encargo yo de todo.",
+   "rd": "아끼 노 데베리안 수쎄데르. 메 엔까르고 요 데 또도.",
+   "ko": "여기선 있으면 안 되는 일이죠. 제가 다 처리하겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Gracias. ¿Tardará mucho? Llevamos un par de horas sin comer.",
+   "rd": "그라씨아스. 따르다라 무초? 예바모스 운 빠르 데 오라스 신 꼬메르.",
+   "ko": "감사합니다. 오래 걸릴까요? 저희가 두어 시간째 아무것도 못 먹어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Diez minutos. Y mientras, invita la casa a una copa.",
+   "rd": "디에쓰 미누또스. 이 미엔뜨라스, 인비따 라 까사 아 우나 꼬빠.",
+   "ko": "10분요. 그리고 그동안 가게에서 한 잔 대접하겠습니다.",
+   "note": "",
+   "tags": [
+    "expr:invita la casa"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "No hace falta, de verdad.",
+   "rd": "노 아쎄 팔따, 데 베르다드.",
+   "ko": "정말 안 그러셔도 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Es un placer. No queremos que se marchen con mal recuerdo.",
+   "rd": "에스 운 쁠라쎄르. 노 께레모스 께 세 마르첸 꼰 말 레꾸에르도.",
+   "ko": "저희가 좋아서요. 안 좋은 기억을 갖고 가시면 안 되니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Con ese trato, volvemos seguro.",
+   "rd": "꼰 에세 뜨라또, 볼베모스 세구로.",
+   "ko": "이렇게 대해 주시면 꼭 다시 올게요.",
+   "note": "",
+   "tags": [
+    "expr:volvemos seguro"
+   ],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Eso espero. Pero la próxima vez, sin quemar nada.",
+   "rd": "에소 에스뻬로. 뻬로 라 쁘록시마 베쓰, 신 께마르 나다.",
+   "ko": "그러길 바랍니다. 다만 다음엔 아무것도 안 태우고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  }
+ ]
+}
