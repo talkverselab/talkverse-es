@@ -340,6 +340,7 @@ final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
 String plainMarked(String s) => s.replaceAllMapped(_kMark, (m) => m.group(1)!);
 
 List<InlineSpan> markedSpans(String s, TextStyle base) {
+  s = UiLang.tr(s); // 뜻풀이는 색칠 표시째로 화면 언어 묶음에서 찾는다(스페인어 문장은 그대로)
   final out = <InlineSpan>[];
   var i = 0;
   for (final m in _kMark.allMatches(s)) {

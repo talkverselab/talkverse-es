@@ -9,10 +9,12 @@ src = json.loads((ROOT / f'data/i18n/content_chunks/{chunk}.json').read_text(enc
 tr = json.loads((ROOT / f'data/i18n/content_work/{code}/{chunk}.json').read_text(encoding='utf-8'))
 if not isinstance(tr, list) or len(tr) != len(src): sys.exit(f'길이가 다름: 원본 {len(src)} · 번역 {len(tr) if isinstance(tr, list) else "배열 아님"}')
 PH = re.compile(r'\{[^{}]*\}'); HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]'); bad = []; out = {}
+phk = lambda x: '|' + x.rsplit('|', 1)[1] if '|' in x else x  # {낱말|번호} 색칠 표시는 번호만 견준다
 for r, v in zip(src, tr):
     k = r['ko']; why = None
     if not isinstance(v, str): why = '문자열 아님'
-    elif v and sorted(PH.findall(k)) != sorted(PH.findall(v)): why = '자리표가 다름'
+    elif v and sorted(map(phk, PH.findall(k))) != sorted(map(phk, PH.findall(v))): why = '자리표가 다름'
+    elif v and HAN.search(v): why = '한글이 남음(색칠 표시 {낱말|번호} 안의 낱말도 번역한다)'
     elif v and HAN.search(PH.sub('', v)): why = '한글이 남음'
     elif v and k.count('\n') != v.count('\n'): why = '줄바꿈 수가 다름'
     if why: bad.append((r['n'], why, k[:40])); v = ''

@@ -1,0 +1,472 @@
+[
+{
+"n": 0,
+"ko": "안녕, 난 한국 사람{이야|1}. 휴가로 마드리드에 {와 있어|2}.",
+"vi": "Hola, {soy|1} de Corea. {Estoy|2} en Madrid de vacaciones."
+},
+{
+"n": 1,
+"ko": "좋다! 난 여기 사람{이야|1}. 지금 어디 {있어|2}?",
+"vi": "¡Qué bien! Yo {soy|1} de aquí. ¿Dónde {estás|2} ahora?"
+},
+{
+"n": 2,
+"ko": "카페에 {있어|2}. 아주 예쁜 곳{이야|1}.",
+"vi": "{Estoy|2} en un café. {Es|1} un sitio muy bonito."
+},
+{
+"n": 3,
+"ko": "그래서 기분은 {어때|2}?",
+"vi": "¿Y cómo {estás|2}?"
+},
+{
+"n": 4,
+"ko": "난 {괜찮아|2}, 근데 커피가 {식었어|2}.",
+"vi": "{Estoy|2} bien, pero el café {está|2} frío."
+},
+{
+"n": 5,
+"ko": "하하! 거기 커피는 원래 별로{야|1}.",
+"vi": "¡Ja, ja! El café de ese sitio {es|1} malo."
+},
+{
+"n": 6,
+"ko": "그래? 근데 종업원이 아주 친절{해|1}.",
+"vi": "¿Sí? Pero el camarero {es|1} muy simpático."
+},
+{
+"n": 7,
+"ko": "알았어. 우리 집 가까이 {있어|2}. 올래?",
+"vi": "Vale. Mi casa {está|2} cerca. ¿Vienes?"
+},
+{
+"n": 8,
+"ko": "지금? 늦은 시간{이잖아|1}?",
+"vi": "¿Ahora? {Es|1} tarde, ¿no?"
+},
+{
+"n": 9,
+"ko": "아니, 7시{야|1}. 그리고 엄마가 집에 {계셔|2}. 파에야 만드셔!",
+"vi": "No, {son|1} las siete. Y mi madre {está|2} en casa. ¡Hace paella!"
+},
+{
+"n": 10,
+"ko": "봐, 저기 {새|3} 가게가 {하나|2} 생겼어.",
+"vi": "Mira, ahí hay {una|2} tienda {nueva|3}."
+},
+{
+"n": 11,
+"ko": "옷. {저|1} {하얀|3} 원피스 진짜 예쁘다.",
+"vi": "Ropa. {El|1} vestido {blanco|3} es precioso."
+},
+{
+"n": 12,
+"ko": "{저|1} {까만|3} 재킷도.",
+"vi": "Y {la|1} chaqueta {negra|3} también."
+},
+{
+"n": 13,
+"ko": "마음에 들어? {까만|3} {구두|4}랑 잘 어울려.",
+"vi": "¿Te gusta? {Los zapatos|4} {negros|3} van bien con ella."
+},
+{
+"n": 14,
+"ko": "근데 {저|1} 가격 좀 봐. 엄청 비싸!",
+"vi": "Pero mira {el|1} precio. ¡Qué caro!"
+},
+{
+"n": 15,
+"ko": "괜찮아. 오늘 {조그만|3} 할인이 {하나|2} 있대.",
+"vi": "No pasa nada. Hoy hay {un|2} descuento {pequeño|3}."
+},
+{
+"n": 16,
+"ko": "그럼 {그|1} 재킷이랑 티셔츠 {한|2} 장 살래.",
+"vi": "Entonces compro {la|1} chaqueta y {una|2} camiseta."
+},
+{
+"n": 17,
+"ko": "{하얀|3} 거 {한|2} 장, 아니면 {빨간|3} 거?",
+"vi": "¿{Una|2} camiseta {blanca|3} o {roja|3}?"
+},
+{
+"n": 18,
+"ko": "{둘 다|4}. {하얀|3} {티셔츠|4}는 여동생 거야.",
+"vi": "{Las dos|4}. {Las camisetas|4} {blancas|3} son para mi hermana."
+},
+{
+"n": 19,
+"ko": "토요일에 일{해|2}?",
+"vi": "¿{Trabajas|2} los sábados?"
+},
+{
+"n": 20,
+"ko": "아니, 토요일엔 스페인어 공부{해|1}.",
+"vi": "No, los sábados {estudio|1} español."
+},
+{
+"n": 21,
+"ko": "좋다! 그럼 끝나고 어디서 {먹어|2}?",
+"vi": "¡Qué bien! ¿Y dónde {comes|2} después?"
+},
+{
+"n": 22,
+"ko": "집에서 {먹어|1}. 룸메이트가 요리를 아주 잘{해|3}.",
+"vi": "{Como|1} en casa. Mi compañero de piso {cocina|3} muy bien."
+},
+{
+"n": 23,
+"ko": "우린 밖에서 {먹어|4}. 오빠랑 난 마요르 광장 근처에 {살아|4}.",
+"vi": "Nosotros {comemos|4} fuera. Mi hermano y yo {vivimos|4} cerca de la Plaza Mayor."
+},
+{
+"n": 24,
+"ko": "너희 집에서는 영어로 {말해|5}?",
+"vi": "¿{Habláis|5} inglés en casa?"
+},
+{
+"n": 25,
+"ko": "아니, 우리 부모님은 스페인어만 {하셔|6}.",
+"vi": "No, mis padres {hablan|6} solo español."
+},
+{
+"n": 26,
+"ko": "그럼 너희랑 연습{할래|1}.",
+"vi": "Entonces {practico|1} con vosotros."
+},
+{
+"n": 27,
+"ko": "좋아. 춤 {춰|2}? 토요일마다 내 친구들이 살사를 {춰|6}.",
+"vi": "Vale. ¿{Bailas|2}? Los sábados mis amigos {bailan|6} salsa."
+},
+{
+"n": 28,
+"ko": "난 춤 하나도 못 {춰|1}… 근데 빨리 {배워|1}.",
+"vi": "Yo no {bailo|1} nada... pero {aprendo|1} rápido."
+},
+{
+"n": 29,
+"ko": "오늘 밤에 뭐 {해|3}?",
+"vi": "¿Qué {haces|3} esta noche?"
+},
+{
+"n": 30,
+"ko": "아무것도. 배{고프고|1} 저녁 먹{고 싶어|4}.",
+"vi": "Nada. {Tengo|1} hambre y {quiero|4} cenar."
+},
+{
+"n": 31,
+"ko": "하비랑 타파스 바에 {가|2}. {올래|6}?",
+"vi": "{Voy|2} a un bar de tapas con Javi. ¿{Vienes|6}?"
+},
+{
+"n": 32,
+"ko": "응, 근데 돈이 별로 {없어|1}.",
+"vi": "Sí, pero no {tengo|1} mucho dinero."
+},
+{
+"n": 33,
+"ko": "괜찮아. 거긴 다 싸. 서너 개 시킬 수 {있어|5}.",
+"vi": "No pasa nada. Allí todo es barato. {Puedes|5} pedir tres o cuatro."
+},
+{
+"n": 34,
+"ko": "너희 몇 시에 {가|2}?",
+"vi": "¿A qué hora {vais|2}?"
+},
+{
+"n": 35,
+"ko": "9시에 {가|2}. 하비는 오토바이 타고 {와|6}.",
+"vi": "{Vamos|2} a las nueve. Javi {viene|6} en moto."
+},
+{
+"n": 36,
+"ko": "9시? 난 그 시간이면 벌써 졸{려|1}.",
+"vi": "¿A las nueve? Yo a esa hora ya {tengo|1} sueño."
+},
+{
+"n": 37,
+"ko": "여기 스페인이야! 여기 사람들은 뭐든 늦게 {해|3}.",
+"vi": "¡Esto es España! Aquí la gente lo {hace|3} todo tarde."
+},
+{
+"n": 38,
+"ko": "알았어, 해 볼 수 {있어|5}. 지하철역에서 만날{래|4}?",
+"vi": "Vale, {puedo|5} intentarlo. ¿{Quieres|4} quedar en el metro?"
+},
+{
+"n": 39,
+"ko": "{넌|1} 스페인 음식 {좋아해|2}?",
+"vi": "¿{Te|1} {gusta|2} la comida española?"
+},
+{
+"n": 40,
+"ko": "응, {난|1} 또르띠야가 {너무 좋아|3}.",
+"vi": "Sí, {me|1} {encanta|3} la tortilla."
+},
+{
+"n": 41,
+"ko": "그럼 올리브도 {좋아해|2}?",
+"vi": "¿Y {te|1} {gustan|2} las aceitunas?"
+},
+{
+"n": 42,
+"ko": "별로. {난|5} 짠 건 안 {좋아해|2}.",
+"vi": "No mucho. {A mí|5} no {me|1} {gustan|2} las cosas saladas."
+},
+{
+"n": 43,
+"ko": "신기하다! {난|5} {엄청 좋아하는데|3}.",
+"vi": "¡Qué raro! {A mí|5} {me|1} {encantan|3}."
+},
+{
+"n": 44,
+"ko": "아… 배가 {아파|4}.",
+"vi": "Ay... {me|1} {duele|4} la barriga."
+},
+{
+"n": 45,
+"ko": "또? 많이 {아파|4}?",
+"vi": "¿Otra vez? ¿{Te|1} {duele|4} mucho?"
+},
+{
+"n": 46,
+"ko": "조금. 내가 추로스를 너무 {좋아하나|2} 봐.",
+"vi": "Un poco. Creo que {me|1} {gustan|2} demasiado los churros."
+},
+{
+"n": 47,
+"ko": "하! {우리 엄마도|5} {좋아하셔|2}. 일요일마다 열 개 드셔.",
+"vi": "¡Ja! {A mi madre|5} también {le|1} {gustan|2}. Se come diez cada domingo."
+},
+{
+"n": 48,
+"ko": "그럼 {너희 엄마는|5} 한국을 {엄청 좋아하시겠다|3}.",
+"vi": "Entonces {a tu madre|5} {le|1} va a {encantar|3} Corea."
+},
+{
+"n": 49,
+"ko": "안녕하세요, 어머님. 잘 {지내세요|2}?",
+"vi": "Buenas tardes, señora. ¿Cómo {está|2}?"
+},
+{
+"n": 50,
+"ko": "잘 지내요, 고마워요. 근데 카르멘이라고 불러, 그리고 말 {편하게 해|1}.",
+"vi": "Muy bien, gracias. Pero llámame Carmen, y {háblame|1} de tú."
+},
+{
+"n": 51,
+"ko": "알겠어요, 카르멘. 매일 요리{해|1}?",
+"vi": "Vale, Carmen. ¿{Cocinas|1} todos los días?"
+},
+{
+"n": 52,
+"ko": "응. {너희는|3} 뭐 {마실래|3}?",
+"vi": "Sí. ¿Y {vosotros|3} qué {queréis|3} beber?"
+},
+{
+"n": 53,
+"ko": "물이요, 고마워요. {두 분은|4} 여기서 오래 {사셨어요|4}?",
+"vi": "Agua, gracias. ¿{Ustedes|4} {viven|4} aquí desde hace mucho?"
+},
+{
+"n": 54,
+"ko": "30년. 그리고 「두 분」 같은 말은 빼, 응? {편하게 말해|1}.",
+"vi": "Treinta años. Y nada de «ustedes», ¿eh? {Tutéanos|1}."
+},
+{
+"n": 55,
+"ko": "여기도 가끔은 그래. 근데 이 집에서 {넌|1} 가족이야.",
+"vi": "Aquí también, a veces. Pero en esta casa {eres|1} de la familia."
+},
+{
+"n": 56,
+"ko": "고마워요, 카르멘. 정말 친절{하네|1}.",
+"vi": "Gracias, Carmen. {Eres|1} muy amable."
+},
+{
+"n": 57,
+"ko": "내일 하비 생일이야. {걔한테|2} 뭐 사 줄까?",
+"vi": "Mañana es el cumpleaños de Javi. ¿{Le|2} compramos algo?"
+},
+{
+"n": 58,
+"ko": "응. 하비가 새로 나온 요리책 갖고 싶어 해. 어제 서점에서 {그거|1} 봤어.",
+"vi": "Sí. Javi quiere el libro de cocina nuevo. {Lo|1} vi ayer en una librería."
+},
+{
+"n": 59,
+"ko": "좋다! 네가 {그거|1} 살래?",
+"vi": "¡Genial! ¿{Lo|1} compras tú?"
+},
+{
+"n": 60,
+"ko": "알았어, 내가 {그거|1} 살게. 그리고 넌 {걔한테|2} 케이크 만들어 줘.",
+"vi": "Vale, {lo|1} compro yo. Y tú {le|2} haces la tarta."
+},
+{
+"n": 61,
+"ko": "음, 케이크는… 나 {그거|1} 진짜 못 만들어.",
+"vi": "Mmm, la tarta... {La|1} hago fatal."
+},
+{
+"n": 62,
+"ko": "괜찮아. 내가 {너|3} 도와줄게.",
+"vi": "No pasa nada. {Te|3} ayudo yo."
+},
+{
+"n": 63,
+"ko": "그럼 누가 {걔한테 그걸|4} 줘? 너야, 나야?",
+"vi": "¿Y quién {se lo|4} da? ¿Tú o yo?"
+},
+{
+"n": 64,
+"ko": "같이 {걔한테 그거|4} 주자.",
+"vi": "{Se lo|4} damos juntos."
+},
+{
+"n": 65,
+"ko": "완벽해. 근데 내일 8시에 {나한테|3} 전화해 줄래?",
+"vi": "Perfecto. Oye, ¿{me|3} llamas mañana a las ocho?"
+},
+{
+"n": 66,
+"ko": "응, {너한테|3} 전화할게. 그리고 하비한테 {그거|4} 말하지 마, 알았지? 깜짝 선물이니까.",
+"vi": "Sí, {te|3} llamo. Y no {se lo|4} digas a Javi, ¿eh? Es una sorpresa."
+},
+{
+"n": 67,
+"ko": "주말에 뭐 {했어|1}?",
+"vi": "¿Qué {hiciste|1} el fin de semana?"
+},
+{
+"n": 68,
+"ko": "톨레도에 {갔어|1}. 햇볕이 엄청 {좋았어|2}.",
+"vi": "{Fui|1} a Toledo. {Hacía|2} mucho sol."
+},
+{
+"n": 69,
+"ko": "좋다! 난 어렸을 때 할머니 할아버지랑 거기 {가곤 했어|2}.",
+"vi": "¡Qué bonito! De pequeña yo {iba|2} allí con mis abuelos."
+},
+{
+"n": 70,
+"ko": "그래? 거기서 뭐 {하곤 했어|2}?",
+"vi": "¿Sí? ¿Y qué {hacíais|2}?"
+},
+{
+"n": 71,
+"ko": "마사판 {먹고|2} 강가를 {산책하곤 했어|2}.",
+"vi": "{Comíamos|2} mazapán y {paseábamos|2} junto al río."
+},
+{
+"n": 72,
+"ko": "나도 마사판 {먹었어|1}. 근데 너무 많이 {샀어|1}.",
+"vi": "Yo también {comí|1} mazapán. Pero {compré|1} demasiado."
+},
+{
+"n": 73,
+"ko": "하! 그래서 {맛있었어|1}?",
+"vi": "¡Ja! ¿Y te {gustó|1}?"
+},
+{
+"n": 74,
+"ko": "응, 근데 {먹는 동안|2} 버스를 {놓쳤어|1}.",
+"vi": "Sí, pero mientras {comía|2}, {perdí|1} el autobús."
+},
+{
+"n": 75,
+"ko": "그럼 어떻게 {돌아왔어|1}?",
+"vi": "¿Y cómo {volviste|1}?"
+},
+{
+"n": 76,
+"ko": "역에서 두 시간 {기다렸어|1}. 엄청 {추웠어|2}.",
+"vi": "{Esperé|1} dos horas en la estación. {Hacía|2} un frío horrible."
+},
+{
+"n": 77,
+"ko": "그 꽃 누구 {주려고|2}?",
+"vi": "¿{Para|2} quién son esas flores?"
+},
+{
+"n": 78,
+"ko": "엄마 {드리려고|2}. 내일 생신이거든.",
+"vi": "{Para|2} mi madre. Mañana es su cumpleaños."
+},
+{
+"n": 79,
+"ko": "센스 있다! 얼마 {주고|1} 샀어?",
+"vi": "¡Qué detalle! ¿Cuánto pagaste {por|1} ellas?"
+},
+{
+"n": 80,
+"ko": "15유로. {아침엔|1} 더 싸.",
+"vi": "Quince euros. {Por|1} la mañana son más baratas."
+},
+{
+"n": 81,
+"ko": "그럼 우편{으로|1} 보내?",
+"vi": "¿Y se las mandas {por|1} correo?"
+},
+{
+"n": 82,
+"ko": "아니, 시들어. 휴대폰{으로|1} 사진 보낼 거야.",
+"vi": "No, se estropean. Le mando una foto {por|1} el móvil."
+},
+{
+"n": 83,
+"ko": "하! 그럼 꽃은 {뭐 하러|2} 샀어?",
+"vi": "¡Ja! Entonces, ¿{para|2} qué compraste flores?"
+},
+{
+"n": 84,
+"ko": "사진 {찍으려고|2}. 그리고 나서 {너 주려고|2}.",
+"vi": "{Para|2} la foto. Y luego, {para|2} ti."
+},
+{
+"n": 85,
+"ko": "{나 주는 거야|2}? 이것저것 {챙겨 줘서|1} 고마워.",
+"vi": "¿{Para|2} mí? Gracias {por|1} todo."
+},
+{
+"n": 86,
+"ko": "천만에. 이제 반창고 {사러|2} 약국에 {들러야|1} 해. 장미에 찔렸거든.",
+"vi": "De nada. Ahora tengo que pasar {por|1} la farmacia {para|2} comprar tiritas. Las rosas pinchan."
+},
+{
+"n": 87,
+"ko": "응. 비가 안 {오면|1} {좋겠다|2}.",
+"vi": "Sí. {Ojalá|2} no {llueva|1}."
+},
+{
+"n": 88,
+"ko": "매일 나한테 {연락했으면|1} {좋겠어|2}.",
+"vi": "{Quiero que|2} me {escribas|1} todos los días."
+},
+{
+"n": 89,
+"ko": "알았어. 그리고 네가 서울에 {오면|1} 다 보여 줄게.",
+"vi": "Vale. Y cuando {vengas|1} a Seúl, te lo enseño todo."
+},
+{
+"n": 90,
+"ko": "당연하지. 매운 거 {좋아했으면|1} {좋겠다|2}.",
+"vi": "Claro. {Espero que|2} te {guste|1} el picante."
+},
+{
+"n": 91,
+"ko": "완전 좋아해. 여름에 {갈지도|1} {몰라|2}.",
+"vi": "Me encanta. {Es posible que|2} {vaya|1} en verano."
+},
+{
+"n": 92,
+"ko": "진짜? 돈 많이 안 {쓰게|1} 싼 비행기표 찾는 거 도와줄게.",
+"vi": "¿En serio? Te ayudo a buscar un vuelo barato {para que|2} no {gastes|1} mucho."
+},
+{
+"n": 93,
+"ko": "나보다 좋은 친구는 못 {찾을|1} {걸|2}? 하하!",
+"vi": "{No creo que|2} {encuentres|1} a un amigo mejor. ¡Ja, ja!"
+}
+]
