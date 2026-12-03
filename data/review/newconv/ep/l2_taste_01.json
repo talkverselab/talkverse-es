@@ -1,0 +1,182 @@
+{
+ "id": "l2_taste_01",
+ "level": "L2",
+ "theme": "taste",
+ "title": "노래방에 끌려감",
+ "scene": "밤, 노래방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "마이크를 건네는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "te toca",
+   "def": "ahora eres tú",
+   "ko": "네 차례야"
+  },
+  {
+   "es": "esa es la gracia",
+   "def": "eso es lo divertido",
+   "ko": "그게 재미지"
+  },
+  {
+   "es": "no cambies de tema",
+   "def": "no hables de otra cosa",
+   "ko": "말 돌리지 마"
+  },
+  {
+   "es": "qué vergüenza",
+   "def": "me pongo rojo, no quiero que me vean",
+   "ko": "창피해"
+  },
+  {
+   "es": "allá voy",
+   "def": "empiezo ya",
+   "ko": "간다!"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Te toca. **Elige** una canción.",
+   "ko": "네 차례야. 노래 골라.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Te toca.",
+    "Elige una canción."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ni hablar. Yo no canto en público.",
+   "ko": "절대 안 돼. 난 사람들 앞에서 노래 안 해.",
+   "emotion": "worried",
+   "chunks": [
+    "Ni hablar.",
+    "Yo no canto en público."
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Aquí nadie canta bien. **Esa es la gracia**.",
+   "ko": "여기 잘 부르는 사람 없어. 그게 재미지.",
+   "emotion": "amused",
+   "chunks": [
+    "Aquí nadie canta bien.",
+    "Esa es la gracia."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Tú sí. Tú tienes una voz preciosa.",
+   "ko": "넌 잘하잖아. 넌 목소리가 정말 예뻐.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tú sí.",
+    "Tú tienes una voz preciosa."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Gracias. Pero **no cambies de tema**.",
+   "ko": "고마워. 근데 말 돌리지 마.",
+   "emotion": "teasing",
+   "chunks": [
+    "Gracias.",
+    "Pero no cambies de tema."
+   ],
+   "hook": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "De verdad, canto fatal. Los perros lloran.",
+   "ko": "진짜로, 나 엄청 못해. 개들이 울어.",
+   "emotion": "flustered",
+   "chunks": [
+    "De verdad,",
+    "canto fatal.",
+    "Los perros lloran."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Mejor. Así nos reímos todos.",
+   "ko": "더 좋지. 그래야 다 같이 웃지.",
+   "emotion": "amused",
+   "chunks": [
+    "Mejor.",
+    "Así nos reímos todos."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Y si cantamos juntos? Solo una.",
+   "ko": "같이 부르면 어때? 딱 한 곡만.",
+   "emotion": "shy",
+   "chunks": [
+    "¿Y si cantamos juntos?",
+    "Solo una."
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Vale. Pero la elijo yo. Una de amor.",
+   "ko": "좋아. 대신 내가 골라. 사랑 노래로.",
+   "emotion": "teasing",
+   "chunks": [
+    "Vale.",
+    "Pero la elijo yo.",
+    "Una de amor."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿De amor? ¿Contigo? **Qué vergüenza**.",
+   "ko": "사랑 노래? 너랑? 창피해.",
+   "emotion": "flustered",
+   "chunks": [
+    "¿De amor?",
+    "¿Contigo?",
+    "Qué vergüenza."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Venga, que ya empieza. ¡Mírame a mí!",
+   "ko": "자, 벌써 시작한다. 나를 봐!",
+   "emotion": "excited",
+   "chunks": [
+    "Venga,",
+    "que ya empieza.",
+    "¡Mírame a mí!"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Madre mía… **¡Allá voy!**",
+   "ko": "세상에… 에라, 간다!",
+   "emotion": "shout",
+   "chunks": [
+    "Madre mía…",
+    "¡Allá voy!"
+   ]
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "l2_love_08",
+ "level": "L2",
+ "theme": "love",
+ "title": "전 애인 이야기",
+ "scene": "밤, 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "궁금한 척 안 하는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "ya me lo imaginaba",
+   "def": "lo pensaba antes de que lo dijeras",
+   "ko": "그럴 줄 알았어"
+  },
+  {
+   "es": "lo dejasteis",
+   "def": "ya no sois novios",
+   "ko": "헤어졌어"
+  },
+  {
+   "es": "qué rabia me da",
+   "def": "me enfada mucho",
+   "ko": "엄청 열받아"
+  },
+  {
+   "es": "no seas así",
+   "def": "no te pongas de esa manera",
+   "ko": "그러지 마"
+  },
+  {
+   "es": "lo que tú digas",
+   "def": "hago lo que tú quieres",
+   "ko": "네가 하자는 대로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Quién era el chico que te saludó antes?",
+   "ko": "아까 너한테 인사한 남자 누구야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Quién era el chico que te saludó antes?"
+   ],
+   "tl_f": "¿Quién era la chica que te saludó antes?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Un amigo de hace años.",
+   "ko": "몇 년 된 친구야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Un amigo de hace años."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Un amigo? Te ha dado dos besos muy largos.",
+   "ko": "친구? 볼 인사가 아주 길던데.",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Un amigo?",
+    "Te ha dado dos besos muy largos."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale. Fue mi novio. Hace mucho.",
+   "ko": "그래. 남자친구였어. 오래전에.",
+   "emotion": "flustered",
+   "chunks": [
+    "Vale.",
+    "Fue mi novio.",
+    "Hace mucho."
+   ],
+   "tl_f": "Vale. Fue mi novia. Hace mucho."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "**Ya me lo imaginaba**. ¿Y por qué lo dejasteis?",
+   "ko": "그럴 줄 알았어. 왜 헤어졌어?",
+   "emotion": "neutral",
+   "chunks": [
+    "Ya me lo imaginaba.",
+    "¿Y por qué lo dejasteis?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Él quería irse a otro país. Yo no.",
+   "ko": "걔는 다른 나라로 가고 싶어 했어. 난 아니었고.",
+   "emotion": "sad",
+   "chunks": [
+    "Él quería irse a otro país.",
+    "Yo no."
+   ],
+   "tl_f": "Ella quería irse a otro país. Yo no."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y todavía piensas en él?",
+   "ko": "아직도 걔 생각해?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y todavía piensas en él?"
+   ],
+   "tl_f": "¿Y todavía piensas en ella?",
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "A veces. Como en una canción vieja.",
+   "ko": "가끔. 옛날 노래처럼.",
+   "emotion": "gentle",
+   "chunks": [
+    "A veces.",
+    "Como en una canción vieja."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué bonito. Y qué rabia me da.",
+   "ko": "예쁜 말이네. 그리고 엄청 열받네.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Qué bonito.",
+    "Y qué rabia me da."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "**No seas así**. Ahora estoy contigo.",
+   "ko": "그러지 마. 지금은 너랑 있잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "No seas así.",
+    "Ahora estoy contigo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Demuéstralo. **Invítame a** otra copa.",
+   "ko": "증명해 봐. 한 잔 더 사.",
+   "emotion": "teasing",
+   "chunks": [
+    "Demuéstralo.",
+    "Invítame a otra copa."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "**Lo que tú digas**.",
+   "ko": "네가 하자는 대로.",
+   "emotion": "amused",
+   "chunks": [
+    "Lo que tú digas."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,177 @@
+{
+ "id": "l2_work_02",
+ "level": "L2",
+ "theme": "work",
+ "title": "영어 수업 대신 맡기",
+ "scene": "낮, 학교 복도",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "급하게 부탁하는 동료 선생",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "necesito un favor",
+   "def": "quiero pedirte ayuda",
+   "ko": "부탁이 있어"
+  },
+  {
+   "es": "no sé enseñar",
+   "def": "no soy capaz de dar clase",
+   "ko": "가르칠 줄 몰라"
+  },
+  {
+   "es": "cuenta conmigo",
+   "def": "yo te ayudo, seguro",
+   "ko": "나만 믿어"
+  },
+  {
+   "es": "vale por diez",
+   "def": "él solo es como diez",
+   "ko": "열 명 몫을 해"
+  },
+  {
+   "es": "ya me estoy arrepintiendo",
+   "def": "empiezo a pensar que fue mala idea",
+   "ko": "벌써 후회돼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, **necesito un favor** muy grande.",
+   "ko": "{name}, 엄청 큰 부탁이 있어.",
+   "emotion": "worried",
+   "chunks": [
+    "{name},",
+    "necesito un favor muy grande."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Miedo me das. ¿Qué favor?",
+   "ko": "겁난다. 무슨 부탁?",
+   "emotion": "worried",
+   "chunks": [
+    "Miedo me das.",
+    "¿Qué favor?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Puedes dar mi clase de inglés esta tarde?",
+   "ko": "오늘 오후에 내 영어 수업 좀 해 줄 수 있어?",
+   "emotion": "shy",
+   "chunks": [
+    "¿Puedes dar mi clase de inglés esta tarde?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Yo? ¿A los niños? No sé enseñar.",
+   "ko": "내가? 애들한테? 나 가르칠 줄 몰라.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Yo?",
+    "¿A los niños?",
+    "No sé enseñar."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Es muy fácil. Cantan una canción y juegan.",
+   "ko": "엄청 쉬워. 노래 하나 부르고 놀면 돼.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Es muy fácil.",
+    "Cantan una canción y juegan."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "¿Y por qué no puedes tú?",
+   "ko": "넌 왜 못 하는데?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y por qué no puedes tú?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Tengo que acompañar a mi madre al hospital.",
+   "ko": "엄마 모시고 병원에 가야 해.",
+   "emotion": "sad",
+   "chunks": [
+    "Tengo que acompañar a mi madre al hospital."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Ah, entonces **cuenta conmigo**. ¿Está bien tu madre?",
+   "ko": "아, 그럼 나만 믿어. 어머니는 괜찮으셔?",
+   "emotion": "gentle",
+   "chunks": [
+    "Ah,",
+    "entonces cuenta conmigo.",
+    "¿Está bien tu madre?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Sí, es una prueba normal. Gracias, de verdad.",
+   "ko": "응, 그냥 일반 검사야. 정말 고마워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Sí,",
+    "es una prueba normal. Gracias,",
+    "de verdad."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Cuántos niños son?",
+   "ko": "애들이 몇 명이야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Cuántos niños son?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Veinte. Pero uno **vale por diez**. Se llama Hugo.",
+   "ko": "스무 명. 근데 한 명이 열 명 몫을 해. 이름은 우고야.",
+   "emotion": "amused",
+   "chunks": [
+    "Veinte.",
+    "Pero uno vale por diez.",
+    "Se llama Hugo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Ya me estoy arrepintiendo.",
+   "ko": "벌써 후회되기 시작했어.",
+   "emotion": "worried",
+   "chunks": [
+    "Ya me estoy arrepintiendo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

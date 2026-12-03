@@ -1,0 +1,201 @@
+# l2_love_01 | L2 | love | 첫 데이트 장소 정하기 | 저녁, 전화 | Marta(헌책방에서 일하는 상대) | casual
+1 A: Entonces, ¿quedamos el sábado? / 그럼 토요일에 만나는 거지? / cheerful
+2 B: Sí. Pero **no tengo ni idea** de dónde ir. / 응. 근데 어디 갈지 전혀 모르겠어. / neutral
+3 A: ¿Prefieres cenar o dar un paseo? / 저녁 먹을래, 아니면 좀 걸을래? / gentle
+4 B: Las dos cosas. Primero el paseo, **por supuesto**. / 둘 다. 당연히 산책 먼저. / amused
+5 A: Vale. Conozco un sitio precioso cerca del río. / 좋아. 강 근처에 진짜 예쁜 곳 알아. / excited
+6 B: ¿Está muy lejos? No quiero andar durante horas. / 많이 멀어? 몇 시간씩 걷고 싶진 않아. / worried
+7 A: Qué va. Quince minutos a pie. / 아니야. 걸어서 15분. / cheerful
+8 B: Eso dices siempre, y después tardamos una hora. / 맨날 그렇게 말하고 한 시간 걸리잖아. / teasing
+9 A: Esta vez **te lo prometo**. Y después te invito a cenar. / 이번엔 약속할게. 끝나고 저녁은 내가 살게. / gentle
+10 B: ¿Tú invitas? Entonces decido yo el sitio. / 네가 사? 그럼 식당은 내가 정한다. / amused
+11 A: **Trato hecho**. Pero nada demasiado caro, ¿eh? / 콜. 근데 너무 비싼 데는 안 돼? / worried
+12 B: Demasiado tarde. Ya tengo mesa. / 너무 늦었어. 벌써 예약했어. / teasing
+표현: no tengo ni idea = no sé nada de eso / 전혀 모르겠어
+표현: por supuesto = claro que sí / 당연하지
+표현: te lo prometo = seguro que lo voy a hacer / 약속할게
+표현: te invito a cenar = pago yo la cena / 저녁 살게
+표현: trato hecho = estamos de acuerdo / 콜, 그러기로 해
+받아쓰기: 3,7
+녹음: 8
+# l2_love_02 | L2 | love | 좋아한다고 말하기 직전 | 밤, 강가 벤치 | Marta(먼저 눈치챈 상대) | casual
+1 B: Estás muy callado hoy. ¿Te pasa algo? / 오늘 엄청 조용하네. 무슨 일 있어? / worried / F: Estás muy callada hoy. ¿Te pasa algo?
+2 A: No, nada. Estoy pensando en una cosa. / 아니, 아무것도. 뭐 좀 생각하느라. / shy
+3 B: ¿Es algo difícil de explicar? / 설명하기 어려운 거야? / gentle
+4 A: Un poco. **Me da miedo** decirlo mal. / 조금. 잘못 말할까 봐 겁나. / flustered
+5 B: Dilo como puedas. Yo te entiendo. / 되는 대로 말해. 난 알아들어. / gentle
+6 A: Vale. Desde hace tiempo… me gusta alguien. / 그래. 얼마 전부터… 좋아하는 사람이 있어. / shy
+7 B: Ah. ¿Y la conozco? / 아. 내가 아는 사람이야? / stiff / F: Ah. ¿Y lo conozco?
+8 A: Muy bien. Trabaja con libros viejos. / 엄청 잘 알지. 헌책 다루는 일을 해. / shy
+9 B: … ¿Y tiene el pelo corto y **mal carácter**? / … 머리 짧고 성격 나쁘고? / amused
+10 A: El pelo, sí. Lo del carácter **depende del día**. / 머리는 맞아. 성격은 날마다 달라. / teasing
+11 B: Idiota. Has tardado muchísimo en decirlo. / 바보. 말하는 데 엄청 오래 걸렸네. / gentle
+12 A: Entonces… ¿**eso es un sí**? / 그럼… 그거 좋다는 뜻이야? / excited
+표현: me da miedo = tengo miedo de / ~가 겁나
+표현: dilo como puedas = no importa cómo, pero dilo / 되는 대로 말해
+표현: mal carácter = una persona que se enfada mucho / 성격이 나쁜
+표현: depende del día = unos días sí y otros no / 날마다 달라
+표현: eso es un sí = con eso quieres decir que sí / 그건 좋다는 뜻이야
+받아쓰기: 3,5
+녹음: 11
+# l2_love_03 | L2 | love | 처음으로 다툰 날 | 저녁, 전화 | Marta(화가 난 상대) | casual
+1 A: ¿Sigues enfadada conmigo? / 아직도 나한테 화났어? / worried
+2 B: No estoy enfadada. Estoy triste, que es peor. / 화난 거 아니야. 슬픈 거야, 그게 더 나쁘지. / sad
+3 A: **Perdóname**. Fue culpa mía. / 용서해 줘. 내 잘못이었어. / sad
+4 B: ¿Sabes por qué estoy triste, por lo menos? / 내가 왜 슬픈지는 알아, 적어도? / annoyed
+5 A: Porque no contesté a tus mensajes. / 네 메시지에 답을 안 해서. / flustered
+6 B: No. Porque ni siquiera me avisaste. / 아니. 미리 말조차 안 해서야. / sad
+7 A: **Tienes razón**. Tenía que avisarte. / 네 말이 맞아. 미리 말했어야 했어. / sad
+8 B: Yo te esperé una hora, como una tonta. / 난 바보처럼 한 시간을 기다렸어. / annoyed
+9 A: Lo sé. No va a pasar otra vez, te lo aseguro. / 알아. 다시는 안 그럴게, 장담해. / gentle
+10 B: Eso espero. ¿Y dónde estabas? / 그러길 바라. 근데 어디 있었어? / neutral
+11 A: Buscando esto. **Abre** la puerta, anda. / 이거 찾고 있었어. 문 좀 열어 봐. / shy
+12 B: ¿Flores? Qué tonto eres… **Pasa**. / 꽃? 진짜 바보다… 들어와. / gentle / F: ¿Flores? Qué tonta eres… **Pasa**.
+표현: perdóname = te pido perdón / 용서해 줘
+표현: por lo menos = como mínimo / 적어도
+표현: tienes razón = lo que dices es verdad / 네 말이 맞아
+표현: eso espero = quiero que sea así / 그러길 바라
+표현: pasa = entra en casa / 들어와
+받아쓰기: 3,7
+녹음: 2
+# l2_love_04 | L2 | love | 그 사람의 누나를 만남 | 낮, 카페 | Elena(마르타의 언니, 질문이 많음) | mixed
+1 B: Así que tú eres {name}. Mi hermana habla mucho de ti. / 그러니까 네가 {name}구나. 내 동생이 네 얘기 많이 해. / cheerful
+2 A: **Encantado**. Espero que hable bien. / 반갑습니다. 좋은 얘기였으면 좋겠네요. / polite / F: **Encantada**. Espero que hable bien.
+3 B: Depende. ¿Es verdad que cantas fatal? / 글쎄. 노래 진짜 못한다는 거 사실이야? / teasing
+4 A: Bueno… canto con mucha alegría. / 음… 아주 즐겁게 부르긴 해요. / flustered
+5 B: Ya. ¿Y a qué te dedicas? / 그래. 무슨 일 해? / neutral
+6 A: Trabajo en una oficina. Y estudio por las noches. / 사무실에서 일해요. 밤에는 공부하고요. / polite
+7 B: Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermana? / 일이 많네. 내 동생 챙길 시간은 있어? / stiff
+8 A: Ella **se cuida sola** muy bien. Yo solo la acompaño. / 걔는 혼자서도 잘해요. 전 옆에 있어 줄 뿐이에요. / gentle
+9 B: Buena respuesta. ¿Te la enseñó ella? / 좋은 대답이네. 걔가 가르쳐 줬어? / amused
+10 A: No. **Me salió** así, de verdad. / 아뇨. 그냥 그렇게 나왔어요, 진짜로요. / shy
+11 B: Vale. **Me caes bien**. Pero no se lo digas. / 좋아. 마음에 든다. 근데 걔한텐 말하지 마. / gentle
+12 A: Demasiado tarde. Está detrás de usted. / 너무 늦었어요. 뒤에 와 있어요. / amused
+표현: encantado = mucho gusto / 반갑습니다
+표현: a qué te dedicas = ¿en qué trabajas? / 무슨 일 해?
+표현: se cuida sola = no necesita ayuda de nadie / 혼자서도 잘해
+표현: me salió = lo dije sin pensar / 그냥 나왔어
+표현: me caes bien = me gustas como persona / 너 마음에 든다
+받아쓰기: 5,10
+녹음: 7
+# l2_love_05 | L2 | love | 멀리 떠나기 전날 | 밤, 공항 가는 길 전화 | Marta(한 달 출장을 떠나는 상대) | casual
+1 B: Mañana a esta hora ya estoy en el avión. / 내일 이 시간이면 벌써 비행기 안이야. / sad
+2 A: Lo sé. Un mes es mucho tiempo. / 알아. 한 달은 길다. / sad
+3 B: **Se pasa rápido**. Tú tienes tu trabajo y tus clases. / 금방 가. 넌 일도 있고 수업도 있잖아. / gentle
+4 A: Ya. Pero la ciudad sin ti es otra cosa. / 그래. 근데 너 없는 도시는 다른 거야. / sad
+5 B: No digas eso, que al final lloro. / 그런 말 하지 마, 결국 울겠다. / flustered
+6 A: ¿Tú? Si nunca lloras. / 네가? 넌 절대 안 울잖아. / amused
+7 B: Lloro por dentro. **Es más elegante**. / 속으로 울어. 그게 더 우아하거든. / teasing
+8 A: ¿Me vas a llamar todos los días? / 매일 전화할 거야? / worried
+9 B: Todos no. Pero **casi** todos. / 매일은 아니고. 거의 매일. / gentle
+10 A: Con eso me basta. Buen viaje, cariño. / 그거면 충분해. 잘 다녀와, 자기야. / gentle
+11 B: Es la primera vez que me llamas así. / 그렇게 부르는 거 처음이네. / surprised
+12 A: **Aprovecho** que no me puedes ver la cara. / 내 얼굴 안 보일 때를 노렸지. / shy
+표현: se pasa rápido = el tiempo corre / 금방 지나가
+표현: es más elegante = queda mejor / 그게 더 우아해
+표현: casi = no todo, pero cerca / 거의
+표현: buen viaje = lo dices a alguien que se va lejos / 잘 다녀와
+표현: aprovecho = lo hago ahora porque es buen momento / 이때다 하고 한다
+받아쓰기: 2,8
+녹음: 7
+# l2_love_06 | L2 | love | 기념일을 잊음 | 저녁, 집 | Marta(아무 말 없는 상대) | casual
+1 A: Estás muy seria. ¿He hecho algo? / 표정이 굳었네. 내가 뭐 잘못했어? / worried
+2 B: No. Justo eso. **No has hecho nada**. / 아니. 바로 그거야. 넌 아무것도 안 했어. / stiff
+3 A: No te sigo. ¿Qué día es hoy? / 무슨 말인지 모르겠어. 오늘 무슨 날이야? / worried
+4 B: Piensa un rato. Yo espero sentada. / 좀 생각해 봐. 난 앉아서 기다릴게. / annoyed
+5 A: No es tu cumpleaños… ¿Nuestro primer mes? / 네 생일은 아니고… 우리 한 달째? / flustered
+6 B: Seis meses, {name}. Medio año. / 여섯 달이야, {name}. 반년. / annoyed
+7 A: **Madre mía**. ¿Tanto? Se me ha pasado volando. / 세상에. 그렇게 됐어? 눈 깜짝할 새였네. / surprised
+8 B: Qué bonito. Pero sigo esperando. / 말은 예쁘네. 근데 나 아직 기다리는 중이야. / stiff
+9 A: Dame una oportunidad. Una hora, nada más. / 기회를 줘. 한 시간만. / worried
+10 B: ¿Para qué? ¿Para comprar algo corriendo? / 뭐 하게? 허겁지겁 뭐 사 오게? / teasing
+11 A: Para cocinar yo. **Con mis propias manos**. / 내가 요리하려고. 내 손으로 직접. / gentle
+12 B: Uf. Entonces mejor **salimos a cenar**. / 으. 그럼 그냥 나가서 먹자. / amused
+표현: no te sigo = no entiendo qué quieres decir / 무슨 말인지 모르겠어
+표현: madre mía = lo dices cuando algo te sorprende mucho / 세상에
+표현: se me ha pasado volando = el tiempo ha ido muy rápido / 눈 깜짝할 새였어
+표현: dame una oportunidad = déjame probar otra vez / 기회를 줘
+표현: con mis propias manos = lo hago yo, sin ayuda / 내 손으로 직접
+표현: salimos a cenar = cenamos fuera de casa / 나가서 저녁 먹자
+받아쓰기: 3,9
+녹음: 6
+# l2_love_07 | L2 | love | 결혼식 하객으로 | 낮, 결혼식 피로연 | Marta(예쁘게 차려입은 상대) | casual
+1 A: **Qué guapa estás**. Ese vestido es precioso. / 진짜 예쁘다. 그 원피스 너무 예뻐. / excited / F: **Qué guapo estás**. Ese traje es precioso.
+2 B: Gracias. Tú tampoco estás mal con traje. / 고마워. 너도 정장 입으니까 나쁘지 않네. / shy / F: Gracias. Tú tampoco estás mal con vestido.
+3 A: Me aprieta un poco. No puedo ni respirar. / 좀 껴. 숨도 못 쉬겠어. / flustered
+4 B: Aguanta. Las bodas son así. / 참아. 결혼식이 원래 그래. / amused
+5 A: ¿Conoces a mucha gente aquí? / 여기 아는 사람 많아? / neutral
+6 B: A casi nadie. Solo a la novia, del colegio. / 거의 없어. 신부만, 학교 때 친구야. / neutral
+7 A: Entonces **no te separes de mí**. / 그럼 나한테서 떨어지지 마. / gentle
+8 B: Tranquilo. Oye, ¿tú has pensado en casarte? / 걱정 마. 있잖아, 넌 결혼 생각해 봤어? / shy / F: Tranquila. Oye, ¿tú has pensado en casarte?
+9 A: ¿Yo? Alguna vez. ¿Por qué lo preguntas? / 나? 가끔. 왜 물어? / flustered
+10 B: **Por nada**. Curiosidad. / 그냥. 궁금해서. / shy
+11 A: Estás roja. / 얼굴 빨개졌어. / teasing / F: Estás rojo.
+12 B: Es el vino. **Calla** y baila conmigo. / 와인 때문이야. 조용히 하고 나랑 춤이나 춰. / flustered
+표현: qué guapa estás = hoy estás muy bonita / 오늘 진짜 예쁘다
+표현: las bodas son así = en todas las bodas pasa lo mismo / 결혼식이 원래 그래
+표현: no te separes de mí = quédate a mi lado / 나한테서 떨어지지 마
+표현: por nada = no hay ninguna razón / 그냥
+표현: calla = no hables más / 조용히 해
+받아쓰기: 5,7
+녹음: 12
+# l2_love_08 | L2 | love | 전 애인 이야기 | 밤, 바 | Marta(궁금한 척 안 하는 상대) | casual
+1 B: ¿Quién era el chico que te saludó antes? / 아까 너한테 인사한 남자 누구야? / neutral / F: ¿Quién era la chica que te saludó antes?
+2 A: Un amigo de hace años. / 몇 년 된 친구야. / stiff
+3 B: ¿Un amigo? Te ha dado dos besos muy largos. / 친구? 볼 인사가 아주 길던데. / teasing
+4 A: Vale. Fue mi novio. Hace mucho. / 그래. 남자친구였어. 오래전에. / flustered / F: Vale. Fue mi novia. Hace mucho.
+5 B: **Ya me lo imaginaba**. ¿Y por qué lo dejasteis? / 그럴 줄 알았어. 왜 헤어졌어? / neutral
+6 A: Él quería irse a otro país. Yo no. / 걔는 다른 나라로 가고 싶어 했어. 난 아니었고. / sad / F: Ella quería irse a otro país. Yo no.
+7 B: ¿Y todavía piensas en él? / 아직도 걔 생각해? / worried / F: ¿Y todavía piensas en ella?
+8 A: A veces. Como en una canción vieja. / 가끔. 옛날 노래처럼. / gentle
+9 B: Qué bonito. Y qué rabia me da. / 예쁜 말이네. 그리고 엄청 열받네. / annoyed
+10 A: **No seas así**. Ahora estoy contigo. / 그러지 마. 지금은 너랑 있잖아. / gentle
+11 B: Demuéstralo. **Invítame a** otra copa. / 증명해 봐. 한 잔 더 사. / teasing
+12 A: **Lo que tú digas**. / 네가 하자는 대로. / amused
+표현: ya me lo imaginaba = lo pensaba antes de que lo dijeras / 그럴 줄 알았어
+표현: lo dejasteis = ya no sois novios / 헤어졌어
+표현: qué rabia me da = me enfada mucho / 엄청 열받아
+표현: no seas así = no te pongas de esa manera / 그러지 마
+표현: lo que tú digas = hago lo que tú quieres / 네가 하자는 대로
+받아쓰기: 7,10
+녹음: 9
+# l2_love_09 | L2 | love | 같이 살자는 말 | 아침, 부엌 | Marta(커피를 내리는 상대) | casual
+1 A: Oye, ¿cuántas noches duermes aquí a la semana? / 있잖아, 일주일에 여기서 며칠 자? / neutral
+2 B: No sé. Cuatro o cinco. ¿Molesto? / 몰라. 네다섯 번. 나 방해돼? / worried
+3 A: **Al contrario**. Estaba pensando una cosa. / 그 반대야. 생각한 게 하나 있어. / shy
+4 B: Miedo me das cuando piensas. / 네가 생각하면 난 겁나. / teasing
+5 A: Tienes aquí tu ropa, tus libros, hasta tu taza. / 여기 네 옷도 있고, 책도 있고, 컵까지 있잖아. / gentle
+6 B: Es que tu casa está más cerca de mi trabajo. / 그게, 너희 집이 내 직장에서 더 가까워서. / flustered
+7 A: Ya. ¿Y si te quedas **del todo**? / 그래. 아예 여기 있으면 어때? / shy
+8 B: ¿Me estás pidiendo que vivamos juntos? / 지금 같이 살자고 하는 거야? / surprised
+9 A: Sí. Pero si es demasiado pronto, **olvídalo**. / 응. 근데 너무 이르면 잊어버려. / flustered
+10 B: No es pronto. Pero tengo una condición. / 이르지 않아. 근데 조건이 하나 있어. / stiff
+11 A: Dime. **Lo que sea**. / 말해. 뭐든지. / worried
+12 B: La llave del baño es mía por las mañanas. / 아침엔 욕실은 내 거야. / amused
+표현: al contrario = no, es justo lo otro / 그 반대야
+표현: miedo me das = lo que vas a decir me asusta / 너 무섭다
+표현: del todo = para siempre, completamente / 아예, 완전히
+표현: olvídalo = no pienses más en eso / 잊어버려
+표현: lo que sea = cualquier cosa / 뭐든지
+받아쓰기: 2,10
+녹음: 8
+# l2_love_10 | L2 | love | 부모님께 소개하는 날 | 낮, 부모님 집 문 앞 | Marta(문 앞에서 당부하는 상대) | casual
+1 B: ¿Estás listo? Mi padre es un poco serio. / 준비됐어? 우리 아빠 좀 무뚝뚝해. / worried / F: ¿Estás lista? Mi padre es un poco serio.
+2 A: Listo. ¿De qué hablo con él? / 됐어. 아버님이랑 무슨 얘기 하지? / worried / F: Lista. ¿De qué hablo con él?
+3 B: De fútbol, no. De su huerto, sí. / 축구는 안 돼. 텃밭 얘기는 좋아. / neutral
+4 A: Vale. ¿Y con tu madre? / 알았어. 어머님이랑은? / neutral
+5 B: Mi madre te va a dar de comer **sin parar**. / 엄마는 너한테 쉬지 않고 음식을 주실 거야. / amused
+6 A: Eso no es ningún problema. / 그건 전혀 문제없어. / cheerful
+7 B: **Ni se te ocurra** decir que estás lleno. / 배부르다는 말은 꿈도 꾸지 마. / stiff / F: **Ni se te ocurra** decir que estás llena.
+8 A: Entendido. Como todo y sonrío. / 알았어. 다 먹고 웃을게. / amused
+9 B: Y una cosa más. No les digas cómo nos conocimos. / 그리고 하나 더. 우리가 어떻게 만났는지 말하지 마. / flustered
+10 A: ¿Por qué? Fue en tu tienda. / 왜? 너희 가게에서였잖아. / surprised
+11 B: Porque les conté que me salvaste de un perro. / 네가 개한테서 날 구해 줬다고 말했거든. / flustered
+12 A: ¿Yo? **¡Si me dan miedo** los perros! / 내가? 나 개 무서워하는데! / surprised
+표현: sin parar = todo el tiempo / 쉬지 않고
+표현: ni se te ocurra = no lo hagas de ninguna manera / 꿈도 꾸지 마
+표현: entendido = vale, lo he entendido / 알았어
+표현: una cosa más = hay otra cosa / 하나 더
+표현: si me dan miedo = (para protestar) ¡pero tengo miedo de…! / ~ 무서워하는데!
+받아쓰기: 4,6
+녹음: 7

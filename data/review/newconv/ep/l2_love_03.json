@@ -1,0 +1,179 @@
+{
+ "id": "l2_love_03",
+ "level": "L2",
+ "theme": "love",
+ "title": "처음으로 다툰 날",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "화가 난 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "perdóname",
+   "def": "te pido perdón",
+   "ko": "용서해 줘"
+  },
+  {
+   "es": "por lo menos",
+   "def": "como mínimo",
+   "ko": "적어도"
+  },
+  {
+   "es": "tienes razón",
+   "def": "lo que dices es verdad",
+   "ko": "네 말이 맞아"
+  },
+  {
+   "es": "eso espero",
+   "def": "quiero que sea así",
+   "ko": "그러길 바라"
+  },
+  {
+   "es": "pasa",
+   "def": "entra en casa",
+   "ko": "들어와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Sigues enfadada conmigo?",
+   "ko": "아직도 나한테 화났어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Sigues enfadada conmigo?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No estoy enfadada. Estoy triste, que es peor.",
+   "ko": "화난 거 아니야. 슬픈 거야, 그게 더 나쁘지.",
+   "emotion": "sad",
+   "chunks": [
+    "No estoy enfadada.",
+    "Estoy triste,",
+    "que es peor."
+   ],
+   "hook": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "**Perdóname**. Fue culpa mía.",
+   "ko": "용서해 줘. 내 잘못이었어.",
+   "emotion": "sad",
+   "chunks": [
+    "Perdóname.",
+    "Fue culpa mía."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Sabes por qué estoy triste, por lo menos?",
+   "ko": "내가 왜 슬픈지는 알아, 적어도?",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Sabes por qué estoy triste,",
+    "por lo menos?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Porque no contesté a tus mensajes.",
+   "ko": "네 메시지에 답을 안 해서.",
+   "emotion": "flustered",
+   "chunks": [
+    "Porque no contesté a tus mensajes."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "No. Porque ni siquiera me avisaste.",
+   "ko": "아니. 미리 말조차 안 해서야.",
+   "emotion": "sad",
+   "chunks": [
+    "No.",
+    "Porque ni siquiera me avisaste."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "**Tienes razón**. Tenía que avisarte.",
+   "ko": "네 말이 맞아. 미리 말했어야 했어.",
+   "emotion": "sad",
+   "chunks": [
+    "Tienes razón.",
+    "Tenía que avisarte."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Yo te esperé una hora, como una tonta.",
+   "ko": "난 바보처럼 한 시간을 기다렸어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Yo te esperé una hora,",
+    "como una tonta."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Lo sé. No va a pasar otra vez, te lo aseguro.",
+   "ko": "알아. 다시는 안 그럴게, 장담해.",
+   "emotion": "gentle",
+   "chunks": [
+    "Lo sé.",
+    "No va a pasar otra vez,",
+    "te lo aseguro."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Eso espero. ¿Y dónde estabas?",
+   "ko": "그러길 바라. 근데 어디 있었어?",
+   "emotion": "neutral",
+   "chunks": [
+    "Eso espero.",
+    "¿Y dónde estabas?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Buscando esto. **Abre** la puerta, anda.",
+   "ko": "이거 찾고 있었어. 문 좀 열어 봐.",
+   "emotion": "shy",
+   "chunks": [
+    "Buscando esto.",
+    "Abre la puerta, anda."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Flores? Qué tonto eres… **Pasa**.",
+   "ko": "꽃? 진짜 바보다… 들어와.",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Flores?",
+    "Qué tonto eres… Pasa."
+   ],
+   "tl_f": "¿Flores? Qué tonta eres… **Pasa**."
+  }
+ ],
+ "draft": "claude"
+}

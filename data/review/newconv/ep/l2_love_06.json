@@ -1,0 +1,186 @@
+{
+ "id": "l2_love_06",
+ "level": "L2",
+ "theme": "love",
+ "title": "기념일을 잊음",
+ "scene": "저녁, 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "아무 말 없는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no te sigo",
+   "def": "no entiendo qué quieres decir",
+   "ko": "무슨 말인지 모르겠어"
+  },
+  {
+   "es": "madre mía",
+   "def": "lo dices cuando algo te sorprende mucho",
+   "ko": "세상에"
+  },
+  {
+   "es": "se me ha pasado volando",
+   "def": "el tiempo ha ido muy rápido",
+   "ko": "눈 깜짝할 새였어"
+  },
+  {
+   "es": "dame una oportunidad",
+   "def": "déjame probar otra vez",
+   "ko": "기회를 줘"
+  },
+  {
+   "es": "con mis propias manos",
+   "def": "lo hago yo, sin ayuda",
+   "ko": "내 손으로 직접"
+  },
+  {
+   "es": "salimos a cenar",
+   "def": "cenamos fuera de casa",
+   "ko": "나가서 저녁 먹자"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Estás muy seria. ¿He hecho algo?",
+   "ko": "표정이 굳었네. 내가 뭐 잘못했어?",
+   "emotion": "worried",
+   "chunks": [
+    "Estás muy seria.",
+    "¿He hecho algo?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Justo eso. **No has hecho nada**.",
+   "ko": "아니. 바로 그거야. 넌 아무것도 안 했어.",
+   "emotion": "stiff",
+   "chunks": [
+    "No.",
+    "Justo eso.",
+    "No has hecho nada."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "No te sigo. ¿Qué día es hoy?",
+   "ko": "무슨 말인지 모르겠어. 오늘 무슨 날이야?",
+   "emotion": "worried",
+   "chunks": [
+    "No te sigo.",
+    "¿Qué día es hoy?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Piensa un rato. Yo espero sentada.",
+   "ko": "좀 생각해 봐. 난 앉아서 기다릴게.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Piensa un rato.",
+    "Yo espero sentada."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "No es tu cumpleaños… ¿Nuestro primer mes?",
+   "ko": "네 생일은 아니고… 우리 한 달째?",
+   "emotion": "flustered",
+   "chunks": [
+    "No es tu cumpleaños…",
+    "¿Nuestro primer mes?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Seis meses, {name}. Medio año.",
+   "ko": "여섯 달이야, {name}. 반년.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Seis meses, {name}.",
+    "Medio año."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "**Madre mía**. ¿Tanto? Se me ha pasado volando.",
+   "ko": "세상에. 그렇게 됐어? 눈 깜짝할 새였네.",
+   "emotion": "surprised",
+   "chunks": [
+    "Madre mía.",
+    "¿Tanto?",
+    "Se me ha pasado volando."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qué bonito. Pero sigo esperando.",
+   "ko": "말은 예쁘네. 근데 나 아직 기다리는 중이야.",
+   "emotion": "stiff",
+   "chunks": [
+    "Qué bonito.",
+    "Pero sigo esperando."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Dame una oportunidad. Una hora, nada más.",
+   "ko": "기회를 줘. 한 시간만.",
+   "emotion": "worried",
+   "chunks": [
+    "Dame una oportunidad.",
+    "Una hora,",
+    "nada más."
+   ],
+   "dict": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Para qué? ¿Para comprar algo corriendo?",
+   "ko": "뭐 하게? 허겁지겁 뭐 사 오게?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿Para qué?",
+    "¿Para comprar algo corriendo?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Para cocinar yo. **Con mis propias manos**.",
+   "ko": "내가 요리하려고. 내 손으로 직접.",
+   "emotion": "gentle",
+   "chunks": [
+    "Para cocinar yo.",
+    "Con mis propias manos."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Uf. Entonces mejor **salimos a cenar**.",
+   "ko": "으. 그럼 그냥 나가서 먹자.",
+   "emotion": "amused",
+   "chunks": [
+    "Uf.",
+    "Entonces mejor salimos a cenar."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

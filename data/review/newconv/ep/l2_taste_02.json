@@ -1,0 +1,178 @@
+{
+ "id": "l2_taste_02",
+ "level": "L2",
+ "theme": "taste",
+ "title": "책 추천",
+ "scene": "오후, 헌책방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "책방에서 일하는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me da lo mismo",
+   "def": "no me importa cuál",
+   "ko": "아무거나 괜찮아"
+  },
+  {
+   "es": "qué poca fe",
+   "def": "no confías nada en mí",
+   "ko": "날 그렇게 못 믿어?"
+  },
+  {
+   "es": "hazme caso",
+   "def": "haz lo que te digo",
+   "ko": "내 말 들어"
+  },
+  {
+   "es": "al final",
+   "def": "en la última parte",
+   "ko": "끝에 가서"
+  },
+  {
+   "es": "llévatelo",
+   "def": "tómalo y vete con él",
+   "ko": "가져가"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Busco un libro fácil. Para practicar.",
+   "ko": "쉬운 책을 찾고 있어. 연습하려고.",
+   "emotion": "neutral",
+   "chunks": [
+    "Busco un libro fácil.",
+    "Para practicar."
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿De qué tipo? ¿Amor, miedo, viajes?",
+   "ko": "어떤 종류? 사랑, 공포, 여행?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿De qué tipo?",
+    "¿Amor, miedo, viajes?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "**Me da lo mismo**. Con frases cortas.",
+   "ko": "아무거나. 문장이 짧은 걸로.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Me da lo mismo.",
+    "Con frases cortas."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Toma este. Es de un niño y su perro.",
+   "ko": "이거 가져가. 한 아이와 강아지 얘기야.",
+   "emotion": "gentle",
+   "chunks": [
+    "Toma este.",
+    "Es de un niño y su perro."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Para niños? ¿No hay nada para mi edad?",
+   "ko": "어린이용? 내 나이에 맞는 건 없어?",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Para niños?",
+    "¿No hay nada para mi edad?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sí. Pero no vas a entender ni la primera página.",
+   "ko": "있지. 근데 첫 장도 이해 못 할걸.",
+   "emotion": "teasing",
+   "chunks": [
+    "Sí.",
+    "Pero no vas a entender ni la primera página."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "**Qué poca fe** tienes en mí.",
+   "ko": "날 그렇게 못 믿어?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Qué poca fe tienes en mí."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Soy realista. Empieza por este, hazme caso.",
+   "ko": "난 현실적인 거야. 이것부터 시작해, 내 말 들어.",
+   "emotion": "amused",
+   "chunks": [
+    "Soy realista.",
+    "Empieza por este,",
+    "hazme caso."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Bueno. ¿Y tú lo has leído?",
+   "ko": "그래. 넌 이거 읽어 봤어?",
+   "emotion": "neutral",
+   "chunks": [
+    "Bueno.",
+    "¿Y tú lo has leído?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tres veces. **Al final** siempre lloro.",
+   "ko": "세 번. 끝에 가면 맨날 울어.",
+   "emotion": "shy",
+   "chunks": [
+    "Tres veces.",
+    "Al final siempre lloro."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿Tú? ¿Con un libro de niños?",
+   "ko": "네가? 어린이 책 보고?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tú?",
+    "¿Con un libro de niños?"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Cállate y **llévatelo**. Es un regalo.",
+   "ko": "조용히 하고 가져가. 선물이야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Cállate y llévatelo.",
+    "Es un regalo."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "l2_shop_01",
+ "level": "L2",
+ "theme": "shop",
+ "title": "호텔 방이 예약과 다름",
+ "scene": "밤, 호텔 프런트 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Recepcionista"
+ },
+ "partner_note": "침착한 호텔 직원",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "disculpe",
+   "def": "perdone (a un cliente)",
+   "ko": "죄송합니다"
+  },
+  {
+   "es": "en qué puedo ayudarle",
+   "def": "¿qué necesita?",
+   "ko": "뭘 도와드릴까요?"
+  },
+  {
+   "es": "me sirve",
+   "def": "está bien para mí",
+   "ko": "그거면 돼요"
+  },
+  {
+   "es": "sin coste",
+   "def": "no tiene que pagar más",
+   "ko": "추가 비용 없이"
+  },
+  {
+   "es": "a usted",
+   "def": "soy yo quien le da las gracias",
+   "ko": "제가 감사하죠"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, llamo de la habitación doce. Hay un problema.",
+   "ko": "여보세요, 12호실인데요. 문제가 있어요.",
+   "emotion": "polite",
+   "chunks": [
+    "Hola,",
+    "llamo de la habitación doce.",
+    "Hay un problema."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Dígame. ¿En qué puedo ayudarle?",
+   "ko": "말씀하세요. 뭘 도와드릴까요?",
+   "emotion": "polite",
+   "chunks": [
+    "Dígame.",
+    "¿En qué puedo ayudarle?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Pedí una cama grande, y aquí hay dos pequeñas.",
+   "ko": "큰 침대 하나를 부탁했는데, 여긴 작은 침대가 둘이에요.",
+   "emotion": "neutral",
+   "chunks": [
+    "Pedí una cama grande,",
+    "y aquí hay dos pequeñas."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "**Disculpe**. Ahora lo miro. Un momento.",
+   "ko": "죄송합니다. 지금 확인해 보겠습니다. 잠시만요.",
+   "emotion": "polite",
+   "chunks": [
+    "Disculpe.",
+    "Ahora lo miro.",
+    "Un momento."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Además, la ventana no se puede cerrar.",
+   "ko": "게다가 창문이 안 닫혀요.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Además,",
+    "la ventana no se puede cerrar."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Vaya. Lo siento muchísimo.",
+   "ko": "저런. 정말 죄송합니다.",
+   "emotion": "worried",
+   "chunks": [
+    "Vaya.",
+    "Lo siento muchísimo."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Puede cambiarme de habitación?",
+   "ko": "방을 바꿔 주실 수 있나요?",
+   "emotion": "polite",
+   "chunks": [
+    "¿Puede cambiarme de habitación?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Esta noche el hotel está lleno. Solo queda una.",
+   "ko": "오늘 밤은 호텔이 꽉 찼어요. 딱 하나 남았습니다.",
+   "emotion": "worried",
+   "chunks": [
+    "Esta noche el hotel está lleno.",
+    "Solo queda una."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "**Me sirve**. ¿Cuál es?",
+   "ko": "그거면 돼요. 어떤 방이죠?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Me sirve.",
+    "¿Cuál es?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "La más grande. **Sin coste**, por supuesto.",
+   "ko": "가장 큰 방입니다. 물론 추가 비용 없이요.",
+   "emotion": "gentle",
+   "chunks": [
+    "La más grande.",
+    "Sin coste,",
+    "por supuesto."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿En serio? Entonces, gracias por la ventana rota.",
+   "ko": "정말요? 그럼 고장 난 창문한테 고맙네요.",
+   "emotion": "amused",
+   "chunks": [
+    "¿En serio? Entonces,",
+    "gracias por la ventana rota."
+   ],
+   "hook": true
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "**A usted**. Enseguida le suben las llaves.",
+   "ko": "저희가 감사하죠. 바로 열쇠 올려 보내겠습니다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "A usted.",
+    "Enseguida le suben las llaves."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

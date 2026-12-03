@@ -1,0 +1,200 @@
+# l2_friends_01 | L2 | friends | 친구가 비밀을 털어놓음 | 밤, 전화 | Lucía(망설이는 친구) | casual
+1 B: Tengo que contarte un secreto. Pero prométeme una cosa. / 비밀 하나 말해 줄게. 근데 하나만 약속해. / worried
+2 A: **Soy una tumba**. Cuenta. / 나 입 무거워. 말해. / gentle
+3 B: Me han dado el trabajo en la otra ciudad. / 다른 도시에 있는 그 일자리, 나 됐어. / shy
+4 A: ¡Pero eso es una noticia increíble! / 그거 엄청난 소식이잖아! / excited
+5 B: Sí. Empiezo el mes próximo. Y me voy a vivir allí. / 응. 다음 달부터야. 거기 가서 살 거고. / sad
+6 A: Ah. O sea, que te vas. / 아. 그러니까, 떠난다는 거네. / sad
+7 B: Por eso no sabía cómo decírtelo. / 그래서 너한테 어떻게 말할지 몰랐어. / sad
+8 A: **Me alegro por ti**, de verdad. Aunque me da pena. / 진심으로 잘됐다. 서운하긴 하지만. / gentle
+9 B: Está a dos horas en tren. No es tan lejos. / 기차로 두 시간이야. 그렇게 멀진 않아. / cheerful
+10 A: Ya. Y Javi, ¿lo sabe? / 그래. 하비는 알아? / worried
+11 B: Aún no. Se va a poner a llorar. / 아직. 걔 울 거야. / amused
+12 A: Seguro. Y después **va a pedir** tu habitación. / 당연하지. 그러고는 네 방 달라고 할걸. / teasing
+표현: soy una tumba = no se lo cuento a nadie / 나 입 무거워
+표현: o sea = es decir / 그러니까
+표현: me alegro por ti = estoy feliz porque a ti te va bien / 잘됐다, 내가 다 기쁘다
+표현: me da pena = me pone triste / 서운해, 슬퍼
+표현: va a pedir = después quiere tener / 달라고 할 거야
+받아쓰기: 4,9
+녹음: 6
+# l2_friends_02 | L2 | friends | 열쇠를 잃어버린 밤 | 밤, 집 문 앞에서 전화 | Diego(자다 깬 룸메이트) | casual
+1 A: Diego, ¿estás despierto? **Es urgente**. / 디에고, 깨어 있어? 급해. / worried
+2 B: Ahora sí. ¿Qué ha pasado? / 이제 깼지. 무슨 일이야? / annoyed
+3 A: He perdido las llaves. Estoy en la puerta. / 열쇠를 잃어버렸어. 문 앞이야. / flustered
+4 B: ¿Otra vez? Es la segunda vez este mes. / 또? 이번 달에만 두 번째야. / annoyed
+5 A: Lo sé. Ábreme, por favor. Hace un frío horrible. / 알아. 문 좀 열어 줘, 제발. 엄청 추워. / sad
+6 B: No puedo. No estoy en casa. / 못 해. 나 집에 없어. / neutral
+7 A: ¿Cómo que no? ¿Dónde estás a estas horas? / 없다니? 이 시간에 어디 있는데? / surprised
+8 B: En casa de mi hermana. Vuelvo mañana por la tarde. / 누나네 집. 내일 오후에 돌아가. / neutral
+9 A: **No me hagas esto**. ¿Y ahora qué hago? / 나한테 이러지 마. 이제 어떡해? / worried
+10 B: Llama a la vecina. Tiene una copia. / 옆집 아주머니한테 전화해. 복사 열쇠 갖고 계셔. / gentle
+11 A: ¿A las dos de la mañana? Me mata. / 새벽 두 시에? 날 죽이실걸. / worried
+12 B: Tranquilo. A esta hora **ve la tele**. Siempre. / 걱정 마. 이 시간엔 텔레비전 보고 계셔. 항상. / amused / F: Tranquila. A esta hora **ve la tele**. Siempre.
+표현: es urgente = no puede esperar / 급해
+표현: cómo que no = ¿por qué dices que no? / 없다니, 아니라니?
+표현: no me hagas esto = por favor, no me dejes así / 나한테 이러지 마
+표현: a estas horas = tan tarde / 이 시간에
+표현: ve la tele = mira la televisión / 텔레비전을 봐
+받아쓰기: 3,10
+녹음: 7
+# l2_friends_03 | L2 | friends | 헤어진 친구 달래기 | 저녁, 친구 집 | Javi(막 헤어진 친구) | casual
+1 A: Javi, **abre**. Sé que estás ahí. / 하비, 문 열어. 안에 있는 거 알아. / worried
+2 B: No quiero ver a nadie. / 아무도 보고 싶지 않아. / sad
+3 A: Traigo comida. Mucha. / 음식 가져왔어. 많이. / gentle
+4 B: … Pasa. Pero no me preguntes nada. / … 들어와. 근데 아무것도 묻지 마. / sad
+5 A: No pregunto. ¿Cuánto llevas sin salir? / 안 물어. 안 나간 지 얼마나 됐어? / worried
+6 B: Tres días. Desde que me dejó. / 사흘. 걔가 날 찬 뒤로. / sad
+7 A: Lo siento mucho. ¿Quieres hablar de ella? / 진짜 안됐다. 걔 얘기 하고 싶어? / gentle
+8 B: Dijo que soy **un desastre**. Y tiene razón. / 내가 엉망진창이래. 맞는 말이지. / sad
+9 A: No eres un desastre. Eres… **a tu manera**. / 너 엉망 아니야. 넌… 네 방식대로인 거지. / flustered
+10 B: Eso es lo mismo, pero dicho con cariño. / 그게 그 말이잖아, 다정하게 말했을 뿐이지. / amused
+11 A: Mira, por lo menos **ya te ríes**. / 봐, 적어도 이제 웃네. / cheerful
+12 B: Un poco. Pásame la comida, anda. / 조금. 음식이나 줘 봐. / gentle
+표현: abre = quita la llave de la puerta, déjame entrar / 문 열어
+표현: me dejó = ya no quiere ser mi novia / 날 떠났어
+표현: un desastre = alguien que lo hace todo mal / 엉망진창
+표현: a tu manera = como eres tú, diferente / 네 방식대로
+표현: ya te ríes = ahora estás un poco más alegre / 이제 웃네
+받아쓰기: 2,7
+녹음: 10
+# l2_friends_04 | L2 | friends | 여행 계획 세우기 | 오후, 카페 | Lucía(계획 짜기 좋아하는 친구) | casual
+1 B: Mira, tengo el viaje **casi listo**. / 봐, 여행 준비 거의 다 됐어. / excited
+2 A: ¿Ya? Si lo decidimos ayer. / 벌써? 어제 정했는데. / surprised
+3 B: Primer día: ciudad. Segundo: playa. Tercero: montaña. / 첫날은 도시. 둘째 날은 바다. 셋째 날은 산. / cheerful
+4 A: ¿Y cuándo descansamos? / 그럼 언제 쉬어? / worried
+5 B: En el tren. Dos horas cada día. / 기차에서. 매일 두 시간. / neutral
+6 A: Lucía, esto no es un viaje. Es un trabajo. / 루시아, 이건 여행이 아니야. 일이지. / annoyed
+7 B: **No exageres**. ¿Qué cambiarías tú? / 과장하지 마. 넌 뭘 바꾸고 싶은데? / annoyed
+8 A: Quitar la montaña. Y dormir hasta las diez. / 산은 빼고. 열 시까지 자기. / cheerful
+9 B: ¿Hasta las diez? ¡Perdemos **media mañana**! / 열 시까지? 오전 절반이 날아가잖아! / surprised
+10 A: Es que yo voy a disfrutar, no a correr. / 난 즐기러 가는 거지, 뛰러 가는 게 아니거든. / teasing
+11 B: Vale. Quito la montaña. Pero el hotel lo elijo yo. / 알았어. 산은 뺄게. 대신 호텔은 내가 골라. / stiff
+12 A: De acuerdo. Mientras tenga cama, **me vale**. / 좋아. 침대만 있으면 난 돼. / amused
+표현: casi listo = falta muy poco para terminar / 거의 다 됐어
+표현: no exageres = no es para tanto / 과장하지 마
+표현: media mañana = la mitad de la mañana / 오전의 절반
+표현: voy a disfrutar = voy para pasarlo bien / 즐기러 가
+표현: me vale = para mí es suficiente / 난 그거면 돼
+받아쓰기: 4,6
+녹음: 9
+# l2_friends_05 | L2 | friends | 빌려준 옷이 돌아오지 않음 | 낮, 길에서 | Lucía(시치미 떼는 친구) | casual
+1 A: Oye, ¿te acuerdas de mi chaqueta negra? / 있잖아, 내 검은 재킷 기억나? / neutral
+2 B: ¿Cuál? ¿La que me dejaste para la boda? / 어떤 거? 결혼식 때 빌려준 거? / flustered
+3 A: Esa. Hace tres meses. / 그거. 석 달 전에. / stiff
+4 B: Ah, sí. **Te la iba a devolver** esta semana. / 아, 맞다. 이번 주에 돌려주려고 했어. / flustered
+5 A: Eso dijiste el mes pasado. / 지난달에도 그렇게 말했잖아. / annoyed
+6 B: Es que hay un pequeño problema. / 그게, 작은 문제가 있어. / worried
+7 A: ¿Qué problema? No me asustes. / 무슨 문제? 겁주지 마. / worried
+8 B: Se la presté a mi hermana. Y ella a una amiga. / 내 동생한테 빌려줬어. 걔는 또 친구한테. / shy
+9 A: O sea, que mi chaqueta **está de viaje**. / 그러니까, 내 재킷이 여행 중이네. / annoyed
+10 B: Un poco. Pero la consigo, te lo juro. / 조금. 근데 꼭 찾아올게, 맹세해. / worried
+11 A: Tienes hasta el viernes. **Si no**, me quedo con tu bici. / 금요일까지야. 안 그러면 네 자전거 내가 가진다. / stiff
+12 B: ¡Con la bici no! **Hecho**, el viernes. / 자전거는 안 돼! 알았어, 금요일. / surprised
+표현: te acuerdas de = ¿recuerdas…? / ~ 기억나?
+표현: te la iba a devolver = pensaba dártela otra vez / 돌려주려고 했어
+표현: está de viaje = está lejos, de un sitio a otro / 여행 중이야
+표현: si no = si no lo haces / 안 그러면
+표현: hecho = vale, de acuerdo / 알았어, 콜
+받아쓰기: 1,5
+녹음: 9
+# l2_taste_01 | L2 | taste | 노래방에 끌려감 | 밤, 노래방 | Lucía(마이크를 건네는 친구) | casual
+1 B: Te toca. **Elige** una canción. / 네 차례야. 노래 골라. / cheerful
+2 A: Ni hablar. Yo no canto en público. / 절대 안 돼. 난 사람들 앞에서 노래 안 해. / worried
+3 B: Aquí nadie canta bien. **Esa es la gracia**. / 여기 잘 부르는 사람 없어. 그게 재미지. / amused
+4 A: Tú sí. Tú tienes una voz preciosa. / 넌 잘하잖아. 넌 목소리가 정말 예뻐. / gentle
+5 B: Gracias. Pero **no cambies de tema**. / 고마워. 근데 말 돌리지 마. / teasing
+6 A: De verdad, canto fatal. Los perros lloran. / 진짜로, 나 엄청 못해. 개들이 울어. / flustered
+7 B: Mejor. Así nos reímos todos. / 더 좋지. 그래야 다 같이 웃지. / amused
+8 A: ¿Y si cantamos juntos? Solo una. / 같이 부르면 어때? 딱 한 곡만. / shy
+9 B: Vale. Pero la elijo yo. Una de amor. / 좋아. 대신 내가 골라. 사랑 노래로. / teasing
+10 A: ¿De amor? ¿Contigo? **Qué vergüenza**. / 사랑 노래? 너랑? 창피해. / flustered
+11 B: Venga, que ya empieza. ¡Mírame a mí! / 자, 벌써 시작한다. 나를 봐! / excited
+12 A: Madre mía… **¡Allá voy!** / 세상에… 에라, 간다! / shout
+표현: te toca = ahora eres tú / 네 차례야
+표현: esa es la gracia = eso es lo divertido / 그게 재미지
+표현: no cambies de tema = no hables de otra cosa / 말 돌리지 마
+표현: qué vergüenza = me pongo rojo, no quiero que me vean / 창피해
+표현: allá voy = empiezo ya / 간다!
+받아쓰기: 2,8
+녹음: 5
+# l2_taste_02 | L2 | taste | 책 추천 | 오후, 헌책방 | Marta(책방에서 일하는 친구) | casual
+1 A: Busco un libro fácil. Para practicar. / 쉬운 책을 찾고 있어. 연습하려고. / neutral
+2 B: ¿De qué tipo? ¿Amor, miedo, viajes? / 어떤 종류? 사랑, 공포, 여행? / neutral
+3 A: **Me da lo mismo**. Con frases cortas. / 아무거나. 문장이 짧은 걸로. / cheerful
+4 B: Toma este. Es de un niño y su perro. / 이거 가져가. 한 아이와 강아지 얘기야. / gentle
+5 A: ¿Para niños? ¿No hay nada para mi edad? / 어린이용? 내 나이에 맞는 건 없어? / annoyed
+6 B: Sí. Pero no vas a entender ni la primera página. / 있지. 근데 첫 장도 이해 못 할걸. / teasing
+7 A: **Qué poca fe** tienes en mí. / 날 그렇게 못 믿어? / annoyed
+8 B: Soy realista. Empieza por este, hazme caso. / 난 현실적인 거야. 이것부터 시작해, 내 말 들어. / amused
+9 A: Bueno. ¿Y tú lo has leído? / 그래. 넌 이거 읽어 봤어? / neutral
+10 B: Tres veces. **Al final** siempre lloro. / 세 번. 끝에 가면 맨날 울어. / shy
+11 A: ¿Tú? ¿Con un libro de niños? / 네가? 어린이 책 보고? / surprised
+12 B: Cállate y **llévatelo**. Es un regalo. / 조용히 하고 가져가. 선물이야. / flustered
+표현: me da lo mismo = no me importa cuál / 아무거나 괜찮아
+표현: qué poca fe = no confías nada en mí / 날 그렇게 못 믿어?
+표현: hazme caso = haz lo que te digo / 내 말 들어
+표현: al final = en la última parte / 끝에 가서
+표현: llévatelo = tómalo y vete con él / 가져가
+받아쓰기: 1,9
+녹음: 6
+# l2_work_01 | L2 | work | 면접 보러 간 날 | 아침, 회사 로비 | Recepcionista(친절한 안내 직원) | polite
+1 A: Buenos días. Tengo una entrevista a las diez. / 안녕하세요. 열 시에 면접이 있는데요. / polite
+2 B: Buenos días. ¿Me dice su nombre, por favor? / 안녕하세요. 성함 말씀해 주시겠어요? / polite
+3 A: {name}. Vengo para el puesto de ayudante. / {name}입니다. 보조 자리 때문에 왔어요. / polite
+4 B: Aquí está. Llega usted media hora antes. / 여기 있네요. 30분 일찍 오셨어요. / cheerful
+5 A: Sí. **Por si acaso**. Estoy un poco nervioso. / 네. 혹시 몰라서요. 조금 긴장돼서요. / shy / F: Sí. **Por si acaso**. Estoy un poco nerviosa.
+6 B: Es normal. Siéntese ahí, **si quiere**. / 당연하죠. 원하시면 저기 앉으세요. / gentle
+7 A: Gracias. ¿Puedo preguntarle algo? / 감사합니다. 뭐 하나 여쭤봐도 될까요? / polite
+8 B: Claro. Dígame. / 그럼요. 말씀하세요. / cheerful
+9 A: La directora… ¿es muy dura? / 이사님이… 많이 엄하신가요? / worried
+10 B: Depende. Con la gente que llega tarde, sí. / 경우에 따라서요. 늦는 사람한테는 그래요. / amused
+11 A: **Menos mal**. Entonces voy bien. / 다행이네요. 그럼 전 잘하고 있네요. / cheerful
+12 B: Muy bien. Por cierto, la directora **soy yo**. / 아주 잘하고 계세요. 참, 이사가 저예요. / teasing
+표현: por si acaso = porque nunca se sabe / 혹시 몰라서
+표현: si quiere = si usted lo desea / 원하시면
+표현: dígame = le escucho / 말씀하세요
+표현: menos mal = qué suerte / 다행이다
+표현: por cierto = ahora que lo pienso / 참, 그런데
+받아쓰기: 1,7
+녹음: 12
+# l2_work_02 | L2 | work | 영어 수업 대신 맡기 | 낮, 학교 복도 | Diego(급하게 부탁하는 동료 선생) | casual
+1 B: {name}, **necesito un favor** muy grande. / {name}, 엄청 큰 부탁이 있어. / worried
+2 A: Miedo me das. ¿Qué favor? / 겁난다. 무슨 부탁? / worried
+3 B: ¿Puedes dar mi clase de inglés esta tarde? / 오늘 오후에 내 영어 수업 좀 해 줄 수 있어? / shy
+4 A: ¿Yo? ¿A los niños? No sé enseñar. / 내가? 애들한테? 나 가르칠 줄 몰라. / surprised
+5 B: Es muy fácil. Cantan una canción y juegan. / 엄청 쉬워. 노래 하나 부르고 놀면 돼. / cheerful
+6 A: ¿Y por qué no puedes tú? / 넌 왜 못 하는데? / neutral
+7 B: Tengo que acompañar a mi madre al hospital. / 엄마 모시고 병원에 가야 해. / sad
+8 A: Ah, entonces **cuenta conmigo**. ¿Está bien tu madre? / 아, 그럼 나만 믿어. 어머니는 괜찮으셔? / gentle
+9 B: Sí, es una prueba normal. Gracias, de verdad. / 응, 그냥 일반 검사야. 정말 고마워. / gentle
+10 A: ¿Cuántos niños son? / 애들이 몇 명이야? / neutral
+11 B: Veinte. Pero uno **vale por diez**. Se llama Hugo. / 스무 명. 근데 한 명이 열 명 몫을 해. 이름은 우고야. / amused
+12 A: Ya me estoy arrepintiendo. / 벌써 후회되기 시작했어. / worried
+표현: necesito un favor = quiero pedirte ayuda / 부탁이 있어
+표현: no sé enseñar = no soy capaz de dar clase / 가르칠 줄 몰라
+표현: cuenta conmigo = yo te ayudo, seguro / 나만 믿어
+표현: vale por diez = él solo es como diez / 열 명 몫을 해
+표현: ya me estoy arrepintiendo = empiezo a pensar que fue mala idea / 벌써 후회돼
+받아쓰기: 6,10
+녹음: 11
+# l2_shop_01 | L2 | shop | 호텔 방이 예약과 다름 | 밤, 호텔 프런트 전화 | Recepcionista(침착한 호텔 직원) | polite
+1 A: Hola, llamo de la habitación doce. Hay un problema. / 여보세요, 12호실인데요. 문제가 있어요. / polite
+2 B: Dígame. ¿En qué puedo ayudarle? / 말씀하세요. 뭘 도와드릴까요? / polite
+3 A: Pedí una cama grande, y aquí hay dos pequeñas. / 큰 침대 하나를 부탁했는데, 여긴 작은 침대가 둘이에요. / neutral
+4 B: **Disculpe**. Ahora lo miro. Un momento. / 죄송합니다. 지금 확인해 보겠습니다. 잠시만요. / polite
+5 A: Además, la ventana no se puede cerrar. / 게다가 창문이 안 닫혀요. / annoyed
+6 B: Vaya. Lo siento muchísimo. / 저런. 정말 죄송합니다. / worried
+7 A: ¿Puede cambiarme de habitación? / 방을 바꿔 주실 수 있나요? / polite
+8 B: Esta noche el hotel está lleno. Solo queda una. / 오늘 밤은 호텔이 꽉 찼어요. 딱 하나 남았습니다. / worried
+9 A: **Me sirve**. ¿Cuál es? / 그거면 돼요. 어떤 방이죠? / cheerful
+10 B: La más grande. **Sin coste**, por supuesto. / 가장 큰 방입니다. 물론 추가 비용 없이요. / gentle
+11 A: ¿En serio? Entonces, gracias por la ventana rota. / 정말요? 그럼 고장 난 창문한테 고맙네요. / amused
+12 B: **A usted**. Enseguida le suben las llaves. / 저희가 감사하죠. 바로 열쇠 올려 보내겠습니다. / cheerful
+표현: disculpe = perdone (a un cliente) / 죄송합니다
+표현: en qué puedo ayudarle = ¿qué necesita? / 뭘 도와드릴까요?
+표현: me sirve = está bien para mí / 그거면 돼요
+표현: sin coste = no tiene que pagar más / 추가 비용 없이
+표현: a usted = soy yo quien le da las gracias / 제가 감사하죠
+받아쓰기: 5,7
+녹음: 11

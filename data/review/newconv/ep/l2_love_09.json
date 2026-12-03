@@ -1,0 +1,176 @@
+{
+ "id": "l2_love_09",
+ "level": "L2",
+ "theme": "love",
+ "title": "같이 살자는 말",
+ "scene": "아침, 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "커피를 내리는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "al contrario",
+   "def": "no, es justo lo otro",
+   "ko": "그 반대야"
+  },
+  {
+   "es": "miedo me das",
+   "def": "lo que vas a decir me asusta",
+   "ko": "너 무섭다"
+  },
+  {
+   "es": "del todo",
+   "def": "para siempre, completamente",
+   "ko": "아예, 완전히"
+  },
+  {
+   "es": "olvídalo",
+   "def": "no pienses más en eso",
+   "ko": "잊어버려"
+  },
+  {
+   "es": "lo que sea",
+   "def": "cualquier cosa",
+   "ko": "뭐든지"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Oye, ¿cuántas noches duermes aquí a la semana?",
+   "ko": "있잖아, 일주일에 여기서 며칠 자?",
+   "emotion": "neutral",
+   "chunks": [
+    "Oye,",
+    "¿cuántas noches duermes aquí a la semana?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No sé. Cuatro o cinco. ¿Molesto?",
+   "ko": "몰라. 네다섯 번. 나 방해돼?",
+   "emotion": "worried",
+   "chunks": [
+    "No sé.",
+    "Cuatro o cinco.",
+    "¿Molesto?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "**Al contrario**. Estaba pensando una cosa.",
+   "ko": "그 반대야. 생각한 게 하나 있어.",
+   "emotion": "shy",
+   "chunks": [
+    "Al contrario.",
+    "Estaba pensando una cosa."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Miedo me das cuando piensas.",
+   "ko": "네가 생각하면 난 겁나.",
+   "emotion": "teasing",
+   "chunks": [
+    "Miedo me das cuando piensas."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tienes aquí tu ropa, tus libros, hasta tu taza.",
+   "ko": "여기 네 옷도 있고, 책도 있고, 컵까지 있잖아.",
+   "emotion": "gentle",
+   "chunks": [
+    "Tienes aquí tu ropa,",
+    "tus libros,",
+    "hasta tu taza."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Es que tu casa está más cerca de mi trabajo.",
+   "ko": "그게, 너희 집이 내 직장에서 더 가까워서.",
+   "emotion": "flustered",
+   "chunks": [
+    "Es que tu casa está más cerca de mi trabajo."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ya. ¿Y si te quedas **del todo**?",
+   "ko": "그래. 아예 여기 있으면 어때?",
+   "emotion": "shy",
+   "chunks": [
+    "Ya.",
+    "¿Y si te quedas del todo?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Me estás pidiendo que vivamos juntos?",
+   "ko": "지금 같이 살자고 하는 거야?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Me estás pidiendo que vivamos juntos?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sí. Pero si es demasiado pronto, **olvídalo**.",
+   "ko": "응. 근데 너무 이르면 잊어버려.",
+   "emotion": "flustered",
+   "chunks": [
+    "Sí.",
+    "Pero si es demasiado pronto, olvídalo."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "No es pronto. Pero tengo una condición.",
+   "ko": "이르지 않아. 근데 조건이 하나 있어.",
+   "emotion": "stiff",
+   "chunks": [
+    "No es pronto.",
+    "Pero tengo una condición."
+   ],
+   "dict": true
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Dime. **Lo que sea**.",
+   "ko": "말해. 뭐든지.",
+   "emotion": "worried",
+   "chunks": [
+    "Dime.",
+    "Lo que sea."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "La llave del baño es mía por las mañanas.",
+   "ko": "아침엔 욕실은 내 거야.",
+   "emotion": "amused",
+   "chunks": [
+    "La llave del baño es mía por las mañanas."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

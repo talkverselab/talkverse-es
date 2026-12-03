@@ -1,0 +1,181 @@
+{
+ "id": "l2_friends_02",
+ "level": "L2",
+ "theme": "friends",
+ "title": "열쇠를 잃어버린 밤",
+ "scene": "밤, 집 문 앞에서 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "자다 깬 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "es urgente",
+   "def": "no puede esperar",
+   "ko": "급해"
+  },
+  {
+   "es": "cómo que no",
+   "def": "¿por qué dices que no?",
+   "ko": "없다니, 아니라니?"
+  },
+  {
+   "es": "no me hagas esto",
+   "def": "por favor, no me dejes así",
+   "ko": "나한테 이러지 마"
+  },
+  {
+   "es": "a estas horas",
+   "def": "tan tarde",
+   "ko": "이 시간에"
+  },
+  {
+   "es": "ve la tele",
+   "def": "mira la televisión",
+   "ko": "텔레비전을 봐"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Diego, ¿estás despierto? **Es urgente**.",
+   "ko": "디에고, 깨어 있어? 급해.",
+   "emotion": "worried",
+   "chunks": [
+    "Diego,",
+    "¿estás despierto?",
+    "Es urgente."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ahora sí. ¿Qué ha pasado?",
+   "ko": "이제 깼지. 무슨 일이야?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Ahora sí.",
+    "¿Qué ha pasado?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "He perdido las llaves. Estoy en la puerta.",
+   "ko": "열쇠를 잃어버렸어. 문 앞이야.",
+   "emotion": "flustered",
+   "chunks": [
+    "He perdido las llaves.",
+    "Estoy en la puerta."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Otra vez? Es la segunda vez este mes.",
+   "ko": "또? 이번 달에만 두 번째야.",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Otra vez?",
+    "Es la segunda vez este mes."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Lo sé. Ábreme, por favor. Hace un frío horrible.",
+   "ko": "알아. 문 좀 열어 줘, 제발. 엄청 추워.",
+   "emotion": "sad",
+   "chunks": [
+    "Lo sé. Ábreme,",
+    "por favor.",
+    "Hace un frío horrible."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "No puedo. No estoy en casa.",
+   "ko": "못 해. 나 집에 없어.",
+   "emotion": "neutral",
+   "chunks": [
+    "No puedo.",
+    "No estoy en casa."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿Cómo que no? ¿Dónde estás a estas horas?",
+   "ko": "없다니? 이 시간에 어디 있는데?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Cómo que no?",
+    "¿Dónde estás a estas horas?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "En casa de mi hermana. Vuelvo mañana por la tarde.",
+   "ko": "누나네 집. 내일 오후에 돌아가.",
+   "emotion": "neutral",
+   "chunks": [
+    "En casa de mi hermana.",
+    "Vuelvo mañana por la tarde."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "**No me hagas esto**. ¿Y ahora qué hago?",
+   "ko": "나한테 이러지 마. 이제 어떡해?",
+   "emotion": "worried",
+   "chunks": [
+    "No me hagas esto.",
+    "¿Y ahora qué hago?"
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Llama a la vecina. Tiene una copia.",
+   "ko": "옆집 아주머니한테 전화해. 복사 열쇠 갖고 계셔.",
+   "emotion": "gentle",
+   "chunks": [
+    "Llama a la vecina.",
+    "Tiene una copia."
+   ],
+   "dict": true
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿A las dos de la mañana? Me mata.",
+   "ko": "새벽 두 시에? 날 죽이실걸.",
+   "emotion": "worried",
+   "chunks": [
+    "¿A las dos de la mañana?",
+    "Me mata."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Tranquilo. A esta hora **ve la tele**. Siempre.",
+   "ko": "걱정 마. 이 시간엔 텔레비전 보고 계셔. 항상.",
+   "emotion": "amused",
+   "chunks": [
+    "Tranquilo.",
+    "A esta hora ve la tele. Siempre."
+   ],
+   "tl_f": "Tranquila. A esta hora **ve la tele**. Siempre."
+  }
+ ],
+ "draft": "claude"
+}

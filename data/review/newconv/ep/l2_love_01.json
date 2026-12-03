@@ -1,0 +1,179 @@
+{
+ "id": "l2_love_01",
+ "level": "L2",
+ "theme": "love",
+ "title": "첫 데이트 장소 정하기",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "헌책방에서 일하는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "no tengo ni idea",
+   "def": "no sé nada de eso",
+   "ko": "전혀 모르겠어"
+  },
+  {
+   "es": "por supuesto",
+   "def": "claro que sí",
+   "ko": "당연하지"
+  },
+  {
+   "es": "te lo prometo",
+   "def": "seguro que lo voy a hacer",
+   "ko": "약속할게"
+  },
+  {
+   "es": "te invito a cenar",
+   "def": "pago yo la cena",
+   "ko": "저녁 살게"
+  },
+  {
+   "es": "trato hecho",
+   "def": "estamos de acuerdo",
+   "ko": "콜, 그러기로 해"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Entonces, ¿quedamos el sábado?",
+   "ko": "그럼 토요일에 만나는 거지?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Entonces,",
+    "¿quedamos el sábado?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Sí. Pero **no tengo ni idea** de dónde ir.",
+   "ko": "응. 근데 어디 갈지 전혀 모르겠어.",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí.",
+    "Pero no tengo ni idea de dónde ir."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Prefieres cenar o dar un paseo?",
+   "ko": "저녁 먹을래, 아니면 좀 걸을래?",
+   "emotion": "gentle",
+   "chunks": [
+    "¿Prefieres cenar o dar un paseo?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Las dos cosas. Primero el paseo, **por supuesto**.",
+   "ko": "둘 다. 당연히 산책 먼저.",
+   "emotion": "amused",
+   "chunks": [
+    "Las dos cosas.",
+    "Primero el paseo,",
+    "por supuesto."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. Conozco un sitio precioso cerca del río.",
+   "ko": "좋아. 강 근처에 진짜 예쁜 곳 알아.",
+   "emotion": "excited",
+   "chunks": [
+    "Vale.",
+    "Conozco un sitio precioso cerca del río."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Está muy lejos? No quiero andar durante horas.",
+   "ko": "많이 멀어? 몇 시간씩 걷고 싶진 않아.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Está muy lejos?",
+    "No quiero andar durante horas."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué va. Quince minutos a pie.",
+   "ko": "아니야. 걸어서 15분.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Qué va.",
+    "Quince minutos a pie."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Eso dices siempre, y después tardamos una hora.",
+   "ko": "맨날 그렇게 말하고 한 시간 걸리잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "Eso dices siempre,",
+    "y después tardamos una hora."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Esta vez **te lo prometo**. Y después te invito a cenar.",
+   "ko": "이번엔 약속할게. 끝나고 저녁은 내가 살게.",
+   "emotion": "gentle",
+   "chunks": [
+    "Esta vez te lo prometo.",
+    "Y después te invito a cenar."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Tú invitas? Entonces decido yo el sitio.",
+   "ko": "네가 사? 그럼 식당은 내가 정한다.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Tú invitas?",
+    "Entonces decido yo el sitio."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "**Trato hecho**. Pero nada demasiado caro, ¿eh?",
+   "ko": "콜. 근데 너무 비싼 데는 안 돼?",
+   "emotion": "worried",
+   "chunks": [
+    "Trato hecho.",
+    "Pero nada demasiado caro,",
+    "¿eh?"
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Demasiado tarde. Ya tengo mesa.",
+   "ko": "너무 늦었어. 벌써 예약했어.",
+   "emotion": "teasing",
+   "chunks": [
+    "Demasiado tarde.",
+    "Ya tengo mesa."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

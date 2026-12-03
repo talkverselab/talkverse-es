@@ -1,0 +1,177 @@
+{
+ "id": "l2_love_10",
+ "level": "L2",
+ "theme": "love",
+ "title": "부모님께 소개하는 날",
+ "scene": "낮, 부모님 집 문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "partner_note": "문 앞에서 당부하는 상대",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "sin parar",
+   "def": "todo el tiempo",
+   "ko": "쉬지 않고"
+  },
+  {
+   "es": "ni se te ocurra",
+   "def": "no lo hagas de ninguna manera",
+   "ko": "꿈도 꾸지 마"
+  },
+  {
+   "es": "entendido",
+   "def": "vale, lo he entendido",
+   "ko": "알았어"
+  },
+  {
+   "es": "una cosa más",
+   "def": "hay otra cosa",
+   "ko": "하나 더"
+  },
+  {
+   "es": "si me dan miedo",
+   "def": "(para protestar) ¡pero tengo miedo de…!",
+   "ko": "~ 무서워하는데!"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Estás listo? Mi padre es un poco serio.",
+   "ko": "준비됐어? 우리 아빠 좀 무뚝뚝해.",
+   "emotion": "worried",
+   "chunks": [
+    "¿Estás listo?",
+    "Mi padre es un poco serio."
+   ],
+   "tl_f": "¿Estás lista? Mi padre es un poco serio."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Listo. ¿De qué hablo con él?",
+   "ko": "됐어. 아버님이랑 무슨 얘기 하지?",
+   "emotion": "worried",
+   "chunks": [
+    "Listo.",
+    "¿De qué hablo con él?"
+   ],
+   "tl_f": "Lista. ¿De qué hablo con él?"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "De fútbol, no. De su huerto, sí.",
+   "ko": "축구는 안 돼. 텃밭 얘기는 좋아.",
+   "emotion": "neutral",
+   "chunks": [
+    "De fútbol, no.",
+    "De su huerto, sí."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Vale. ¿Y con tu madre?",
+   "ko": "알았어. 어머님이랑은?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿Y con tu madre?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Mi madre te va a dar de comer **sin parar**.",
+   "ko": "엄마는 너한테 쉬지 않고 음식을 주실 거야.",
+   "emotion": "amused",
+   "chunks": [
+    "Mi madre te va a dar de comer sin parar."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Eso no es ningún problema.",
+   "ko": "그건 전혀 문제없어.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Eso no es ningún problema."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**Ni se te ocurra** decir que estás lleno.",
+   "ko": "배부르다는 말은 꿈도 꾸지 마.",
+   "emotion": "stiff",
+   "chunks": [
+    "Ni se te ocurra decir que estás lleno."
+   ],
+   "tl_f": "**Ni se te ocurra** decir que estás llena.",
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Entendido. Como todo y sonrío.",
+   "ko": "알았어. 다 먹고 웃을게.",
+   "emotion": "amused",
+   "chunks": [
+    "Entendido.",
+    "Como todo y sonrío."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Y una cosa más. No les digas cómo nos conocimos.",
+   "ko": "그리고 하나 더. 우리가 어떻게 만났는지 말하지 마.",
+   "emotion": "flustered",
+   "chunks": [
+    "Y una cosa más.",
+    "No les digas cómo nos conocimos."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Por qué? Fue en tu tienda.",
+   "ko": "왜? 너희 가게에서였잖아.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Por qué?",
+    "Fue en tu tienda."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Porque les conté que me salvaste de un perro.",
+   "ko": "네가 개한테서 날 구해 줬다고 말했거든.",
+   "emotion": "flustered",
+   "chunks": [
+    "Porque les conté que me salvaste de un perro."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Yo? **¡Si me dan miedo** los perros!",
+   "ko": "내가? 나 개 무서워하는데!",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Yo?",
+    "¡Si me dan miedo los perros!"
+   ]
+  }
+ ],
+ "draft": "claude"
+}
