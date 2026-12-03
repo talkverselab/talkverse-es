@@ -105,10 +105,13 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
-    try {
-      final f = await _contentFile(code);
-      if (f.existsSync()) texts.add(await f.readAsString());
-    } catch (_) {}
+    // 고른 언어의 뜻풀이가 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다
+    for (final c in {'en', code}) {
+      try {
+        final f = await _contentFile(c);
+        if (f.existsSync()) texts.insert(c == code ? texts.length : 0, await f.readAsString());
+      } catch (_) {}
+    }
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -132,7 +135,10 @@ class UiLang {
     }
     _s = s;
     _t = t;
-    if (fetch) _fetchContent(code).ignore();
+    if (fetch) {
+      _fetchContent(code).ignore();
+      if (code != 'en') _fetchContent('en').ignore();
+    }
   }
 
   /// 학습 자료 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 고른 언어 것만, 서버 자리
@@ -154,7 +160,7 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load0(fetch: false);
+      if (c == code || (c == 'en' && code != 'ko')) await _load0(fetch: false);
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 

@@ -94,6 +94,7 @@ class ProfileScreen extends StatelessWidget {
                 onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const UiLangSelectScreen()))),
           ]),
           const SizedBox(height: 8),
+          if (UiLang.code == 'ko') // 번역 언어에서는 한글 독음을 숨긴다
           ValueListenableBuilder<bool>(
             valueListenable: KoReadingPrefs.show,
             builder: (context, on, _) => _SettingsGroup(items: [
