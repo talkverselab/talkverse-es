@@ -19,15 +19,16 @@ def ask(ep):
     rq = urllib.request.Request(URL, json.dumps(body).encode(), {'Content-Type': 'application/json'})
     txt = json.load(urllib.request.urlopen(rq, timeout=1800))['message']['content']
     return json.loads(re.search(r'\[.*\]', txt, re.S).group(0))
-todo = [f for f in sorted(glob.glob('data/review/newconv/ep/*.json')) if not os.path.exists(f.replace('/ep/', '/para_raw/'))]
-print(len(todo), '편 남음', flush=True)
-for f in todo:
-    ep = json.load(open(f, encoding='utf-8'))
-    for k in range(3):
-        t0 = time.time()
-        try:
-            v = ask(ep); assert len(v) == len(ep['turns'])
-            json.dump(v, open(f.replace('/ep/', '/para_raw/'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-            print(ep['id'], 'OK', round(time.time() - t0), '초', flush=True); break
-        except Exception as e:
-            print(ep['id'], '실패', k + 1, repr(e)[:120], flush=True); time.sleep(300)
+def left(): return [f for f in sorted(glob.glob('data/review/newconv/ep/*.json')) if not os.path.exists(f.replace('/ep/', '/para_raw/'))]
+fail = {}
+while True:                       # 한 편 끝날 때마다 다시 훑는다(도는 동안 새로 쓴 편도 받게)
+    todo = [f for f in left() if fail.get(f, 0) < 3]
+    if not todo: break
+    f = todo[0]; ep = json.load(open(f, encoding='utf-8')); t0 = time.time()
+    try:
+        v = ask(ep); assert len(v) == len(ep['turns'])
+        json.dump(v, open(f.replace('/ep/', '/para_raw/'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(ep['id'], 'OK', round(time.time() - t0), '초', '남은', len(todo) - 1, flush=True)
+    except Exception as e:
+        fail[f] = fail.get(f, 0) + 1; print(ep['id'], '실패', fail[f], repr(e)[:120], flush=True); time.sleep(300)
+print('끝', flush=True)

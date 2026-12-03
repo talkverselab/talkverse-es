@@ -1,0 +1,150 @@
+{
+ "id": "l1_taste_07",
+ "level": "L1",
+ "theme": "taste",
+ "title": "뭐든 좋다는 친구",
+ "scene": "저녁, 길에서",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "partner_note": "배고픈 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me muero de hambre",
+   "def": "tengo muchísima hambre",
+   "ko": "배고파 죽겠어"
+  },
+  {
+   "es": "donde tú quieras",
+   "def": "en el sitio que tú digas",
+   "ko": "네가 원하는 데서"
+  },
+  {
+   "es": "solo hay",
+   "def": "no hay más que",
+   "ko": "~밖에 없어"
+  },
+  {
+   "es": "pues ese",
+   "def": "entonces vamos a ese",
+   "ko": "그럼 거기로"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "¿Dónde comemos? ¿Tienes alguna idea?",
+   "ko": "어디서 먹을까? 좋은 생각 있어?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Dónde comemos?",
+    "¿Tienes alguna idea?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Donde tú quieras. **Me muero de hambre**.",
+   "ko": "네가 가고 싶은 데. 배고파 죽겠어.",
+   "emotion": "sad",
+   "chunks": [
+    "Donde tú quieras.",
+    "Me muero de hambre."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Entramos aquí? Parece bueno.",
+   "ko": "여기 들어갈까? 괜찮아 보이는데.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Entramos aquí?",
+    "Parece bueno."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "No, ahí no. Ahí comí mal una vez.",
+   "ko": "아니, 거긴 말고. 거기서 한 번 별로였어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "No,",
+    "ahí no.",
+    "Ahí comí mal una vez."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vale. ¿Y ese otro?",
+   "ko": "알았어. 그럼 저 집은?",
+   "emotion": "neutral",
+   "chunks": [
+    "Vale.",
+    "¿Y ese otro?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Tampoco. Te ponen muy poco.",
+   "ko": "거기도 말고. 양이 너무 적어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Tampoco.",
+    "Te ponen muy poco."
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¿No decías \"donde tú quieras\"?",
+   "ko": "\"네가 가고 싶은 데\"라며?",
+   "emotion": "teasing",
+   "chunks": [
+    "¿No decías \"donde tú quieras\"?"
+   ],
+   "hook": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Sí… pero en esta parte de la calle.",
+   "ko": "응. 네가 가고 싶은 데… 길 이쪽에서.",
+   "emotion": "amused",
+   "chunks": [
+    "Sí…",
+    "pero en esta parte de la calle."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "En esta parte **solo hay** uno.",
+   "ko": "이쪽엔 딱 한 군데뿐인데.",
+   "emotion": "amused",
+   "chunks": [
+    "En esta parte solo hay uno."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "**Pues ese**. Qué bien eliges.",
+   "ko": "그럼 거기. 넌 참 잘 골라.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Pues ese.",
+    "Qué bien eliges."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

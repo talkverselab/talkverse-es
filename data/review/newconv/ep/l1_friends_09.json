@@ -1,0 +1,152 @@
+{
+ "id": "l1_friends_09",
+ "level": "L1",
+ "theme": "friends",
+ "title": "문 앞에 두고 온 것",
+ "scene": "낮, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "막 집을 나선 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "sigues en casa",
+   "def": "todavía estás en casa",
+   "ko": "아직 집이야?"
+  },
+  {
+   "es": "es verdad",
+   "def": "tienes razón",
+   "ko": "맞다"
+  },
+  {
+   "es": "tampoco",
+   "def": "aquí también no",
+   "ko": "거기도 아니야"
+  },
+  {
+   "es": "vuelve a casa",
+   "def": "ven otra vez a casa",
+   "ko": "집으로 돌아와"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿sigues en casa?",
+   "ko": "{name}, 아직 집이야?",
+   "emotion": "worried",
+   "chunks": [
+    "{name},",
+    "¿sigues en casa?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Sí. Salgo luego. ¿Por qué?",
+   "ko": "응. 좀 있다 나가. 왜?",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí.",
+    "Salgo luego.",
+    "¿Por qué?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mira sobre la mesa. ¿Está mi móvil?",
+   "ko": "탁자 위 좀 봐. 내 핸드폰 있어?",
+   "emotion": "worried",
+   "chunks": [
+    "Mira sobre la mesa.",
+    "¿Está mi móvil?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diego. Me llamas con tu móvil.",
+   "ko": "디에고. 너 지금 네 핸드폰으로 전화하고 있어.",
+   "emotion": "amused",
+   "chunks": [
+    "Diego.",
+    "Me llamas con tu móvil."
+   ],
+   "hook": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Ah… **Es verdad**. Entonces, las llaves.",
+   "ko": "아… 맞다. 그럼 열쇠.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ah…",
+    "Es verdad. Entonces,",
+    "las llaves."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "A ver… No. Aquí no hay nada.",
+   "ko": "어디 보자… 아니. 여긴 아무것도 없어.",
+   "emotion": "neutral",
+   "chunks": [
+    "A ver… No.",
+    "Aquí no hay nada."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y en la entrada? ¿Entre los zapatos?",
+   "ko": "현관은? 신발 사이는?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Y en la entrada?",
+    "¿Entre los zapatos?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tampoco. ¿Dónde las pones siempre?",
+   "ko": "거기도 없어. 맨날 어디에 두는데?",
+   "emotion": "annoyed",
+   "chunks": [
+    "Tampoco.",
+    "¿Dónde las pones siempre?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "En la mano. Las tengo en la mano.",
+   "ko": "손에. 나 지금 손에 들고 있어.",
+   "emotion": "shy",
+   "chunks": [
+    "En la mano.",
+    "Las tengo en la mano."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "**Vuelve a casa** y duerme, anda.",
+   "ko": "집에 돌아와서 잠이나 자, 좀.",
+   "emotion": "teasing",
+   "chunks": [
+    "Vuelve a casa y duerme, anda."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

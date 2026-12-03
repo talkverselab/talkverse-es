@@ -1,0 +1,102 @@
+# l1_meet_08 | L1 | meet | 이름을 잘못 들은 이웃 | 아침, 건물 현관 | Don Luis(아래층 할아버지) | polite
+1 B: Buenos días. Usted es el nuevo, ¿no? / 좋은 아침이오. 새로 온 분이죠? / cheerful / F: Buenos días. Usted es la nueva, ¿no?
+2 A: Sí, señor. Vivo en el segundo. / 네, 어르신. 2층에 살아요. / polite
+3 B: Yo soy don Luis. ¿Y su nombre? / 난 루이스요. 이름이 뭐요? / neutral
+4 A: {name}. **Mucho gusto**, don Luis. / {name}입니다. 반갑습니다, 루이스 어르신. / polite
+5 B: ¿Cómo? No oigo bien. ¿Elena? / 뭐요? 내가 귀가 좀 어두워서. 엘레나? / worried
+6 A: No, no. {name}. / 아뇨, 아뇨. {name}요. / amused
+7 B: Ah, Elena. Bonito nombre. / 아, 엘레나. 예쁜 이름이네. / cheerful
+8 A: Bueno… **no importa**. Como usted quiera. / 음… 상관없어요. 편하신 대로요. / amused
+9 B: Mi mujer va a estar encantada, Elena. / 우리 집사람이 아주 좋아하겠어, 엘레나. / cheerful
+10 A: Entonces **ya tengo** dos nombres. / 그럼 저 이제 이름이 두 개네요. / amused
+표현: mucho gusto = lo dices cuando conoces a alguien / 반갑습니다
+표현: no importa = da igual, no pasa nada / 상관없어요
+표현: como usted quiera = lo que usted diga está bien / 편하신 대로요
+표현: ya tengo = desde ahora tengo / 이제 ~가 있네요
+받아쓰기: 3,8
+녹음: 5
+# l1_friends_08 | L1 | friends | 가족 사진 보여 주기 | 저녁, 집 소파 | Lucía(사진을 넘겨 보는 친구) | casual
+1 B: ¿Quién es este hombre? / 이 남자는 누구야? / neutral
+2 A: Mi padre. Y esa mujer es mi madre. / 우리 아빠. 그 여자는 우리 엄마고. / cheerful
+3 B: **Te pareces** mucho a tu padre. / 너 아빠 많이 닮았다. / cheerful
+4 A: Todo el mundo lo dice. / 다들 그렇게 말해. / amused
+5 B: ¿Y la niña? ¿Es tu hermana? / 이 여자애는? 네 여동생이야? / neutral
+6 A: No. Es la hija de mi tío. / 아니. 우리 삼촌 딸이야. / neutral
+7 B: Qué familia más grande. / 가족이 엄청 많네. / surprised
+8 A: Sí. Y cada uno habla más que otro. / 응. 다들 서로 질세라 말이 많아. / amused
+9 B: **Ahora entiendo** de dónde vienes. / 네가 어디서 나왔는지 이제 알겠다. / teasing
+10 A: Oye. Yo soy **el único** tranquilo. / 야. 조용한 건 나 하나뿐이야. / annoyed / F: Oye. Yo soy **la única** tranquila.
+표현: te pareces = eres casi igual que / 닮았어
+표현: todo el mundo = todas las personas / 다들, 모두
+표현: ahora entiendo = ya lo sé / 이제 알겠다
+표현: el único = solo yo, nadie más / 유일한 사람
+받아쓰기: 3,7
+녹음: 8
+# l1_friends_09 | L1 | friends | 문 앞에 두고 온 것 | 낮, 전화 | Diego(막 집을 나선 룸메이트) | casual
+1 B: {name}, ¿sigues en casa? / {name}, 아직 집이야? / worried
+2 A: Sí. Salgo luego. ¿Por qué? / 응. 좀 있다 나가. 왜? / neutral
+3 B: Mira sobre la mesa. ¿Está mi móvil? / 탁자 위 좀 봐. 내 핸드폰 있어? / worried
+4 A: Diego. Me llamas con tu móvil. / 디에고. 너 지금 네 핸드폰으로 전화하고 있어. / amused
+5 B: Ah… **Es verdad**. Entonces, las llaves. / 아… 맞다. 그럼 열쇠. / flustered
+6 A: A ver… No. Aquí no hay nada. / 어디 보자… 아니. 여긴 아무것도 없어. / neutral
+7 B: ¿Y en la entrada? ¿Entre los zapatos? / 현관은? 신발 사이는? / worried
+8 A: Tampoco. ¿Dónde las pones siempre? / 거기도 없어. 맨날 어디에 두는데? / annoyed
+9 B: En la mano. Las tengo en la mano. / 손에. 나 지금 손에 들고 있어. / shy
+10 A: **Vuelve a casa** y duerme, anda. / 집에 돌아와서 잠이나 자, 좀. / teasing
+표현: sigues en casa = todavía estás en casa / 아직 집이야?
+표현: es verdad = tienes razón / 맞다
+표현: tampoco = aquí también no / 거기도 아니야
+표현: vuelve a casa = ven otra vez a casa / 집으로 돌아와
+받아쓰기: 2,8
+녹음: 4
+# l1_taste_07 | L1 | taste | 뭐든 좋다는 친구 | 저녁, 길에서 | Javi(배고픈 친구) | casual
+1 A: ¿Dónde comemos? ¿Tienes alguna idea? / 어디서 먹을까? 좋은 생각 있어? / neutral
+2 B: Donde tú quieras. **Me muero de hambre**. / 네가 가고 싶은 데. 배고파 죽겠어. / sad
+3 A: ¿Entramos aquí? Parece bueno. / 여기 들어갈까? 괜찮아 보이는데. / cheerful
+4 B: No, ahí no. Ahí comí mal una vez. / 아니, 거긴 말고. 거기서 한 번 별로였어. / annoyed
+5 A: Vale. ¿Y ese otro? / 알았어. 그럼 저 집은? / neutral
+6 B: Tampoco. Te ponen muy poco. / 거기도 말고. 양이 너무 적어. / annoyed
+7 A: ¿No decías "donde tú quieras"? / "네가 가고 싶은 데"라며? / teasing
+8 B: Sí… pero en esta parte de la calle. / 응. 네가 가고 싶은 데… 길 이쪽에서. / amused
+9 A: En esta parte **solo hay** uno. / 이쪽엔 딱 한 군데뿐인데. / amused
+10 B: **Pues ese**. Qué bien eliges. / 그럼 거기. 넌 참 잘 골라. / cheerful
+표현: me muero de hambre = tengo muchísima hambre / 배고파 죽겠어
+표현: donde tú quieras = en el sitio que tú digas / 네가 원하는 데서
+표현: solo hay = no hay más que / ~밖에 없어
+표현: pues ese = entonces vamos a ese / 그럼 거기로
+받아쓰기: 3,6
+녹음: 7
+# l1_work_07 | L1 | work | 일 끝나고 녹초 | 밤, 집 현관 | Diego(먼저 와 있던 룸메이트) | casual
+1 B: Hola. ¿Qué tal el día? / 왔어? 오늘 어땠어? / cheerful
+2 A: **Estoy muerto**. No puedo más. / 죽겠어. 더는 못 하겠어. / sad / F: **Estoy muerta**. No puedo más.
+3 B: ¿Tanto trabajo? / 일이 그렇게 많았어? / worried
+4 A: Mucho. Y mi jefe me mata. / 많았어. 팀장이 날 죽이려 들어. / annoyed
+5 B: Quítate eso y échate un rato. / 그거 벗고 좀 누워. / gentle
+6 A: No. Si me caigo ahí, no me levanto. / 안 돼. 침대에 쓰러지면 못 일어나. / amused
+7 B: ¿Y qué? Mañana es sábado. / 그게 뭐? 내일 토요일인데. / amused
+8 A: ¿Sábado? **Dios mío**, es verdad. / 토요일? 세상에, 맞다. / surprised
+9 B: ¿Ves? El mundo no es tan malo. / 봐. 세상이 그렇게 나쁘진 않아. / cheerful
+10 A: **Hasta el lunes**, no. / 월요일까지는 그렇지. / amused
+표현: estoy muerto = estoy muy, muy cansado / 죽겠어, 녹초야
+표현: no puedo más = ya no tengo fuerzas / 더는 못 하겠어
+표현: Dios mío = lo dices cuando algo te sorprende / 세상에
+표현: hasta el lunes = solo antes del lunes / 월요일까지는
+받아쓰기: 5,7
+녹음: 6
+# l1_love_08 | L1 | love | 아빠가 받은 전화 | 저녁, 전화 | Padre(마르타의 아버지) | polite
+1 A: Hola. ¿Está Marta? / 여보세요. 마르타 있어요? / cheerful
+2 B: No. Soy su padre. ¿Quién es? / 아니요. 나는 걔 아버지요. 누구시오? / stiff
+3 A: Ah… Soy {name}. Un amigo. / 아… {name}입니다. 친구예요. / flustered / F: Ah… Soy {name}. Una amiga.
+4 B: ¿Un amigo? Marta no habla de ningún {name}. / 친구? 마르타가 {name}라는 사람 얘기는 안 하던데. / stiff / F: ¿Una amiga? Marta no habla de ninguna {name}.
+5 A: ¿No? Bueno… **somos amigos** desde hace poco. / 그래요? 음… 친구 된 지 얼마 안 돼서요. / shy / F: ¿No? Bueno… **somos amigas** desde hace poco.
+6 B: Ya. ¿Y qué quieres de mi hija? / 그렇군. 내 딸한테 무슨 볼일이오? / stiff
+7 A: Nada malo, señor. **Solo hablar**. / 나쁜 건 아니에요, 아버님. 그냥 얘기 좀 하려고요. / worried
+8 B: Papá, ¡dame el móvil! … ¿{name}? Soy yo. / 아빠, 핸드폰 줘! … {name}? 나야. / flustered
+9 A: Marta. Tu padre **me da miedo**. / 마르타. 너희 아버지 무서워. / worried
+10 B: Tranquilo. Él habla así con todos. / 걱정 마. 아빠는 누구한테나 그렇게 말해. / amused / F: Tranquila. Él habla así con todos.
+표현: somos amigos = ella es mi amiga y yo su amigo / 우리는 친구예요
+표현: solo hablar = nada más que hablar / 그냥 얘기만
+표현: me da miedo = tengo miedo de él / 무서워
+표현: desde hace poco = empezó hace poco tiempo / 얼마 전부터
+받아쓰기: 1,6
+녹음: 9

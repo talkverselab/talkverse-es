@@ -1,0 +1,159 @@
+{
+ "id": "l1_love_08",
+ "level": "L1",
+ "theme": "love",
+ "title": "아빠가 받은 전화",
+ "scene": "저녁, 전화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Padre"
+ },
+ "partner_note": "마르타의 아버지",
+ "register": "polite",
+ "expressions": [
+  {
+   "es": "somos amigos",
+   "def": "ella es mi amiga y yo su amigo",
+   "ko": "우리는 친구예요"
+  },
+  {
+   "es": "solo hablar",
+   "def": "nada más que hablar",
+   "ko": "그냥 얘기만"
+  },
+  {
+   "es": "me da miedo",
+   "def": "tengo miedo de él",
+   "ko": "무서워"
+  },
+  {
+   "es": "desde hace poco",
+   "def": "empezó hace poco tiempo",
+   "ko": "얼마 전부터"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola. ¿Está Marta?",
+   "ko": "여보세요. 마르타 있어요?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola.",
+    "¿Está Marta?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "No. Soy su padre. ¿Quién es?",
+   "ko": "아니요. 나는 걔 아버지요. 누구시오?",
+   "emotion": "stiff",
+   "chunks": [
+    "No.",
+    "Soy su padre.",
+    "¿Quién es?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ah… Soy {name}. Un amigo.",
+   "ko": "아… {name}입니다. 친구예요.",
+   "emotion": "flustered",
+   "chunks": [
+    "Ah…",
+    "Soy {name}.",
+    "Un amigo."
+   ],
+   "tl_f": "Ah… Soy {name}. Una amiga."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Un amigo? Marta no habla de ningún {name}.",
+   "ko": "친구? 마르타가 {name}라는 사람 얘기는 안 하던데.",
+   "emotion": "stiff",
+   "chunks": [
+    "¿Un amigo?",
+    "Marta no habla de ningún {name}."
+   ],
+   "tl_f": "¿Una amiga? Marta no habla de ninguna {name}."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿No? Bueno… **somos amigos** desde hace poco.",
+   "ko": "그래요? 음… 친구 된 지 얼마 안 돼서요.",
+   "emotion": "shy",
+   "chunks": [
+    "¿No? Bueno…",
+    "somos amigos desde hace poco."
+   ],
+   "tl_f": "¿No? Bueno… **somos amigas** desde hace poco."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ya. ¿Y qué quieres de mi hija?",
+   "ko": "그렇군. 내 딸한테 무슨 볼일이오?",
+   "emotion": "stiff",
+   "chunks": [
+    "Ya.",
+    "¿Y qué quieres de mi hija?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Nada malo, señor. **Solo hablar**.",
+   "ko": "나쁜 건 아니에요, 아버님. 그냥 얘기 좀 하려고요.",
+   "emotion": "worried",
+   "chunks": [
+    "Nada malo, señor.",
+    "Solo hablar."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Papá, ¡dame el móvil! … ¿{name}? Soy yo.",
+   "ko": "아빠, 핸드폰 줘! … {name}? 나야.",
+   "emotion": "flustered",
+   "chunks": [
+    "Papá,",
+    "¡dame el móvil!",
+    "¿{name}?",
+    "Soy yo."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Marta. Tu padre **me da miedo**.",
+   "ko": "마르타. 너희 아버지 무서워.",
+   "emotion": "worried",
+   "chunks": [
+    "Marta.",
+    "Tu padre me da miedo."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Tranquilo. Él habla así con todos.",
+   "ko": "걱정 마. 아빠는 누구한테나 그렇게 말해.",
+   "emotion": "amused",
+   "chunks": [
+    "Tranquilo.",
+    "Él habla así con todos."
+   ],
+   "tl_f": "Tranquila. Él habla así con todos."
+  }
+ ],
+ "draft": "claude"
+}

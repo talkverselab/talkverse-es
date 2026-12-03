@@ -1,0 +1,188 @@
+{
+ "id": "l3_meet_04",
+ "level": "L3",
+ "theme": "meet",
+ "title": "파티에서 아는 척하는 사람",
+ "scene": "밤, 친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Desconocido"
+ },
+ "partner_note": "확신에 찬 낯선 손님",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "nos conocemos",
+   "def": "¿tú y yo nos hemos visto antes?",
+   "ko": "우리 아는 사이야?"
+  },
+  {
+   "es": "me confundes con otra persona",
+   "def": "piensas que soy alguien que no soy",
+   "ko": "날 다른 사람이랑 헷갈렸어"
+  },
+  {
+   "es": "tengo muy buena memoria",
+   "def": "recuerdo bien las cosas",
+   "ko": "난 기억력이 좋아"
+  },
+  {
+   "es": "siento decepcionarte",
+   "def": "perdona, no soy lo que esperabas",
+   "ko": "실망시켜서 미안"
+  },
+  {
+   "es": "ya que estamos",
+   "def": "como ya estamos aquí",
+   "ko": "이왕 이렇게 된 거"
+  },
+  {
+   "es": "sobre todo",
+   "def": "más que nada",
+   "ko": "특히"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Hombre! ¡Cuánto tiempo! ¿Cómo va todo?",
+   "ko": "이야! 오랜만이다! 다 잘 지내?",
+   "emotion": "excited",
+   "chunks": [
+    "¡Hombre!",
+    "¡Cuánto tiempo!",
+    "¿Cómo va todo?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bien, bien… Perdona, ¿**nos conocemos**?",
+   "ko": "잘 지내… 미안한데, 우리 아는 사이야?",
+   "emotion": "flustered",
+   "chunks": [
+    "Bien, bien… Perdona,",
+    "¿nos conocemos?"
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¡Claro! Del colegio. Tú te sentabas al fondo, con el pelo largo.",
+   "ko": "당연하지! 학교에서. 넌 뒤에 앉았잖아, 긴 머리로.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¡Claro!",
+    "Del colegio.",
+    "Tú te sentabas al fondo,",
+    "con el pelo largo."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Creo que **me confundes con otra persona**.",
+   "ko": "날 다른 사람이랑 헷갈린 것 같은데.",
+   "emotion": "worried",
+   "chunks": [
+    "Creo que me confundes con otra persona."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Qué va. Tengo muy buena memoria para las caras.",
+   "ko": "아니야. 난 얼굴은 진짜 잘 기억해.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Qué va.",
+    "Tengo muy buena memoria para las caras."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Es que yo no fui al colegio aquí. Ni siquiera crecí en este país.",
+   "ko": "그게, 난 여기서 학교를 안 다녔어. 이 나라에서 자라지도 않았고.",
+   "emotion": "amused",
+   "chunks": [
+    "Es que yo no fui al colegio aquí.",
+    "Ni siquiera crecí en este país."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿En serio? Pues eres igual que Pablo.",
+   "ko": "진짜? 근데 파블로랑 똑같이 생겼다.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿En serio?",
+    "Pues eres igual que Pablo."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Me llamo {name}. **Siento decepcionarte**.",
+   "ko": "난 {name}야. 실망시켜서 미안.",
+   "emotion": "amused",
+   "chunks": [
+    "Me llamo {name}.",
+    "Siento decepcionarte."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Qué vergüenza. Llevo cinco minutos contándote mi vida.",
+   "ko": "창피하다. 5분 동안 내 인생 얘기를 늘어놨네.",
+   "emotion": "flustered",
+   "chunks": [
+    "Qué vergüenza.",
+    "Llevo cinco minutos contándote mi vida."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tranquilo. Era una historia interesante. Sobre todo lo del perro.",
+   "ko": "괜찮아. 재미있는 얘기였어. 특히 강아지 얘기.",
+   "emotion": "teasing",
+   "chunks": [
+    "Tranquilo.",
+    "Era una historia interesante.",
+    "Sobre todo lo del perro."
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bueno, ya que estamos… **encantado**, {name}. Soy Rubén.",
+   "ko": "뭐, 이왕 이렇게 된 거… 반가워, {name}. 난 루벤이야.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Bueno,",
+    "ya que estamos… encantado, {name}.",
+    "Soy Rubén."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Encantado, Rubén. ¿Y qué pasó al final con el perro?",
+   "ko": "반가워, 루벤. 그래서 강아지는 결국 어떻게 됐어?",
+   "emotion": "amused",
+   "chunks": [
+    "Encantado, Rubén.",
+    "¿Y qué pasó al final con el perro?"
+   ],
+   "tl_f": "Encantada, Rubén. ¿Y qué pasó al final con el perro?"
+  }
+ ],
+ "draft": "claude"
+}

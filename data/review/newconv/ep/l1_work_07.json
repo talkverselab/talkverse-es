@@ -1,0 +1,151 @@
+{
+ "id": "l1_work_07",
+ "level": "L1",
+ "theme": "work",
+ "title": "일 끝나고 녹초",
+ "scene": "밤, 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "먼저 와 있던 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "estoy muerto",
+   "def": "estoy muy, muy cansado",
+   "ko": "죽겠어, 녹초야"
+  },
+  {
+   "es": "no puedo más",
+   "def": "ya no tengo fuerzas",
+   "ko": "더는 못 하겠어"
+  },
+  {
+   "es": "Dios mío",
+   "def": "lo dices cuando algo te sorprende",
+   "ko": "세상에"
+  },
+  {
+   "es": "hasta el lunes",
+   "def": "solo antes del lunes",
+   "ko": "월요일까지는"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola. ¿Qué tal el día?",
+   "ko": "왔어? 오늘 어땠어?",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola.",
+    "¿Qué tal el día?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "**Estoy muerto**. No puedo más.",
+   "ko": "죽겠어. 더는 못 하겠어.",
+   "emotion": "sad",
+   "chunks": [
+    "Estoy muerto.",
+    "No puedo más."
+   ],
+   "tl_f": "**Estoy muerta**. No puedo más."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "¿Tanto trabajo?",
+   "ko": "일이 그렇게 많았어?",
+   "emotion": "worried",
+   "chunks": [
+    "¿Tanto trabajo?"
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Mucho. Y mi jefe me mata.",
+   "ko": "많았어. 팀장이 날 죽이려 들어.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Mucho.",
+    "Y mi jefe me mata."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Quítate eso y échate un rato.",
+   "ko": "그거 벗고 좀 누워.",
+   "emotion": "gentle",
+   "chunks": [
+    "Quítate eso y échate un rato."
+   ],
+   "dict": true
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No. Si me caigo ahí, no me levanto.",
+   "ko": "안 돼. 침대에 쓰러지면 못 일어나.",
+   "emotion": "amused",
+   "chunks": [
+    "No.",
+    "Si me caigo ahí,",
+    "no me levanto."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "¿Y qué? Mañana es sábado.",
+   "ko": "그게 뭐? 내일 토요일인데.",
+   "emotion": "amused",
+   "chunks": [
+    "¿Y qué?",
+    "Mañana es sábado."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Sábado? **Dios mío**, es verdad.",
+   "ko": "토요일? 세상에, 맞다.",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Sábado?",
+    "Dios mío,",
+    "es verdad."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Ves? El mundo no es tan malo.",
+   "ko": "봐. 세상이 그렇게 나쁘진 않아.",
+   "emotion": "cheerful",
+   "chunks": [
+    "¿Ves?",
+    "El mundo no es tan malo."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "**Hasta el lunes**, no.",
+   "ko": "월요일까지는 그렇지.",
+   "emotion": "amused",
+   "chunks": [
+    "Hasta el lunes, no."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

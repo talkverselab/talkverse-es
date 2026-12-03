@@ -1,0 +1,147 @@
+{
+ "id": "l1_friends_08",
+ "level": "L1",
+ "theme": "friends",
+ "title": "가족 사진 보여 주기",
+ "scene": "저녁, 집 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "partner_note": "사진을 넘겨 보는 친구",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "te pareces",
+   "def": "eres casi igual que",
+   "ko": "닮았어"
+  },
+  {
+   "es": "todo el mundo",
+   "def": "todas las personas",
+   "ko": "다들, 모두"
+  },
+  {
+   "es": "ahora entiendo",
+   "def": "ya lo sé",
+   "ko": "이제 알겠다"
+  },
+  {
+   "es": "el único",
+   "def": "solo yo, nadie más",
+   "ko": "유일한 사람"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Quién es este hombre?",
+   "ko": "이 남자는 누구야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Quién es este hombre?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Mi padre. Y esa mujer es mi madre.",
+   "ko": "우리 아빠. 그 여자는 우리 엄마고.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Mi padre.",
+    "Y esa mujer es mi madre."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "**Te pareces** mucho a tu padre.",
+   "ko": "너 아빠 많이 닮았다.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Te pareces mucho a tu padre."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Todo el mundo lo dice.",
+   "ko": "다들 그렇게 말해.",
+   "emotion": "amused",
+   "chunks": [
+    "Todo el mundo lo dice."
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¿Y la niña? ¿Es tu hermana?",
+   "ko": "이 여자애는? 네 여동생이야?",
+   "emotion": "neutral",
+   "chunks": [
+    "¿Y la niña?",
+    "¿Es tu hermana?"
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "No. Es la hija de mi tío.",
+   "ko": "아니. 우리 삼촌 딸이야.",
+   "emotion": "neutral",
+   "chunks": [
+    "No.",
+    "Es la hija de mi tío."
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Qué familia más grande.",
+   "ko": "가족이 엄청 많네.",
+   "emotion": "surprised",
+   "chunks": [
+    "Qué familia más grande."
+   ],
+   "dict": true
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sí. Y cada uno habla más que otro.",
+   "ko": "응. 다들 서로 질세라 말이 많아.",
+   "emotion": "amused",
+   "chunks": [
+    "Sí.",
+    "Y cada uno habla más que otro."
+   ],
+   "hook": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "**Ahora entiendo** de dónde vienes.",
+   "ko": "네가 어디서 나왔는지 이제 알겠다.",
+   "emotion": "teasing",
+   "chunks": [
+    "Ahora entiendo de dónde vienes."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Oye. Yo soy **el único** tranquilo.",
+   "ko": "야. 조용한 건 나 하나뿐이야.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Oye.",
+    "Yo soy el único tranquilo."
+   ],
+   "tl_f": "Oye. Yo soy **la única** tranquila."
+  }
+ ],
+ "draft": "claude"
+}

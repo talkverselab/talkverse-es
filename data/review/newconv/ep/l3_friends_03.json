@@ -1,0 +1,207 @@
+{
+ "id": "l3_friends_03",
+ "level": "L3",
+ "theme": "friends",
+ "title": "귀신이 나온다는 집",
+ "scene": "밤, 셰어하우스 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "겁 많은 룸메이트",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "vuelve a la cama",
+   "def": "ve a dormir otra vez",
+   "ko": "다시 가서 자"
+  },
+  {
+   "es": "te lo digo en serio",
+   "def": "no es broma",
+   "ko": "진지하게 말하는 거야"
+  },
+  {
+   "es": "no tiene gracia",
+   "def": "no es divertido",
+   "ko": "안 웃겨"
+  },
+  {
+   "es": "no te pueden hacer nada",
+   "def": "no pueden hacerte daño",
+   "ko": "너한텐 아무 짓도 못 해"
+  },
+  {
+   "es": "misterio resuelto",
+   "def": "ya sabemos qué era",
+   "ko": "수수께끼 해결"
+  },
+  {
+   "es": "será el viento",
+   "def": "seguro que es el viento",
+   "ko": "바람이겠지"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "{name}, ¿estás despierto? He oído algo en el pasillo.",
+   "ko": "{name}, 깨어 있어? 복도에서 무슨 소리가 났어.",
+   "emotion": "worried",
+   "chunks": [
+    "{name},",
+    "¿estás despierto?",
+    "He oído algo en el pasillo."
+   ],
+   "tl_f": "{name}, ¿estás despierta? He oído algo en el pasillo."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Será el viento. **Vuelve a la cama**.",
+   "ko": "바람이겠지. 다시 가서 자.",
+   "emotion": "annoyed",
+   "chunks": [
+    "Será el viento.",
+    "Vuelve a la cama."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "El viento no abre puertas. Te lo digo en serio.",
+   "ko": "바람은 문을 안 열어. 진지하게 말하는 거야.",
+   "emotion": "worried",
+   "chunks": [
+    "El viento no abre puertas.",
+    "Te lo digo en serio."
+   ],
+   "dict": true
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Diego, es una casa antigua. Todo hace ruido.",
+   "ko": "디에고, 오래된 집이잖아. 뭐든 소리가 나.",
+   "emotion": "gentle",
+   "chunks": [
+    "Diego,",
+    "es una casa antigua.",
+    "Todo hace ruido."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "La vecina dice que aquí vivía un maestro que desapareció.",
+   "ko": "옆집 아주머니가 그러는데 여기 살던 선생님이 사라졌대.",
+   "emotion": "worried",
+   "chunks": [
+    "La vecina dice que aquí vivía un maestro que desapareció."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "La vecina también dice que tú cantas bien.",
+   "ko": "그 아주머니는 네가 노래 잘한다고도 하시잖아.",
+   "emotion": "teasing",
+   "chunks": [
+    "La vecina también dice que tú cantas bien."
+   ],
+   "hook": true
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "**No tiene gracia**. Escucha… ¿Lo oyes?",
+   "ko": "안 웃겨. 들어 봐… 들려?",
+   "emotion": "worried",
+   "chunks": [
+    "No tiene gracia. Escucha…",
+    "¿Lo oyes?"
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "… Vale. Eso sí lo he oído. Viene de la cocina.",
+   "ko": "… 그래. 그건 나도 들었어. 부엌에서 나는 소리야.",
+   "emotion": "surprised",
+   "chunks": [
+    "Vale.",
+    "Eso sí lo he oído.",
+    "Viene de la cocina."
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "¿Vamos juntos? Yo llevo la luz. Tú vas delante.",
+   "ko": "같이 갈까? 내가 불 들게. 네가 앞장서.",
+   "emotion": "flustered",
+   "chunks": [
+    "¿Vamos juntos?",
+    "Yo llevo la luz.",
+    "Tú vas delante."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Y por qué voy yo delante?",
+   "ko": "왜 내가 앞장서?",
+   "emotion": "annoyed",
+   "chunks": [
+    "¿Y por qué voy yo delante?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Porque tú no crees en fantasmas. **No te pueden hacer nada**.",
+   "ko": "넌 귀신 안 믿잖아. 너한텐 아무 짓도 못 해.",
+   "emotion": "amused",
+   "chunks": [
+    "Porque tú no crees en fantasmas.",
+    "No te pueden hacer nada."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Qué lógica más rara… Espera. Mira eso.",
+   "ko": "무슨 논리가 그래… 잠깐. 저것 좀 봐.",
+   "emotion": "surprised",
+   "chunks": [
+    "Qué lógica más rara… Espera.",
+    "Mira eso."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡El gato de la vecina! ¡Se está comiendo mi cena!",
+   "ko": "옆집 고양이잖아! 내 저녁을 먹고 있어!",
+   "emotion": "shout",
+   "chunks": [
+    "¡El gato de la vecina!",
+    "¡Se está comiendo mi cena!"
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "**Misterio resuelto**. Buenas noches, Diego.",
+   "ko": "수수께끼 해결. 잘 자, 디에고.",
+   "emotion": "amused",
+   "chunks": [
+    "Misterio resuelto.",
+    "Buenas noches, Diego."
+   ]
+  }
+ ],
+ "draft": "claude"
+}

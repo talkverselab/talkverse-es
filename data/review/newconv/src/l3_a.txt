@@ -1,0 +1,217 @@
+# l3_meet_01 | L3 | meet | 새 집 보러 가기 | 오후, 셰어하우스 현관 | Diego(방을 내놓은 세입자) | casual
+1 B: Hola, tú eres {name}, ¿no? Pasa, pasa. Te enseño el piso. / 안녕, 네가 {name}지? 들어와. 집 보여 줄게. / cheerful
+2 A: Gracias. La zona **me encanta**. Está todo muy cerca. / 고마워. 동네가 너무 마음에 들어. 뭐든 가깝네. / cheerful
+3 B: Sí, el metro está a dos calles. Esta es la habitación. / 응, 지하철이 두 블록 거리야. 여기가 방이야. / neutral
+4 A: Es más pequeña que en las fotos, **la verdad**. / 솔직히 사진보다 작네. / worried
+5 B: Las fotos las hizo el dueño. Tiene mucha imaginación. / 사진은 집주인이 찍었어. 상상력이 풍부하시지. / amused
+6 A: Ya veo. ¿Y esa pared de color verde? / 그렇구나. 저 초록색 벽은 뭐야? / surprised
+7 B: Idea mía. Si no te gusta, se puede pintar. / 내 아이디어. 마음에 안 들면 칠해도 돼. / flustered
+8 A: No, no. Tiene su gracia. ¿Cuánto es al mes? / 아니, 아니. 나름 매력 있어. 한 달에 얼마야? / amused
+9 B: Cuatrocientos, **con todo incluido**. Luz, agua y mis canciones. / 400, 다 포함해서. 전기, 물, 그리고 내 노래까지. / teasing
+10 A: ¿Tus canciones? ¿Tocas la guitarra? / 네 노래? 기타 쳐? / surprised
+11 B: Todas las noches. Pero **solo hasta las once**, lo prometo. / 매일 밤. 근데 열한 시까지만이야, 약속해. / shy
+12 A: Bueno. Si tocas bien, **me lo quedo**. Si no, también. / 그래. 잘 치면 계약할게. 못 쳐도 할 거고. / amused
+표현: me encanta = me gusta muchísimo / 너무 마음에 들어
+표현: la verdad = para ser sincero / 솔직히
+표현: tiene su gracia = es raro, pero me gusta / 나름 매력 있어
+표현: con todo incluido = no hay que pagar nada más / 다 포함해서
+표현: solo hasta las once = después de las once, no / 열한 시까지만
+표현: me lo quedo = lo tomo, es para mí / 내가 할게
+받아쓰기: 4,8
+녹음: 9
+# l3_meet_02 | L3 | meet | 이웃의 소음 항의 | 밤, 현관문 앞 | Carmen(위층 이웃, 60대) | polite
+1 B: Buenas noches. **Perdone que le moleste** a estas horas. / 안녕하세요. 이 시간에 실례가 많아요. / polite
+2 A: No se preocupe, Carmen. ¿Ha pasado algo? / 괜찮습니다, 카르멘 아주머니. 무슨 일 있으세요? / worried
+3 B: Es por la música. Se oye muchísimo desde mi salón. / 음악 때문에요. 우리 거실에서 엄청 크게 들려요. / stiff
+4 A: ¿La música? Pero si yo no tengo nada puesto. / 음악요? 저 아무것도 안 틀어 놨는데요. / surprised
+5 B: Pues alguien está tocando la guitarra. Y cantando. Bastante mal. / 그런데 누가 기타를 치고 있어요. 노래도 하고요. 꽤 못 불러요. / annoyed
+6 A: Ah… **Ya sé quién es**. Es mi compañero de piso. / 아… 누군지 알겠네요. 제 룸메이트예요. / flustered
+7 B: ¿Y no puede dedicar las noches a dormir, como todo el mundo? / 밤에는 남들처럼 잠 좀 잘 수 없대요? / annoyed
+8 A: Tiene usted toda la razón. Ahora mismo hablo con él. / 전적으로 맞는 말씀이세요. 지금 바로 얘기할게요. / polite
+9 B: Se lo agradezco. No es nada personal, ¿eh? / 고마워요. 개인적인 감정은 아니에요, 알죠? / gentle
+10 A: Lo sé. De hecho, yo tampoco lo soporto. / 알아요. 사실 저도 못 참겠어요. / amused
+11 B: **Pobre**. Si quiere, suba a mi casa. Tengo bizcocho. / 딱해라. 괜찮으면 우리 집에 올라와요. 케이크 있어요. / gentle
+12 A: **Acepto encantado**. Y a él no le decimos nada. / 기꺼이 갈게요. 그리고 걔한테는 아무 말 안 하는 걸로요. / teasing / F: **Acepto encantada**. Y a él no le decimos nada.
+표현: perdone que le moleste = siento venir en mal momento / 실례가 많습니다
+표현: ya sé quién es = ahora entiendo qué persona es / 누군지 알겠어요
+표현: tiene usted toda la razón = lo que dice es totalmente verdad / 전적으로 맞는 말씀이에요
+표현: se lo agradezco = le doy las gracias / 감사드려요
+표현: no es nada personal = no tengo nada contra usted / 개인적인 감정은 아니에요
+표현: acepto encantado = digo que sí con mucho gusto / 기꺼이 받아들일게요
+받아쓰기: 2,8
+녹음: 5
+# l3_meet_03 | L3 | meet | 기차 옆자리 승객 | 낮, 기차 안 | Señora(말 붙이기 좋아하는 승객, 70대) | polite
+1 B: Perdone, joven. ¿Este tren va directo o hay que cambiar? / 저기, 젊은이. 이 기차는 직행인가요, 갈아타야 하나요? / polite
+2 A: Va directo, señora. Llegamos en dos horas, **más o menos**. / 직행이에요, 할머니. 두 시간쯤 걸려요. / polite
+3 B: Menos mal. La última vez me perdí en la estación. / 다행이네. 지난번엔 역에서 길을 잃었거든. / cheerful
+4 A: A mí también me pasa. Las estaciones grandes son terribles. / 저도 그래요. 큰 역은 정말 끔찍해요. / gentle
+5 B: ¿Y usted adónde va? ¿De vacaciones? / 그쪽은 어디 가요? 휴가? / cheerful
+6 A: A ver a una amiga. Hace meses que no nos vemos. / 친구 보러요. 몇 달째 못 봤거든요. / shy
+7 B: Una amiga, ¿eh? Y lleva flores para una amiga. / 친구라, 응? 친구한테 줄 꽃을 들고 있고. / teasing
+8 A: Bueno… es una amiga **muy especial**. / 음… 아주 특별한 친구예요. / flustered
+9 B: Ya decía yo. ¿Y ella lo sabe? / 내 그럴 줄 알았지. 그 아가씨는 알아요? / amused
+10 A: Todavía no. Pensaba decírselo hoy. Si me atrevo. / 아직요. 오늘 말하려고요. 용기가 나면요. / shy
+11 B: **Hágame caso**: dígaselo en la estación. Antes de pensar demasiado. / 내 말 들어요. 역에서 바로 말해요. 생각이 많아지기 전에. / gentle
+12 A: ¿Así se lo dijo su marido? / 할아버지가 그렇게 말씀하셨어요? / amused
+13 B: No. **Se lo dije yo** a él. Cincuenta años ya. / 아니. 내가 그이한테 말했지. 벌써 50년이네. / cheerful
+표현: más o menos = no exactamente, pero casi / ~쯤
+표현: a mí también me pasa = yo tengo el mismo problema / 저도 그래요
+표현: muy especial = no es como las otras / 아주 특별한
+표현: ya decía yo = yo lo pensaba / 내 그럴 줄 알았지
+표현: hágame caso = haga lo que le digo / 내 말 들어요
+표현: se lo dije yo = fui yo quien habló / 내가 말했어요
+받아쓰기: 4,6
+녹음: 13
+# l3_meet_04 | L3 | meet | 파티에서 아는 척하는 사람 | 밤, 친구 집 파티 | Desconocido(확신에 찬 낯선 손님) | casual
+1 B: ¡Hombre! ¡Cuánto tiempo! ¿Cómo va todo? / 이야! 오랜만이다! 다 잘 지내? / excited
+2 A: Bien, bien… Perdona, ¿**nos conocemos**? / 잘 지내… 미안한데, 우리 아는 사이야? / flustered
+3 B: ¡Claro! Del colegio. Tú te sentabas al fondo, con el pelo largo. / 당연하지! 학교에서. 넌 뒤에 앉았잖아, 긴 머리로. / cheerful
+4 A: Creo que **me confundes con otra persona**. / 날 다른 사람이랑 헷갈린 것 같은데. / worried
+5 B: Qué va. Tengo muy buena memoria para las caras. / 아니야. 난 얼굴은 진짜 잘 기억해. / cheerful
+6 A: Es que yo no fui al colegio aquí. Ni siquiera crecí en este país. / 그게, 난 여기서 학교를 안 다녔어. 이 나라에서 자라지도 않았고. / amused
+7 B: ¿En serio? Pues eres igual que Pablo. / 진짜? 근데 파블로랑 똑같이 생겼다. / surprised
+8 A: Me llamo {name}. **Siento decepcionarte**. / 난 {name}야. 실망시켜서 미안. / amused
+9 B: Qué vergüenza. Llevo cinco minutos contándote mi vida. / 창피하다. 5분 동안 내 인생 얘기를 늘어놨네. / flustered
+10 A: Tranquilo. Era una historia interesante. Sobre todo lo del perro. / 괜찮아. 재미있는 얘기였어. 특히 강아지 얘기. / teasing
+11 B: Bueno, ya que estamos… **encantado**, {name}. Soy Rubén. / 뭐, 이왕 이렇게 된 거… 반가워, {name}. 난 루벤이야. / cheerful
+12 A: Encantado, Rubén. ¿Y qué pasó al final con el perro? / 반가워, 루벤. 그래서 강아지는 결국 어떻게 됐어? / amused / F: Encantada, Rubén. ¿Y qué pasó al final con el perro?
+표현: nos conocemos = ¿tú y yo nos hemos visto antes? / 우리 아는 사이야?
+표현: me confundes con otra persona = piensas que soy alguien que no soy / 날 다른 사람이랑 헷갈렸어
+표현: tengo muy buena memoria = recuerdo bien las cosas / 난 기억력이 좋아
+표현: siento decepcionarte = perdona, no soy lo que esperabas / 실망시켜서 미안
+표현: ya que estamos = como ya estamos aquí / 이왕 이렇게 된 거
+표현: sobre todo = más que nada / 특히
+받아쓰기: 4,7
+녹음: 9
+# l3_meet_05 | L3 | meet | 택시 기사와 수다 | 밤, 택시 안 | Taxista(말 많은 기사) | polite
+1 A: Buenas noches. A la calle Mayor, por favor. / 안녕하세요. 마요르 거리로 가 주세요. / polite
+2 B: **Ahora mismo**. ¿Tiene prisa o vamos con calma? / 바로 갑니다. 급하세요, 아니면 천천히 갈까요? / cheerful
+3 A: Con calma. He tenido un día muy pesado. / 천천히요. 오늘 하루가 너무 힘들었어요. / sad
+4 B: Eso se nota en la cara. ¿Trabajo o amor? / 얼굴에 써 있네요. 일이에요, 사랑이에요? / amused
+5 A: Trabajo. Mi jefe cambia de opinión cada cinco minutos. / 일이요. 팀장이 5분마다 말을 바꿔요. / annoyed
+6 B: Uy, de esos conozco varios. Yo conduje para un director así. / 어이구, 그런 사람 여럿 알죠. 저도 그런 사장 차를 몰았어요. / amused
+7 A: ¿Y cómo lo soportaba? / 어떻게 견디셨어요? / neutral
+8 B: Ponía la radio muy alta. **No falla**. / 라디오를 크게 틀었죠. 그게 직빵이에요. / teasing
+9 A: En la oficina no puedo poner la radio. / 사무실에선 라디오를 틀 수가 없어요. / amused
+10 B: Entonces le doy un consejo: diga que sí a todo, y haga lo de siempre. / 그럼 조언 하나 드릴게요. 뭐든 네 하고, 하던 대로 하세요. / gentle
+11 A: **No es mala idea**. ¿Cuánto le debo? / 나쁘지 않은 생각이네요. 얼마죠? / cheerful
+12 B: Doce euros. El consejo **es gratis**. / 12유로요. 조언은 공짜고요. / cheerful
+표현: ahora mismo = ya, sin esperar / 지금 바로
+표현: tiene prisa = ¿necesita llegar rápido? / 급하세요?
+표현: eso se nota = se puede ver / 티가 나요
+표현: no falla = siempre funciona / 틀림없어요, 직빵이에요
+표현: no es mala idea = puede ser bueno / 나쁘지 않은 생각이네요
+표현: es gratis = no cuesta dinero / 공짜예요
+받아쓰기: 3,7
+녹음: 4
+# l3_friends_01 | L3 | friends | 깜짝 생일 파티 준비 | 오후, 전화 | Lucía(모든 걸 지휘하는 친구) | casual
+1 B: A ver, repasamos. El sábado es el cumpleaños de Javi. / 자, 다시 확인하자. 토요일이 하비 생일이야. / stiff
+2 A: Sí. Y él **no tiene ni idea** de la fiesta. / 응. 걔는 파티에 대해 전혀 몰라. / cheerful
+3 B: Perfecto. Yo organizo la comida. Tú te encargas de traerlo. / 완벽해. 음식은 내가 준비할게. 넌 걔를 데려오는 걸 맡아. / neutral
+4 A: ¿Y cómo lo convenzo? No sale de casa los sábados. / 어떻게 설득해? 걔 토요일엔 집 밖에 안 나오잖아. / worried
+5 B: Invéntate algo. Dile que hay un partido en mi casa. / 뭐든 지어내. 우리 집에서 경기 본다고 해. / amused
+6 A: Eso funciona. ¿A qué hora lo llevo? / 그건 통하겠다. 몇 시에 데려가? / cheerful
+7 B: A las nueve en punto. **Ni un minuto antes**. / 아홉 시 정각. 1분도 일찍은 안 돼. / stiff
+8 A: Entendido. ¿Y si sospecha algo? / 알았어. 걔가 눈치채면? / worried
+9 B: Javi no sospecha nada **mientras** haya comida delante. / 하비는 눈앞에 음식만 있으면 아무것도 의심 안 해. / teasing
+10 A: También es verdad. ¿Quién compra la tarta? / 그것도 맞네. 케이크는 누가 사? / amused
+11 B: Marta. Bueno, eso dijo. **Cruza los dedos**. / 마르타가. 뭐, 그렇게 말하긴 했어. 행운을 빌어. / worried
+12 A: Lucía… Javi me está llamando ahora mismo. / 루시아… 하비가 지금 나한테 전화하고 있어. / flustered
+13 B: ¡Cógelo! Y, por favor, **no metas la pata**. / 받아! 그리고 제발, 실수하지 마. / shout
+표현: no tiene ni idea = no sabe nada / 전혀 몰라
+표현: te encargas de = eso es tu trabajo / 네가 ~를 맡아
+표현: ni un minuto antes = exactamente a esa hora / 1분도 일찍은 안 돼
+표현: mientras = durante el tiempo que / ~하는 동안은
+표현: cruza los dedos = espera que salga bien / 행운을 빌어
+표현: no metas la pata = no digas nada que lo estropee / 실수하지 마
+받아쓰기: 2,6
+녹음: 9
+# l3_friends_02 | L3 | friends | 친구에게 솔직한 조언 | 저녁, 바 | Javi(새 사업 아이디어에 들뜬 친구) | casual
+1 B: Tengo una idea de negocio. **Esta vez va en serio**. / 사업 아이디어가 있어. 이번엔 진짜야. / excited
+2 A: La última vez dijiste lo mismo. ¿Cuál es? / 지난번에도 똑같이 말했잖아. 뭔데? / amused
+3 B: Un bar donde solo se sirve pan con cosas. / 빵에 이것저것 얹은 것만 파는 바. / cheerful
+4 A: Javi, eso ya existe. Hay uno en cada calle. / 하비, 그거 이미 있어. 골목마다 하나씩 있어. / neutral
+5 B: Pero el mío abre de noche. Para la gente que sale del trabajo tarde. / 근데 내 건 밤에 열어. 늦게 퇴근하는 사람들을 위해서. / excited
+6 A: Vale, eso es distinto. ¿Y el dinero? / 그래, 그건 다르네. 돈은? / neutral
+7 B: Ahí está el problema. **Me falta** casi todo. / 그게 문제야. 거의 다 모자라. / sad
+8 A: ¿Quieres mi opinión de verdad, o prefieres que te anime? / 진짜 내 의견을 듣고 싶어, 아니면 응원해 주길 바라? / gentle
+9 B: La verdad. **Para eso estás**. / 진짜 의견. 그러라고 네가 있는 거지. / stiff
+10 A: La idea no es mala. Pero tú no te levantas antes de las doce. / 아이디어는 나쁘지 않아. 근데 넌 열두 시 전에 못 일어나잖아. / teasing
+11 B: ¡Por eso abre de noche! **Está todo pensado**. / 그래서 밤에 여는 거지! 다 생각해 둔 거야. / cheerful
+12 A: Tengo que reconocer que **tiene sentido**. / 말이 된다는 건 인정해야겠네. / amused
+13 B: ¿Ves? Entonces, ¿cuánto pones tú? / 봐. 그럼 넌 얼마 낼래? / teasing
+표현: va en serio = no es una broma / 진심이야
+표현: me falta = no tengo suficiente / 모자라
+표현: para eso estás = ese es tu papel de amigo / 그러라고 네가 있는 거지
+표현: está todo pensado = ya lo he pensado todo / 다 생각해 뒀어
+표현: tiene sentido = es lógico / 말이 돼
+표현: ahí está el problema = ese es el punto difícil / 그게 문제야
+받아쓰기: 4,6
+녹음: 10
+# l3_friends_03 | L3 | friends | 귀신이 나온다는 집 | 밤, 셰어하우스 거실 | Diego(겁 많은 룸메이트) | casual
+1 B: {name}, ¿estás despierto? He oído algo en el pasillo. / {name}, 깨어 있어? 복도에서 무슨 소리가 났어. / worried / F: {name}, ¿estás despierta? He oído algo en el pasillo.
+2 A: Será el viento. **Vuelve a la cama**. / 바람이겠지. 다시 가서 자. / annoyed
+3 B: El viento no abre puertas. Te lo digo en serio. / 바람은 문을 안 열어. 진지하게 말하는 거야. / worried
+4 A: Diego, es una casa antigua. Todo hace ruido. / 디에고, 오래된 집이잖아. 뭐든 소리가 나. / gentle
+5 B: La vecina dice que aquí vivía un maestro que desapareció. / 옆집 아주머니가 그러는데 여기 살던 선생님이 사라졌대. / worried
+6 A: La vecina también dice que tú cantas bien. / 그 아주머니는 네가 노래 잘한다고도 하시잖아. / teasing
+7 B: **No tiene gracia**. Escucha… ¿Lo oyes? / 안 웃겨. 들어 봐… 들려? / worried
+8 A: … Vale. Eso sí lo he oído. Viene de la cocina. / … 그래. 그건 나도 들었어. 부엌에서 나는 소리야. / surprised
+9 B: ¿Vamos juntos? Yo llevo la luz. Tú vas delante. / 같이 갈까? 내가 불 들게. 네가 앞장서. / flustered
+10 A: ¿Y por qué voy yo delante? / 왜 내가 앞장서? / annoyed
+11 B: Porque tú no crees en fantasmas. **No te pueden hacer nada**. / 넌 귀신 안 믿잖아. 너한텐 아무 짓도 못 해. / amused
+12 A: Qué lógica más rara… Espera. Mira eso. / 무슨 논리가 그래… 잠깐. 저것 좀 봐. / surprised
+13 B: ¡El gato de la vecina! ¡Se está comiendo mi cena! / 옆집 고양이잖아! 내 저녁을 먹고 있어! / shout
+14 A: **Misterio resuelto**. Buenas noches, Diego. / 수수께끼 해결. 잘 자, 디에고. / amused
+표현: vuelve a la cama = ve a dormir otra vez / 다시 가서 자
+표현: te lo digo en serio = no es broma / 진지하게 말하는 거야
+표현: no tiene gracia = no es divertido / 안 웃겨
+표현: no te pueden hacer nada = no pueden hacerte daño / 너한텐 아무 짓도 못 해
+표현: misterio resuelto = ya sabemos qué era / 수수께끼 해결
+표현: será el viento = seguro que es el viento / 바람이겠지
+받아쓰기: 3,4
+녹음: 6
+# l3_friends_04 | L3 | friends | 친구가 약속을 또 취소 | 낮, 전화 | Lucía(바쁜 친구) | casual
+1 B: {name}, no me mates. Hoy tampoco puedo quedar. / {name}, 날 죽이진 마. 오늘도 못 만나겠어. / worried
+2 A: ¿Otra vez? Es la tercera vez este mes, Lucía. / 또? 이번 달에만 세 번째야, 루시아. / annoyed
+3 B: Lo sé, lo sé. **Me ha salido** una reunión a última hora. / 알아, 알아. 막판에 회의가 생겼어. / sad
+4 A: Siempre te sale algo. Empiezo a pensar que me evitas. / 넌 맨날 뭐가 생기더라. 날 피하는 것 같다는 생각이 들기 시작했어. / sad
+5 B: **¿Cómo dices eso?** Eres la persona que más quiero ver. / 어떻게 그런 말을 해? 넌 내가 제일 보고 싶은 사람이야. / surprised
+6 A: Pues no lo parece. Llevo una semana con las entradas. / 근데 그렇게 안 보여. 표를 일주일째 들고 있어. / annoyed
+7 B: ¿Qué entradas? / 무슨 표? / surprised
+8 A: Las del teatro. Era una sorpresa. Ya no importa. / 연극 표. 깜짝 선물이었어. 이젠 상관없어. / sad
+9 B: Espera, espera. ¿Para hoy? ¿A qué hora? / 잠깐, 잠깐. 오늘 거야? 몇 시? / worried
+10 A: A las ocho. Pero tranquila, se lo digo a Javi. / 여덟 시. 근데 걱정 마, 하비한테 말할게. / stiff
+11 B: ¡Ni se te ocurra! Javi se duerme en el teatro. **Dame diez minutos**. / 꿈도 꾸지 마! 하비는 극장에서 자. 10분만 줘. / shout
+12 A: ¿Y la reunión? / 회의는? / amused
+13 B: Que la haga mi jefe solo. **Por una vez**, que trabaje él. / 팀장 혼자 하라 그래. 한 번쯤은 그 사람이 일해야지. / cheerful
+표현: me ha salido = ha aparecido algo que no esperaba / 갑자기 생겼어
+표현: a última hora = justo al final, sin tiempo / 막판에
+표현: cómo dices eso = no digas eso, no es verdad / 어떻게 그런 말을 해
+표현: no lo parece = no se ve así / 그렇게 안 보여
+표현: dame diez minutos = espera un poco / 10분만 줘
+표현: por una vez = aunque sea solo hoy / 한 번쯤은
+받아쓰기: 2,8
+녹음: 11
+# l3_friends_05 | L3 | friends | 고향 음식이 그리운 날 | 저녁, 집 부엌 | Diego(요리 좋아하는 룸메이트) | casual
+1 B: Qué cara. ¿Te han dado una mala noticia? / 표정이 왜 그래. 안 좋은 소식 들었어? / worried
+2 A: No. Es que hoy **echo de menos** mi casa. / 아니. 그냥 오늘은 집이 그립네. / sad
+3 B: Es normal. ¿Qué es lo que más extrañas? / 당연하지. 뭐가 제일 그리워? / gentle
+4 A: La comida de mi madre. Y cenar todos juntos. / 엄마 음식. 그리고 다 같이 저녁 먹던 거. / sad
+5 B: Pues la cena la podemos arreglar. ¿Qué cocinaba tu madre? / 저녁은 우리가 어떻게 해 볼 수 있지. 어머니가 뭘 해 주셨는데? / cheerful
+6 A: Una sopa con carne y verduras. Tardaba horas. / 고기랑 채소가 들어간 국. 몇 시간씩 걸렸어. / gentle
+7 B: Tengo carne y tengo tiempo. **Tú mandas**, yo corto. / 고기도 있고 시간도 있어. 네가 시켜, 내가 썰게. / cheerful
+8 A: ¿En serio? No me acuerdo bien de cómo se hace. / 진짜? 어떻게 만드는지 잘 기억이 안 나. / shy
+9 B: Llama a tu madre. Seguro que **le hace ilusión**. / 어머니한테 전화해. 분명 좋아하실 거야. / gentle
+10 A: Son las tres de la mañana allí. / 거긴 지금 새벽 세 시야. / amused
+11 B: Vaya. Entonces **improvisamos**. Peor que mi arroz no puede salir. / 저런. 그럼 대충 해 보자. 내 밥보다 맛없게 나올 순 없어. / amused
+12 A: Eso es verdad. Gracias, Diego. Ya me siento mejor. / 그건 맞아. 고마워, 디에고. 벌써 기분이 나아졌어. / gentle
+13 B: **Para eso están** los compañeros de piso. Pásame el cuchillo. / 룸메이트가 그러라고 있는 거지. 칼 좀 줘. / cheerful
+표현: echo de menos = me pone triste no tener / ~가 그리워
+표현: tú mandas = tú dices qué hay que hacer / 네가 시켜
+표현: le hace ilusión = se pone muy contenta / 좋아하실 거야
+표현: improvisamos = lo hacemos sin plan / 대충 해 보자
+표현: ya me siento mejor = ahora estoy menos triste / 벌써 기분이 나아졌어
+표현: para eso están = ese es su papel / 그러라고 있는 거야
+받아쓰기: 4,12
+녹음: 11

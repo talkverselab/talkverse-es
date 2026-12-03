@@ -1,0 +1,193 @@
+{
+ "id": "l3_meet_01",
+ "level": "L3",
+ "theme": "meet",
+ "title": "새 집 보러 가기",
+ "scene": "오후, 셰어하우스 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego"
+ },
+ "partner_note": "방을 내놓은 세입자",
+ "register": "casual",
+ "expressions": [
+  {
+   "es": "me encanta",
+   "def": "me gusta muchísimo",
+   "ko": "너무 마음에 들어"
+  },
+  {
+   "es": "la verdad",
+   "def": "para ser sincero",
+   "ko": "솔직히"
+  },
+  {
+   "es": "tiene su gracia",
+   "def": "es raro, pero me gusta",
+   "ko": "나름 매력 있어"
+  },
+  {
+   "es": "con todo incluido",
+   "def": "no hay que pagar nada más",
+   "ko": "다 포함해서"
+  },
+  {
+   "es": "solo hasta las once",
+   "def": "después de las once, no",
+   "ko": "열한 시까지만"
+  },
+  {
+   "es": "me lo quedo",
+   "def": "lo tomo, es para mí",
+   "ko": "내가 할게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Hola, tú eres {name}, ¿no? Pasa, pasa. Te enseño el piso.",
+   "ko": "안녕, 네가 {name}지? 들어와. 집 보여 줄게.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Hola,",
+    "tú eres {name},",
+    "¿no? Pasa, pasa.",
+    "Te enseño el piso."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Gracias. La zona **me encanta**. Está todo muy cerca.",
+   "ko": "고마워. 동네가 너무 마음에 들어. 뭐든 가깝네.",
+   "emotion": "cheerful",
+   "chunks": [
+    "Gracias.",
+    "La zona me encanta.",
+    "Está todo muy cerca."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Sí, el metro está a dos calles. Esta es la habitación.",
+   "ko": "응, 지하철이 두 블록 거리야. 여기가 방이야.",
+   "emotion": "neutral",
+   "chunks": [
+    "Sí,",
+    "el metro está a dos calles.",
+    "Esta es la habitación."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Es más pequeña que en las fotos, **la verdad**.",
+   "ko": "솔직히 사진보다 작네.",
+   "emotion": "worried",
+   "chunks": [
+    "Es más pequeña que en las fotos,",
+    "la verdad."
+   ],
+   "dict": true
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Las fotos las hizo el dueño. Tiene mucha imaginación.",
+   "ko": "사진은 집주인이 찍었어. 상상력이 풍부하시지.",
+   "emotion": "amused",
+   "chunks": [
+    "Las fotos las hizo el dueño.",
+    "Tiene mucha imaginación."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Ya veo. ¿Y esa pared de color verde?",
+   "ko": "그렇구나. 저 초록색 벽은 뭐야?",
+   "emotion": "surprised",
+   "chunks": [
+    "Ya veo.",
+    "¿Y esa pared de color verde?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Idea mía. Si no te gusta, se puede pintar.",
+   "ko": "내 아이디어. 마음에 안 들면 칠해도 돼.",
+   "emotion": "flustered",
+   "chunks": [
+    "Idea mía.",
+    "Si no te gusta,",
+    "se puede pintar."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "No, no. Tiene su gracia. ¿Cuánto es al mes?",
+   "ko": "아니, 아니. 나름 매력 있어. 한 달에 얼마야?",
+   "emotion": "amused",
+   "chunks": [
+    "No, no.",
+    "Tiene su gracia.",
+    "¿Cuánto es al mes?"
+   ],
+   "dict": true
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Cuatrocientos, **con todo incluido**. Luz, agua y mis canciones.",
+   "ko": "400, 다 포함해서. 전기, 물, 그리고 내 노래까지.",
+   "emotion": "teasing",
+   "chunks": [
+    "Cuatrocientos,",
+    "con todo incluido. Luz,",
+    "agua y mis canciones."
+   ],
+   "hook": true
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Tus canciones? ¿Tocas la guitarra?",
+   "ko": "네 노래? 기타 쳐?",
+   "emotion": "surprised",
+   "chunks": [
+    "¿Tus canciones?",
+    "¿Tocas la guitarra?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Todas las noches. Pero **solo hasta las once**, lo prometo.",
+   "ko": "매일 밤. 근데 열한 시까지만이야, 약속해.",
+   "emotion": "shy",
+   "chunks": [
+    "Todas las noches.",
+    "Pero solo hasta las once,",
+    "lo prometo."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bueno. Si tocas bien, **me lo quedo**. Si no, también.",
+   "ko": "그래. 잘 치면 계약할게. 못 쳐도 할 거고.",
+   "emotion": "amused",
+   "chunks": [
+    "Bueno.",
+    "Si tocas bien,",
+    "me lo quedo.",
+    "Si no, también."
+   ]
+  }
+ ],
+ "draft": "claude"
+}
