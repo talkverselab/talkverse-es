@@ -11,6 +11,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
@@ -395,7 +396,7 @@ class _Memorize extends StatelessWidget {
             IconButton(
               tooltip: tr('듣기'),
               icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 22),
-              onPressed: () => TtsService.instance.speak(plainMarked(sentences[i]['tl'] as String)),
+              onPressed: () => speakLine('sense_${lesson['id']}', i + 1, plainMarked(sentences[i]['tl'] as String)), // 녹음이 있으면 그것, 없으면 기기 음성
             ),
           ]),
         ),

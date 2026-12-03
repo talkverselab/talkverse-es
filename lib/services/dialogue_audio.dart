@@ -22,7 +22,9 @@ class DialogueAudio {
 
   /// 이 턴에 쓸 녹음(없으면 null). [script] 를 주면 녹음 글이 지금 원고와 맞을 때만.
   AudioLine? line(String episodeId, int turn, {String? script}) {
-    final l = ContentSync.instance.audioIndex[episodeId]?[turn]?[LearnerPrefs.isFemale ? 'f' : 'm'];
+    final byVoice = ContentSync.instance.audioIndex[episodeId]?[turn];
+    // 성별판이 하나뿐인 줄(L0 문장·언어감각)은 있는 것을 쓴다
+    final l = byVoice?[LearnerPrefs.isFemale ? 'f' : 'm'] ?? (byVoice == null || byVoice.isEmpty ? null : byVoice.values.first);
     if (l == null || script == null) return l;
     return audioFitsScript(l.text, script) ? l : null;
   }
@@ -86,3 +88,13 @@ bool audioFitsScript(String audio, String script) {
   final parts = script.split(RegExp(r'\{[a-z_]+\}')).map((p) => RegExp.escape(norm(p)));
   return RegExp('^${parts.join('.*?')}\$').hasMatch(norm(audio));
 }
+
+/// 회화가 아닌 문장 한 줄 읽기(L0 문장·언어감각): 서버 음성 목록에 녹음이 있고 글이 지금 원고와 같으면 그것, 아니면 기기 음성.
+/// 목록의 묶음 이름 = L0 문장 `l0`(줄 = 문장 id 의 번호) · 언어감각 `sense_<회차 id>`(줄 = 그 회차 안 차례, 1부터).
+Future<void> speakLine(String group, int n, String text) async {
+  if (await DialogueAudio.instance.play(group, n, script: text)) return;
+  await TtsService.instance.speak(text);
+}
+
+/// L0 문장 id(`s012`) → 줄 번호.
+int l0LineNo(String id) => int.tryParse(id.replaceAll(RegExp(r'\D'), '')) ?? 0;

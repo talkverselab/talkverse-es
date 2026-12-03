@@ -8,6 +8,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
 import '../services/tts_service.dart';
@@ -334,7 +335,7 @@ class L0Card extends StatelessWidget {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.line)),
           child: InkWell(
             borderRadius: BorderRadius.circular(12),
-            onTap: () => TtsService.instance.speak(item.es),
+            onTap: () => speakLine('l0', l0LineNo(item.id), item.es),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               child: Row(children: [
@@ -434,7 +435,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
                 const SizedBox(height: 22),
                 Text(x.es, key: const ValueKey('l0-answer'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.aiDeep, height: 1.3)),
                 KoReadingText(x.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
-                IconButton(onPressed: () => TtsService.instance.speak(x.es), icon: const Icon(Icons.volume_up, color: AppColors.beni)),
+                IconButton(onPressed: () => speakLine('l0', l0LineNo(x.id), x.es), icon: const Icon(Icons.volume_up, color: AppColors.beni)),
               ],
             ]),
           ),
@@ -445,7 +446,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
             style: FilledButton.styleFrom(backgroundColor: AppColors.ai, minimumSize: const Size.fromHeight(50)),
             onPressed: () {
               setState(() => _open = true);
-              TtsService.instance.speak(x.es);
+              speakLine('l0', l0LineNo(x.id), x.es);
             },
             child: Text(tr('답 보기')),
           )
