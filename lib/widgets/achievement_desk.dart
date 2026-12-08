@@ -263,7 +263,7 @@ class _EpisodeDoneOverlayState extends State<EpisodeDoneOverlay> with SingleTick
                     Expanded(child: GradText(tr('한 장면을 마쳤어요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900))),
                   ]),
                   const SizedBox(height: 8),
-                  Text('${d.emoji} ${d.title}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   const SizedBox(height: 4),
                   Text(
                     widget.firstTime ? trf('{0} {1} 첫 완주', [tr(DialogueService.islandKo[d.island] ?? d.island), tr(DialogueService.levelKo[d.region] ?? d.region)]) : tr('다시 들었어요 — 표현이 더 또렷해져요'),

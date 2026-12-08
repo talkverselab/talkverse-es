@@ -516,11 +516,11 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   @override
   Widget build(BuildContext context) {
     // 잠금은 편을 여는 화면에서 — 전에 만든 코스에 지금은 잠긴 편이 들어 있어도 본문이 열리지 않는다(2026-12-03).
-    if (Entitlement.dialogueLocked(widget.dialogue)) return LockedView(title: '${widget.dialogue.emoji} ${widget.dialogue.title}');
+    if (Entitlement.dialogueLocked(widget.dialogue)) return LockedView(title: '${widget.dialogue.emoji} ${tr(widget.dialogue.title)}');
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+        title: Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
         actions: [
           TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],

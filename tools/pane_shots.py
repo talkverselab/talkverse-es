@@ -16,6 +16,10 @@ for line in p.stdout:
     if 'SHOT:' in line:
         name = line.split('SHOT:', 1)[1].strip()
         path = os.path.join(out, name + '.png')
-        subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], check=False)
+        r = subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], check=False)
+        if r.returncode != 0:  # 화면이 둘인 기기(접이식): 화면마다 따로 찍는다
+            for d in os.environ.get('SHOT_DISPLAYS', '1,3').split(','):
+                subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', '--display=' + d,
+                                os.path.join(out, f'{name}.d{d}.png')], check=False)
         print(f'>>> saved {path}', flush=True)
 sys.exit(p.wait())
