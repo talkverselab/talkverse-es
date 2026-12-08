@@ -28,7 +28,9 @@ def walk(o, out, key=''):
         for k, v in o.items():
             if k in SKIP: continue
             if isinstance(v, str):
-                if HAN.search(v): out.append((v, ctx))
+                # 여성판 뜻(ko_f 등)은 여성판 스페인어(tl_f)와 짝짓는다 — 남성판 tl 과 짝지으면 이름·성이 어긋난다
+                c = o['tl_f'] if k.endswith('_f') and isinstance(o.get('tl_f'), str) else ctx
+                if HAN.search(v): out.append((v, c))
             else:
                 walk(v, out, k)
     elif isinstance(o, list):
