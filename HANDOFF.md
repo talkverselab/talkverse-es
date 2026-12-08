@@ -137,3 +137,7 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - uk 화면 리뷰 6건 코드 반영(d4410a3, eedbb9c). **남은 것: 고친 컷 다시 찍기** — `~/talkverse/READY/shots/wait_turn.sh es` 로 줄에 서서(직접 만든 mkdir 루프 금지) `SHOT_DISPLAYS=1 python3 tools/pane_shots.py F31F852B-262C-4F8C-9AF6-801243D48582 <폴더> integration_test/review_shots_test.dart`, jpg 변환은 `/usr/bin/python3`(PIL), 끝나면 `wait_turn.sh es done` + uk 한 줄. 리뷰 원문 `READY/shots/es/REVIEW.md`.
 - 알려 둘 한계: 같은 한국어 뜻을 쓰는 낱말은 번역이 하나(el·ese, decir·hablar). en/ja/zh-Hant 여성판 뜻 29항목 재번역은 아직.
 - `integration_test/dialogue_pane_test.dart` 는 옛 이름(AppLangPrefs)을 써서 분석 오류 — 옛 파일, 손대지 않음.
+- (12-08 저녁) 2차 화면 찍기 끝·잠금 풂 — 리뷰 6건 화면 반영 확인(`READY/shots/es/sheet_review2.jpg`, README 「2차」). 찍으며 찾은 성과 카드 넘침을 고쳐 빌드 79(d10f9be) Zealot·PC 백업·BUILD_DONE. 번역 검사 둘(짝 수·낱말 메모)은 20개 언어 돌려 실제 잘못 3곳 고침(9366ba8).
+- 여성판 뜻 재번역은 하지 않음 — 30항목을 en·ja·zh-Hant 로 대조했더니 이미 여성판 문장과 맞았다. 남은 번역 없음. uk 통과 판정 기다리는 중.
+- 안 고친 것: 영어 이용권 문구 「every 1 months」.
+
