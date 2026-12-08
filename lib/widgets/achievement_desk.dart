@@ -162,10 +162,16 @@ class _IslandGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final svc = DialogueService.instance;
     final islands = DialogueService.islands.where((i) => DialogueService.levels.any((r) => svc.list(region: r, island: i).isNotEmpty)).toList();
+    // 단계 줄이 많은 주제(5~6줄)가 있으면 카드 높이를 늘린다 — 고정 182 는 4줄까지만 들어간다
+    var maxRows = 0;
+    for (final i in islands) {
+      final n = DialogueService.levels.where((r) => svc.list(region: r, island: i).isNotEmpty).length;
+      if (n > maxRows) maxRows = n;
+    }
     return GridView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182),
+      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182 + (maxRows > 4 ? (maxRows - 4) * 22.0 : 0)),
       itemCount: islands.length,
       itemBuilder: (context, i) {
         final isl = islands[i];

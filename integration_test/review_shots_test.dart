@@ -14,6 +14,7 @@ import 'package:spanish_universe/screens/dialogue_screen.dart';
 import 'package:spanish_universe/screens/l0_course_screen.dart';
 import 'package:spanish_universe/screens/login_screen.dart';
 import 'package:spanish_universe/screens/paywall_screen.dart';
+import 'package:spanish_universe/screens/profile_screen.dart';
 import 'package:spanish_universe/screens/sense_course_screen.dart';
 import 'package:spanish_universe/screens/ui_lang_select_screen.dart';
 import 'package:spanish_universe/screens/verb_screen.dart';
@@ -100,11 +101,12 @@ void main() {
         await tab(t, '탐색', '03_탭_탐색_$L');
         await tab(t, '프로필', '04_탭_프로필_$L');
         // 계정 칸(로그인·이용권·구매 복원)이 보이는 데까지 내린다
-        for (var i = 0; i < 8 && find.text('구매 복원').hitTestable().evaluate().isEmpty; i++) {
+        for (var i = 0; i < 3; i++) {
           await t.drag(find.byType(Scrollable).first, const Offset(0, -350), warnIfMissed: false);
           await wait(t, 600);
         }
-        await shot(t, '04c_프로필_계정_$L');
+        await shot(t, '04b_프로필_성과_$L');
+        await open(t, const ProfileScreen(), '04c_프로필_계정_$L'); // 로그인·이용권·구매 복원 줄
         await tab(t, '배우기', '01b_배우기_$L');
         await open(t, const L0CourseScreen(), '05_L0_자주쓰는문장_$L');
         await open(t, const L0DayScreen(day: 1), '06_L0_1일차_$L');
