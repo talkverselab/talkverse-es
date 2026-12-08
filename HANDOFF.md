@@ -131,3 +131,9 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - 스페인어 절벽 = 자국 영화·드라마 대사 레마 기준 **R1 45 · R2 69 · R3 168 · R4 570(상위 2,500 레마 88.9%)** — 사용자 결정 2026-11-03. 단어 그림 리스트 talkversehanja `talkverse_art/words/es.csv`(42c80fc)도 이 순위. 앱 단어표는 2026-11-07 이 목록으로 바꿈.
 - (같은 날) 회화가 풀리면 반전 비율: 카오스 30% 이상 · 연애·플러팅 편마다 심쿵 한 줄(여성 주도 편 더 많이) · 편마다 `twist_type`(chaos·slip·reveal·emotion·ignore) · 새 편은 왕초보·초급 위주 · 장면 컷 = A·B 쌍 1컷, 글자·말풍선 없음, 인물 시트 첨부. https://talkverse.uk/talkverse/dialogue-rules/
 - 로컬에 2026-11-03 이력 정리 전 잡음 stash 하나 있음(`git stash list`, 줄바꿈 차이뿐 — 버려도 됨).
+
+## 2026-12-08 뜻풀이 20/20·빌드 77·화면 리뷰
+- 뜻풀이 번역 20개 언어 끝(서버 올림, TR_DONE). 빌드 77(9c671a5) Zealot·PC 백업·BUILD_DONE.
+- uk 화면 리뷰 6건 코드 반영(d4410a3, eedbb9c). **남은 것: 고친 컷 다시 찍기** — `~/talkverse/READY/shots/wait_turn.sh es` 로 줄에 서서(직접 만든 mkdir 루프 금지) `SHOT_DISPLAYS=1 python3 tools/pane_shots.py F31F852B-262C-4F8C-9AF6-801243D48582 <폴더> integration_test/review_shots_test.dart`, jpg 변환은 `/usr/bin/python3`(PIL), 끝나면 `wait_turn.sh es done` + uk 한 줄. 리뷰 원문 `READY/shots/es/REVIEW.md`.
+- 알려 둘 한계: 같은 한국어 뜻을 쓰는 낱말은 번역이 하나(el·ese, decir·hablar). en/ja/zh-Hant 여성판 뜻 29항목 재번역은 아직.
+- `integration_test/dialogue_pane_test.dart` 는 옛 이름(AppLangPrefs)을 써서 분석 오류 — 옛 파일, 손대지 않음.
