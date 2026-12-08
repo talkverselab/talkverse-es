@@ -4,6 +4,9 @@ const kBlockedWords = {
   'cabrón', 'cabrona', 'cagar', 'carajo', 'coño', 'culo', 'droga', 'drogas', 'follar', 'hostia', 'hostias',
   'joder', 'jodido', 'jodida', 'maricón', 'marica', 'mierda', 'pendejo', 'puta', 'puto', 'putas', 'putos',
   'sexo', 'zorra', 'gilipollas', 'polla', 'cojones', 'verga', 'chingar', 'capullo', 'idiota', 'imbécil',
+  // uk 공통 판정 12-08 ⑩ — 취함·클럽·몸매·성매매
+  'borracho', 'borracha', 'borrachos', 'emborracharse', 'resaca', 'club', 'discoteca', 'teta', 'tetas', 'desnudo', 'desnuda',
+  'prostituta', 'prostitutas', 'puticlub',
 };
 
 bool isBlockedWord(String w) => kBlockedWords.contains(w.trim().toLowerCase());
