@@ -193,7 +193,7 @@
 "dialogues/R5/travel/r5_t06_travel.json": "78dc0ddd3ac5",
 "dialogues/R5/work/r5_t02_work.json": "fd9a4bcf4803",
 "grammar/alphabet_es.json": "7fa5ce7b12d1",
-"grammar/sense_course.json": "0cbf65a93e75",
+"grammar/sense_course.json": "7196cfeed8dd",
 "grammar/verbs_core.json": "7dd0c7a9d08f",
 "i18n/de.json": "471c95a307e8",
 "i18n/en.json": "dde4b73e2a66",
@@ -217,5 +217,5 @@
 "i18n/zh-Hant.json": "f083930c5060",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 17
+"rev": 18
 }
