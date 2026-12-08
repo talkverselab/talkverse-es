@@ -6,7 +6,7 @@ const kBlockedWords = {
   'sexo', 'zorra', 'gilipollas', 'polla', 'cojones', 'verga', 'chingar', 'capullo', 'idiota', 'imbécil',
   // uk 공통 판정 12-08 ⑩ — 취함·클럽·몸매·성매매
   'borracho', 'borracha', 'borrachos', 'emborracharse', 'resaca', 'club', 'discoteca', 'teta', 'tetas', 'desnudo', 'desnuda',
-  'prostituta', 'prostitutas', 'puticlub',
+  'prostituta', 'prostitutas', 'puticlub', 'chingado', 'chingada',
 };
 
 bool isBlockedWord(String w) => kBlockedWords.contains(w.trim().toLowerCase());
