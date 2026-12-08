@@ -139,5 +139,7 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 - `integration_test/dialogue_pane_test.dart` 는 옛 이름(AppLangPrefs)을 써서 분석 오류 — 옛 파일, 손대지 않음.
 - (12-08 저녁) 2차 화면 찍기 끝·잠금 풂 — 리뷰 6건 화면 반영 확인(`READY/shots/es/sheet_review2.jpg`, README 「2차」). 찍으며 찾은 성과 카드 넘침을 고쳐 빌드 79(d10f9be) Zealot·PC 백업·BUILD_DONE. 번역 검사 둘(짝 수·낱말 메모)은 20개 언어 돌려 실제 잘못 3곳 고침(9366ba8).
 - 여성판 뜻 재번역은 하지 않음 — 30항목을 en·ja·zh-Hant 로 대조했더니 이미 여성판 문장과 맞았다. 남은 번역 없음. uk 통과 판정 기다리는 중.
-- 안 고친 것: 영어 이용권 문구 「every 1 months」.
+- (12-08 밤) uk 화면 통과 판정 받음. 남은 작은 것 셋 처리해 빌드 80(b05f83a): 이용권 「매월·매년 자동 갱신」 문구(14개 언어), 첫 실행 재현 테스트(test/first_run_test.dart), 여성판 뜻은 대조만(고칠 것 없음). 서버 원고 rev 19.
+- 남은 것: kk·ms·lo·fil·km·th 화면 문구 3줄(「매월…」「매년…」「화면 언어」) — 번역 일정(12-14·12-15) 뒤에 `data/i18n/tr/<코드>.json` 에 넣고 `pack_ui.py` → `script_publish.py --publish`. 그때까지 그 언어는 옛 문구·한국어 제목으로 나온다.
+- 출시 예정(안) 2027-01-11 — uk 지시: 그때까지 새 일 없이 유지.
 
