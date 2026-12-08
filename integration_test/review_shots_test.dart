@@ -99,6 +99,12 @@ void main() {
         await tab(t, '복습', '02_탭_복습_$L');
         await tab(t, '탐색', '03_탭_탐색_$L');
         await tab(t, '프로필', '04_탭_프로필_$L');
+        // 계정 칸(로그인·이용권·구매 복원)이 보이는 데까지 내린다
+        for (var i = 0; i < 8 && find.text('구매 복원').hitTestable().evaluate().isEmpty; i++) {
+          await t.drag(find.byType(Scrollable).first, const Offset(0, -350), warnIfMissed: false);
+          await wait(t, 600);
+        }
+        await shot(t, '04c_프로필_계정_$L');
         await tab(t, '배우기', '01b_배우기_$L');
         await open(t, const L0CourseScreen(), '05_L0_자주쓰는문장_$L');
         await open(t, const L0DayScreen(day: 1), '06_L0_1일차_$L');

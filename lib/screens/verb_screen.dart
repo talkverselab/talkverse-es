@@ -147,7 +147,7 @@ class _VerbCard extends StatelessWidget {
             if (known) const Icon(Icons.check_circle, size: 16, color: AppColors.oliva),
           ],
         ),
-        subtitle: Text(verb.meaningKo ?? '', style: const TextStyle(fontSize: 12)),
+        subtitle: Text(UiLang.trWord(verb.meaningKo ?? ''), style: const TextStyle(fontSize: 12)),
         trailing: IconButton(
           icon: const Icon(Icons.volume_up_outlined),
           onPressed: () => TtsService.instance.speak(verb.infinitive),

@@ -76,7 +76,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     for (final r in rows) {
       final ko = (r.meaningKo ?? '').trim();
       if (ko.isEmpty || r.rank > kWordCap || !seen.add(r.word.toLowerCase())) continue;
-      out.add(QuizWord(r.word, ko, r.rank));
+      out.add(QuizWord(r.word, UiLang.trWord(ko), r.rank));
     }
     if (mounted) setState(() => _all = out);
   }

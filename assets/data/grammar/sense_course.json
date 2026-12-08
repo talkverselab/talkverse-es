@@ -15,9 +15,9 @@
      "sentences": [
       {
        "who": "나",
-       "tl": "Hola, {soy|1} de Corea. {Estoy|2} en Madrid de vacaciones.",
-       "ko": "안녕, 난 한국 사람{이야|1}. 휴가로 마드리드에 {와 있어|2}.",
-       "rd": "올라, 소이 데 꼬레아. 에스또이 엔 마드리드 데 바까씨오네스."
+       "tl": "Hola, {soy|1} estudiante. {Estoy|2} en Madrid de vacaciones.",
+       "ko": "안녕, 난 학생{이야|1}. 휴가로 마드리드에 {와 있어|2}.",
+       "rd": "올라, 소이 에스뚜디안떼. 에스또이 엔 마드리드 데 바까씨오네스."
       },
       {
        "who": "루시아",
@@ -625,9 +625,9 @@
       },
       {
        "who": "나",
-       "tl": "Entonces {a tu madre|5} {le|1} va a {encantar|3} Corea.",
-       "ko": "그럼 {너희 엄마는|5} 한국을 {엄청 좋아하시겠다|3}.",
-       "rd": "엔똔쎄스 아 뚜 마드레 레 바 아 엔깐따르 꼬레아."
+       "tl": "Entonces {a tu madre|5} {le|1} va a {encantar|3} mi país.",
+       "ko": "그럼 {너희 엄마는|5} 우리나라를 {엄청 좋아하시겠다|3}.",
+       "rd": "엔똔쎄스 아 뚜 마드레 레 바 아 엔깐따르 미 빠이스."
       }
      ],
      "footnotes": [
@@ -748,9 +748,9 @@
       },
       {
        "who": "나",
-       "tl": "Perdón. En Corea, a los padres de un amigo siempre les hablamos con respeto.",
-       "ko": "죄송해요. 한국에서는 친구 부모님께는 늘 높임말을 써요.",
-       "rd": "뻬르돈. 엔 꼬레아, 아 로스 빠드레스 데 운 아미고 시엠쁘레 레스 아블라모스 꼰 레스뻬또."
+       "tl": "Perdón. En mi país, a los padres de un amigo siempre les hablamos con respeto.",
+       "ko": "죄송해요. 우리나라에서는 친구 부모님께는 늘 높임말을 써요.",
+       "rd": "뻬르돈. 엔 미 빠이스, 아 로스 빠드레스 데 운 아미고 시엠쁘레 레스 아블라모스 꼰 레스뻬또."
       },
       {
        "who": "카르멘",
@@ -1246,9 +1246,9 @@
      "sentences": [
       {
        "who": "루시아",
-       "tl": "Mañana vuelves a Corea, ¿no?",
-       "ko": "내일 한국 돌아가지?",
-       "rd": "마냐나 부엘베스 아 꼬레아, 노?"
+       "tl": "Mañana vuelves a tu país, ¿no?",
+       "ko": "내일 너희 나라로 돌아가지?",
+       "rd": "마냐나 부엘베스 아 뚜 빠이스, 노?"
       },
       {
        "who": "나",
@@ -1270,9 +1270,9 @@
       },
       {
        "who": "루시아",
-       "tl": "¿Me llevas a comer barbacoa coreana?",
-       "ko": "한국식 고기구이 먹으러 데려가 줄 거야?",
-       "rd": "메 예바스 아 꼬메르 바르바꼬아 꼬레아나?"
+       "tl": "¿Me llevas a comer comida de tu país?",
+       "ko": "너희 나라 음식 먹으러 데려가 줄 거야?",
+       "rd": "메 예바스 아 꼬메르 꼬미다 데 뚜 빠이스?"
       },
       {
        "who": "나",

@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'package:drift/drift.dart';
 
 import '../data/db/app_database.dart';
@@ -8,7 +9,7 @@ class WordEntry {
   final WordRow row;
   const WordEntry(this.row);
   String get word => row.word;
-  String get gloss => row.meaningKo ?? '';
+  String get gloss => UiLang.trWord(row.meaningKo ?? '');
   String? get pos => row.pos;
   String? get gender => row.gender;
   int get rank => row.rank;

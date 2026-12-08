@@ -68,7 +68,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           ..where((w) => w.rank.isBetweenValues(1, kWordCap))
           ..orderBy([(w) => OrderingTerm.asc(w.rank)]))
         .get();
-    final entries = [for (final w in rows) _Tile(w.rank, w.word, w.meaningKo ?? '', shownRegion(regionOf(w.rank)))];
+    final entries = [for (final w in rows) _Tile(w.rank, w.word, UiLang.trWord(w.meaningKo ?? ''), shownRegion(regionOf(w.rank)))];
     final conv = <_Tile>[];
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_es.json'))) as Map<String, dynamic>;

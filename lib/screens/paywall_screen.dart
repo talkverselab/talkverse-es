@@ -181,7 +181,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
             Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
             const SizedBox(height: 12),
             Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), style: const TextStyle(fontSize: 14, color: AppColors.tinta, height: 1.45)),
-            const SizedBox(height: 16),
+            const SizedBox(height: 12),
+            // 상품을 못 불러와도 기간·자동 갱신·해지 방법은 보인다(스토어 규정)
+            for (final p in Purchase.plans.where((x) => !x.bundle))
+              Padding(
+                padding: const EdgeInsets.only(bottom: 3),
+                child: Text('${_title(p)} — ${_terms(p)}', style: const TextStyle(fontSize: 12.5, color: AppColors.tinta, height: 1.4, fontWeight: FontWeight.w600)),
+              ),
+            const SizedBox(height: 6),
+            Text(
+              isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
+              style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
+            ),
+            const SizedBox(height: 14),
             FilledButton(
               style: FilledButton.styleFrom(backgroundColor: AppColors.rojo, minimumSize: const Size.fromHeight(48), shape: const StadiumBorder()),
               onPressed: Purchase.reload,
