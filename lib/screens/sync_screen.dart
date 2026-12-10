@@ -12,11 +12,16 @@ class SyncScreen extends StatefulWidget {
   final Widget next;
   const SyncScreen({super.key, required this.next});
 
+  /// 이번 실행에서 이미 지나갔는지.
+  static bool passed = false;
+
   @override
   State<SyncScreen> createState() => _SyncScreenState();
 }
 
 class _SyncScreenState extends State<SyncScreen> {
+  // 화면 언어를 바꾸면 MaterialApp 이 새로 그려진다 — 한 번 지나간 내려받기 화면은 다시 내지 않는다(uk 12-10).
+
   bool _left = false;
 
   @override
@@ -29,6 +34,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   void _go() {
     _left = true;
+    SyncScreen.passed = true;
     Navigator.of(context).pushReplacement(PageRouteBuilder(
       pageBuilder: (_, _, _) => widget.next,
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),

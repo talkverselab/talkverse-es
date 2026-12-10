@@ -92,15 +92,27 @@ class Purchase {
   static const kAllKey = 'all_entitlement_v1';
 
   /// 스토어 상품을 (다시) 받는다. 실패해도 [loaded] 는 true 가 된다.
-  static Future<void> reload() async {
+  static Future<void> reload() => _reloading ??= _reload().whenComplete(() => _reloading = null);
+  static Future<void>? _reloading; // 받는 중이면 같은 것을 기다린다(겹침 방지)
+
+  static Future<void> _reload() async {
     loaded.value = false;
     try {
-      if (await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
-        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
-        products.value = {for (final d in r.productDetails) d.id: d};
-      }
+      // 스토어 확인 전체 10초 제한 — 넘으면 「다시 시도 · 닫기」 화면(uk 12-10)
+      await () async {
+        if (await InAppPurchase.instance.isAvailable()) {
+          final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
+          products.value = {for (final d in r.productDetails) d.id: d};
+        }
+      }().timeout(const Duration(seconds: 10));
     } catch (_) {}
     loaded.value = true;
+  }
+
+  /// 이용권 창을 열 때: 상품을 아직 못 받았으면 지금 받기 시작한다(받는 중이면 그대로 기다림).
+  static void ensureLoaded() {
+    if (!(isIOS || isAndroid) || plans.isEmpty) return;
+    if (products.value.isEmpty) reload();
   }
 
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.

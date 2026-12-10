@@ -131,7 +131,7 @@ class SpanishUniverseApp extends StatelessWidget {
   final void Function(double shortest)? onOrientation;
   const SpanishUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
 
-  Widget _home() => syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen();
+  Widget _home() => syncFirst && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen();
 
   @override
   Widget build(BuildContext context) {

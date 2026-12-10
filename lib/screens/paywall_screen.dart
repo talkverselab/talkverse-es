@@ -21,6 +21,7 @@ class PaywallScreen extends StatefulWidget {
 
   static Future<void> show(BuildContext context) {
     Purchase.status.value = null;
+    Purchase.ensureLoaded();
     return showModalBottomSheet(
       context: context,
       isScrollControlled: true,
