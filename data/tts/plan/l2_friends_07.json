@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_07",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿De verdad vas a viajar en barco tú sola?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sí. Quizá es una locura, pero lo necesito."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿No es peligroso cruzar el mar así?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "No hay ningún peligro. Es un barco enorme."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Ya. Pero si pasa algo, ¿a quién llamas?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "A ti, claro. Aunque no es posible hacer nada desde aquí."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Qué graciosa. Toma, un recuerdo para el viaje."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "¿Una foto de los tres? Ay, que lloro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "No llores, que el barco sale ya. Date prisa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Vale. No me gusta despedirme. Adiós, no; hasta luego."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Hasta luego. Y no saltes al agua para hacer fotos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "¡No prometo nada! … ¡Suelta mi mano, que me voy!"
+    ]
+   ]
+  }
+ }
+}

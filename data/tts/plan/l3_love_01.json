@@ -1,0 +1,145 @@
+{
+ "ep": "l3_love_01",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Mira qué luna. Hace noches así que me pongo a soñar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "¿Y con qué sueñas tú? Nunca me lo cuentas."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Con abrir mi propia tienda. Libros, café y un gato."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Suena estupendo. ¿Y qué te lo impide?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "El dinero. Y que dudo de mí misma, para qué negarlo."
+    ]
+   ],
+   "f": {
+    "text": "El dinero. Y que dudo de mí mismo, para qué negarlo.",
+    "rd": "엘 디네로. 이 께 두도 데 미 미스모, 빠라 께 네가를로.",
+    "ko": "돈. 그리고 내가 날 못 믿는 거, 부정해 봐야 뭐 해.",
+    "segs": [
+     [
+      "sad",
+      "El dinero. Y que dudo de mí mismo, para qué negarlo."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Pues yo tengo toda la confianza del mundo en ti."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Lo dices porque te has enamorado de mí. No eres objetivo."
+    ]
+   ],
+   "f": {
+    "text": "Lo dices porque te has enamorado de mí. No eres objetiva.",
+    "rd": "로 디쎄스 뽀르께 떼 아스 에나모라도 데 미. 노 에레스 오브헤띠바.",
+    "ko": "네가 나한테 반해서 하는 말이잖아. 넌 객관적이지 않아.",
+    "segs": [
+     [
+      "teasing",
+      "Lo dices porque te has enamorado de mí. No eres objetiva."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Es verdad. Pero también lo creo. ¿Compartimos el sueño?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿Qué quieres decir con compartir?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Tú pones los libros. Yo, el café. Y el gato lo buscamos juntos."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ojalá fuera tan fácil. Pero me encanta ese detalle del gato."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "No pierdas la esperanza. A lo mejor es nuestro destino."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Tengo que confesar una cosa: ya tengo el nombre de la tienda."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "¿Sí? Dímelo. Te prometo que no me río."
+    ]
+   ]
+  }
+ }
+}

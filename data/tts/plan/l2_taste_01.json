@@ -1,0 +1,104 @@
+{
+ "ep": "l2_taste_01",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Te toca. Elige una canción."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Ni hablar. Yo no canto en público."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Aquí nadie canta bien. Esa es la gracia."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Tú sí. Tú tienes una voz preciosa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Gracias. Pero no cambies de tema."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "De verdad, canto fatal. Los perros lloran."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Mejor. Así nos reímos todos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "¿Y si cantamos juntos? Solo una."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Vale. Pero la elijo yo. Una de amor."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "¿De amor? ¿Contigo? Qué vergüenza."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Venga, que ya empieza. ¡Mírame a mí!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Madre mía… ¡Allá voy!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "ep": "l2_friends_02",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Diego, ¿estás despierto? Es urgente."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Ahora sí. ¿Qué ha pasado?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "He perdido las llaves. Estoy en la puerta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Otra vez? Es la segunda vez este mes."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Lo sé. Ábreme, por favor. Hace un frío horrible."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "No puedo. No estoy en casa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¿Cómo que no? ¿Dónde estás a estas horas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "En casa de mi hermana. Vuelvo mañana por la tarde."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "No me hagas esto. ¿Y ahora qué hago?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Llama a la vecina. Tiene una copia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "¿A las dos de la mañana? Me mata."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tranquilo. A esta hora ve la tele. Siempre."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. A esta hora ve la tele. Siempre.",
+    "rd": "뜨란낄라. 아 에스따 오라 베 라 뗄레. 시엠쁘레.",
+    "ko": "걱정 마. 이 시간엔 텔레비전 보고 계셔. 항상.",
+    "segs": [
+     [
+      "amused",
+      "Tranquila. A esta hora ve la tele. Siempre."
+     ]
+    ]
+   }
+  }
+ }
+}

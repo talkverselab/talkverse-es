@@ -1,0 +1,88 @@
+{
+ "ep": "l1_taste_07",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "¿Dónde comemos? ¿Tienes alguna idea?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Donde tú quieras. Me muero de hambre."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Entramos aquí? Parece bueno."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "No, ahí no. Ahí comí mal una vez."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Y ese otro?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Tampoco. Te ponen muy poco."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "¿No decías \"donde tú quieras\"?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sí… pero en esta parte de la calle."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "En esta parte solo hay uno."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues ese. Qué bien eliges."
+    ]
+   ]
+  }
+ }
+}

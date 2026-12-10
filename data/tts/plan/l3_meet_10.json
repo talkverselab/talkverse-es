@@ -1,0 +1,131 @@
+{
+ "ep": "l3_meet_10",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hola. ¿Qué necesito para sacar libros?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Solamente un documento y una dirección en la ciudad."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Aquí tiene. ¿Cuántos libros puedo llevarme a la vez?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Cinco, durante tres semanas. Si no ha terminado, se puede renovar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Perfecto. Estoy aprendiendo español. ¿Tienen libros fáciles?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Una sala entera. Lecturas cortas, cuentos, y con la grabación incluida."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "¿Con grabación? Eso me viene muy bien para repetir en voz alta."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Para eso tenemos una habitación aparte. Aquí hay que hablar bajo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Perdón. Me he puesto contento y he subido la voz."
+    ]
+   ],
+   "f": {
+    "text": "Perdón. Me he puesto contenta y he subido la voz.",
+    "rd": "뻬르돈. 메 에 뿌에스또 꼰뗀따 이 에 수비도 라 보쓰.",
+    "ko": "죄송해요. 신이 나서 목소리가 커졌네요.",
+    "segs": [
+     [
+      "flustered",
+      "Perdón. Me he puesto contenta y he subido la voz."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "No pasa nada. Es bonito ver a alguien con tantas ganas."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "¿Y si pierdo un libro?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Lo paga o trae otro igual. Pero no se preocupe antes de tiempo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Tiene razón. ¿Cuál me recomienda para empezar?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Este. Un niño, su perro y un final que hace llorar."
+    ]
+   ]
+  }
+ }
+}

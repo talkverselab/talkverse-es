@@ -1,0 +1,134 @@
+{
+ "ep": "l3_love_02",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, ¿has subido tú esa foto mía durmiendo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Sí… Es que salías tan tranquila. Me hizo gracia."
+    ]
+   ],
+   "f": {
+    "text": "Sí… Es que salías tan tranquilo. Me hizo gracia.",
+    "rd": "시… 에스 께 살리아스 딴 뜨란낄로. 메 이쏘 그라씨아.",
+    "ko": "응… 네가 너무 평온해 보여서. 웃겨서 그랬어.",
+    "segs": [
+     [
+      "flustered",
+      "Sí… Es que salías tan tranquilo. Me hizo gracia."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "A mí ninguna. Tengo la boca abierta. Lo ha visto media ciudad."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Perdona. No pensé que te molestara tanto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ese es el problema. No pensaste. Mi imagen es mía."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Tienes toda la razón. La borro ahora mismo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Y la próxima vez, me preguntas antes. ¿De acuerdo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Te lo prometo. Ya está borrada. ¿Me perdonas?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Depende. ¿Cuánta gente la había visto?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Doce personas. Y tu madre le dio a \"me gusta\"."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿Mi madre? No me lo puedo creer. Con razón me ha llamado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "¿Y qué te ha dicho?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Que por fin tengo a alguien que me mira así mientras duermo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Tu madre me cae cada día mejor."
+    ]
+   ]
+  }
+ }
+}

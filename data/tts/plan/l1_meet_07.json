@@ -1,0 +1,99 @@
+{
+ "ep": "l1_meet_07",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿Qué pasa? No se mueve."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Otra vez. Pasa todos los meses."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿Y qué hacemos?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Esperar. Diez minutos, más o menos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "¿Diez minutos aquí?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Tranquilo. Tengo comida. ¿Quieres?"
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. Tengo comida. ¿Quieres?",
+    "rd": "뜨란낄라. 뗀고 꼬미다. 끼에레스?",
+    "ko": "걱정 마요. 먹을 거 있어요. 드실래요?",
+    "segs": [
+     [
+      "cheerful",
+      "Tranquila. Tengo comida. ¿Quieres?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "¿Siempre llevas comida?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "En esta casa, sí. Por si acaso."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias. Soy {name}, del segundo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ya lo sé. Aquí nos conocemos todos así."
+    ]
+   ]
+  }
+ }
+}

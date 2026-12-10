@@ -1,0 +1,99 @@
+{
+ "ep": "l1_work_07",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola. ¿Qué tal el día?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Estoy muerto. No puedo más."
+    ]
+   ],
+   "f": {
+    "text": "Estoy muerta. No puedo más.",
+    "rd": "에스또이 무에르따. 노 뿌에도 마스.",
+    "ko": "죽겠어. 더는 못 하겠어.",
+    "segs": [
+     [
+      "sad",
+      "Estoy muerta. No puedo más."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿Tanto trabajo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Mucho. Y mi jefe me mata."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Quítate eso y échate un rato."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "No. Si me caigo ahí, no me levanto."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "¿Y qué? Mañana es sábado."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿Sábado? Dios mío, es verdad."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Ves? El mundo no es tan malo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Hasta el lunes, no."
+    ]
+   ]
+  }
+ }
+}

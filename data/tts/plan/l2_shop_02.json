@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buenas noches. ¿Qué os pongo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "No sé. ¿Qué nos ofreces hoy?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenemos tortilla recién hecha. Huele que alimenta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Suena bien. ¿Lleva huevo y patata, nada más?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Y cebolla. Aquí siempre con cebolla. Sin discutir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Acepto. ¿Cuánto cuesta la media?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Cuatro euros la mitad. La entera, siete."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "La mitad es bastante. Y dos cañas, por favor."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Hecho. ¿Os corto un poco de pan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sí, gracias. Oye, ¿vendéis la tortilla para llevar?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Pruébala primero. Si te gusta, te regalo un trozo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Entonces ya me gusta."
+    ]
+   ]
+  }
+ }
+}

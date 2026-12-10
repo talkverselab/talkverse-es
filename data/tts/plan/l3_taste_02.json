@@ -1,0 +1,131 @@
+{
+ "ep": "l3_taste_02",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¡Hola! ¿Vienes a apuntarte? Has elegido el mejor día."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Vengo a preguntar. Todavía no lo tengo claro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Cuál es tu objetivo? ¿Perder peso, ganar fuerza?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Subir las escaleras de mi casa sin morirme."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ja. Objetivo aceptado. ¿Has hecho deporte antes?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "De niño. Desde entonces, solamente camino hasta el metro."
+    ]
+   ],
+   "f": {
+    "text": "De niña. Desde entonces, solamente camino hasta el metro.",
+    "rd": "데 니냐. 데스데 엔똔쎄스, 솔라멘떼 까미노 아스따 엘 메뜨로.",
+    "ko": "어릴 때요. 그 뒤로는 지하철역까지 걷는 게 전부예요.",
+    "segs": [
+     [
+      "flustered",
+      "De niña. Desde entonces, solamente camino hasta el metro."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "No pasa nada. Empezamos con poco peso y mucha calma."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y cuánto cuesta al mes?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Treinta euros. Con clases incluidas. La primera semana es gratis."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "¿Hay que firmar por un año entero?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "No. Mes a mes. Si no te gusta, lo dejas y en paz."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eso me convence. Lo de la semana gratis, sobre todo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Estupendo. Mañana a las siete. Y no cenes mucho, hazme caso."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "¿A las siete de la mañana? Ya empiezo a arrepentirme."
+    ]
+   ]
+  }
+ }
+}

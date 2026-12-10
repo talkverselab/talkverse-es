@@ -1,0 +1,80 @@
+{
+ "ep": "l1_meet_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Perdone, ¿dónde está la plaza?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "¿La plaza? Está muy cerca."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿Por aquí o por allí?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Por allí. Después, a la derecha."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias. Usted vive aquí, ¿verdad?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bueno… vivo aquí desde el lunes."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¿Desde el lunes? ¡Pero lo sabe todo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "La verdad, yo también busco la plaza."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "¡Pues vamos juntos!"
+    ]
+   ]
+  }
+ }
+}

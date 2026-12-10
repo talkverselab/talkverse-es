@@ -1,0 +1,129 @@
+{
+ "ep": "l2_love_06",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Estás muy seria. ¿He hecho algo?"
+    ]
+   ],
+   "f": {
+    "text": "Estás muy serio. ¿He hecho algo?",
+    "rd": "에스따스 무이 세리오. 에 에초 알고?",
+    "ko": "표정이 굳었네. 내가 뭐 잘못했어?",
+    "segs": [
+     [
+      "worried",
+      "Estás muy serio. ¿He hecho algo?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "No. Justo eso. No has hecho nada."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "No te sigo. ¿Qué día es hoy?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Piensa un rato. Yo espero sentada."
+    ]
+   ],
+   "f": {
+    "text": "Piensa un rato. Yo espero sentado.",
+    "rd": "삐엔사 운 라또. 요 에스뻬로 센따도.",
+    "ko": "좀 생각해 봐. 난 앉아서 기다릴게.",
+    "segs": [
+     [
+      "annoyed",
+      "Piensa un rato. Yo espero sentado."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "No es tu cumpleaños… ¿Nuestro primer mes?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Seis meses, {name}. Medio año."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Madre mía. ¿Tanto? Se me ha pasado volando."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Qué bonito. Pero sigo esperando."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Dame una oportunidad. Una hora, nada más."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "¿Para qué? ¿Para comprar algo corriendo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Para cocinar yo. Con mis propias manos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Uf. Entonces mejor salimos a cenar."
+    ]
+   ]
+  }
+ }
+}

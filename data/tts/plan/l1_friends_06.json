@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_06",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola. ¿Sabes a qué día estamos?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "¿Hoy? Es martes, ¿verdad?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Sí, martes. ¿Pero qué más?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "No lo sé… ¿Pasa algo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Nada. Déjalo. No importa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Espera… ¡Que hoy es tu cumpleaños!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Ah, ¿ahora te acuerdas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Lo siento. Abre la puerta, por favor."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿Que abra la puerta? ¿Para qué?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Porque estamos todos esperándote. ¡Felicidades!"
+    ]
+   ]
+  }
+ }
+}

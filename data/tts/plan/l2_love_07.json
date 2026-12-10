@@ -1,0 +1,151 @@
+{
+ "ep": "l2_love_07",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Qué guapa estás. Ese vestido es precioso."
+    ]
+   ],
+   "f": {
+    "text": "Qué guapo estás. Ese traje es precioso.",
+    "rd": "께 구아뽀 에스따스. 에세 뜨라헤 에스 쁘레씨오소.",
+    "ko": "진짜 멋지다. 그 정장 너무 멋져.",
+    "segs": [
+     [
+      "excited",
+      "Qué guapo estás. Ese traje es precioso."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Gracias. Tú tampoco estás mal con traje."
+    ]
+   ],
+   "f": {
+    "text": "Gracias. Tú tampoco estás mal con vestido.",
+    "rd": "그라씨아스. 뚜 땀뽀꼬 에스따스 말 꼰 베스띠도.",
+    "ko": "고마워. 너도 원피스 입으니까 나쁘지 않네.",
+    "segs": [
+     [
+      "shy",
+      "Gracias. Tú tampoco estás mal con vestido."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Me aprieta un poco. No puedo ni respirar."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Aguanta. Las bodas son así."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "¿Conoces a mucha gente aquí?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "A casi nadie. Solo a la novia, del colegio."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Entonces no te separes de mí."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tranquilo. Oye, ¿tú has pensado en casarte?"
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. Oye, ¿tú has pensado en casarte?",
+    "rd": "뜨란낄라. 오예, 뚜 아스 뻰사도 엔 까사르떼?",
+    "ko": "걱정 마. 있잖아, 넌 결혼 생각해 봤어?",
+    "segs": [
+     [
+      "shy",
+      "Tranquila. Oye, ¿tú has pensado en casarte?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "¿Yo? Alguna vez. ¿Por qué lo preguntas?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Por nada. Curiosidad."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Estás roja."
+    ]
+   ],
+   "f": {
+    "text": "Estás rojo.",
+    "rd": "에스따스 로호.",
+    "ko": "얼굴 빨개졌어.",
+    "segs": [
+     [
+      "teasing",
+      "Estás rojo."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Es el vino. Calla y baila conmigo."
+    ]
+   ]
+  }
+ }
+}

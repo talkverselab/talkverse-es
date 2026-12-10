@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_05",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Oye, ¿te acuerdas de mi chaqueta negra?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "¿Cuál? ¿La que me dejaste para la boda?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Esa. Hace tres meses."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, sí. Te la iba a devolver esta semana."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Eso dijiste el mes pasado."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Es que hay un pequeño problema."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Qué problema? No me asustes."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Se la presté a mi hermana. Y ella a una amiga."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "O sea, que mi chaqueta está de viaje."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Un poco. Pero la consigo, te lo juro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Tienes hasta el viernes. Si no, me quedo con tu bici."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "¡Con la bici no! Hecho, el viernes."
+    ]
+   ]
+  }
+ }
+}

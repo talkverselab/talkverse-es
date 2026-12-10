@@ -1,0 +1,140 @@
+{
+ "ep": "l2_love_11",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¡Marta! ¿Cómo estás? Me enteré anoche del accidente."
+    ]
+   ],
+   "f": {
+    "text": "¡Mateo! ¿Cómo estás? Me enteré anoche del accidente.",
+    "rd": "마떼오! 꼬모 에스따스? 메 엔떼레 아노체 델 아끄씨덴떼.",
+    "ko": "마테오! 괜찮아? 어젯밤에 사고 소식 들었어.",
+    "segs": [
+     [
+      "worried",
+      "¡Mateo! ¿Cómo estás? Me enteré anoche del accidente."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquilo, no es nada grave. Me caí de la bici."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila, no es nada grave. Me caí de la bici.",
+    "rd": "뜨란낄라, 노 에스 나다 그라베. 메 까이 데 라 비씨.",
+    "ko": "걱정 마, 심각한 건 아니야. 자전거에서 넘어졌어.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquila, no es nada grave. Me caí de la bici."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿Te has roto algo? ¿El brazo, la pierna?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "La pierna. El médico dice que un mes sin caminar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "¿Y te duele mucho?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ahora no. Al despertar sí, me dolía todo el cuerpo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Tenías que ir con más cuidado, mujer."
+    ]
+   ],
+   "f": {
+    "text": "Tenías que ir con más cuidado, hombre.",
+    "rd": "떼니아스 께 이르 꼰 마스 꾸이다도, 옴브레.",
+    "ko": "좀 더 조심했어야지.",
+    "segs": [
+     [
+      "annoyed",
+      "Tenías que ir con más cuidado, hombre."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Fue por un gato. Apareció delante y no pude parar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "¿Y el gato? ¿Está bien?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Perfectamente. Ni se movió. Qué poca vergüenza."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Bueno. Lo importante es tu salud. Vengo todos los días."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "¿Todos? Entonces casi vale la pena."
+    ]
+   ]
+  }
+ }
+}

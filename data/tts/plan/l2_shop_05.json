@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Perdone, caballero. ¿Puede venir un momento?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Por supuesto. ¿Desea alguna cosa más?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Es por la carne. Está quemada por un lado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Vaya, cuánto lo siento. Ahora mismo la cambio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "No se preocupe. Estas cosas suceden."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Aquí no deberían suceder. Me encargo yo de todo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Gracias. ¿Tardará mucho? Llevamos un par de horas sin comer."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Diez minutos. Y mientras, invita la casa a una copa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "No hace falta, de verdad."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Es un placer. No queremos que se marchen con mal recuerdo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Con ese trato, volvemos seguro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eso espero. Pero la próxima vez, sin quemar nada."
+    ]
+   ]
+  }
+ }
+}

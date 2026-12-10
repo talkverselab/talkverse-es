@@ -1,0 +1,151 @@
+{
+ "ep": "l2_love_08",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "¿Quién era la chica que te saludó antes?"
+    ]
+   ],
+   "f": {
+    "text": "¿Quién era el chico que te saludó antes?",
+    "rd": "끼엔 에라 엘 치꼬 께 떼 살루도 안떼스?",
+    "ko": "아까 너한테 인사한 남자 누구야?",
+    "segs": [
+     [
+      "neutral",
+      "¿Quién era el chico que te saludó antes?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Un amigo de hace años."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "¿Un amigo? Te ha dado dos besos muy largos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Vale. Fue mi novia. Hace mucho."
+    ]
+   ],
+   "f": {
+    "text": "Vale. Fue mi novio. Hace mucho.",
+    "rd": "발레. 푸에 미 노비오. 아쎄 무초.",
+    "ko": "그래. 남자친구였어. 오래전에.",
+    "segs": [
+     [
+      "flustered",
+      "Vale. Fue mi novio. Hace mucho."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ya me lo imaginaba. ¿Y por qué lo dejasteis?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Ella quería irse a otro país. Yo no."
+    ]
+   ],
+   "f": {
+    "text": "Él quería irse a otro país. Yo no.",
+    "rd": "엘 께리아 이르세 아 오뜨로 빠이스. 요 노.",
+    "ko": "걔는 다른 나라로 가고 싶어 했어. 난 아니었고.",
+    "segs": [
+     [
+      "sad",
+      "Él quería irse a otro país. Yo no."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Y todavía piensas en ella?"
+    ]
+   ],
+   "f": {
+    "text": "¿Y todavía piensas en él?",
+    "rd": "이 또다비아 삐엔사스 엔 엘?",
+    "ko": "아직도 걔 생각해?",
+    "segs": [
+     [
+      "worried",
+      "¿Y todavía piensas en él?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "A veces. Como en una canción vieja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Qué bonito. Y qué rabia me da."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "No seas así. Ahora estoy contigo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Demuéstralo. Invítame a otra copa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Lo que tú digas."
+    ]
+   ]
+  }
+ }
+}

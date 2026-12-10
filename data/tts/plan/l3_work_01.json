@@ -1,0 +1,134 @@
+{
+ "ep": "l3_work_01",
+ "cast": {
+  "B": "directora"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Pase a mi despacho, {name}. Tengo el contrato preparado."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias, directora. Llevo días esperando esta cita."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "He revisado su informe y su experiencia. Me gusta su carrera."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Me alegra oírlo. ¿Cuál sería mi cargo exactamente?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ayudante del programa nuevo. Con una lista larga de tareas, le aviso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "No me asusta el trabajo. ¿Y el horario?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "De nueve a seis. Los lunes nos reunimos todos temprano."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Entendido. ¿Puedo preguntar por el sueldo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Está en la segunda página. La compañía no discute esa cantidad."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Me parece correcto. Más de lo que esperaba, la verdad."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Entonces firme aquí. Y aquí. Y en la última, también."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Listo. ¿Cuándo empiezo?"
+    ]
+   ],
+   "f": {
+    "text": "Lista. ¿Cuándo empiezo?",
+    "rd": "리스따. 꾸안도 엠삐에쏘?",
+    "ko": "됐습니다. 언제부터 시작하죠?",
+    "segs": [
+     [
+      "excited",
+      "Lista. ¿Cuándo empiezo?"
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Hace diez minutos. Bienvenido a la compañía."
+    ]
+   ],
+   "f": {
+    "text": "Hace diez minutos. Bienvenida a la compañía.",
+    "rd": "아쎄 디에쓰 미누또스. 비엔베니다 아 라 꼼빠니아.",
+    "ko": "10분 전부터요. 우리 회사에 온 걸 환영해요.",
+    "segs": [
+     [
+      "teasing",
+      "Hace diez minutos. Bienvenida a la compañía."
+     ]
+    ]
+   }
+  }
+ }
+}

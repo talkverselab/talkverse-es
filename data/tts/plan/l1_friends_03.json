@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_03",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "{name}, ¿tienes algo de dinero?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Algo. ¿Qué pasa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Necesito veinte euros. ¿Me los das?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "¿De nuevo? ¿Y lo de ayer?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "No los tengo ya. Es una larga historia."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hay tiempo. Cuenta."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Vale… Los perdí jugando con tu hermano."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿Con mi hermano? ¿En qué?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "A las cartas. Es muy bueno, juega muy bien."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ya lo sé. Me debe cincuenta a mí."
+    ]
+   ]
+  }
+ }
+}

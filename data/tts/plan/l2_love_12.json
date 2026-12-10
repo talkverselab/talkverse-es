@@ -1,0 +1,140 @@
+{
+ "ep": "l2_love_12",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Tengo que decirte algo. No quiero mentirte más."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "¿Mentirme? Me estás asustando."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Antes de conocerte, estuve casada."
+    ]
+   ],
+   "f": {
+    "text": "Antes de conocerte, estuve casado.",
+    "rd": "안떼스 데 꼬노쎄르떼, 에스뚜베 까사도.",
+    "ko": "널 만나기 전에, 나 결혼했었어.",
+    "segs": [
+     [
+      "stiff",
+      "Antes de conocerte, estuve casado."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Casada? ¿Tú? Jamás lo habría imaginado."
+    ]
+   ],
+   "f": {
+    "text": "¿Casado? ¿Tú? Jamás lo habría imaginado.",
+    "rd": "까사도? 뚜? 하마스 로 아브리아 이마히나도.",
+    "ko": "결혼? 네가? 상상도 못 했어.",
+    "segs": [
+     [
+      "surprised",
+      "¿Casado? ¿Tú? Jamás lo habría imaginado."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Fue un matrimonio corto. Discutíamos por todo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Bueno… no pasa nada. Eso ya es pasado."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "¿De verdad no te importa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Me importa que estés aquí, conmigo. Lo demás, no."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "… Era una broma. Nunca me he casado."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Qué? ¿Me has engañado? ¡Con el corazón no se juega!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Quería saber qué decías. Y me ha gustado mucho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Estás loca. Menos mal que estoy enamorado. Dame un beso."
+    ]
+   ],
+   "f": {
+    "text": "Estás loco. Menos mal que estoy enamorada. Dame un beso.",
+    "rd": "에스따스 로꼬. 메노스 말 께 에스또이 에나모라다. 다메 운 베소.",
+    "ko": "너 미쳤구나. 내가 널 사랑해서 다행인 줄 알아. 뽀뽀해 줘.",
+    "segs": [
+     [
+      "amused",
+      "Estás loco. Menos mal que estoy enamorada. Dame un beso."
+     ]
+    ]
+   }
+  }
+ }
+}

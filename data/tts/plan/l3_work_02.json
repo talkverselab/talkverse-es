@@ -1,0 +1,131 @@
+{
+ "ep": "l3_work_02",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Alguien se ha comido mi tarta. Y pienso averiguar quién ha sido."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "¿Otra vez? Es el tercer crimen de la semana."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Tengo una lista. El culpable está en esta oficina."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "A mí no me mires. Soy inocente. No me gusta lo dulce."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Eso es falso. Te vi con un helado el lunes."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Vale, pero la tarta no. ¿Cuál sería mi motivo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "El hambre. La cuestión es quién estuvo aquí entre las dos y las tres."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "El jefe. Lo vi salir con algo en la mano."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿El jefe? No me lo esperaba. Tiene una mente fría."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "¿Y qué vas a hacer? No puedes pedir justicia al jefe."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Lo voy a vigilar. Mañana dejo otra tarta. Con mucha sal."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eres terrible. Estoy dispuesto a ayudarte, que conste."
+    ]
+   ],
+   "f": {
+    "text": "Eres terrible. Estoy dispuesta a ayudarte, que conste.",
+    "rd": "에레스 떼리블레. 에스또이 디스뿌에스따 아 아유다르떼, 께 꼰스떼.",
+    "ko": "넌 무서운 애야. 난 기꺼이 도울게, 분명히 말해 두는데.",
+    "segs": [
+     [
+      "amused",
+      "Eres terrible. Estoy dispuesta a ayudarte, que conste."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Lo sabía. Tú no eres la víctima, pero disfrutas igual."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Caso resuelto. O casi."
+    ]
+   ]
+  }
+ }
+}

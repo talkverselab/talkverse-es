@@ -1,0 +1,112 @@
+{
+ "ep": "l3_friends_05",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Qué cara. ¿Te han dado una mala noticia?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "No. Es que hoy echo de menos mi casa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Es normal. ¿Qué es lo que más extrañas?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "La comida de mi madre. Y cenar todos juntos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues la cena la podemos arreglar. ¿Qué cocinaba tu madre?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Una sopa con carne y verduras. Tardaba horas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Tengo carne y tengo tiempo. Tú mandas, yo corto."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "¿En serio? No me acuerdo bien de cómo se hace."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Llama a tu madre. Seguro que le hace ilusión."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Son las tres de la mañana allí."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Vaya. Entonces improvisamos. Peor que mi arroz no puede salir."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Eso es verdad. Gracias, Diego. Ya me siento mejor."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Para eso están los compañeros de piso. Pásame el cuchillo."
+    ]
+   ]
+  }
+ }
+}

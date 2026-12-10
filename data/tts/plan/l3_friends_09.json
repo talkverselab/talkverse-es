@@ -1,0 +1,134 @@
+{
+ "ep": "l3_friends_09",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Siéntate, hombre. ¿Javi te ha contado que estuve en el ejército?"
+    ]
+   ],
+   "f": {
+    "text": "Siéntate, mujer. ¿Javi te ha contado que estuve en el ejército?",
+    "rd": "시엔따떼, 무헤르. 하비 떼 아 꼰따도 께 에스뚜베 엔 엘 에헤르씨또?",
+    "ko": "앉아요. 하비가 내가 군대에 있었다는 얘기 했어요?",
+    "segs": [
+     [
+      "cheerful",
+      "Siéntate, mujer. ¿Javi te ha contado que estuve en el ejército?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Algo me dijo. Que era usted oficial, ¿no?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Qué va. Cocinero. Pero mandaba más que el coronel."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? ¿Y eso cómo es posible?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Muy fácil. El que controla la comida, controla la paz."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tiene sentido. ¿Y cuál fue su misión más difícil?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Dar de comer a doscientos hombres con cien huevos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "¿Y lo consiguió?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Hice una sopa. Mucha agua, mucho valor y un poco de suerte."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "¿Y nadie se quejó?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Uno. Lo puse a pelar patatas un mes. Se le pasó."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Recuérdeme que nunca me queje de su comida."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Chico listo. Javi, este amigo tuyo llegará lejos."
+    ]
+   ],
+   "f": {
+    "text": "Chica lista. Javi, esta amiga tuya llegará lejos.",
+    "rd": "치까 리스따. 하비, 에스따 아미가 뚜야 예가라 레호스.",
+    "ko": "똑똑한 친구네. 하비, 네 친구는 크게 될 거야.",
+    "segs": [
+     [
+      "cheerful",
+      "Chica lista. Javi, esta amiga tuya llegará lejos."
+     ]
+    ]
+   }
+  }
+ }
+}

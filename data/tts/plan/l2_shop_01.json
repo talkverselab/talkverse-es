@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hola, llamo de la habitación doce. Hay un problema."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dígame. ¿En qué puedo ayudarle?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pedí una cama grande, y aquí hay dos pequeñas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Disculpe. Ahora lo miro. Un momento."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Además, la ventana no se puede cerrar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Vaya. Lo siento muchísimo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "¿Puede cambiarme de habitación?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Esta noche el hotel está lleno. Solo queda una."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Me sirve. ¿Cuál es?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "La más grande. Sin coste, por supuesto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "¿En serio? Entonces, gracias por la ventana rota."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "A usted. Enseguida le suben las llaves."
+    ]
+   ]
+  }
+ }
+}

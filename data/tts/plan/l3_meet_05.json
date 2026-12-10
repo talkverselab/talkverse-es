@@ -1,0 +1,104 @@
+{
+ "ep": "l3_meet_05",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenas noches. A la calle Mayor, por favor."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ahora mismo. ¿Tiene prisa o vamos con calma?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Con calma. He tenido un día muy pesado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Eso se nota en la cara. ¿Trabajo o amor?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Trabajo. Mi jefe cambia de opinión cada cinco minutos."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Uy, de esos conozco varios. Yo conduje para un director así."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y cómo lo soportaba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ponía la radio muy alta. No falla."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "En la oficina no puedo poner la radio."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Entonces le doy un consejo: diga que sí a todo, y haga lo de siempre."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "No es mala idea. ¿Cuánto le debo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Doce euros. El consejo es gratis."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l3_shop_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hola. ¿Tenéis mesa adentro? Afuera hace bastante frío."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Solamente esa del fondo, cerca de la cocina. ¿Te vale?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfecta. ¿Qué me recomiendas? Es mi primera vez aquí."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "La pasta con cerdo es lo mejor de la casa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "¿El cerdo es curado o fresco?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Curado. Lo utilizamos cortado muy fino. Un corte especial."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Suena bien. ¿Y lleva algo picante? Me sienta fatal."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Nada. Si quieres, quito el pimiento de tu plato."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias por el trato. ¿Y de postre?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Sinceramente, el postre de hoy no vale mucho. Mejor un café."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Qué honesta. No es normal oír eso en un restaurante."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Prefiero un cliente que vuelve a uno que sale con asco."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues ya tienes uno que vuelve. La pasta, entonces."
+    ]
+   ]
+  }
+ }
+}

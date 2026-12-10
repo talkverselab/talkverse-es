@@ -1,0 +1,91 @@
+{
+ "ep": "l1_meet_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Hola! ¿Tú vives aquí?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sí, desde ayer. Me llamo {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Mucho gusto, hijo. Yo soy Carmen."
+    ]
+   ],
+   "f": {
+    "text": "Mucho gusto, hija. Yo soy Carmen.",
+    "rd": "무초 구스또, 이하. 요 소이 까르멘.",
+    "ko": "반가워요, 아가씨. 난 카르멘이에요.",
+    "segs": [
+     [
+      "gentle",
+      "Mucho gusto, hija. Yo soy Carmen."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "¿Usted vive aquí también?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sí, en el tercero. ¿Y tú?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "En el segundo. Perdone, ¿la música…?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "¿Qué música? Yo no oigo nada."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Menos mal. Toco muy mal."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "No pasa nada. ¡Yo canto peor!"
+    ]
+   ]
+  }
+ }
+}

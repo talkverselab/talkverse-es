@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_02",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "¿{name}? Soy Lucía, ¿qué tal?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "¡Lucía! Llevas un mes sin llamar."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Lo sé. Perdóname, de verdad."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Todo bien? ¿Qué ha pasado?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Nada malo. Me han dado un trabajo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "¡Qué bien! ¿Y dónde es?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "En tu misma calle. Empiezo mañana."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿En mi calle? ¡No puede ser, no me lo creo!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Sí. Ahora vas a verme cada día."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Un mes sin saber de ti… y ahora esto."
+    ]
+   ]
+  }
+ }
+}

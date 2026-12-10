@@ -1,0 +1,107 @@
+{
+ "ep": "l2_love_01",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Entonces, ¿quedamos el sábado?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sí. Pero no tengo ni idea de dónde ir."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "¿Prefieres cenar o dar un paseo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Las dos cosas. Primero el paseo, por supuesto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Vale. Conozco un sitio precioso cerca del río."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Está muy lejos? No quiero andar durante horas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Qué va. Quince minutos a pie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Eso dices siempre, y después tardamos una hora."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Esta vez te lo prometo. Y después te invito a cenar."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "¿Tú invitas? Entonces decido yo el sitio."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Trato hecho. Pero nada demasiado caro, ¿eh?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Demasiado tarde. Ya tengo mesa."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "ep": "l2_love_14",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¿Has visto a mi hermana? Nunca la he visto tan feliz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Está hermosa. Y su marido no deja de mirarla."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Llevan diez años de pareja. Ya era hora."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "La iglesia también es preciosa. ¿Tú te casarías aquí?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "No sé. Yo no pienso tanto en el futuro."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Pues yo sí. Me gusta imaginar cosas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "¿Qué cosas? ¿Una esposa, un bebé, un perro?"
+    ]
+   ],
+   "f": {
+    "text": "¿Qué cosas? ¿Un marido, un bebé, un perro?",
+    "rd": "께 꼬사스? 운 마리도, 운 베베, 운 뻬로?",
+    "ko": "뭘? 남편, 아기, 강아지?",
+    "segs": [
+     [
+      "teasing",
+      "¿Qué cosas? ¿Un marido, un bebé, un perro?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "El perro, seguro. Lo demás, depende de alguien."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Recuerdo que el día que nos conocimos dijiste lo mismo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "¿Te acuerdas de eso? Ha pasado mucho tiempo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Me acuerdo de todo. Anda, vamos, que empieza la fiesta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Voy. Pero esta conversación no ha terminado."
+    ]
+   ]
+  }
+ }
+}

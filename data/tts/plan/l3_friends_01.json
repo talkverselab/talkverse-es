@@ -1,0 +1,112 @@
+{
+ "ep": "l3_friends_01",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "A ver, repasamos. El sábado es el cumpleaños de Javi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sí. Y él no tiene ni idea de la fiesta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Perfecto. Yo organizo la comida. Tú te encargas de traerlo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Y cómo lo convenzo? No sale de casa los sábados."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Invéntate algo. Dile que hay un partido en mi casa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Eso funciona. ¿A qué hora lo llevo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "A las nueve en punto. Ni un minuto antes."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Entendido. ¿Y si sospecha algo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Javi no sospecha nada mientras haya comida delante."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "También es verdad. ¿Quién compra la tarta?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Marta. Bueno, eso dijo. Cruza los dedos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Lucía… Javi me está llamando ahora mismo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "¡Cógelo! Y, por favor, no metas la pata."
+    ]
+   ]
+  }
+ }
+}

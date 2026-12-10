@@ -1,0 +1,131 @@
+{
+ "ep": "l3_friends_03",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, ¿estás despierto? He oído algo en el pasillo."
+    ]
+   ],
+   "f": {
+    "text": "{name}, ¿estás despierta? He oído algo en el pasillo.",
+    "rd": "{name}, 에스따스 데스삐에르따? 에 오이도 알고 엔 엘 빠시요.",
+    "ko": "{name}, 깨어 있어? 복도에서 무슨 소리가 났어.",
+    "segs": [
+     [
+      "worried",
+      "{name}, ¿estás despierta? He oído algo en el pasillo."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Será el viento. Vuelve a la cama."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "El viento no abre puertas. Te lo digo en serio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Diego, es una casa antigua. Todo hace ruido."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "La vecina dice que aquí vivía un maestro que desapareció."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "La vecina también dice que tú cantas bien."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "No tiene gracia. Escucha… ¿Lo oyes?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "… Vale. Eso sí lo he oído. Viene de la cocina."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "¿Vamos juntos? Yo llevo la luz. Tú vas delante."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Y por qué voy yo delante?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Porque tú no crees en fantasmas. No te pueden hacer nada."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Qué lógica más rara… Espera. Mira eso."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "¡El gato de la vecina! ¡Se está comiendo mi cena!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Misterio resuelto. Buenas noches, Diego."
+    ]
+   ]
+  }
+ }
+}

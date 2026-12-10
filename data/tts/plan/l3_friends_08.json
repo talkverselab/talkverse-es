@@ -1,0 +1,120 @@
+{
+ "ep": "l3_friends_08",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¡Lucía! Por fin te veo la cara. ¿Cómo va la vida nueva?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Bien, pero os extraño muchísimo a todos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nosotros también. La casa de Javi no es igual sin ti."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "¿Sigue igual de sucia o alguien la ha limpiado?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Limpia no ha estado nunca. Eso sería destruir su espíritu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Cuánto me pesa estar tan lejos. Aquí no conozco a nadie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Dale tiempo. Al principio todos somos el nuevo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ya. Tú lo sabes mejor que nadie. ¿Cómo lo hiciste?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Dije que sí a todo. Cenas, clases, hasta un club de teatro."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tú en un club de teatro? Eso tengo que verlo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Hay un vídeo. Pero no lo vas a ver nunca."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Javi me lo manda en cinco minutos, ya lo verás."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Traidor. Bueno, si te hace reír, vale la pena."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Ya me río. Gracias. Me hacía mucha falta esta llamada."
+    ]
+   ]
+  }
+ }
+}

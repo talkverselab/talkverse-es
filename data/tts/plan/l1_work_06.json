@@ -1,0 +1,99 @@
+{
+ "ep": "l1_work_06",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buenos días. ¿Cómo te llamas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Me llamo {name}. Buenos días."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Muy bien, {name}. ¿Por qué estudias español?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Porque… me gusta mucho."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Qué te gusta? ¿La comida? ¿La música?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Todo. Y la gente de aquí."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "¿Alguien en especial?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "No, no. Nadie."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Estás rojo, {name}."
+    ]
+   ],
+   "f": {
+    "text": "Estás roja, {name}.",
+    "rd": "에스따스 로하, {name}.",
+    "ko": "얼굴 빨개졌어요, {name}.",
+    "segs": [
+     [
+      "amused",
+      "Estás roja, {name}."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Es que… hace calor aquí, ¿no?"
+    ]
+   ]
+  }
+ }
+}

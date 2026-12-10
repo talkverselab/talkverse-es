@@ -1,0 +1,140 @@
+{
+ "ep": "l2_love_17",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Te acompaño hasta tu puerta. A estas horas no me fío."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "No hace falta. Vuelvo de aquí todas las noches sola."
+    ]
+   ],
+   "f": {
+    "text": "No hace falta. Vuelvo de aquí todas las noches solo.",
+    "rd": "노 아쎄 팔따. 부엘보 데 아끼 또다스 라스 노체스 솔로.",
+    "ko": "그럴 필요 없어. 난 매일 밤 여기서 혼자 가.",
+    "segs": [
+     [
+      "neutral",
+      "No hace falta. Vuelvo de aquí todas las noches solo."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Ya lo sé. Pero me quedo más tranquilo."
+    ]
+   ],
+   "f": {
+    "text": "Ya lo sé. Pero me quedo más tranquila.",
+    "rd": "야 로 세. 뻬로 메 께도 마스 뜨란낄라.",
+    "ko": "알아. 그래도 그래야 내 마음이 편해.",
+    "segs": [
+     [
+      "gentle",
+      "Ya lo sé. Pero me quedo más tranquila."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "No necesito que nadie me proteja, que lo sepas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "No me refiero a eso. Quiero estar contigo un rato más."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Ah. Eso es otra cosa. Entonces sí."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Te ha molestado lo de antes?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Un poco. Mi ex me trataba como a una señorita de cristal."
+    ]
+   ],
+   "f": {
+    "text": "Un poco. Mi ex me trataba como a un niño de cristal.",
+    "rd": "운 뽀꼬. 미 엑스 메 뜨라따바 꼬모 아 운 니뇨 데 끄리스딸.",
+    "ko": "조금. 전 애인이 날 유리 인형 취급했거든.",
+    "segs": [
+     [
+      "sad",
+      "Un poco. Mi ex me trataba como a un niño de cristal."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Yo sé que eres fuerte. Me pegas cuando hago bromas malas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Y con razón. Oye… gracias por explicarlo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "No quiero que nada nos detenga por una tontería."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Qué alma más buena tienes. Dame la mano, la otra está ocupada."
+    ]
+   ]
+  }
+ }
+}

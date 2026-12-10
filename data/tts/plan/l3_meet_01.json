@@ -1,0 +1,104 @@
+{
+ "ep": "l3_meet_01",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola, tú eres {name}, ¿no? Pasa, pasa. Te enseño el piso."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias. La zona me encanta. Está todo muy cerca."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sí, el metro está a dos calles. Esta es la habitación."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Es más pequeña que en las fotos, la verdad."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Las fotos las hizo el dueño. Tiene mucha imaginación."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ya veo. ¿Y esa pared de color verde?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Idea mía. Si no te gusta, se puede pintar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "No, no. Tiene su gracia. ¿Cuánto es al mes?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Cuatrocientos, con todo incluido. Luz, agua y mis canciones."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tus canciones? ¿Tocas la guitarra?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Todas las noches. Pero solo hasta las once, lo prometo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Bueno. Si tocas bien, me lo quedo. Si no, también."
+    ]
+   ]
+  }
+ }
+}

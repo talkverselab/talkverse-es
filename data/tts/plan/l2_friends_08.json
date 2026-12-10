@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_08",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "No te lo vas a creer. Me ha pillado un guardia."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "¿Por qué? ¿Qué has hecho ahora?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Nada. Ir en bici por donde no se permite."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "O sea, que sí has hecho algo. Es la ley."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "¡Pero no había ninguna señal! Tengo derecho a saberlo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Se lo has dicho así al guardia?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Con respeto. Pero él lo negaba todo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y cuánto tienes que pagar?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Cien euros. Ni que fuera un asunto de cárcel."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquilo. Mi prima es abogada. Algo se puede hacer."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "¿Y me va a defender ante un juez por una bici?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "No. Pero sabe reconocer una multa mal puesta. Me debes una."
+    ]
+   ]
+  }
+ }
+}

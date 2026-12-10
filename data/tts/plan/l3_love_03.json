@@ -1,0 +1,134 @@
+{
+ "ep": "l3_love_03",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Huele a quemado desde la escalera. ¿Va todo bien?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "No entres todavía. Tengo todo bajo control. Más o menos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Hay humo saliendo por debajo de la puerta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Vale, entra. Pero no mires hacia la cocina."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "¿Qué era eso negro antes de quemarse?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Una carne al horno. La receta decía una hora. Yo le di dos, por si acaso."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ay, {name}. ¿Y todo esto es por nuestro aniversario?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Quería hacerte algo especial con mis propias manos."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Y lo has hecho. Nadie había destruido una cocina por mí."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "No te rías. Estoy muy enfadado conmigo."
+    ]
+   ],
+   "f": {
+    "text": "No te rías. Estoy muy enfadada conmigo.",
+    "rd": "노 떼 리아스. 에스또이 무이 엔파다다 꼰미고.",
+    "ko": "웃지 마. 나 나한테 엄청 화났어.",
+    "segs": [
+     [
+      "sad",
+      "No te rías. Estoy muy enfadada conmigo."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ven aquí. Lo que vale es el detalle. Y la ensalada se ha salvado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "La ensalada la compré hecha."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues está perfecta. Pedimos una pizza y cenamos a la luz de las velas."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Las velas también se me han caído. Pero eso tiene arreglo."
+    ]
+   ]
+  }
+ }
+}

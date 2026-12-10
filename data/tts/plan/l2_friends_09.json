@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_09",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Mira aquel niño. Está solo y parece perdido."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Vamos a acercarnos, pero despacio, para no asustarlo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Hola, cariño. ¿Con quién has venido?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Dice que con su abuela. Y que se soltó de su mano."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Pobre ángel. ¿Adónde iba tu abuela, lo sabes?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Señala hacia la fuente. Vamos por ese camino."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Espera. Si nos marchamos, quizás ella regresa y no lo encuentra."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Tienes razón. Tú te quedas con él. Yo pido ayuda."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Date prisa. Es más alto de lo normal y se me escapa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "¡Mira! Una señora mayor viene corriendo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Es ella! Menos mal. El niño ya sonríe."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Todo arreglado. Hemos hecho un gran equipo."
+    ]
+   ]
+  }
+ }
+}

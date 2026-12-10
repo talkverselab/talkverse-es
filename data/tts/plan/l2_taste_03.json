@@ -1,0 +1,126 @@
+{
+ "ep": "l2_taste_03",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bienvenido al pueblo de mi abuelo. ¿Qué te parece?"
+    ]
+   ],
+   "f": {
+    "text": "Bienvenida al pueblo de mi abuelo. ¿Qué te parece?",
+    "rd": "비엔베니다 알 뿌에블로 데 미 아부엘로. 께 떼 빠레쎄?",
+    "ko": "우리 할아버지 마을에 온 걸 환영해. 어때?",
+    "segs": [
+     [
+      "cheerful",
+      "Bienvenida al pueblo de mi abuelo. ¿Qué te parece?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Precioso. El aire es diferente. Y cuánto sol."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Aquí la gente vive libre. Sin prisa, sin ruido."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Y esos animales? ¿Son de tu abuelo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Los caballos sí. Si quieres, puedes montar en uno."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Yo? Ni loco. Prefiero caminar por el campo."
+    ]
+   ],
+   "f": {
+    "text": "¿Yo? Ni loca. Prefiero caminar por el campo.",
+    "rd": "요? 니 로까. 쁘레피에로 까미나르 뽀르 엘 깜뽀.",
+    "ko": "내가? 절대 안 타. 그냥 들판을 걷는 게 좋아.",
+    "segs": [
+     [
+      "worried",
+      "¿Yo? Ni loca. Prefiero caminar por el campo."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Vale. Bajamos hasta el río, que el agua está muy buena."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Mira cuántas flores. Y el cielo, qué maravilla."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Cuidado dónde pones el pie. Esta tierra tiene sorpresas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "¿Qué sorpresas? … Ay, no. Ya la he pisado."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Te lo dije. Regalo de los caballos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Empiezo a echar de menos la ciudad."
+    ]
+   ]
+  }
+ }
+}

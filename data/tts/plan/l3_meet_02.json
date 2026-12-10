@@ -1,0 +1,115 @@
+{
+ "ep": "l3_meet_02",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenas noches. Perdone que le moleste a estas horas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "No se preocupe, Carmen. ¿Ha pasado algo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Es por la música. Se oye muchísimo desde mi salón."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿La música? Pero si yo no tengo nada puesto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Pues alguien está tocando la guitarra. Y cantando. Bastante mal."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ah… Ya sé quién es. Es mi compañero de piso."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Y no puede dedicar las noches a dormir, como todo el mundo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Tiene usted toda la razón. Ahora mismo hablo con él."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Se lo agradezco. No es nada personal, ¿eh?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Lo sé. De hecho, yo tampoco lo soporto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Pobre. Si quiere, suba a mi casa. Tengo bizcocho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Acepto encantado. Y a él no le decimos nada."
+    ]
+   ],
+   "f": {
+    "text": "Acepto encantada. Y a él no le decimos nada.",
+    "rd": "아쎄쁘또 엔깐따다. 이 아 엘 노 레 데씨모스 나다.",
+    "ko": "기꺼이 갈게요. 그리고 걔한테는 아무 말 안 하는 걸로요.",
+    "segs": [
+     [
+      "teasing",
+      "Acepto encantada. Y a él no le decimos nada."
+     ]
+    ]
+   }
+  }
+ }
+}

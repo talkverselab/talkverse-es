@@ -1,0 +1,154 @@
+{
+ "ep": "l1_love_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola. ¿Está Marta?"
+    ]
+   ],
+   "f": {
+    "text": "Hola. ¿Está Mateo?",
+    "rd": "올라. 에스따 마떼오?",
+    "ko": "여보세요. 마테오 있어요?",
+    "segs": [
+     [
+      "cheerful",
+      "Hola. ¿Está Mateo?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "No. Soy su padre. ¿Quién es?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ah… Soy {name}. Un amigo."
+    ]
+   ],
+   "f": {
+    "text": "Ah… Soy {name}. Una amiga.",
+    "rd": "아… 소이 {name}. 우나 아미가.",
+    "ko": "아… {name}입니다. 친구예요.",
+    "segs": [
+     [
+      "flustered",
+      "Ah… Soy {name}. Una amiga."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "¿Un amigo? Marta no habla de ningún {name}."
+    ]
+   ],
+   "f": {
+    "text": "¿Una amiga? Mateo no habla de ninguna {name}.",
+    "rd": "우나 아미가? 마떼오 노 아블라 데 닌구나 {name}.",
+    "ko": "친구? 마테오가 {name}라는 사람 얘기는 안 하던데.",
+    "segs": [
+     [
+      "stiff",
+      "¿Una amiga? Mateo no habla de ninguna {name}."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "¿No? Bueno… somos amigos desde hace poco."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Ya. ¿Y qué quieres de mi hija?"
+    ]
+   ],
+   "f": {
+    "text": "Ya. ¿Y qué quieres de mi hijo?",
+    "rd": "야. 이 께 끼에레스 데 미 이호?",
+    "ko": "그렇군. 내 아들한테 무슨 볼일이오?",
+    "segs": [
+     [
+      "stiff",
+      "Ya. ¿Y qué quieres de mi hijo?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Nada malo, señor. Solo hablar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Papá, ¡dame el móvil! … ¿{name}? Soy yo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Marta. Tu padre me da miedo."
+    ]
+   ],
+   "f": {
+    "text": "Mateo. Tu padre me da miedo.",
+    "rd": "마떼오. 뚜 빠드레 메 다 미에도.",
+    "ko": "마테오. 너희 아버지 무서워.",
+    "segs": [
+     [
+      "worried",
+      "Mateo. Tu padre me da miedo."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Tranquilo. Él habla así con todos."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. Él habla así con todos.",
+    "rd": "뜨란낄라. 엘 아블라 아시 꼰 또도스.",
+    "ko": "걱정 마. 아빠는 누구한테나 그렇게 말해.",
+    "segs": [
+     [
+      "amused",
+      "Tranquila. Él habla así con todos."
+     ]
+    ]
+   }
+  }
+ }
+}

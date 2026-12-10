@@ -1,0 +1,104 @@
+{
+ "ep": "l2_taste_02",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Busco un libro fácil. Para practicar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "¿De qué tipo? ¿Amor, miedo, viajes?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Me da lo mismo. Con frases cortas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Toma este. Es de un niño y su perro."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Para niños? ¿No hay nada para mi edad?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sí. Pero no vas a entender ni la primera página."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Qué poca fe tienes en mí."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Soy realista. Empieza por este, hazme caso."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Bueno. ¿Y tú lo has leído?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Tres veces. Al final siempre lloro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tú? ¿Con un libro de niños?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Cállate y llévatelo. Es un regalo."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "ep": "l3_meet_09",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. Quería mandar este paquete a mi país."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Muy bien. Póngalo aquí. ¿Qué lleva dentro?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ropa, libros y unos dulces para mis padres."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Los dulces, ¿llevan algo fresco? Leche, huevo…"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "No, son de los que duran meses. Lo he mirado bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Entonces pueden ir. Pesa dos kilos. ¿Normal o urgente?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "¿Cuál es la diferencia de precio?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Normal, veinte euros y tres semanas. Urgente, cuarenta euros y cinco días."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Normal. Es el cumpleaños de mi madre, pero queda un mes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Buen hijo. Rellene esta nota con la dirección, en letras grandes."
+    ]
+   ],
+   "f": {
+    "text": "Buena hija. Rellene esta nota con la dirección, en letras grandes.",
+    "rd": "부에나 이하. 레예네 에스따 노따 꼰 라 디레끄씨온, 엔 레뜨라스 그란데스.",
+    "ko": "효녀네요. 이 종이에 주소를 큰 글씨로 써 주세요.",
+    "segs": [
+     [
+      "gentle",
+      "Buena hija. Rellene esta nota con la dirección, en letras grandes."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "¿En mi idioma o en español?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "En los dos, por si acaso. Así no se pierde por el camino."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Listo. Ojalá llegue entero."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Llegará. Y su madre va a llorar, ya lo verá."
+    ]
+   ]
+  }
+ }
+}

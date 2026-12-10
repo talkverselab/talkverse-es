@@ -1,0 +1,129 @@
+{
+ "ep": "l2_love_02",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Estás muy callado hoy. ¿Te pasa algo?"
+    ]
+   ],
+   "f": {
+    "text": "Estás muy callada hoy. ¿Te pasa algo?",
+    "rd": "에스따스 무이 까야다 오이. 떼 빠사 알고?",
+    "ko": "오늘 엄청 조용하네. 무슨 일 있어?",
+    "segs": [
+     [
+      "worried",
+      "Estás muy callada hoy. ¿Te pasa algo?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "No, nada. Estoy pensando en una cosa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "¿Es algo difícil de explicar?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Un poco. Me da miedo decirlo mal."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dilo como puedas. Yo te entiendo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Vale. Desde hace tiempo… me gusta alguien."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Ah. ¿Y la conozco?"
+    ]
+   ],
+   "f": {
+    "text": "Ah. ¿Y lo conozco?",
+    "rd": "아. 이 로 꼬노쓰꼬?",
+    "ko": "아. 내가 아는 사람이야?",
+    "segs": [
+     [
+      "stiff",
+      "Ah. ¿Y lo conozco?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Muy bien. Trabaja con libros viejos."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "… ¿Y tiene el pelo corto y mal carácter?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "El pelo, sí. Lo del carácter depende del día."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Idiota. Has tardado muchísimo en decirlo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Entonces… ¿eso es un sí?"
+    ]
+   ]
+  }
+ }
+}

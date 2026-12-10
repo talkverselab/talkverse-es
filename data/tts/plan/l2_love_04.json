@@ -1,0 +1,159 @@
+{
+ "ep": "l2_love_04",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Así que tú eres {name}. Mi hermana habla mucho de ti."
+    ]
+   ],
+   "f": {
+    "text": "Así que tú eres {name}. Mi hermano habla mucho de ti.",
+    "rd": "아시 께 뚜 에레스 {name}. 미 에르마노 아블라 무초 데 띠.",
+    "ko": "그러니까 네가 {name}구나. 내 동생이 네 얘기 많이 해.",
+    "segs": [
+     [
+      "cheerful",
+      "Así que tú eres {name}. Mi hermano habla mucho de ti."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Encantado. Espero que hable bien."
+    ]
+   ],
+   "f": {
+    "text": "Encantada. Espero que hable bien.",
+    "rd": "엔깐따다. 에스뻬로 께 아블레 비엔.",
+    "ko": "반갑습니다. 좋은 얘기였으면 좋겠네요.",
+    "segs": [
+     [
+      "polite",
+      "Encantada. Espero que hable bien."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Depende. ¿Es verdad que cantas fatal?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Bueno… canto con mucha alegría."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ya. ¿Y a qué te dedicas?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Trabajo en una oficina. Y estudio por las noches."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermana?"
+    ]
+   ],
+   "f": {
+    "text": "Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermano?",
+    "rd": "무초 뜨라바호. 띠에네스 띠엠뽀 빠라 꾸이다르 아 미 에르마노?",
+    "ko": "일이 많네. 내 동생 챙길 시간은 있어?",
+    "segs": [
+     [
+      "stiff",
+      "Mucho trabajo. ¿Tienes tiempo para cuidar a mi hermano?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ella se cuida sola muy bien. Yo solo la acompaño."
+    ]
+   ],
+   "f": {
+    "text": "Él se cuida solo muy bien. Yo solo lo acompaño.",
+    "rd": "엘 세 꾸이다 솔로 무이 비엔. 요 솔로 로 아꼼빠뇨.",
+    "ko": "걔는 혼자서도 잘해요. 전 옆에 있어 줄 뿐이에요.",
+    "segs": [
+     [
+      "gentle",
+      "Él se cuida solo muy bien. Yo solo lo acompaño."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Buena respuesta. ¿Te la enseñó ella?"
+    ]
+   ],
+   "f": {
+    "text": "Buena respuesta. ¿Te la enseñó él?",
+    "rd": "부에나 레스뿌에스따. 떼 라 엔세뇨 엘?",
+    "ko": "좋은 대답이네. 걔가 가르쳐 줬어?",
+    "segs": [
+     [
+      "amused",
+      "Buena respuesta. ¿Te la enseñó él?"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "No. Me salió así, de verdad."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Vale. Me caes bien. Pero no se lo digas."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Demasiado tarde. Está detrás de usted."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "ep": "l2_love_10",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿Estás listo? Mi padre es un poco serio."
+    ]
+   ],
+   "f": {
+    "text": "¿Estás lista? Mi padre es un poco serio.",
+    "rd": "에스따스 리스따? 미 빠드레 에스 운 뽀꼬 세리오.",
+    "ko": "준비됐어? 우리 아빠 좀 무뚝뚝해.",
+    "segs": [
+     [
+      "worried",
+      "¿Estás lista? Mi padre es un poco serio."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Listo. ¿De qué hablo con él?"
+    ]
+   ],
+   "f": {
+    "text": "Lista. ¿De qué hablo con él?",
+    "rd": "리스따. 데 께 아블로 꼰 엘?",
+    "ko": "됐어. 아버님이랑 무슨 얘기 하지?",
+    "segs": [
+     [
+      "worried",
+      "Lista. ¿De qué hablo con él?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "De fútbol, no. De su huerto, sí."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Y con tu madre?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Mi madre te va a dar de comer sin parar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Eso no es ningún problema."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Ni se te ocurra decir que estás lleno."
+    ]
+   ],
+   "f": {
+    "text": "Ni se te ocurra decir que estás llena.",
+    "rd": "니 세 떼 오꾸라 데씨르 께 에스따스 예나.",
+    "ko": "배부르다는 말은 꿈도 꾸지 마.",
+    "segs": [
+     [
+      "stiff",
+      "Ni se te ocurra decir que estás llena."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Entendido. Como todo y sonrío."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Y una cosa más. No les digas cómo nos conocimos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "¿Por qué? Fue en tu tienda."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Porque les conté que me salvaste de un perro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "¿Yo? ¡Si me dan miedo los perros!"
+    ]
+   ]
+  }
+ }
+}

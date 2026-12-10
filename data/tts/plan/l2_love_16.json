@@ -1,0 +1,129 @@
+{
+ "ep": "l2_love_16",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Perdona que venga sin avisar. Necesitaba verte."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Estás empapado. Pasa, que te vas a poner malo."
+    ]
+   ],
+   "f": {
+    "text": "Estás empapada. Pasa, que te vas a poner mala.",
+    "rd": "에스따스 엠빠빠다. 빠사, 께 떼 바스 아 뽀네르 말라.",
+    "ko": "다 젖었네. 들어와, 감기 걸리겠다.",
+    "segs": [
+     [
+      "worried",
+      "Estás empapada. Pasa, que te vas a poner mala."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "No, espera. Si me siento ahí dentro, no lo digo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Me estás asustando. Cálmate y dime qué pasa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Llevo días con un lío enorme en la cabeza."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "¿Un lío por mí?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Sí. No consigo pensar en otra cosa. Ni trabajar, ni dormir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "{name}… ¿Qué quieres decir?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Que no eres solo una amiga, sino la persona que quiero."
+    ]
+   ],
+   "f": {
+    "text": "Que no eres solo un amigo, sino la persona que quiero.",
+    "rd": "께 노 에레스 솔로 운 아미고, 시노 라 뻬르소나 께 끼에로.",
+    "ko": "넌 그냥 친구가 아니라 내가 사랑하는 사람이라는 거.",
+    "segs": [
+     [
+      "shy",
+      "Que no eres solo un amigo, sino la persona que quiero."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Has tardado. Yo lo sé desde que me agarraste la mano."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿Y por qué no dijiste nada?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Porque quería oírlo. Ahora sí, pasa. Y bésame de una vez."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "ep": "l3_meet_04",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¡Hombre! ¡Cuánto tiempo! ¿Cómo va todo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Bien, bien… Perdona, ¿nos conocemos?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Claro! Del colegio. Tú te sentabas al fondo, con el pelo largo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Creo que me confundes con otra persona."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Qué va. Tengo muy buena memoria para las caras."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Es que yo no fui al colegio aquí. Ni siquiera crecí en este país."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? Pues eres igual que Pablo."
+    ]
+   ],
+   "f": {
+    "text": "¿En serio? Pues eres igual que Paula.",
+    "rd": "엔 세리오? 뿌에스 에레스 이구알 께 빠울라.",
+    "ko": "진짜? 근데 파울라랑 똑같이 생겼다.",
+    "segs": [
+     [
+      "surprised",
+      "¿En serio? Pues eres igual que Paula."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Me llamo {name}. Siento decepcionarte."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Qué vergüenza. Llevo cinco minutos contándote mi vida."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tranquilo. Era una historia interesante. Sobre todo lo del perro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Bueno, ya que estamos… encantado, {name}. Soy Rubén."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Encantado, Rubén. ¿Y qué pasó al final con el perro?"
+    ]
+   ],
+   "f": {
+    "text": "Encantada, Rubén. ¿Y qué pasó al final con el perro?",
+    "rd": "엔깐따다, 루벤. 이 께 빠소 알 피날 꼰 엘 뻬로?",
+    "ko": "반가워, 루벤. 그래서 강아지는 결국 어떻게 됐어?",
+    "segs": [
+     [
+      "amused",
+      "Encantada, Rubén. ¿Y qué pasó al final con el perro?"
+     ]
+    ]
+   }
+  }
+ }
+}

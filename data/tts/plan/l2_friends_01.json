@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_01",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Tengo que contarte un secreto. Pero prométeme una cosa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Soy una tumba. Cuenta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Me han dado el trabajo en la otra ciudad."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "¡Pero eso es una noticia increíble!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Sí. Empiezo el mes próximo. Y me voy a vivir allí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Ah. O sea, que te vas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Por eso no sabía cómo decírtelo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Me alegro por ti, de verdad. Aunque me da pena."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Está a dos horas en tren. No es tan lejos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Ya. Y Javi, ¿lo sabe?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Aún no. Se va a poner a llorar."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Seguro. Y después va a pedir tu habitación."
+    ]
+   ]
+  }
+ }
+}

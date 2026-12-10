@@ -1,0 +1,142 @@
+{
+ "ep": "l3_work_03",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿Nervioso? Tienes la cara blanca."
+    ]
+   ],
+   "f": {
+    "text": "¿Nerviosa? Tienes la cara blanca.",
+    "rd": "네르비오사? 띠에네스 라 까라 블란까.",
+    "ko": "긴장돼? 얼굴이 하얘.",
+    "segs": [
+     [
+      "worried",
+      "¿Nerviosa? Tienes la cara blanca."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Un poco. Me pesa más el examen oral que el escrito."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Pero si hablas todo el día. Con nosotros no te callas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Con vosotros es distinto. Ahí dentro hay dos profesores mirando."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Piensa que son dos vecinos. Uno pregunta, tú contestas."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Y si no entiendo la pregunta?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Pides que la repitan. Eso no baja la nota. Al contrario."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿Seguro? En mi país eso estaría fatal."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Aquí vale más hablar con errores que quedarse callado."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Tienes razón. ¿Cuál era el tema de hoy?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Un viaje que te cambió. Tú tienes uno buenísimo: venir aquí."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Es verdad. Eso sí lo puedo contar sin pensar."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues ya está. Te llaman. Entra y cuéntalo como a un amigo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Allá voy. Si salgo vivo, pago yo el desayuno."
+    ]
+   ],
+   "f": {
+    "text": "Allá voy. Si salgo viva, pago yo el desayuno.",
+    "rd": "아야 보이. 시 살고 비바, 빠고 요 엘 데사유노.",
+    "ko": "간다. 살아서 나오면 아침은 내가 살게.",
+    "segs": [
+     [
+      "amused",
+      "Allá voy. Si salgo viva, pago yo el desayuno."
+     ]
+    ]
+   }
+  }
+ }
+}

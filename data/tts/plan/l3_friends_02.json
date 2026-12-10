@@ -1,0 +1,112 @@
+{
+ "ep": "l3_friends_02",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Tengo una idea de negocio. Esta vez va en serio."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "La última vez dijiste lo mismo. ¿Cuál es?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Un bar donde solo se sirve pan con cosas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Javi, eso ya existe. Hay uno en cada calle."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Pero el mío abre de noche. Para la gente que sale del trabajo tarde."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Vale, eso es distinto. ¿Y el dinero?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Ahí está el problema. Me falta casi todo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "¿Quieres mi opinión de verdad, o prefieres que te anime?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "La verdad. Para eso estás."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "La idea no es mala. Pero tú no te levantas antes de las doce."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Por eso abre de noche! Está todo pensado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tengo que reconocer que tiene sentido."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "¿Ves? Entonces, ¿cuánto pones tú?"
+    ]
+   ]
+  }
+ }
+}

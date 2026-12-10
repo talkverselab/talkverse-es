@@ -1,0 +1,120 @@
+{
+ "ep": "l3_work_04",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tenemos que entregar el informe el viernes. ¿Cómo lo repartimos?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Yo puedo hacer la parte de los números. Se me da bien."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Perfecto, porque yo los odio. Yo escribo el texto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y las imágenes? Alguien tiene que buscarlas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Eso se lo pedimos al nuevo. Así aprende."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Pobre. Lleva dos días y ya le cargamos trabajo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "A mí me pasó lo mismo. Es una tradición de la oficina."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Cuándo nos reunimos para juntarlo todo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "El jueves por la tarde. Sin falta. No quiero sorpresas de última hora."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "De acuerdo. ¿Y quién lo presenta ante el director?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Tú. Hablas mejor en público que yo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "¿Yo? Pero si es mi segundo idioma."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Por eso. Hablas claro y corto. Nosotros nos enrollamos."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Nunca lo había visto así. Vale, lo presento yo."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "ep": "l3_taste_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "A ver, {name}. ¿Qué es eso que tienes en la sartén?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Se supone que es una tortilla. Todavía no lo parece."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Parece una piedra. ¿Cuánto tiempo lleva en el fuego?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Diez minutos. Usted dijo que no tuviéramos prisa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Prisa no, pero tampoco hay que dormirse. Apaga eso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Lo siento. En mi casa siempre cocinaba mi madre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Pues aquí vas a aprender. Otra vez. Dos huevos, y bátelos bien."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "¿Así? ¿O más fuerte?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Con ganas, hombre. Como si te debieran dinero."
+    ]
+   ],
+   "f": {
+    "text": "Con ganas, mujer. Como si te debieran dinero.",
+    "rd": "꼰 가나스, 무헤르. 꼬모 시 떼 데비에란 디네로.",
+    "ko": "힘껏 해요. 돈 떼인 사람처럼.",
+    "segs": [
+     [
+      "teasing",
+      "Con ganas, mujer. Como si te debieran dinero."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. Ahora la patata. ¿El fuego alto o bajo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Medio. Y no la muevas tanto. Déjala respirar."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Ya huele mejor. Creo que esta vez sí."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Dale la vuelta. Con valor. ¡Ahora!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "¡Ha salido entera! No me lo puedo creer."
+    ]
+   ]
+  }
+ }
+}

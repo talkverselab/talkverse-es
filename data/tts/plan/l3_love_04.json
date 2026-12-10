@@ -1,0 +1,145 @@
+{
+ "ep": "l3_love_04",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buenos días. ¿O son buenas noches para ti?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Las once de la noche. Estoy agotada, pero quería verte."
+    ]
+   ],
+   "f": {
+    "text": "Las once de la noche. Estoy agotado, pero quería verte.",
+    "rd": "라스 온쎄 데 라 노체. 에스또이 아고따도, 뻬로 께리아 베르떼.",
+    "ko": "밤 열한 시. 녹초인데, 그래도 네 얼굴이 보고 싶었어.",
+    "segs": [
+     [
+      "gentle",
+      "Las once de la noche. Estoy agotado, pero quería verte."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Yo acabo de levantarme. Qué raro es esto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "¿Qué vas a desayunar? Cuéntamelo, que aquí todo es distinto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pan con tomate. Y un café doble, porque anoche no dormí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Por qué no dormiste?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Me quedé esperando tu mensaje. Y luego me puse a pensar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Perdona. Aquí las reuniones duran una eternidad. ¿En qué pensabas?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "En que faltan veinte días. Los tengo apuntados en la pared."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "¿En la pared? ¿Como en la cárcel?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Más o menos. Cada mañana tacho uno."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Qué exagerado. Yo los cuento en el móvil. Diecinueve, en realidad."
+    ]
+   ],
+   "f": {
+    "text": "Qué exagerada. Yo los cuento en el móvil. Diecinueve, en realidad.",
+    "rd": "께 엑사헤라다. 요 로스 꾸엔또 엔 엘 모빌. 디에씨누에베, 엔 레알리다드.",
+    "ko": "호들갑은. 난 핸드폰으로 세. 사실은 19일이야.",
+    "segs": [
+     [
+      "teasing",
+      "Qué exagerada. Yo los cuento en el móvil. Diecinueve, en realidad."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "¿Diecinueve? ¿He contado mal?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "No. He cambiado el vuelo. Vuelvo un día antes. Sorpresa."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_02",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Perdone, vecino. ¿Le importa si le digo una cosa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Claro que no. ¿Ocurre algo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Es por el humo. Cuando fuma, entra todo en mi casa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Vaya, no tenía ni idea. Según mi mujer, fumo muy poquito."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Incluso un poquito se nota. Tengo la ropa fuera."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Tiene razón. No es modo de tratar a un vecino."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "No quiero que resulte un problema entre nosotros."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Qué va. Somos humanos, hablando se entiende la gente."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Gracias. ¿Podría fumar en la otra ventana?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Mejor aún: lo dejo. El médico me lo manda desde hace años."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿De verdad? No hacía falta tanto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Sí hacía. Me faltaba alguien que me lo pidiera con educación."
+    ]
+   ]
+  }
+ }
+}

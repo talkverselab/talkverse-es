@@ -1,0 +1,118 @@
+{
+ "ep": "l2_love_15",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "¿Puedo decirte algo sin que te asustes?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Depende. Pero dime. Te escucho."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "A veces tengo dudas sobre nuestra relación."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Dudas? ¿Te he hecho daño con algo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "No. Al contrario. Temo que todo vaya demasiado bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "A ver si lo entiendo. ¿Te da miedo ser feliz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Un poco. La última vez que confié en alguien, me abandonó."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Yo no soy él. Y no pienso irme a ningún sitio."
+    ]
+   ],
+   "f": {
+    "text": "Yo no soy ella. Y no pienso irme a ningún sitio.",
+    "rd": "요 노 소이 에야. 이 노 삐엔소 이르메 아 닌군 시띠오.",
+    "ko": "난 그 사람이 아니야. 그리고 난 어디에도 안 가.",
+    "segs": [
+     [
+      "gentle",
+      "Yo no soy ella. Y no pienso irme a ningún sitio."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Lo sé. Pero es necesario decirlo, para quitarme el peso."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Has hecho bien. Prefiero esto a pelear por tonterías."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Entonces, ¿no odias esta situación tan seria?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Odio el frío que hace. Lo demás me gusta. Ven, acércate."
+    ]
+   ]
+  }
+ }
+}

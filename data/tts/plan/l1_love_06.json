@@ -1,0 +1,102 @@
+{
+ "ep": "l1_love_06",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Hola, Marta. ¿Duermes ya?"
+    ]
+   ],
+   "f": {
+    "text": "Hola, Mateo. ¿Duermes ya?",
+    "rd": "올라, 마떼오. 두에르메스 야?",
+    "ko": "안녕, 마테오. 벌써 자?",
+    "segs": [
+     [
+      "gentle",
+      "Hola, Mateo. ¿Duermes ya?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "No. Estoy en la cama, pero no duermo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Yo tampoco puedo dormir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Por qué? ¿Qué te pasa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Nada. Pienso mucho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "¿En qué piensas?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "En… el trabajo. Y eso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ya. El trabajo. Qué pena."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿Qué pena? ¿Por qué?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Porque yo pensaba en ti. Hasta mañana."
+    ]
+   ]
+  }
+ }
+}

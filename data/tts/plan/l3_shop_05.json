@@ -1,0 +1,120 @@
+{
+ "ep": "l3_shop_05",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Atención al cliente, buenos días. ¿En qué puedo ayudarle?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Buenos días. Pedí unos zapatos y me han llegado otros."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Vaya, lo siento. ¿Me dice el número del pedido?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Cuatro, siete, dos, uno. Los míos eran negros. Estos son verdes."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Lo veo. Ha habido un error en el almacén."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Y cómo lo arreglamos? Los necesito para el sábado."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Le mandamos los negros hoy mismo. Sin coste, claro."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y los verdes? ¿Tengo que llevarlos a algún sitio?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "No hace falta. Pasa un mensajero a recogerlos cuando le venga bien."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Por la tarde, a partir de las seis. Antes no hay nadie."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Apuntado. ¿Puedo ayudarle en algo más?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Una pregunta. Los verdes, ¿cuánto cuestan? Me empiezan a gustar."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Lo mismo. Si quiere, se queda con los dos y le hago un descuento."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Trato hecho. Así el error nos sale bien a los dos."
+    ]
+   ]
+  }
+ }
+}

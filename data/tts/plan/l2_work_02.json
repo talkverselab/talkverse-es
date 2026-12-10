@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_02",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, necesito un favor muy grande."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Miedo me das. ¿Qué favor?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "¿Puedes dar mi clase de inglés esta tarde?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Yo? ¿A los niños? No sé enseñar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Es muy fácil. Cantan una canción y juegan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y por qué no puedes tú?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Tengo que acompañar a mi madre al hospital."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ah, entonces cuenta conmigo. ¿Está bien tu madre?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Sí, es una prueba normal. Gracias, de verdad."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "¿Cuántos niños son?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Veinte. Pero uno vale por diez. Se llama Hugo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Ya me estoy arrepintiendo."
+    ]
+   ]
+  }
+ }
+}

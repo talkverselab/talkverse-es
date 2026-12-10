@@ -1,0 +1,107 @@
+{
+ "ep": "l2_love_05",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Mañana a esta hora ya estoy en el avión."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Lo sé. Un mes es mucho tiempo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Se pasa rápido. Tú tienes tu trabajo y tus clases."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Ya. Pero la ciudad sin ti es otra cosa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "No digas eso, que al final lloro."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "¿Tú? Si nunca lloras."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Lloro por dentro. Es más elegante."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "¿Me vas a llamar todos los días?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Todos no. Pero casi todos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Con eso me basta. Buen viaje, cariño."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Es la primera vez que me llamas así."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Aprovecho que no me puedes ver la cara."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "ep": "l1_love_04",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "¡Por fin! Tres días sin noticias."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Perdona. No tenía el móvil."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tres días sin móvil?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Sí. Lo tiene mi madre."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tu madre? No entiendo nada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Lo dejé en su casa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Vale. Entonces, ¿quién me escribe \"hola\"?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ay, no… Es mi madre."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Pues dice que soy muy guapo."
+    ]
+   ],
+   "f": {
+    "text": "Pues dice que soy muy guapa.",
+    "rd": "뿌에스 디쎄 께 소이 무이 구아빠.",
+    "ko": "근데 나보고 엄청 예쁘대.",
+    "segs": [
+     [
+      "amused",
+      "Pues dice que soy muy guapa."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "¡Mamá!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "ep": "l2_love_13",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Oye, acabo de recibir un mensaje de voz tuyo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "¿Mío? Yo no te he enviado nada."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Pues suena tu voz. Y dices cosas muy extrañas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ay, no. Era para Javi. Me he equivocado de persona."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ya lo supongo. Dices: \"No sé qué regalarle a Marta\"."
+    ]
+   ],
+   "f": {
+    "text": "Ya lo supongo. Dices: \"No sé qué regalarle a Mateo\".",
+    "rd": "야 로 수뽄고. 디쎄스: \"노 세 께 레갈라를레 아 마떼오\".",
+    "ko": "그런 것 같더라. \"마테오한테 뭘 선물할지 모르겠어\"라고 하던데.",
+    "segs": [
+     [
+      "amused",
+      "Ya lo supongo. Dices: \"No sé qué regalarle a Mateo\"."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bórralo, por favor. No lo escuches más."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Demasiado tarde. También dices: \"Cualquier cosa le parece poco\"."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Eso no significa lo que parece. Te lo puedo explicar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Realmente, me hace falta una explicación, sí."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Quería decir que mereces algo mejor que lo que encuentro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Vale. Esa forma de decirlo me gusta más."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Entonces cojo el teléfono y apunto: regalo, tiempo conmigo."
+    ]
+   ]
+  }
+ }
+}

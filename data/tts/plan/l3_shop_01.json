@@ -1,0 +1,112 @@
+{
+ "ep": "l3_shop_01",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. Ponga la maleta aquí, por favor."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Aquí tiene. Espero que no pese demasiado."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Veintiséis kilos. El peso máximo es veintitrés."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Tres kilos de más? ¿Y qué puedo hacer?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pagar cincuenta euros, o sacar algo y llevarlo en la mano."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Cincuenta es mucho. A ver qué saco… Son regalos para mi familia."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "¿Lleva algo de comida? En el control no pasan ciertas cosas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Un jamón entero. Es para mi padre. Le hace mucha ilusión."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "El jamón puede ir. Pero tres kilos son tres kilos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Vale. Me pongo dos abrigos y cuelgo las botas del cuello."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "… Veintitrés exactos. Lo ha conseguido. Su salida es por la línea verde."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Gracias. ¿La dirección de la puerta, por favor?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Al fondo, a la derecha. Y suerte con el calor ahí dentro."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "ep": "l3_taste_05",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Mira este cuadro. ¿No te parece maravilloso?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Sinceramente, veo tres líneas y una mancha."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Es que hay que mirarlo con calma. Aléjate un poco."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Vale… Desde aquí siguen siendo tres líneas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "El artista quería mostrar el vacío de la vida moderna."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "¿Eso lo pone en algún sitio, o te lo has inventado?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Lo pone en la nota de al lado. Pero yo también lo siento."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Yo siento hambre. ¿Cuánto falta para la salida?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Qué poco espíritu tienes. El arte necesita tiempo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Espera. Ese sí me gusta. El del perro bajo la luna."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Ese es el más sencillo de toda la sala."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Por eso. Lo entiendo sin leer la nota. Me dice algo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues eso es exactamente el arte. Acabas de entenderlo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "¿Sí? Entonces ya puedo ir a comer con la conciencia tranquila."
+    ]
+   ]
+  }
+ }
+}

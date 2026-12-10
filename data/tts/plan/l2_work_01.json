@@ -1,0 +1,115 @@
+{
+ "ep": "l2_work_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. Tengo una entrevista a las diez."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. ¿Me dice su nombre, por favor?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "{name}. Vengo para el puesto de ayudante."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aquí está. Llega usted media hora antes."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sí. Por si acaso. Estoy un poco nervioso."
+    ]
+   ],
+   "f": {
+    "text": "Sí. Por si acaso. Estoy un poco nerviosa.",
+    "rd": "시. 뽀르 시 아까소. 에스또이 운 뽀꼬 네르비오사.",
+    "ko": "네. 혹시 몰라서요. 조금 긴장돼서요.",
+    "segs": [
+     [
+      "shy",
+      "Sí. Por si acaso. Estoy un poco nerviosa."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Es normal. Siéntese ahí, si quiere."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Gracias. ¿Puedo preguntarle algo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Claro. Dígame."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "La directora… ¿es muy dura?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Depende. Con la gente que llega tarde, sí."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Menos mal. Entonces voy bien."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Muy bien. Por cierto, la directora soy yo."
+    ]
+   ]
+  }
+ }
+}

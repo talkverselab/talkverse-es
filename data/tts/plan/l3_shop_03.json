@@ -1,0 +1,112 @@
+{
+ "ep": "l3_shop_03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. Quería abrir una cuenta, por favor."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Muy bien. ¿Tiene algún documento oficial?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Sí, aquí tiene. Y mi contrato de trabajo, por si hace falta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Perfecto. ¿Cuál es su dirección actual?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Calle del Río, doce, segundo. Vivo allí desde hace poco."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y un teléfono de contacto?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "El mismo que sale en el contrato. ¿Tiene algún coste la cuenta?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ninguno si recibe aquí su sueldo. Si no, tres euros al mes."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Menos mal. ¿Y la tarjeta? ¿Cuánto tarda en llegar?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Una semana. Se la mandamos a casa. Firme aquí, por favor."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Ya está. Perdone, es que es mi primera cuenta en este país."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Pues lo ha hecho mejor que mucha gente de aquí. Nosotros nos liamos más."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias. Me quita usted un peso de encima."
+    ]
+   ]
+  }
+ }
+}

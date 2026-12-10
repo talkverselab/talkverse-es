@@ -1,0 +1,80 @@
+{
+ "ep": "l1_friends_04",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, quiero… tengo algo que contarte."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "¿Es algo bueno o malo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Muy bueno. Estoy saliendo con alguien."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Qué bien! ¿Lo conozco yo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sí... Ya lo conoces bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "¿Quién es? ¡Cuéntame!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Es Javi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿Javi? ¿El Javi de siempre? No me lo creo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Pues sí. Y él tampoco se lo cree."
+    ]
+   ]
+  }
+ }
+}

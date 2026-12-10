@@ -1,0 +1,104 @@
+{
+ "ep": "l2_taste_05",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Qué te ha parecido la obra?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "La verdad, no he comprendido ni la mitad."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "¿No? Si era una historia real, muy sencilla."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Al principio sí. Pero el resto… ¿por qué lloraba la actriz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Porque descubre que su verdadero padre era el vecino."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "¡Ah! Ahora todo tiene sentido. Yo pensaba que era su novio."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Madre mía. Has visto una obra distinta a la mía."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Pero la actriz es una estrella, eso sí lo vi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "¿Te interesa el teatro o solo has venido por mí?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Las dos cosas. Bueno… más por ti."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Qué lindo. La próxima vez te lo cuento antes."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "O repetimos esta, y me la explicas al fondo de la sala."
+    ]
+   ]
+  }
+ }
+}

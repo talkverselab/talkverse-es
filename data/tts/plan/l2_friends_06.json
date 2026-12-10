@@ -1,0 +1,115 @@
+{
+ "ep": "l2_friends_06",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Por fin vamos a ver esta película. Llevo meses esperando."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Es buena. El final es una sorpresa muy grande."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Espera. ¿Tú ya la has visto?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Dos veces. Pero no te cuento nada, tranquilo."
+    ]
+   ],
+   "f": {
+    "text": "Dos veces. Pero no te cuento nada, tranquila.",
+    "rd": "도스 베쎄스. 뻬로 노 떼 꾸엔또 나다, 뜨란낄라.",
+    "ko": "두 번. 근데 아무 말 안 할게, 걱정 마.",
+    "segs": [
+     [
+      "cheerful",
+      "Dos veces. Pero no te cuento nada, tranquila."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Más te vale. No quiero saber quién roba el dinero."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Claro. Aunque el policía está loco, ¿eh?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "¡Javi! Ni una palabra más."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Perdona. Solo digo que intenta escapar y termina mal."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "¿Quién termina mal? ¿El policía?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "No, el otro. El que se esconde en… Vale, me callo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya lo sé casi todo. ¡Y decías que no ibas a contar nada!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Lo importante no te lo he dicho: al final mueren todos."
+    ]
+   ]
+  }
+ }
+}

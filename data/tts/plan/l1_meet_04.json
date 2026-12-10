@@ -1,0 +1,102 @@
+{
+ "ep": "l1_meet_04",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola, soy Javi. ¿Y tú quién eres?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Soy {name}, amigo de Lucía."
+    ]
+   ],
+   "f": {
+    "text": "Soy {name}, amiga de Lucía.",
+    "rd": "소이 {name}, 아미가 데 루씨아.",
+    "ko": "난 {name}, 루시아 친구야.",
+    "segs": [
+     [
+      "neutral",
+      "Soy {name}, amiga de Lucía."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "¡Ah, {name}! Lucía habla mucho de ti."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿De mí? ¿Y qué dice?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Que comes mucho. Como yo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "¡Qué fuerte! No es verdad."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tranquilo. Aquí hay comida para todos."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. Aquí hay comida para todos.",
+    "rd": "뜨란낄라. 아끼 아이 꼬미다 빠라 또도스.",
+    "ko": "걱정 마. 여기 음식 다 같이 먹고도 남아.",
+    "segs": [
+     [
+      "amused",
+      "Tranquila. Aquí hay comida para todos."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Bueno… tengo hambre, la verdad."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Ves? Ya somos amigos."
+    ]
+   ]
+  }
+ }
+}

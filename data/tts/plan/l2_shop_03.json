@@ -1,0 +1,115 @@
+{
+ "ep": "l2_shop_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Perdone. Esta mañana desapareció mi cartera en el metro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Quieto ahí un momento. ¿De qué color es?"
+    ]
+   ],
+   "f": {
+    "text": "Quieta ahí un momento. ¿De qué color es?",
+    "rd": "끼에따 아이 운 모멘또. 데 께 꼴로르 에스?",
+    "ko": "거기 잠깐 계세요. 무슨 색이죠?",
+    "segs": [
+     [
+      "stiff",
+      "Quieta ahí un momento. ¿De qué color es?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Negra. Dentro hay una foto de un perro."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "A ver… Un muchacho entregó una negra hace una hora."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "¿En serio? ¿Me la puede mostrar?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Primero tiene que decirme su nombre. Son las normas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}. Y el perro de la foto se llama Coco."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Correcto. Es la suya. Firme aquí para recogerla."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "No sé cómo agradecérselo. ¿Está todo el dinero?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Todo. El chaval no quiso ni dejar su teléfono."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Qué pena. Quería darle las gracias. Queda gente buena."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Más de la que parece. Y tenga más cuidado la próxima vez."
+    ]
+   ]
+  }
+ }
+}

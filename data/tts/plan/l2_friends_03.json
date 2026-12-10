@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_03",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Javi, abre. Sé que estás ahí."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "No quiero ver a nadie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Traigo comida. Mucha."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "… Pasa. Pero no me preguntes nada."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "No pregunto. ¿Cuánto llevas sin salir?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Tres días. Desde que me dejó."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Lo siento mucho. ¿Quieres hablar de ella?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Dijo que soy un desastre. Y tiene razón."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "No eres un desastre. Eres… a tu manera."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Eso es lo mismo, pero dicho con cariño."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Mira, por lo menos ya te ríes."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Un poco. Pásame la comida, anda."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "ep": "l1_love_03",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Dónde estás? Ya es tarde."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ya voy. Cinco minutos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Siempre dices cinco minutos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hoy es verdad. Te lo juro."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. Te espero aquí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Oye… ¿estás solo?"
+    ]
+   ],
+   "f": {
+    "text": "Oye… ¿estás sola?",
+    "rd": "오예… 에스따스 솔라?",
+    "ko": "저기… 혼자 있어?",
+    "segs": [
+     [
+      "shy",
+      "Oye… ¿estás sola?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Claro. ¿Por qué?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Porque te veo. Estoy aquí."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿Qué? ¿Dónde? No te veo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Date la vuelta, tonto."
+    ]
+   ],
+   "f": {
+    "text": "Date la vuelta, tonta.",
+    "rd": "다떼 라 부엘따, 똔따.",
+    "ko": "뒤돌아봐, 바보야.",
+    "segs": [
+     [
+      "gentle",
+      "Date la vuelta, tonta."
+     ]
+    ]
+   }
+  }
+ }
+}

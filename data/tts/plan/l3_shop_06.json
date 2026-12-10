@@ -1,0 +1,120 @@
+{
+ "ep": "l3_shop_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hola. La bici hace un ruido raro cuando subo cuestas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Déjame verla. ¿Desde cuándo lo hace?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Desde que me caí la semana pasada. Fue un golpe tonto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Aquí está. La cadena está suelta y esta pieza, torcida."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "¿Es grave? No puedo quedarme sin ella. La uso para todo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Grave no. Media hora de trabajo. ¿Puedes esperar?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sí. ¿Cuánto me va a costar?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Veinte euros. Si cambio la pieza por una nueva, cuarenta."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "¿Hace falta cambiarla?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Sinceramente, no. La arreglo y te dura un par de años."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Gracias por no venderme lo que no necesito."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Prefiero que vuelvas. Los frenos, por ejemplo, piden cambio pronto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ya decía yo que había trampa."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "No es trampa, es cariño. Con frenos malos no vuelves."
+    ]
+   ]
+  }
+ }
+}

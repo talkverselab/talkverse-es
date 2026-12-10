@@ -1,0 +1,131 @@
+{
+ "ep": "l3_work_05",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Jefe, creo que la he liado. Le he cobrado mal a un cliente."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "A ver, tranquilo. ¿De más o de menos?"
+    ]
+   ],
+   "f": {
+    "text": "A ver, tranquila. ¿De más o de menos?",
+    "rd": "아 베르, 뜨란낄라. 데 마스 오 데 메노스?",
+    "ko": "자, 진정해. 더 받았어, 덜 받았어?",
+    "segs": [
+     [
+      "gentle",
+      "A ver, tranquila. ¿De más o de menos?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "De más. Le cobré dos cafés y solo tomó uno."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y se ha ido ya?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Hace cinco minutos. Era un señor mayor con un perro blanco."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, don Antonio. Viene cada mañana. Mañana se lo devolvemos."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "¿No está enfadado conmigo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "¿Por dos euros? El primer día yo tiré una bandeja entera encima de una boda."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? ¿Y qué pasó?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Que la novia se rió y me dieron propina. De todo se sale."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Gracias. Pensaba que me iba a despedir."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "¿Despedirte? Si has venido a decírmelo tú. Eso vale oro."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Mañana le invito yo al café a don Antonio."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Buena idea. Pero cóbrate bien esta vez, ¿eh?"
+    ]
+   ]
+  }
+ }
+}

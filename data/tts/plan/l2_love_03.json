@@ -1,0 +1,151 @@
+{
+ "ep": "l2_love_03",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿Sigues enfadada conmigo?"
+    ]
+   ],
+   "f": {
+    "text": "¿Sigues enfadado conmigo?",
+    "rd": "시게스 엔파다도 꼰미고?",
+    "ko": "아직도 나한테 화났어?",
+    "segs": [
+     [
+      "worried",
+      "¿Sigues enfadado conmigo?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "No estoy enfadada. Estoy triste, que es peor."
+    ]
+   ],
+   "f": {
+    "text": "No estoy enfadado. Estoy triste, que es peor.",
+    "rd": "노 에스또이 엔파다도. 에스또이 뜨리스떼, 께 에스 뻬오르.",
+    "ko": "화난 거 아니야. 슬픈 거야, 그게 더 나쁘지.",
+    "segs": [
+     [
+      "sad",
+      "No estoy enfadado. Estoy triste, que es peor."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Perdóname. Fue culpa mía."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Sabes por qué estoy triste, por lo menos?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Porque no contesté a tus mensajes."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "No. Porque ni siquiera me avisaste."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Tienes razón. Tenía que avisarte."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Yo te esperé una hora, como una tonta."
+    ]
+   ],
+   "f": {
+    "text": "Yo te esperé una hora, como un tonto.",
+    "rd": "요 떼 에스뻬레 우나 오라, 꼬모 운 똔또.",
+    "ko": "난 바보처럼 한 시간을 기다렸어.",
+    "segs": [
+     [
+      "annoyed",
+      "Yo te esperé una hora, como un tonto."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Lo sé. No va a pasar otra vez, te lo aseguro."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Eso espero. ¿Y dónde estabas?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Buscando esto. Abre la puerta, anda."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "¿Flores? Qué tonto eres… Pasa."
+    ]
+   ],
+   "f": {
+    "text": "¿Flores? Qué tonta eres… Pasa.",
+    "rd": "플로레스? 께 똔따 에레스… 빠사.",
+    "ko": "꽃? 진짜 바보다… 들어와.",
+    "segs": [
+     [
+      "gentle",
+      "¿Flores? Qué tonta eres… Pasa."
+     ]
+    ]
+   }
+  }
+ }
+}

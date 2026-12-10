@@ -1,0 +1,104 @@
+{
+ "ep": "l2_taste_04",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "¿Otra vez con esa serie de reyes y guerras?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Calla, viene lo mejor. El capitán va a salvar a la reina."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y ese soldado que huye? ¿Quién es?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "El asesino del rey. Le disparó en el primer capítulo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Cuánta sangre. ¿No había muerte suficiente en las noticias?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Esto es distinto. Aquí al menos ganan los buenos."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "¿Seguro? El general tiene cara de malo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "El general es un santo. El malo es el del oro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Me he perdido. ¿Y por qué arde ese pueblo?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Porque alguien le ha prendido fuego. Presta atención."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Vale, vale. Solo un capítulo más y me acuesto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Eso dije yo hace tres años."
+    ]
+   ]
+  }
+ }
+}

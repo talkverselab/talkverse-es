@@ -1,0 +1,120 @@
+{
+ "ep": "l3_friends_10",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "¿Puedo contarte algo? Llevo días dándole vueltas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Claro. Para eso hemos subido aquí. Cuenta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Me han ofrecido dirigir un equipo. Y me da miedo no estar preparada."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "¿Tú? Si organizas hasta nuestras vacaciones minuto a minuto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Eso es distinto. Aquí habría gente que depende de mí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "¿Y qué es lo peor que puede pasar?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Que me equivoque y todos lo vean."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Te vas a equivocar, seguro. Como todo el mundo. Y no pasa nada."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Qué manera de animar tienes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Es que es verdad. Lo importante es cómo lo arreglas después."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Puede ser. Mi madre dice que pienso demasiado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Tu madre es sabia. ¿Cuándo tienes que contestar?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "El lunes. Creo que voy a decir que sí."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Lo sabía. Y cuando seas jefa, acuérdate de mí."
+    ]
+   ]
+  }
+ }
+}

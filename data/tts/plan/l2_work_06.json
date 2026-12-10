@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_06",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "¿Te has enterado de lo que ha dicho el presidente?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "No. Evito las noticias. Me ponen de mal humor."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Pues el gobierno va a cambiar el horario de trabajo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "¿A mejor o a peor? Porque siempre es a peor."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "A mejor. Quien quiera, puede salir a las tres."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? En realidad, seguro que hay truco."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Claro que lo hay. Se entra a las siete."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya decía yo. No existe nada gratis en este país."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Yo lo voy a pedir. Así recupero mis tardes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "¿Y cuánto tiempo vas a aguantar levantarte a las seis?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Cuanto haga falta. Fíjate en mi cara: estoy decidida."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Me fijo. Parece la cara de alguien que mañana llega tarde."
+    ]
+   ]
+  }
+ }
+}

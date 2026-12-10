@@ -1,0 +1,99 @@
+{
+ "ep": "l1_meet_02",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Hola! ¿Eres nuevo?"
+    ]
+   ],
+   "f": {
+    "text": "¡Hola! ¿Eres nueva?",
+    "rd": "올라! 에레스 누에바?",
+    "ko": "안녕! 처음 왔어?",
+    "segs": [
+     [
+      "cheerful",
+      "¡Hola! ¿Eres nueva?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sí. Hoy es mi primer día."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "¡Qué bien! ¿Cómo te llamas?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "{name}. Hablo muy poco, lo siento."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Qué va! Hablas muy bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Gracias. ¿Tú vienes siempre?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Siempre. Bueno… yo trabajo aquí."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? ¿Y hablas con todos?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Con todos no. Solo contigo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Entonces… vengo mañana también."
+    ]
+   ]
+  }
+ }
+}

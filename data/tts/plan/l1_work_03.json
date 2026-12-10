@@ -1,0 +1,110 @@
+{
+ "ep": "l1_work_03",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola. ¿Tú eres el nuevo?"
+    ]
+   ],
+   "f": {
+    "text": "Hola. ¿Tú eres la nueva?",
+    "rd": "올라. 뚜 에레스 라 누에바?",
+    "ko": "안녕하세요. 새로 오신 분이죠?",
+    "segs": [
+     [
+      "cheerful",
+      "Hola. ¿Tú eres la nueva?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sí. Soy {name}. Encantado."
+    ]
+   ],
+   "f": {
+    "text": "Sí. Soy {name}. Encantada.",
+    "rd": "시. 소이 {name}. 엔깐따다.",
+    "ko": "네. {name}예요. 반갑습니다.",
+    "segs": [
+     [
+      "polite",
+      "Sí. Soy {name}. Encantada."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Yo soy Marta. Trabajo aquí, al lado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Y el jefe? ¿Cómo es?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "¿El jefe? Uf. Habla mucho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Mucho?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Mucho. Y nunca dice nada."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Y dónde está ahora?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "No sé. ¿Por qué?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Porque hay alguien detrás de ti."
+    ]
+   ]
+  }
+ }
+}

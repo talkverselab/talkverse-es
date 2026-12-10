@@ -1,0 +1,134 @@
+{
+ "ep": "l3_shop_04",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenas tardes. Le llamo por un problema en el piso."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Dígame. ¿Otra vez la puerta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "No, ahora es el agua caliente. Lleva tres días sin funcionar."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Huy. ¿Ha mirado si la máquina tiene la luz verde?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Está en rojo. Y hace un ruido de mil demonios."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Eso no es buena señal. Le mando a alguien el lunes."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¿El lunes? Hoy es martes. Ducharse con agua fría es un infierno."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Ya, pero el técnico está de baja. No hay otro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Entonces busco yo a uno y le paso la factura. ¿Le parece?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Menudo carácter. Bueno, de acuerdo. Pero que no sea caro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "El más barato que encuentre. Se lo aseguro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Vale. Y perdone las molestias. Es usted el mejor inquilino que tengo."
+    ]
+   ],
+   "f": {
+    "text": "Vale. Y perdone las molestias. Es usted la mejor inquilina que tengo.",
+    "rd": "발레. 이 뻬르도네 라스 몰레스띠아스. 에스 우스떼드 라 메호르 인낄리나 께 뗀고.",
+    "ko": "좋아요. 불편을 드려 죄송해요. 세입자 중에 제일 좋은 분이세요.",
+    "segs": [
+     [
+      "gentle",
+      "Vale. Y perdone las molestias. Es usted la mejor inquilina que tengo."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Gracias. El mejor y el más limpio, cuando haya agua."
+    ]
+   ],
+   "f": {
+    "text": "Gracias. La mejor y la más limpia, cuando haya agua.",
+    "rd": "그라씨아스. 라 메호르 이 라 마스 림삐아, 꾸안도 아야 아구아.",
+    "ko": "고맙습니다. 물만 나오면 제일 좋고 제일 깨끗한 세입자죠.",
+    "segs": [
+     [
+      "teasing",
+      "Gracias. La mejor y la más limpia, cuando haya agua."
+     ]
+    ]
+   }
+  }
+ }
+}

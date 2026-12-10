@@ -1,0 +1,120 @@
+{
+ "ep": "l3_friends_07",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¡Qué partido! Cuando paraste esa pelota, casi lloro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Fue pura suerte. Cerré los ojos y puse las manos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "No seas modesto. El público entero daba gritos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Su ataque era muy fuerte. Nos atacaban por todos lados."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Y el enemigo número uno, ese alto, no pudo contigo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Ese me daba miedo. Pero no quería parecer un cobarde."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Bravo. Hoy la gloria es tuya, Javi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Basta, que me pongo rojo. ¿Sabes qué me obligó a jugar bien?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "¿El honor del barrio?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "No. La chica del parque estaba mirando. No podía retirarme."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "¡Ahora lo entiendo todo! ¿Y has hablado con ella?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "sad",
+     "Todavía no controlo eso. Las pelotas sí; las palabras, no."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Pues atiende: te está esperando en la salida. Ve ahora."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "Es verdad… Deséame suerte. Esto es peor que el partido."
+    ]
+   ]
+  }
+ }
+}

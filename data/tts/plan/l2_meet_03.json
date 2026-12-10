@@ -1,0 +1,137 @@
+{
+ "ep": "l2_meet_03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Siéntate aquí, querido. ¿Qué te hago hoy?"
+    ]
+   ],
+   "f": {
+    "text": "Siéntate aquí, querida. ¿Qué te hago hoy?",
+    "rd": "시엔따떼 아끼, 께리다. 께 떼 아고 오이?",
+    "ko": "여기 앉아요. 오늘은 어떻게 해 줄까?",
+    "segs": [
+     [
+      "cheerful",
+      "Siéntate aquí, querida. ¿Qué te hago hoy?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Solo arreglar un poco. Por detrás y por el frente."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "¿Seguro? Con este pelo se puede hacer algo más vivo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "No, gracias. La última vez acabé con un pelo muy feo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Quién te lo hizo? Porque yo no fui."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Un abogado amigo mío. Por probar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Madre mía. Cada uno a lo suyo. Yo no defiendo a nadie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Tiene razón. ¿Me va a doler? Agarra las tijeras con mucha fuerza."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Tranquilo. Tengo permiso para cortar desde antes de que nacieras."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. Tengo permiso para cortar desde antes de que nacieras.",
+    "rd": "뜨란낄라. 뗀고 뻬르미소 빠라 꼬르따르 데스데 안떼스 데 께 나씨에라스.",
+    "ko": "걱정 마요. 난 그쪽이 태어나기 전부터 머리 자른 사람이야.",
+    "segs": [
+     [
+      "teasing",
+      "Tranquila. Tengo permiso para cortar desde antes de que nacieras."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Vale. Pero poco. Tras el corte tengo una cita."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "¿Una cita? Haber empezado por ahí. Te convierto en estrella."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Con parecer yo mismo me basta."
+    ]
+   ],
+   "f": {
+    "text": "Con parecer yo misma me basta.",
+    "rd": "꼰 빠레쎄르 요 미스마 메 바스따.",
+    "ko": "그냥 저답게만 보이면 충분해요.",
+    "segs": [
+     [
+      "amused",
+      "Con parecer yo misma me basta."
+     ]
+    ]
+   }
+  }
+ }
+}

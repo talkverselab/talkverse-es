@@ -1,0 +1,112 @@
+{
+ "ep": "l3_friends_04",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, no me mates. Hoy tampoco puedo quedar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Otra vez? Es la tercera vez este mes, Lucía."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Lo sé, lo sé. Me ha salido una reunión a última hora."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Siempre te sale algo. Empiezo a pensar que me evitas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "¿Cómo dices eso? Eres la persona que más quiero ver."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Pues no lo parece. Llevo una semana con las entradas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¿Qué entradas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Las del teatro. Era una sorpresa. Ya no importa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Espera, espera. ¿Para hoy? ¿A qué hora?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "A las ocho. Pero tranquila, se lo digo a Javi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "¡Ni se te ocurra! Javi se duerme en el teatro. Dame diez minutos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "¿Y la reunión?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Que la haga mi jefe solo. Por una vez, que trabaje él."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "ep": "l1_meet_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buenos días. Usted es el nuevo, ¿no?"
+    ]
+   ],
+   "f": {
+    "text": "Buenos días. Usted es la nueva, ¿no?",
+    "rd": "부에노스 디아스. 우스떼드 에스 라 누에바, 노?",
+    "ko": "좋은 아침이오. 새로 온 분이죠?",
+    "segs": [
+     [
+      "cheerful",
+      "Buenos días. Usted es la nueva, ¿no?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sí, señor. Vivo en el segundo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Yo soy don Luis. ¿Y su nombre?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "{name}. Mucho gusto, don Luis."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "¿Cómo? No oigo bien. ¿Elena?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "No, no. {name}."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, Elena. Bonito nombre."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bueno… no importa. Como usted quiera."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Mi mujer va a estar encantada, Elena."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Entonces ya tengo dos nombres."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "ep": "l3_taste_01",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bienvenidos al club. Hoy vamos a actuar. Un cuento corto."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "¿Actuar? Yo pensaba que hoy solo mirábamos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Aquí nadie mira. El arte se aprende con el cuerpo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Es que me siento ridículo delante de la gente."
+    ]
+   ],
+   "f": {
+    "text": "Es que me siento ridícula delante de la gente.",
+    "rd": "에스 께 메 시엔또 리디꿀라 델란떼 데 라 헨떼.",
+    "ko": "사람들 앞에 서면 내가 우스꽝스럽게 느껴져서.",
+    "segs": [
+     [
+      "shy",
+      "Es que me siento ridícula delante de la gente."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Esa es la idea. Aquí venimos a perder la vergüenza."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Y qué papel me toca?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Eres un rey que ha perdido la memoria."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Estupendo. Así no tengo que aprender el texto."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Qué gracioso. Lo vamos a grabar, para que veas tu imagen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "¿Grabar? Eso no estaba en el trato."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquilo, es solo para nosotros. Dale tu toque personal."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila, es solo para nosotros. Dale tu toque personal.",
+    "rd": "뜨란낄라, 에스 솔로 빠라 노소뜨로스. 달레 뚜 또께 뻬르소날.",
+    "ko": "걱정 마, 우리끼리만 볼 거야. 너만의 색깔을 넣어 봐.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquila, es solo para nosotros. Dale tu toque personal."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "\"¿Quién soy? ¿Dónde está mi caballo?\" ¿Así?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "¡Maravilloso! Exacto. Es puro teatro. Has nacido para esto."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "O sea, que lo ridículo me sale solo."
+    ]
+   ]
+  }
+ }
+}

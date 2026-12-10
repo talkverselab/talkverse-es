@@ -1,0 +1,146 @@
+{
+ "ep": "l1_love_05",
+ "cast": {
+  "B": "marta"
+ },
+ "cast_f": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "¿Quién es esa chica?"
+    ]
+   ],
+   "f": {
+    "text": "¿Quién es ese chico?",
+    "rd": "끼엔 에스 에세 치꼬?",
+    "ko": "저 남자 누구야?",
+    "segs": [
+     [
+      "neutral",
+      "¿Quién es ese chico?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "¿Quién? Ah, es una amiga."
+    ]
+   ],
+   "f": {
+    "text": "¿Quién? Ah, es un amigo.",
+    "rd": "끼엔? 아, 에스 운 아미고.",
+    "ko": "누구? 아, 친구야.",
+    "segs": [
+     [
+      "neutral",
+      "¿Quién? Ah, es un amigo."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Te mira mucho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "¿Estás celosa?"
+    ]
+   ],
+   "f": {
+    "text": "¿Estás celoso?",
+    "rd": "에스따스 쎌로소?",
+    "ko": "질투해?",
+    "segs": [
+     [
+      "teasing",
+      "¿Estás celoso?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "¿Yo? Para nada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Vale. Entonces voy a hablar con ella."
+    ]
+   ],
+   "f": {
+    "text": "Vale. Entonces voy a hablar con él.",
+    "rd": "발레. 엔똔쎄스 보이 아 아블라르 꼰 엘.",
+    "ko": "알았어. 그럼 가서 얘기 좀 하고 올게.",
+    "segs": [
+     [
+      "teasing",
+      "Vale. Entonces voy a hablar con él."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Espera. ¿Ahora?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "¿Ves? Estás celosa."
+    ]
+   ],
+   "f": {
+    "text": "¿Ves? Estás celoso.",
+    "rd": "베스? 에스따스 쎌로소.",
+    "ko": "봐. 질투하네.",
+    "segs": [
+     [
+      "amused",
+      "¿Ves? Estás celoso."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "No. Solo tengo… un poco de frío."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Claro. Yo me quedo aquí. Contigo."
+    ]
+   ]
+  }
+ }
+}

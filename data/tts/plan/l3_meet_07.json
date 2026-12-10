@@ -1,0 +1,142 @@
+{
+ "ep": "l3_meet_07",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Perdone. ¿Habla usted francés? Mi español es muy malo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Francés no. Pero tranquilo, nos entendemos despacio."
+    ]
+   ],
+   "f": {
+    "text": "Francés no. Pero tranquila, nos entendemos despacio.",
+    "rd": "프란쎄스 노. 뻬로 뜨란낄라, 노스 엔뗀데모스 데스빠씨오.",
+    "ko": "프랑스어는 못 해요. 그래도 걱정 마세요, 천천히 하면 통해요.",
+    "segs": [
+     [
+      "gentle",
+      "Francés no. Pero tranquila, nos entendemos despacio."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Gracias. Busco un restaurante chino. Se llama \"La Piedra Roja\"."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Lo conozco. Pero está cerrado desde hace un mes."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "¡No! He perdido el contacto con mi grupo. Íbamos a reunirnos allí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "No se preocupe. ¿Tiene el número de alguien?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Mi teléfono no funciona aquí. Estoy muy preocupado."
+    ]
+   ],
+   "f": {
+    "text": "Mi teléfono no funciona aquí. Estoy muy preocupada.",
+    "rd": "미 뗄레포노 노 푼씨오나 아끼. 에스또이 무이 쁘레오꾸빠다.",
+    "ko": "제 전화기가 여기선 안 돼요. 너무 걱정이에요.",
+    "segs": [
+     [
+      "worried",
+      "Mi teléfono no funciona aquí. Estoy muy preocupada."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Use el mío. O mejor: ahí hay un agente. Él puede ayudar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Es usted muy amable. No sé cómo darle las gracias."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "No hay de qué. A mí también me han ayudado aquí muchas veces."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿Usted tampoco es de aquí? Habla perfectamente."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Qué va. Hace un año no sabía ni pedir un taxi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Entonces es un milagro. O una misión. Me da esperanza."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Poco a poco. Venga, vamos juntos. Esto se resuelve enseguida."
+    ]
+   ]
+  }
+ }
+}

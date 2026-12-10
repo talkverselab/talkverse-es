@@ -1,0 +1,88 @@
+{
+ "ep": "l1_meet_05",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "¿{name}? ¿Eres tú?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "¡Diego! ¡Cuánto tiempo!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dos años, creo. ¿Qué tal todo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Bien, bien. Ahora vivo aquí."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "¿Aquí? ¿En mi calle?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sí, en esa casa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "No me digas. Yo vivo ahí también."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "¿En serio? ¿Y nunca nos vemos?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Yo duermo de día. Trabajo de noche."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Pues nos vemos… ¿algún día?"
+    ]
+   ]
+  }
+ }
+}

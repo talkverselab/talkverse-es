@@ -1,0 +1,120 @@
+{
+ "ep": "l3_taste_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Buenos días. ¿Esa radio antigua funciona?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Como el primer día. Era de mi abuelo, que en paz descanse."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Es preciosa. ¿Cuánto pide por ella?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Sesenta euros. Es una pieza con mucha historia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Sesenta me parece mucho. Tiene un golpe en este lado."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ese golpe es de cuando mi abuelo oyó ganar a su equipo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Buena historia. Pero el golpe sigue ahí. ¿Cuarenta?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Por cuarenta te vendo la historia, pero no la radio."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Cincuenta, y me la llevo ahora mismo. Es mi última oferta."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Cincuenta y cinco, y te regalo las pilas."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Hecho. ¿Puedo probarla antes de pagar?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Claro. Escucha… ¿Ves? Suena como una orquesta."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Solo se oye una emisora. Y en chino."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Mejor. Así aprendes otro idioma. Sin coste."
+    ]
+   ]
+  }
+ }
+}

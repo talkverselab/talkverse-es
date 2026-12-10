@@ -1,0 +1,99 @@
+{
+ "ep": "l1_work_01",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Ya lo sabes todo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "¿Todo? No sé nada."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tranquilo. El examen es fácil."
+    ]
+   ],
+   "f": {
+    "text": "Tranquila. El examen es fácil.",
+    "rd": "뜨란낄라. 엘 엑사멘 에스 파씰.",
+    "ko": "걱정 마. 시험 쉬워.",
+    "segs": [
+     [
+      "gentle",
+      "Tranquila. El examen es fácil."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Cómo lo sabes?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Porque siempre es igual."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "¿Igual? ¿Tienes el del año pasado?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sí. Toma. Pero hay un problema."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "¿Qué problema?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "El año pasado saqué un dos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Entonces… mejor no lo miro."
+    ]
+   ]
+  }
+ }
+}

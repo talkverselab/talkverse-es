@@ -1,0 +1,99 @@
+{
+ "ep": "l1_love_02",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Te vas ya? Es pronto."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sí. Mañana trabajo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Mañana es domingo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Ya. Trabajo los domingos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "¿Me das tu número?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Lo siento, no puedo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Por qué? ¿Tienes novia?"
+    ]
+   ],
+   "f": {
+    "text": "¿Por qué? ¿Tienes novio?",
+    "rd": "뽀르 께? 띠에네스 노비오?",
+    "ko": "왜? 사귀는 사람 있어?",
+    "segs": [
+     [
+      "worried",
+      "¿Por qué? ¿Tienes novio?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "No. No tengo ganas, nada más."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Vale, vale. Buenas noches."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Buenas noches. Y gracias."
+    ]
+   ]
+  }
+ }
+}

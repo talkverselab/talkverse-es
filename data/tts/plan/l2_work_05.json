@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_05",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Buenos días. Puede comenzar cuando quiera."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Gracias. Voy a presentar una idea para la empresa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Adelante. Tenemos veinte minutos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Quiero crear un servicio nuevo para clientes jóvenes."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "¿Y cuánto cuesta? Porque este negocio no tiene un millón."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Muy poco. Solo necesito información y dos personas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "¿Quién responde si sale mal?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Yo. Es una decisión personal. Me hago responsable."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "¿Y la seguridad de los datos? Hay que mantenerla."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Está pensado. Aquí tiene el plan, punto por punto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Bien. Me gusta. Pero cobra usted lo mismo, ¿está claro?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Clarísimo. Con probar me basta."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_03",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Marta, creo que he cometido un error muy grande."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "A ver, respira. ¿Qué ha pasado?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Me he equivocado en los papeles del banco."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Los que tenía que firmar el jefe?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Esos. Y ya los ha firmado. Sin mirar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Típico. ¿Y ya los has enviado?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Todavía no. Están encima de su mesa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Entonces tiene arreglo. Los preparas otra vez y los cambias."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "¿Y si se da cuenta? Me grita delante del grupo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "No se da cuenta de nada. Por ejemplo, yo salgo antes."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿En serio? ¿Y funciona?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Hasta hoy, sí. Venga, yo te ayudo con los papeles."
+    ]
+   ]
+  }
+ }
+}

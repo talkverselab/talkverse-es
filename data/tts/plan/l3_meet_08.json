@@ -1,0 +1,120 @@
+{
+ "ep": "l3_meet_08",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Perdone. ¿Este autobús pasa por la plaza de la Cruz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Huy, no. Este va justo al contrario. Hacia el río."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "¿En serio? En la parada ponía el número doce."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Este es el doce B. El llamado \"doce largo\". Pasa mucho."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Vaya. ¿Y ahora qué hago? Me esperan a las ocho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Baje en la próxima y cruce la calle. Allí para el doce normal."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Tengo que pagar otra vez?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "No. Con el mismo billete, si no ha pasado una hora."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Menos mal. ¿Cuánto tarda desde allí?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Veinte minutos. Si tiene prisa, un taxi tarda diez."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Prefiero el autobús. Hoy ya me he equivocado bastante."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "No se preocupe. Yo el primer mes me perdí con el autobús lleno."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "¿De verdad? Eso me consuela bastante."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Para eso lo cuento. Su parada. ¡Suerte con la cita!"
+    ]
+   ]
+  }
+ }
+}

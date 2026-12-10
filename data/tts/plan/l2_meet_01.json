@@ -1,0 +1,126 @@
+{
+ "ep": "l2_meet_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bienvenido al barrio, hijo. ¿Ya lo conoces un poco?"
+    ]
+   ],
+   "f": {
+    "text": "Bienvenida al barrio, hija. ¿Ya lo conoces un poco?",
+    "rd": "비엔베니다 알 바리오, 이하. 야 로 꼬노쎄스 운 뽀꼬?",
+    "ko": "우리 동네에 온 걸 환영해요. 좀 둘러봤어요?",
+    "segs": [
+     [
+      "cheerful",
+      "Bienvenida al barrio, hija. ¿Ya lo conoces un poco?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Casi nada. Solo sé dónde está el centro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Pues mira. Calle arriba tienes el mercado. Abierto hasta las dos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y calle abajo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "El bar de mi primo. Dile que vas de mi parte."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Gracias. ¿Y los vecinos? ¿Son tranquilos?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Bastante. Menos el joven del cuarto, que canta por las noches."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Vaya. Yo vivo justo encima de él."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Pobre. Si no puedes dormir, llama a mi puerta."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Es usted muy amable. Aquí todo es diferente a mi ciudad."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Aquí nos conocemos todos. Para lo bueno y para lo malo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Me quedo con lo bueno. Estoy muy contento de vivir aquí."
+    ]
+   ],
+   "f": {
+    "text": "Me quedo con lo bueno. Estoy muy contenta de vivir aquí.",
+    "rd": "메 께도 꼰 로 부에노. 에스또이 무이 꼰뗀따 데 비비르 아끼.",
+    "ko": "좋은 쪽만 가질게요. 여기 살게 돼서 정말 기뻐요.",
+    "segs": [
+     [
+      "cheerful",
+      "Me quedo con lo bueno. Estoy muy contenta de vivir aquí."
+     ]
+    ]
+   }
+  }
+ }
+}

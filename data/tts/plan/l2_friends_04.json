@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_04",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Mira, tengo el viaje casi listo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "¿Ya? Si lo decidimos ayer."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Primer día: ciudad. Segundo: playa. Tercero: montaña."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Y cuándo descansamos?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "En el tren. Dos horas cada día."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Lucía, esto no es un viaje. Es un trabajo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "No exageres. ¿Qué cambiarías tú?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Quitar la montaña. Y dormir hasta las diez."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "¿Hasta las diez? ¡Perdemos media mañana!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Es que yo voy a disfrutar, no a correr."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Vale. Quito la montaña. Pero el hotel lo elijo yo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "De acuerdo. Mientras tenga cama, me vale."
+    ]
+   ]
+  }
+ }
+}

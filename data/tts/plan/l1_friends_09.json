@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_09",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, ¿sigues por casa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sí. Me voy luego. ¿Qué pasa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Mira sobre la mesa. ¿Ves mi móvil?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Diego, me estás llamando con tu móvil."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, es verdad. Entonces, ¿y las llaves?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "A ver... No, no veo nada aquí."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "¿Y en la entrada? ¿Ahí, entre los zapatos?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "No están. ¿Dónde las pones siempre?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "En la mano. Las llevo en la mano."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Vuelve a casa a dormir, anda."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "ep": "l2_work_04",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "¿Preparado? El siguiente partido es contra la otra escuela."
+    ]
+   ],
+   "f": {
+    "text": "¿Preparada? El siguiente partido es contra la otra escuela.",
+    "rd": "쁘레빠라다? 엘 시기엔떼 빠르띠도 에스 꼰뜨라 라 오뜨라 에스꾸엘라.",
+    "ko": "준비됐어? 다음 경기는 다른 학교랑이야.",
+    "segs": [
+     [
+      "excited",
+      "¿Preparada? El siguiente partido es contra la otra escuela."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "No sé si soy capaz. Son muy fuertes."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Nosotros tenemos menos fuerza, pero más equipo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "El año pasado nos ganaron por diez."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Por eso hoy hay que luchar hasta el final."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "¿Y si recibo otro golpe en la cara?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Te defiendo yo. Nadie toca a mi amigo."
+    ]
+   ],
+   "f": {
+    "text": "Te defiendo yo. Nadie toca a mi amiga.",
+    "rd": "떼 데피엔도 요. 나디에 또까 아 미 아미가.",
+    "ko": "내가 지켜 줄게. 내 친구는 아무도 못 건드려.",
+    "segs": [
+     [
+      "gentle",
+      "Te defiendo yo. Nadie toca a mi amiga."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Gracias. Pero ganar es imposible, seamos realistas."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Imposible, no. Difícil. Si lo logramos, celebramos toda la noche."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y si perdemos?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Celebramos igual. Hay que continuar. Pase lo que pase."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Con esa actitud, vamos allá."
+    ]
+   ]
+  }
+ }
+}

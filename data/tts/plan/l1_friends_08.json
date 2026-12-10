@@ -1,0 +1,99 @@
+{
+ "ep": "l1_friends_08",
+ "cast": {
+  "B": "lucia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "¿Quién es este señor?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Es mi padre. Y ella es mi madre."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Eres igual que tu padre, te pareces mucho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Todo el mundo me lo dice."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y quién es la niña? ¿Tu hermana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "No, es la hija de mi tío."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "¡Qué familia tan grande!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sí, y cada uno habla mucho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ahora entiendo por qué eres así."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Oye, que yo soy el único tranquilo."
+    ]
+   ],
+   "f": {
+    "text": "Oye, que yo soy la única tranquila.",
+    "rd": "오예, 께 요 소이 라 우니까 뜨란낄라.",
+    "ko": "야. 조용한 건 나 하나뿐이야.",
+    "segs": [
+     [
+      "annoyed",
+      "Oye, que yo soy la única tranquila."
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l3_friends_06",
+ "cast": {
+  "B": "diego"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Diego, hoy toca limpiar. La sala da pena."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "¿Hoy? Pensaba pasar el día entero en el sofá."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Hay un montón de ropa tuya en el suelo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "No es un montón. Es un sistema. Sé dónde está cada cosa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ya. ¿Y la máquina de café, llena de algo verde?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Eso sí me da un poco de asco, lo reconozco."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Mira, yo ordeno la cocina. Tú, la sala y el baño."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "¿El baño también? No es justo. El agua caliente la gastas tú."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Y tú dejas la luz encendida toda la noche. Estamos en paz."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Vale, vale. Apago la música y empiezo. ¿Dónde cuelgo esto?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "En tu armario. Ese mueble vacío que tienes en la habitación."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Qué gracioso. Si terminamos antes de las dos, invito yo a comer."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Trato hecho. Nunca te he visto arrancar tan rápido."
+    ]
+   ]
+  }
+ }
+}

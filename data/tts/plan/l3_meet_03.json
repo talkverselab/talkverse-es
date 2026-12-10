@@ -1,0 +1,156 @@
+{
+ "ep": "l3_meet_03",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Perdone, joven. ¿Este tren va directo o hay que cambiar?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Va directo, señora. Llegamos en dos horas, más o menos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Menos mal. La última vez me perdí en la estación."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "A mí también me pasa. Las estaciones grandes son terribles."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Y usted adónde va? ¿De vacaciones?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "A ver a una amiga. Hace meses que no nos vemos."
+    ]
+   ],
+   "f": {
+    "text": "A ver a un amigo. Hace meses que no nos vemos.",
+    "rd": "아 베르 아 운 아미고. 아쎄 메세스 께 노 노스 베모스.",
+    "ko": "친구 보러요. 몇 달째 못 봤거든요.",
+    "segs": [
+     [
+      "shy",
+      "A ver a un amigo. Hace meses que no nos vemos."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Una amiga, ¿eh? Y lleva flores para una amiga."
+    ]
+   ],
+   "f": {
+    "text": "Un amigo, ¿eh? Y lleva flores para un amigo.",
+    "rd": "운 아미고, 에? 이 예바 플로레스 빠라 운 아미고.",
+    "ko": "친구라, 응? 친구한테 줄 꽃을 들고 있고.",
+    "segs": [
+     [
+      "teasing",
+      "Un amigo, ¿eh? Y lleva flores para un amigo."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Bueno… es una amiga muy especial."
+    ]
+   ],
+   "f": {
+    "text": "Bueno… es un amigo muy especial.",
+    "rd": "부에노… 에스 운 아미고 무이 에스뻬씨알.",
+    "ko": "음… 아주 특별한 친구예요.",
+    "segs": [
+     [
+      "flustered",
+      "Bueno… es un amigo muy especial."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Ya decía yo. ¿Y ella lo sabe?"
+    ]
+   ],
+   "f": {
+    "text": "Ya decía yo. ¿Y él lo sabe?",
+    "rd": "야 데씨아 요. 이 엘 로 사베?",
+    "ko": "내 그럴 줄 알았지. 그 청년은 알아요?",
+    "segs": [
+     [
+      "amused",
+      "Ya decía yo. ¿Y él lo sabe?"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Todavía no. Pensaba decírselo hoy. Si me atrevo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Hágame caso: dígaselo en la estación. Antes de pensar demasiado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "¿Así se lo dijo su marido?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "No. Se lo dije yo a él. Cincuenta años ya."
+    ]
+   ]
+  }
+ }
+}

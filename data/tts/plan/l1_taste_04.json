@@ -1,0 +1,88 @@
+{
+ "ep": "l1_taste_04",
+ "cast": {
+  "B": "javi"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "¿Javi? ¿Tú aquí a las siete?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sí. Desde hoy hago deporte."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "¿Tú? ¿Por qué?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Por una chica. Viene aquí todos los días."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ah, ya entiendo. ¿Y dónde está?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "No lo sé. Hoy no viene."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Bueno, ¿corremos un poco?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "¿Correr? No, no. Yo solo miro."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Eso no es deporte, Javi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Poco a poco. Mañana vengo otra vez."
+    ]
+   ]
+  }
+ }
+}

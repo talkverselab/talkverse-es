@@ -1,0 +1,115 @@
+{
+ "ep": "l2_shop_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Adelante, siéntese. ¿Qué le trae por aquí?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Tengo un dolor aquí atrás desde hace días."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "A ver. Abra la boca… No, es broma. Dese la vuelta."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "¿Es grave, doctora? No me deja dormir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "¿Cuántas horas pasa sentado al día?"
+    ]
+   ],
+   "f": {
+    "text": "¿Cuántas horas pasa sentada al día?",
+    "rd": "꾸안따스 오라스 빠사 센따다 알 디아?",
+    "ko": "하루에 몇 시간 앉아 계세요?",
+    "segs": [
+     [
+      "neutral",
+      "¿Cuántas horas pasa sentada al día?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Diez. A veces más. Trabajo con el ordenador."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ahí lo tiene. Tiene que caminar. Un paso hacia la salud."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "¿No me va a dar nada para el dolor?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Sí. Pero si no cambia, regresa en un mes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "¿Y el sueño? Me acuesto tarde y duermo fatal."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Tire el móvil lejos de la cama. Se lo digo en serio."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eso duele más que la espalda, doctora."
+    ]
+   ]
+  }
+ }
+}
