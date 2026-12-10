@@ -2,7 +2,8 @@
 
 ## 지금 상태 (2026-12-10, 세션 닫음 — uk 전달 사용자 지시: 화면 리뷰가 끝난 세션은 닫기)
 
-- **최종 빌드 82**(커밋 07653fb) — Zealot https://apps.talkverse.uk/CFaiv/1225 , PC `D:\OneDrive\app project\talkverse-es\talkverse-es-b82.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. iOS(TestFlight)는 올리지 않음(단독 iOS 빌드는 멈춘 상태 그대로).
+- **최종 빌드 85**(커밋 c05a3bb, 12-10 영어 화면 확인) — Zealot https://apps.talkverse.uk/CFaiv/1262 , `~/talkverse/BUILD_DONE.tsv` 기록. PC 백업은 PC 이전 중이라 미룸(82 까지는 PC `D:\OneDrive\app project\talkverse-es\` 에 있음).
+- **영어 화면 네 곳(12-10, `READY/EN_SCREEN_CHECK.md`)**: 언어감각 묶음·회차 제목과 💡 설명을 번역에 넘김, 「Session 1」 줄바꿈 고침, 영어 단수 「1 episode」(`trf`), 커리큘럼·동사 활용·글자 설명은 이미 영어. 컷 `READY/shots/es/en_check/`(찍기 `integration_test/en_check_test.dart`). **사용자 결정 필요**: 언어감각 영상(서버 `video/es/sense_L*.mp4`)은 한국어 음성·한국어 자막이 그림에 박혀 있어 영어 화면에서도 한국어 — 언어별 영상을 만들지, 영어 화면에서 영상을 숨길지. iOS(TestFlight)는 올리지 않음(단독 iOS 빌드는 멈춘 상태 그대로).
 - **서버 원고 rev 21**(화면 문구 20개 언어 649/649) · 뜻풀이 `i18n_content` 20개 언어 전부(언어당 6,366, 영어 6,371 — 영어엔 바뀌기 전 옛 국적 예문 5줄이 더 있을 뿐).
 - **화면 리뷰**: uk 2차 통과(12-08, `READY/shots/es/REVIEW.md`). 그 뒤 고친 것: 성과 카드 넘침(79), 이용권 「매월·매년 자동 갱신」(80), 12-10 심사 공지 — 로그인 화면 동의 문구·약관 링크, 이용권 창을 열 때 상품 받기(10초 제한·겹침 방지), 화면 언어 바꾼 뒤 내려받기 화면 다시 안 나옴(`SyncScreen.passed`), 아래 탭 이름은 이미 `tr()` getter 라 문제없음(82).
 - **12-10 번역 마무리**(사용자 지시 「번역 안 한 거 있으면 마저 해」): 문법 설명 488·언어감각 색칠 문장 94항목이 영어에만 있던 것을 19개 언어로(Sonnet, 검사 통과, 5be0fee). 말레이어는 인도네시아어에서 옮긴 뒤 말레이시아 표준어로 한 번 다듬음.
