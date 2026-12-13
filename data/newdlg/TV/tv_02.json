@@ -1,0 +1,190 @@
+{
+ "id": "tv_02",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "시간 · 몇 시에 만나?",
+ "emoji": "🕘",
+ "scene": "저녁 약속. 디에고가 학습자에게 저녁을 먹자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diego",
+  "C": "Camarero"
+ },
+ "genders": {
+  "B": "male",
+  "C": "male"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "goal": "시각 읽기(y cuarto·y media·menos cuarto)와 스페인의 늦은 저녁",
+ "by": "claude 2026-12-14 · 제미나이 검수 반영",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¿Cenamos juntos esta noche?",
+   "rd": "쎄나모스 훈또스 에스따 노체?",
+   "ko": "오늘 밤 같이 저녁 먹을래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "¡Sí! ¿A qué hora?",
+   "rd": "시! 아 께 오라?",
+   "ko": "응! 몇 시에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "A las diez.",
+   "rd": "아 라스 디에쓰.",
+   "ko": "10시에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿A las diez de la mañana?",
+   "rd": "아 라스 디에쓰 데 라 마냐나?",
+   "ko": "아침 10시?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "¡No, hombre! A las diez de la noche. En España cenamos tarde.",
+   "rd": "노, 옴브레! 아 라스 디에쓰 데 라 노체. 엔 에스빠냐 쎄나모스 따르데.",
+   "ko": "아니지! 밤 10시. 스페인에선 저녁을 늦게 먹어.",
+   "note": "스페인은 저녁을 보통 밤 9~10시에 먹는다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Uf, muy tarde. ¿A las ocho y media?",
+   "rd": "우프, 무이 따르데. 아 라스 오초 이 메디아?",
+   "ko": "으, 너무 늦어. 8시 반은?",
+   "note": "y media = 30분(반).",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Vale, a las nueve y cuarto. Ni para ti ni para mí.",
+   "rd": "발레, 아 라스 누에베 이 꾸아르또. 니 빠라 띠 니 빠라 미.",
+   "ko": "좋아, 9시 15분. 반반 양보하자.",
+   "note": "y cuarto = 15분.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "tl": "Buenas noches. ¿Una mesa para dos?",
+   "rd": "부에나스 노체스. 우나 메사 빠라 도스?",
+   "ko": "안녕하세요. 두 분이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Sí. Mi amigo llega a las nueve y cuarto.",
+   "rd": "시. 미 아미고 예가 아 라스 누에베 이 꾸아르또.",
+   "ko": "네. 친구가 9시 15분에 와요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "tl": "Pues ya son las nueve y veinte.",
+   "rd": "뿌에스 야 손 라스 누에베 이 베인떼.",
+   "ko": "벌써 9시 20분인데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Perdone, ¿qué hora es ahora?",
+   "rd": "뻬르도네, 께 오라 에스 아오라?",
+   "ko": "실례지만, 지금 몇 시예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "tl": "Son las diez menos cuarto.",
+   "rd": "손 라스 디에쓰 메노스 꾸아르또.",
+   "ko": "10시 15분 전이에요.",
+   "note": "menos cuarto = 15분 전. las diez menos cuarto = 9시 45분.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "¡Hola! ¿Llego pronto?",
+   "rd": "올라! 예고 쁘론또?",
+   "ko": "안녕! 나 일찍 왔지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿Pronto? ¡Son las diez!",
+   "rd": "쁘론또? 손 라스 디에쓰!",
+   "ko": "일찍? 10시야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "angry"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "tl": "Claro. Para mí siempre fueron las diez.",
+   "rd": "끌라로. 빠라 미 시엠쁘레 푸에론 라스 디에쓰.",
+   "ko": "그럼. 나한테는 처음부터 10시였어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+¡Hola! 마드리드 토박이 원어민 편집자 관점에서 검수했습니다. 전반적으로 상황 설정과 스페인 문화 반영이 아주 훌륭하고, A1 학습자가 기초 표현을 리듬감 있게 익히기에 잘 짜인 대본입니다. 요청하신 4가지 항목별 검수 결과와 최종 수정본을 정리했습니다.
+1. 문장별 자연스러움 및 A1 난이도 교정
+(고칠 것이 없는 줄은 생략했습니다.)
+1편 1번: Un café con leche, por favor. ¿Me das tu número?
+이유: 앞 문장과 자연스럽게 이어지려면 ¿Y...의 Y를 빼는 것이 훨씬 구어적입니다.
+1편 13번: ¡Gracias! Lo guardo ahora mismo. → ¡Genial! Lo guardo ahora mismo. (또는 ¡Gracias!)
+이유: 바로 앞 11번에서 A가 Genial.을 썼으므로, 13번은 ¡Gracias! 그대로 두되 11번을 Vale.나 Qué bien.으로 바꾸면 어휘 반복을 피할 수 있습니다. (수정본 11번 반영)
+2편 15번: Claro. Desde el principio mi hora eran las diez. → Claro. Para mí siempre fueron las diez. (또는 Yo siempre pensé en las diez.)
+이유: mi hora eran las diez는 다소 번역투이며, eran 대신 완료 시제나 쉬운 구어 표현(Yo siempre dije a las diez 등)이 훨씬 자연스럽고 A1 수준에 맞습니다.
+3편 11번: ¿El sábado? ¿El domingo? → ¿El sábado o el domingo?
+이유: 7번(¿el miércoles o el jueves?)과 통일감을 주면서 원어민 호흡에 더 맞습니다.
+3편 13번: Entonces… ¿qué día estás libre? → Entonces… ¿cuándo estás libre? (또는 ¿qué día puedes?)
+이유: 한국어 뜻이 '언제 시간 돼?'이고 앞선 줄들에서 요일을 다 짚었으므로 ¿qué día puedes?가 가장 자연스럽고 초급자에게도 직관적입니다.
+4편 11번: ¿Cincuenta? Uf, no tengo cambio. → ¿Cincuenta? Uf, no tengo suelto.
+이유: 스페인 상점에서는 잔돈(거스름돈)을 뜻할 때 cambio보다 suelto를 훨씬 자주 씁니다.
+4편 13번: Claro. O mejor… ¡llévese cuarenta y cinco euros con cincuenta de naranjas! → Claro. O mejor… ¡llévese cuarenta y cinco con cincuenta en naranjas!
+이유: 금액 뒤에 euros를 생략하고 en naranjas(~어치의 오렌지)를 쓰는 것이 스페인 시장 상인의 실제 말투입니다. (llévese는 명령형이라 A1에게 약간 어렵지만 맥락상 이해 가능하므로 유지하거나 se lleva로 쉽게 바꿀 수 있습니다. 수정본에는 쉬운 se lleva를 반영했습니다.)
+5편 11번: Tiene terraza y vistas al parque del Retiro. → Tiene terraza con vistas al parque del Retiro.
+이유: 스페인 부동산에서 '공원 뷰 테라스'를 말할 때 terraza con vistas a...가 관용적인 표현입니다.
+2. 스페인 현실 및 문화 고증
+1편 (카페 번호 묻기 & 112):
+현실성: 스페인 동네 카페(bar/cafetería)에서 단골이나 넉살 좋은 손님이 바리스타에게 농담 반 진담 반으로 번호를 묻는 상황은 매우 흔합니다.
+112 & 번호 체계: 스페인의 통합 긴급 전화번호는 112가 맞습니다. 또한 12번의 휴대전화 번호가 6으로 시작하는 9자리 숫자(612 345 678)로 정확하게 고증되었습니다. (스페인 휴대전화는 6 또는 7로 시작하는 9자리입니다.) 동네 카페에서 주문 번호표(su número es el siete)를 주는 방식은 프랜차이즈나 셀프서비스 카페라면 자연스럽습니다.
+2편 (저녁 식사 시간 & 시계 읽기):
+현실성: 스페인(특히 마드리드)에서 밤 9시 30분~10시에 저녁 식사를 시작하는 것은 지극히 일상적인 현실입니다.
+표현: y cuarto(15분), menos cuarto(45분/15분 전) 사용이 완벽합니다. 4번의 ¿A las diez de la mañana?는 스페인 친구들이 약속 시간을 농담으로 되받아칠 때 실제로 자주 쓰는 유머입니다.
+3편 (Martes y trece):
+현실성: 영미권의 '13일의 금요일'과 달리 스페인어권에서는 13일의 화요일(martes y trece)이 불운의 날입니다. 현지 문화를 정확히 짚었습니다.
+4편 (과일 가게 가격 & 흥정 & 50유로):
+가격: 2026년 현재 마드리드 동네 과일 가게(frutería) 기준 오렌지 1kg에 1,50€, 딸기 한 팩(caja/bandeja)에 3€는 매우 현실적이고 정확한 시세입니다.
+흥정 및 지폐: 일반 가게에서 3유로짜리를 2유로로 깎아달라고 하면 7번처럼 "여긴 시장(mercadillo)이 아니다"라고 정색하는 반응이 정확합니다. 또한 4,50€ 계산에 50€ 지폐를 내미는 것은 스페인 소상공인들이 가장 난색을 표하는 상황이라 개연성이 뛰어납니다.
+끝줄 계산: 45,50 €÷1,50 €=30,33 kg45,50\text{ €} \div 1,50\text{ €} = 30,33\text{ kg}45,50 €÷1,50 €=30,33 kg이므로 "30킬로잖아요!"라는 대사는 직관적인 암산 반응으로 아주 자연스럽습니다.
+5편 (마드리드 부동산 시세):
+시세: 마드리드 중심가(Centro/Salamanca/Retiro 인근) 원룸/투룸(1 dormitorio) 월세 1.200 €, 매매가 35만 €, 레티로 공원 조망 테라스 매물 100만 € 이상은 현재 마드리드 부동산 시세와 놀라울 정도로 정확하게 일치합니다.
+보증금 및 주차장: 법적 기본 보증금(fianza) 1개월치는 맞습니다(실제로는 추가 보증금이나 중개 수수료 등을 요구하기도 하지만 A1 회화에서는 '한 달 보증금'이 가장 깔끔합니다). 다만 중심가 주차 자리(plaza de garaje) 월세는 보통 120~200€ 선이고 500€는 다소 과장된 금액이지만, 대화의 코믹한 흐름상 500€를 제시했을 때 나올 수 있는 가장 비싼 비주거 공간으로 충분히 납득됩니다.
+3. 초급(A1) 학습자를 위한 어휘 난이도 점검
+전체적으로 A1 수준에 맞게 문장이 짧고 명확합니다. 다만 다음 3곳은 초급자에게 낯설 수 있어 쉬운 표현으로 다듬는 것을 권장합니다.
+2편 7번 Ni para ti ni para mí: 관용구로서 매우 좋지만, 앱 내 한국어 뜻풀이나 팁으로 "너도 나도 양보하자(절충하자)"라는 직역 설명을 곁들여 주면 학습 효과가 높습니다.
+4편 13번 llévese (긍정 명령형 + 재귀대명사): A1 단계에서는 명령형 변형이 어렵습니다. se lleva(직설법 현재: 가져가세요/사 가세요)로 바꾸면 초급자도 문법 부담 없이 바로 읽을 수 있습니다.
+5편 13번 una plaza de garaje: '주차 자리'라는 뜻의 필수 생활 어휘이므로 그대로 두되, 그림이나 한국어 팁으로 뜻을 명확히 보여주면 좋습니다.
+4. 반전(끝줄) 유머 평가
+1편: 손님 3명이 차례로 번호를 따려다 각각 112(긴급전화) → 7(주문번호) → 가게 전화번호로 철벽을 당하는 3단 콤보 구조가 스페인식 시트콤 감성과 잘 맞습니다. 유쾌합니다.
+2편: 스페인 사람들의 악명 높은 '코리안 타임' 이상의 지각 문화를 비튼 유머로, 스페인 사람이 읽어도 자조적으로 피식 웃을 만한 포인트입니다.
+3편: 온갖 핑계로 요일을 다 거절해 놓고 정작 집 앞에 와 있다는 반전은 귀엽고 재치 있습니다.
+4편: 거스름돈 대신 오렌지 30kg을 떠넘기려는 상인의 뻔뻔함이 스페인 동네 아저씨들의 능청스러운 농담과 닮아 있어 가장 생활 밀착형 유머입니다.
+5편: 마드리드의 살인적인 집값(특히 창문 없는 원룸이나 비싼 월세)은 현지인들의 단골 유머 소재입니다. 주차 자리에 "창문 있어요?"라고 묻는 끝줄은 블랙 코미디로서 매우 웃깁니다.
+최종 수정본 (스페인어만)
+1편
+Javi: Un café con leche, por favor. ¿Me das tu número?
+Lucía: Claro. Uno, uno, dos.
+Javi: ¿Uno, uno, dos? ¡Ese es el número de emergencias!
+Lucía: Exacto. Para emergencias. ¡Siguiente!
+Pablo: Dos cafés solos. Yo quiero un número de verdad.
+Lucía: Muy bien. Su número es el siete.
+Pablo: ¿El siete? ¿Solo un número?
+Lucía: Es el número de su pedido. Espere allí, por favor.
+A: Hola, Lucía. Mi tarjeta está llena: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, ¡diez sellos!
+Lucía: ¡Diez! Pues hoy el café es gratis.
+A: Qué bien. Y una pregunta… ¿cuál es tu número de teléfono?
+Lucía: Seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.
+A: ¡Gracias! Lo guardo ahora mismo.
+Lucía: Es el teléfono de la cafetería. Para pedidos.
+2편
+Diego: ¿Cenamos juntos esta noche?
+A: ¡Sí! ¿A qué hora?
+Diego: A las diez.
+A: ¿A las diez de la mañana?
+Diego: ¡No, hombre! A las diez de la noche. En España cenamos tarde.
+A: Uf, muy tarde. ¿A las ocho y media?
+Diego: Vale, a las nueve y cuarto. Ni para ti ni para mí.
+Camarero: Buenas noches. ¿Una mesa para dos?
+A: Sí. Mi amigo llega a las nueve y cuarto.
+Camarero: Pues ya son las nueve y veinte.
+A: Perdone, ¿qué hora es ahora?
+Camarero: Son las diez menos cuarto.
+Diego: ¡Hola! ¿Llego pronto?
+A: ¿Pronto? ¡Son las diez!
+Diego: Claro. Para mí siempre fueron las diez.
+3편
+A: Marta, ¿quedamos esta semana?
+Marta: ¡Vale! ¿Qué día?
+A: ¿El lunes?
+Marta: El lunes no, tengo clase de inglés.
+A: ¿Y el martes?
+Marta: ¿Martes y trece? ¡Ni hablar! Trae mala suerte.
+A: Vale… ¿el miércoles o el jueves?
+Marta: El miércoles trabajo hasta tarde, y el jueves voy al gimnasio.
+A: ¿El viernes?
+Marta: El viernes ceno con mi familia.
+A: ¿El sábado o el domingo?
+Marta: El fin de semana duermo. Mucho.
+A: Entonces… ¿qué día puedes?
+Marta: ¡Hoy! Estoy en la puerta de tu casa.
+4편
+Paco: ¡Buenos días! ¿Qué le pongo?
+A: Hola. ¿Cuánto cuestan las naranjas?
+Paco: Un euro con cincuenta el kilo.
+A: ¿Y las fresas?
+Paco: Las fresas, tres euros la caja.
+A: Mmm… ¿Me las deja en dos euros?
+Paco: Esto no es un mercadillo. Aquí el precio es el precio.
+A: Vale, vale. Un kilo de naranjas y una caja de fresas.
+Paco: Son cuatro euros con cincuenta.
+A: Tome. Cincuenta euros.
+Paco: ¿Cincuenta? Uf, no tengo suelto.
+A: ¿Puedo pagar con tarjeta?
+Paco: Claro. O mejor… ¡se lleva cuarenta y cinco con cincuenta en naranjas!
+A: ¡Pero eso son treinta kilos!
+5편
+Carmen: Este piso tiene un dormitorio, una cocina y un baño.
+A: Es muy pequeño. ¿Cuánto es el alquiler?
+Carmen: Mil doscientos euros al mes.
+A: ¡Mil doscientos! ¿Y algo más?
+Carmen: Un mes de fianza: otros mil doscientos.
+A: Uf. ¿Y si lo compro?
+Carmen: Trescientos cincuenta mil euros.
+A: ¿Trescientos cincuenta mil? ¿Por un piso tan pequeño?
+Carmen: Es el centro de Madrid. El de al lado cuesta un millón.
+A: ¿Un millón? ¿Y cómo es?
+Carmen: Tiene terraza con vistas al parque del Retiro.
+A: Bueno… ¿y qué puedo alquilar con quinientos euros?
+Carmen: Con quinientos euros… una plaza de garaje.
+A: ¿Tiene ventana?

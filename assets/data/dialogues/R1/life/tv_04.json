@@ -1,0 +1,175 @@
+{
+ "id": "tv_04",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "돈 · 오렌지 얼마예요?",
+ "emoji": "💶",
+ "scene": "동네 과일 가게. 학습자가 과일을 산다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paco"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "¡Buenos días! ¿Qué le pongo?",
+   "rd": "부에노스 디아스! 께 레 뽄고?",
+   "ko": "안녕하세요! 뭐 드릴까요?",
+   "note": "¿Qué le pongo? = 가게에서 「뭐 드릴까요?」",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Hola. ¿Cuánto cuestan las naranjas?",
+   "rd": "올라. 꾸안또 꾸에스딴 라스 나란하스?",
+   "ko": "안녕하세요. 오렌지 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Un euro con cincuenta el kilo.",
+   "rd": "운 에우로 꼰 씬꾸엔따 엘 낄로.",
+   "ko": "1킬로에 1유로 50센트예요.",
+   "note": "스페인 돈은 유로(€)와 센트(céntimos). 1,50 € 는 「un euro con cincuenta」 또는 「un euro cincuenta」.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¿Y las fresas?",
+   "rd": "이 라스 프레사스?",
+   "ko": "딸기는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Las fresas, tres euros la caja.",
+   "rd": "라스 프레사스, 뜨레스 에우로스 라 까하.",
+   "ko": "딸기는 한 상자에 3유로예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Mmm… ¿Me las deja en dos euros?",
+   "rd": "믐므… 메 라스 데하 엔 도스 에우로스?",
+   "ko": "음… 2유로에 안 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Esto no es un mercadillo. Aquí el precio es el precio.",
+   "rd": "에스또 노 에스 운 메르까디요. 아끼 엘 쁘레씨오 에스 엘 쁘레씨오.",
+   "ko": "여기 벼룩시장 아니에요. 값은 값이에요.",
+   "note": "스페인 가게에서는 보통 값을 깎지 않는다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vale, vale. Un kilo de naranjas y una caja de fresas.",
+   "rd": "발레, 발레. 운 낄로 데 나란하스 이 우나 까하 데 프레사스.",
+   "ko": "네, 네. 오렌지 1킬로랑 딸기 한 상자요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Son cuatro euros con cincuenta.",
+   "rd": "손 꾸아뜨로 에우로스 꼰 씬꾸엔따.",
+   "ko": "4유로 50센트예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tome. Cincuenta euros.",
+   "rd": "또메. 씬꾸엔따 에우로스.",
+   "ko": "여기요. 50유로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "¿Cincuenta? Uf, no tengo suelto.",
+   "rd": "씬꾸엔따? 우프, 노 뗀고 수엘또.",
+   "ko": "50유로요? 아이고, 잔돈이 없네요.",
+   "note": "suelto = 잔돈(거스름돈 줄 작은 돈).",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "¿Puedo pagar con tarjeta?",
+   "rd": "뿌에도 빠가르 꼰 따르헤따?",
+   "ko": "카드로 내도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Claro. O mejor… ¡se lleva cuarenta y cinco con cincuenta en naranjas!",
+   "rd": "끌라로. 오 메호르… 세 예바 꾸아렌따 이 씬꼬 꼰 씬꾸엔따 엔 나란하스!",
+   "ko": "물론이죠. 아니면 차라리… 오렌지 45유로 50센트어치 가져가세요!",
+   "note": "cuarenta y cinco con cincuenta = 45,50 €. 가게에서는 euros 를 자주 빼고 말한다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¡Pero eso son treinta kilos!",
+   "rd": "뻬로 에소 손 뜨레인따 낄로스!",
+   "ko": "근데 그거 30킬로잖아요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  }
+ ]
+}

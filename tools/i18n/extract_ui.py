@@ -33,6 +33,14 @@ def literals():
         f = ROOT / rel
         if f.exists():
             lit |= set(pick(json.loads(f.read_text(encoding='utf-8'))))
+    # 필수 회화(편 파일에 series 가 있는 편)의 제목·묶음 이름 — 목록 맨 위 줄에 tr() 로 띄운다(12-14)
+    for f in glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')):
+        try:
+            d = json.loads(Path(f).read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if d.get('series'):
+            lit |= {d['series'], d.get('title', '')}
     return lit
 
 

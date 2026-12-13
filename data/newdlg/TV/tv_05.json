@@ -1,0 +1,177 @@
+{
+ "id": "tv_05",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "큰 숫자 · 마드리드 월세",
+ "emoji": "🏠",
+ "scene": "마드리드 중심가. 부동산 중개인 카르멘이 학습자에게 작은 집을 보여 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carmen"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "series": "토크버스 필수 회화",
+ "goal": "큰 숫자 mil·cien mil·un millón",
+ "by": "claude 2026-12-14 · 제미나이 검수 반영",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Este piso tiene un dormitorio, una cocina y un baño.",
+   "rd": "에스떼 삐소 띠에네 운 도르미또리오, 우나 꼬씨나 이 운 바뇨.",
+   "ko": "이 집은 침실 하나, 부엌, 욕실 하나예요.",
+   "note": "piso = 아파트 한 채(집).",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Es muy pequeño. ¿Cuánto es el alquiler?",
+   "rd": "에스 무이 뻬께뇨. 꾸안또 에스 엘 알낄레르?",
+   "ko": "엄청 작네요. 월세가 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Mil doscientos euros al mes.",
+   "rd": "밀 도스씨엔또스 에우로스 알 메스.",
+   "ko": "한 달에 1,200유로예요.",
+   "note": "mil = 1,000. 스페인은 1.200 처럼 점으로 천 단위를 쓴다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "¡Mil doscientos! ¿Y algo más?",
+   "rd": "밀 도스씨엔또스! 이 알고 마스?",
+   "ko": "1,200이요! 다른 건 더 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Un mes de fianza: otros mil doscientos.",
+   "rd": "운 메스 데 피안싸: 오뜨로스 밀 도스씨엔또스.",
+   "ko": "보증금 한 달치요. 1,200 더요.",
+   "note": "fianza = 보증금.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Uf. ¿Y si lo compro?",
+   "rd": "우프. 이 시 로 꼼쁘로?",
+   "ko": "휴. 사면 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Trescientos cincuenta mil euros.",
+   "rd": "뜨레스씨엔또스 씬꾸엔따 밀 에우로스.",
+   "ko": "35만 유로예요.",
+   "note": "trescientos cincuenta mil = 350,000.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "¿Trescientos cincuenta mil? ¿Por un piso tan pequeño?",
+   "rd": "뜨레스씨엔또스 씬꾸엔따 밀? 뽀르 운 삐소 딴 뻬께뇨?",
+   "ko": "35만이요? 이렇게 작은 집이?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Es el centro de Madrid. El de al lado cuesta un millón.",
+   "rd": "에스 엘 쎈뜨로 데 마드리드. 엘 데 알 라도 꾸에스따 운 미욘.",
+   "ko": "마드리드 중심가잖아요. 옆집은 100만 유로예요.",
+   "note": "un millón = 1,000,000.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "¿Un millón? ¿Y cómo es?",
+   "rd": "운 미욘? 이 꼬모 에스?",
+   "ko": "100만이요? 어떤 집인데요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Tiene terraza con vistas al parque del Retiro.",
+   "rd": "띠에네 떼라싸 꼰 비스따스 알 빠르께 델 레띠로.",
+   "ko": "레티로 공원이 보이는 테라스가 있어요.",
+   "note": "레티로 = 마드리드 한가운데 큰 공원.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Bueno… ¿y qué puedo alquilar con quinientos euros?",
+   "rd": "부에노… 이 께 뿌에도 알낄라르 꼰 끼니엔또스 에우로스?",
+   "ko": "그럼… 500유로로는 뭘 빌릴 수 있어요?",
+   "note": "quinientos = 500.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Con quinientos euros… una plaza de garaje.",
+   "rd": "꼰 끼니엔또스 에우로스… 우나 쁠라싸 데 가라헤.",
+   "ko": "500유로면… 주차 자리 하나요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "¿Tiene ventana?",
+   "rd": "띠에네 벤따나?",
+   "ko": "창문은 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  }
+ ]
+}
