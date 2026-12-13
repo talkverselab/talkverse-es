@@ -105,16 +105,17 @@ class UiLang {
     final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
-    try {
-      texts.add(await ScriptSync.instance.load('i18n/$code.json'));
-    } catch (_) {}
     // 고른 언어의 뜻풀이가 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다
     for (final c in {'en', code}) {
       try {
         final f = await _contentFile(c);
-        if (f.existsSync()) texts.insert(c == code ? texts.length : 0, await f.readAsString());
+        if (f.existsSync()) texts.add(await f.readAsString());
       } catch (_) {}
     }
+    // 화면 문구 묶음은 맨 마지막 — 같은 말(학교·공원 등 지도 이름표)이 뜻풀이와 겹치면 화면 문구가 이긴다(12-13: 「school」 소문자로 나오던 것)
+    try {
+      texts.add(await ScriptSync.instance.load('i18n/$code.json'));
+    } catch (_) {}
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
