@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-es (스페인어유니버스)
 
+## 지금 상태 (2026-12-14, 토크버스 필수 회화 — uk 전달 TV_ESSENTIAL_ROLLOUT_20261214)
+
+- **빌드 89**(커밋 9f53a55) Zealot https://apps.talkverse.uk/CFaiv/1439 , PC 백업, BUILD_DONE. 서버 원고 rev 24.
+- 5편 `tv_01~05`(숫자·시간·요일·돈·큰 숫자, 마드리드 생활, 끝줄 반전) — 원고 `data/newdlg/TV/`, 앱 자리 `assets/data/dialogues/R1/{life,friends}/tv_0*.json`(무료, `series: 토크버스 필수 회화`). 제미나이 검수 1회 반영(8곳, 답 `data/newdlg/TV/gemini_review_20261214.txt` — 답 속 드라마 제목은 지움).
+- 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 빼면 목록에서 내려감, `test/essential_test.dart`), 회화 목록 「오늘의 컷」 바로 아래 「★ 필수 · 토크버스 필수 회화」 줄. 컷 `READY/shots/es/essential/50_필수회화_목록_ko.jpg`.
+- 뱃지 두 문구는 vi 묶음 것 그대로. 편 제목 5개는 번역 중지 공지 전에 20개 언어로 끝나 있었음. **번역 남음**: 5편의 장면 설명·한국어 뜻·메모(20개 언어) — 사용자가 말할 때까지 하지 않음.
+- 그림 요청서 `~/talkverse/READY/es_tv_scene_request_20261214.md`(5편 35컷). 음성은 GPU 차례 때(지금 안 걺) — 지금은 기기 음성.
+
 ## 지금 상태 (2026-12-13, 외부 리뷰 수정 + L0 동네 지도 — uk 전달 RELAY_from_uk_20261213)
 
 - **커밋 794ceb8**, 서버 원고 **rev 22**(화면 문구 20개 언어 716/716, 장소·묶음 이름 포함 — `extract_ui.py` 가 `map_places.json`·`es_l0_bundles.json` 의 이름도 뽑음). 빌드 **87**(커밋 3c0ef01 — 86 뒤 지도 이름표 대소문자 고침: 단어 뜻풀이가 화면 문구를 덮던 것을 화면 문구 우선으로) Zealot https://apps.talkverse.uk/CFaiv/1390 , PC 백업, BUILD_DONE. 컷 `READY/shots/es/review1213/`(L0 지도 ko·en, 이용권 창). 좁은 폰에서는 지도가 520 폭으로 그려져 옆으로 밀어야 회사·병원 핀이 보인다(이름표 겹침 방지).
