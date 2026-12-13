@@ -27,6 +27,12 @@ def literals():
         t = Path(f).read_text(encoding='utf-8')
         lit |= {un(m.group(1)) for m in re.finditer(r"\btrf?\(\s*'((?:[^'\\]|\\.)*)'", t)}
         lit |= {m.group(1).replace('\\n', '\n') for m in re.finditer(r'\btrf?\(\s*"((?:[^"\\]|\\.)*)"', t)}
+    # 화면에 tr() 로 띄우는 자료 속 이름 — L0 동네 지도 장소 이름·상황 묶음 제목(12-13)
+    for rel, pick in (('assets/data/map_places.json', lambda d: [x.get('name', '') for x in (d['places'] if isinstance(d, dict) else d)]),
+                      ('assets/data/sentences/es_l0_bundles.json', lambda d: [x.get('title', '') for x in (d['sets'] if isinstance(d, dict) else d)])):
+        f = ROOT / rel
+        if f.exists():
+            lit |= set(pick(json.loads(f.read_text(encoding='utf-8'))))
     return lit
 
 

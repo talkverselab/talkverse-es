@@ -40,6 +40,7 @@ dependencies:
   in_app_purchase: ^3.3.1
   url_launcher: ^6.3.3
   in_app_purchase_storekit: ^0.4.16
+  in_app_purchase_android: ^0.5.5
 
 dev_dependencies:
   flutter_test:
@@ -70,6 +71,7 @@ flutter:
   assets:
     - assets/data/audio_manifest.json
     - assets/data/version.json
+    - assets/data/map_places.json
     - assets/curriculum_es.json
     - assets/data/sentences/
     - assets/data/i18n/
@@ -115,3 +117,4 @@ flutter:
     - assets/data/grammar/
     - assets/data/vocab/
     - assets/images/ipa/
+    - assets/images/map/

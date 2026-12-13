@@ -92,6 +92,8 @@ class ProfileScreen extends StatelessWidget {
                 title: tr('언어 / Language'),
                 subtitle: UiLang.nameOf(UiLang.code),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const UiLangSelectScreen()))),
+            // 어떤 스페인어를 가르치는지 밝힌다(외부 리뷰 12-13) — 회화·음성은 스페인 스페인어(vosotros)
+            _SettingItem(icon: Icons.record_voice_over_outlined, title: tr('스페인 스페인어 기준'), subtitle: tr('회화·발음·활용(vosotros 포함)은 스페인에서 쓰는 말로')),
           ]),
           const SizedBox(height: 8),
           if (UiLang.code == 'ko') // 번역 언어에서는 한글 독음을 숨긴다
@@ -211,12 +213,32 @@ class _SettingItem {
 class _AccountSection extends StatelessWidget {
   const _AccountSection();
 
+  /// 구매 복원 — 결과(복원됨/없음/오류)를 아래 알림으로(외부 리뷰 12-13).
+  void _restore(BuildContext context) {
+    final messenger = ScaffoldMessenger.of(context);
+    void onStatus() {
+      final st = Purchase.status.value;
+      if (st == null || st == 'pending') return;
+      Purchase.status.removeListener(onStatus);
+      messenger.showSnackBar(SnackBar(
+          content: Text(switch (st) {
+        'restored' || 'done' => tr('이용권을 복원했습니다.'),
+        'nothing' => tr('복원할 구매가 없습니다.'),
+        _ => tr('복원하지 못했습니다. 잠시 후 다시 시도해 주세요.'),
+      })));
+    }
+
+    Purchase.status.value = null;
+    Purchase.status.addListener(onStatus);
+    Purchase.restore();
+  }
+
   Future<void> _delete(BuildContext context) async {
     final ok = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
         title: Text(tr('계정 삭제')),
-        content: Text(tr('Talkverse 계정과 서버에 저장된 정보를 지우고 모든 기기에서 로그아웃합니다. 되돌릴 수 없습니다. 이 기기의 학습 기록은 그대로 남습니다.')),
+        content: Text(tr('Talkverse 계정과 서버에 저장된 정보를 지우고 모든 기기에서 로그아웃합니다. 되돌릴 수 없습니다. 이 기기의 학습 기록은 그대로 남습니다. 구독은 계정을 지워도 해지되지 않으니 App Store·Google Play 에서 따로 해지해 주세요.')),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
           TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('삭제'), style: const TextStyle(color: Colors.redAccent))),
@@ -263,7 +285,7 @@ class _AccountSection extends StatelessWidget {
                   title: tr('이용권'),
                   subtitle: Entitlement.premium ? tr('이용권이 있습니다') : tr('1개월 · 3개월 · 1년 · 평생'),
                   onTap: () => Entitlement.showPaywall(context)),
-              _SettingItem(icon: Icons.restore, title: tr('구매 복원'), subtitle: tr('이전에 산 이용권 다시 받기'), onTap: Purchase.restore),
+              _SettingItem(icon: Icons.restore, title: tr('구매 복원'), subtitle: tr('이전에 산 이용권 다시 받기'), onTap: () => _restore(context)),
             ]),
             if (u != null) UsageRateTile(key: ValueKey(u['id'] ?? u['email'])),
           ],

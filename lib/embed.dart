@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
@@ -14,6 +15,9 @@ import 'data/purchase.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
+import 'services/audio_service.dart';
+import 'services/dialogue_audio.dart';
+import 'services/tts_service.dart';
 import 'services/content_sync.dart';
 import 'services/script_sync.dart';
 import 'services/ko_reading.dart';
@@ -46,12 +50,22 @@ Future<void> embedInit({bool embedded = false}) async {
   _inited = true;
   WidgetsFlutterBinding.ensureInitialized();
   Embed.embedded = embedded;
-  if (!embedded) await migrateStorage(); // 옛 이름은 단독 앱에만 있다
+  // 준비 단계마다 실패해도 다음으로 넘어간다 — 시작 화면에서 멈추지 않게(외부 리뷰 12-13)
+  Future<void> step(String name, Future<void> Function() f) async {
+    try {
+      await f();
+    } catch (e, st) {
+      debugPrint('embedInit $name: $e\n$st');
+    }
+  }
+
+  if (!embedded) await step('migrate', migrateStorage); // 옛 이름은 단독 앱에만 있다
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
-  await KoReadingPrefs.load();
-  await LearnerPrefs.load();
-  await AchievementService.instance.load();
+  await step('seed', () => SeedLoader(appDb).seedIfNeeded());
+  await step('koReading', KoReadingPrefs.load);
+  await step('learner', LearnerPrefs.load);
+  await step('achieve', AchievementService.instance.load);
+  WidgetsBinding.instance.addObserver(_PauseAudio()); // 앱이 뒤로 가면 소리를 멈춘다(외부 리뷰 12-13)
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Purchase.configure(Embed.code, plans);
@@ -60,11 +74,16 @@ Future<void> embedInit({bool embedded = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
-  await UiLang.init(); // 화면 언어 묶음(서버 원고가 있으면 그것)
+  await step('uiLang', UiLang.init); // 화면 언어 묶음(서버 원고가 있으면 그것)
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide, female: LearnerPrefs.isFemale);
+  // 그림 목록 확인도 6초까지만 — 넘으면 묻지 않고 앱을 연다(다음 실행에 다시 확인)
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 6), onTimeout: () => false);
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
@@ -151,12 +170,26 @@ class SpanishUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+            // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13)
+            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
           );
         },
         // 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).
         home: UiLang.chosen ? _home() : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => _home())))),
       ),
     );
+  }
+}
+
+/// 앱이 뒤로 가면(홈 단추·전화·화면 끔) 재생 중인 회화 음성·효과음·기기 음성을 멈춘다(영상은 플레이어가 스스로 멈춤).
+class _PauseAudio with WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.paused && state != AppLifecycleState.hidden) return;
+    try {
+      TtsService.instance.stop();
+      DialogueAudio.instance.stop();
+      AudioService.instance.stop();
+    } catch (_) {}
   }
 }

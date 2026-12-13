@@ -205,6 +205,9 @@ class ContentSync {
 
   void cancel() => _cancel = true;
 
+  /// 받아야 하는데 아직 못 받은 파일 수(받기가 끝난 뒤 실패 개수 안내용).
+  int get missing => _wanted.entries.where((e) => _index[e.key] != e.value).length;
+
   Future<bool> _fetchFile(String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');
@@ -217,7 +220,14 @@ class ContentSync {
         if (res.statusCode != 200) return false;
         final tmp = File('${f.path}.part');
         final sink = tmp.openWrite();
-        await res.pipe(sink);
+        // 본문 받기에도 시간 제한 — 한 파일이 멈춰 진행 막대가 서지 않게(외부 리뷰 12-13)
+        try {
+          await res.pipe(sink).timeout(const Duration(seconds: 90));
+        } catch (_) {
+          await sink.close().catchError((_) {});
+          if (await tmp.exists()) await tmp.delete();
+          return false;
+        }
         await tmp.rename(f.path);
         return true;
       } finally {
