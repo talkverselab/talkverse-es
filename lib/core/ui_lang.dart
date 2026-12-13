@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show Locale;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -11,6 +12,7 @@ import 'embed_env.dart';
 import 'l10n_dict.dart';
 
 /// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 가운데 고른다(사용자 지시 2026-12-03). 이 앱이 가르치는 스페인어는 뺀다.
+/// 사용자 12-13 추가 8개(간체 중국어·러시아어·튀르키예어·폴란드어·헝가리어·그리스어·아랍어·페르시아어) — 한국어 + 번역 28개 = 29개.
 /// 처음 로그인할 때 고르고 프로필에서 바꾼다. 원문은 한국어이고, 번역 묶음 `i18n/<코드>.json` 이
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다.
@@ -40,7 +42,19 @@ class UiLang {
     ('fr', 'Français', '프랑스어'),
     ('it', 'Italiano', '이탈리아어'),
     ('nl', 'Nederlands', '네덜란드어'),
+    ('zh-Hans', '简体中文', '중국어 간체'),
+    ('ru', 'Русский', '러시아어'),
+    ('tr', 'Türkçe', '튀르키예어'),
+    ('pl', 'Polski', '폴란드어'),
+    ('hu', 'Magyar', '헝가리어'),
+    ('el', 'Ελληνικά', '그리스어'),
+    ('ar', 'العربية', '아랍어'),
+    ('fa', 'فارسی', '페르시아어'),
   ];
+
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀(embed.dart builder)이 화면 전체를 RTL 로 그린다.
+  static bool isRtl(String c) => c == 'ar' || c == 'fa';
+  static bool get rtl => isRtl(code);
 
   static String code = 'ko';
   static bool chosen = false;
@@ -54,7 +68,8 @@ class UiLang {
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「금」= Fri / gold)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
-  static Map<String, String>? get _legacy => switch (code) { 'en' => kDictEn, 'ja' => kDictJa, _ => null };
+  // 앱 안 옛 사전 — 中文(kDictZh)은 간체라 zh-Hans 에만 쓴다
+  static Map<String, String>? get _legacy => switch (code) { 'en' => kDictEn, 'ja' => kDictJa, 'zh-Hans' => kDictZh, _ => null };
 
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
@@ -63,9 +78,14 @@ class UiLang {
     var c = p.getString(_key);
     if (c == null) {
       // 옛 표시 언어 설정(한국어·English·日本語·中文 순환)을 쓰던 사람은 그 언어를 고른 것으로 본다
+      // 옛 「中文」은 간체였다 → zh-Hans(12-13 간체가 생김)
       final old = p.getString('app_lang');
-      c = switch (old) { 'en' => 'en', 'ja' => 'ja', 'zh' => 'zh-Hant', _ => null };
+      c = switch (old) { 'en' => 'en', 'ja' => 'ja', 'zh' => 'zh-Hans', _ => null };
       if (c != null) await p.setString(_key, c);
+    }
+    if (c == 'zh') {
+      c = 'zh-Hans'; // 혹시 남은 옛 간체 코드
+      await p.setString(_key, c);
     }
     chosen = c != null;
     if (c != null && langs.any((l) => l.$1 == c)) {
@@ -76,9 +96,14 @@ class UiLang {
   }
 
   /// 기기 언어에서 짐작한 첫 제안.
-  static String guess() {
-    final l = PlatformDispatcher.instance.locale;
-    if (l.languageCode == 'zh') return 'zh-Hant';
+  static String guess() => guessFrom(PlatformDispatcher.instance.locale);
+
+  /// 중국어는 간체(글자 표시 Hans, 또는 표시 없이 본토·싱가포르·말레이시아) / 그 밖은 번체(대만·홍콩·마카오).
+  static String guessFrom(Locale l) {
+    if (l.languageCode == 'zh') {
+      final hans = l.scriptCode == 'Hans' || (l.scriptCode == null && const {'CN', 'SG', 'MY'}.contains(l.countryCode));
+      return hans ? 'zh-Hans' : 'zh-Hant';
+    }
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'en';
   }
