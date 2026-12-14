@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "큰 숫자 · 마드리드 월세",
  "emoji": "🏠",
- "scene": "마드리드 중심가. 부동산 중개인 카르멘이 학습자에게 작은 집을 보여 준다.",
+ "scene": "마드리드 중심가에서 부동산 중개인 카르멘이 학습자에게 아주 작은 집을 보여 준다.",
  "speakers": {
   "A": "{name}",
   "B": "Carmen"
@@ -20,54 +20,54 @@
   {
    "num": 1,
    "speaker": "B",
-   "tl": "Este piso tiene un dormitorio, una cocina y un baño.",
-   "rd": "에스떼 삐소 띠에네 운 도르미또리오, 우나 꼬씨나 이 운 바뇨.",
-   "ko": "이 집은 침실 하나, 부엌, 욕실 하나예요.",
-   "note": "piso = 아파트 한 채(집).",
+   "tl": "Pase, pase. Treinta metros: dormitorio, cocina y baño. ¡Una joya!",
+   "rd": "빠세, 빠세. 뜨레인따 메뜨로스: 도르미또리오, 꼬씨나 이 바뇨. 우나 호야!",
+   "ko": "들어오세요, 들어오세요. 30제곱미터에 침실, 부엌, 욕실. 보석 같은 집이에요!",
+   "note": "집 크기는 metros(제곱미터)로 말한다. 30 m² 는 9평쯤. joya = 보석.",
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Es muy pequeño… ¿Cuánto es el alquiler?",
+   "rd": "에스 무이 뻬께뇨… 꾸안또 에스 엘 알낄레르?",
+   "ko": "엄청 작은데요… 월세가 얼마예요?",
+   "note": "alquiler = 월세·임대.",
+   "tags": [],
+   "new": [],
+   "emotion": "doubtful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Solo mil doscientos euros al mes.",
+   "rd": "솔로 밀 도스씨엔또스 에우로스 알 메스.",
+   "ko": "한 달에 겨우 1,200유로예요.",
+   "note": "mil = 1,000(un 을 붙이지 않는다). doscientos = 200. al mes = 한 달에.",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
   },
   {
-   "num": 2,
-   "speaker": "A",
-   "tl": "Es muy pequeño. ¿Cuánto es el alquiler?",
-   "rd": "에스 무이 뻬께뇨. 꾸안또 에스 엘 알낄레르?",
-   "ko": "엄청 작네요. 월세가 얼마예요?",
-   "note": "",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "tl": "Mil doscientos euros al mes.",
-   "rd": "밀 도스씨엔또스 에우로스 알 메스.",
-   "ko": "한 달에 1,200유로예요.",
-   "note": "mil = 1,000. 스페인은 1.200 처럼 점으로 천 단위를 쓴다.",
-   "tags": [],
-   "new": [],
-   "emotion": "neutral"
-  },
-  {
    "num": 4,
    "speaker": "A",
-   "tl": "¡Mil doscientos! ¿Y algo más?",
-   "rd": "밀 도스씨엔또스! 이 알고 마스?",
-   "ko": "1,200이요! 다른 건 더 있어요?",
-   "note": "",
+   "tl": "¿Mil doscientos? ¿Al mes?",
+   "rd": "밀 도스씨엔또스? 알 메스?",
+   "ko": "1,200이요? 한 달에요?",
+   "note": null,
    "tags": [],
    "new": [],
-   "emotion": "surprised"
+   "emotion": "shocked"
   },
   {
    "num": 5,
    "speaker": "B",
-   "tl": "Un mes de fianza: otros mil doscientos.",
-   "rd": "운 메스 데 피안싸: 오뜨로스 밀 도스씨엔또스.",
-   "ko": "보증금 한 달치요. 1,200 더요.",
-   "note": "fianza = 보증금.",
+   "tl": "Y un mes de fianza. Para entrar, dos mil cuatrocientos.",
+   "rd": "이 운 메스 데 피안싸. 빠라 엔뜨라르, 도스 밀 꾸아뜨로씨엔또스.",
+   "ko": "그리고 보증금 한 달 치요. 들어오실 때 2,400이에요.",
+   "note": "fianza = 보증금(보통 월세 한 달 치). 1.200 + 1.200 = 2.400.",
    "tags": [],
    "new": [],
    "emotion": "neutral"
@@ -75,10 +75,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "tl": "Uf. ¿Y si lo compro?",
-   "rd": "우프. 이 시 로 꼼쁘로?",
-   "ko": "휴. 사면 얼마예요?",
-   "note": "",
+   "tl": "Dos mil cuatrocientos… ¿Y si lo compro?",
+   "rd": "도스 밀 꾸아뜨로씨엔또스… 이 시 로 꼼쁘로?",
+   "ko": "2,400… 그럼 사면요?",
+   "note": "comprar = 사다, alquilar = 빌리다.",
    "tags": [],
    "new": [],
    "emotion": "worried"
@@ -86,54 +86,54 @@
   {
    "num": 7,
    "speaker": "B",
-   "tl": "Trescientos cincuenta mil euros.",
-   "rd": "뜨레스씨엔또스 씬꾸엔따 밀 에우로스.",
-   "ko": "35만 유로예요.",
-   "note": "trescientos cincuenta mil = 350,000.",
+   "tl": "Trescientos mil euros. Es una oportunidad.",
+   "rd": "뜨레스씨엔또스 밀 에우로스. 에스 우나 오뽀르뚜니다드.",
+   "ko": "30만 유로예요. 좋은 기회죠.",
+   "note": "trescientos mil = 300,000. 스페인어는 천(mil) 단위로 끊어 읽는다.",
    "tags": [],
    "new": [],
-   "emotion": "neutral"
+   "emotion": "calm"
   },
   {
    "num": 8,
    "speaker": "A",
-   "tl": "¿Trescientos cincuenta mil? ¿Por un piso tan pequeño?",
-   "rd": "뜨레스씨엔또스 씬꾸엔따 밀? 뽀르 운 삐소 딴 뻬께뇨?",
-   "ko": "35만이요? 이렇게 작은 집이?",
-   "note": "",
+   "tl": "¡Trescientos mil! ¡Son diez mil euros el metro!",
+   "rd": "뜨레스씨엔또스 밀! 손 디에쓰 밀 에우로스 엘 메뜨로!",
+   "ko": "30만이요! 1제곱미터에 만 유로잖아요!",
+   "note": "diez mil = 10,000 — 「만」을 따로 부르는 말이 없어 「십 천」이라고 한다.",
    "tags": [],
    "new": [],
-   "emotion": "surprised"
+   "emotion": "shocked"
   },
   {
    "num": 9,
    "speaker": "B",
-   "tl": "Es el centro de Madrid. El de al lado cuesta un millón.",
-   "rd": "에스 엘 쎈뜨로 데 마드리드. 엘 데 알 라도 꾸에스따 운 미욘.",
-   "ko": "마드리드 중심가잖아요. 옆집은 100만 유로예요.",
-   "note": "un millón = 1,000,000.",
+   "tl": "Es el centro de Madrid. Mire el piso de al lado: un millón de euros.",
+   "rd": "에스 엘 쎈뜨로 데 마드리드. 미레 엘 삐소 데 알 라도: 운 미욘 데 에우로스.",
+   "ko": "마드리드 중심가잖아요. 옆집 보세요. 100만 유로예요.",
+   "note": "un millón de euros — millón 뒤에는 de 를 붙인다. piso = 아파트 한 채.",
    "tags": [],
    "new": [],
-   "emotion": "neutral"
+   "emotion": "calm"
   },
   {
    "num": 10,
    "speaker": "A",
-   "tl": "¿Un millón? ¿Y cómo es?",
-   "rd": "운 미욘? 이 꼬모 에스?",
-   "ko": "100만이요? 어떤 집인데요?",
-   "note": "",
+   "tl": "¿Un millón? ¿Y qué tiene?",
+   "rd": "운 미욘? 이 께 띠에네?",
+   "ko": "100만이요? 뭐가 있는데요?",
+   "note": null,
    "tags": [],
    "new": [],
-   "emotion": "surprised"
+   "emotion": "amazed"
   },
   {
    "num": 11,
    "speaker": "B",
-   "tl": "Tiene terraza con vistas al parque del Retiro.",
-   "rd": "띠에네 떼라싸 꼰 비스따스 알 빠르께 델 레띠로.",
-   "ko": "레티로 공원이 보이는 테라스가 있어요.",
-   "note": "레티로 = 마드리드 한가운데 큰 공원.",
+   "tl": "Cien metros, terraza y vistas al Retiro.",
+   "rd": "씨엔 메뜨로스, 떼라싸 이 비스따스 알 레띠로.",
+   "ko": "100제곱미터에 테라스, 그리고 레티로 공원 전망이요.",
+   "note": "cien = 100. el Retiro = 마드리드 한가운데 있는 큰 공원.",
    "tags": [],
    "new": [],
    "emotion": "cheerful"
@@ -141,35 +141,35 @@
   {
    "num": 12,
    "speaker": "A",
-   "tl": "Bueno… ¿y qué puedo alquilar con quinientos euros?",
-   "rd": "부에노… 이 께 뿌에도 알낄라르 꼰 끼니엔또스 에우로스?",
-   "ko": "그럼… 500유로로는 뭘 빌릴 수 있어요?",
-   "note": "quinientos = 500.",
+   "tl": "Ya… ¿Y por quinientos euros al mes? ¿Qué tiene?",
+   "rd": "야… 이 뽀르 끼니엔또스 에우로스 알 메스? 께 띠에네?",
+   "ko": "네… 그럼 한 달에 500유로로는요? 뭐가 있어요?",
+   "note": "quinientos = 500(cincocientos 가 아니다).",
    "tags": [],
    "new": [],
-   "emotion": "worried"
+   "emotion": "hopeful"
   },
   {
    "num": 13,
    "speaker": "B",
-   "tl": "Con quinientos euros… una plaza de garaje.",
-   "rd": "꼰 끼니엔또스 에우로스… 우나 쁠라싸 데 가라헤.",
-   "ko": "500유로면… 주차 자리 하나요.",
-   "note": "",
+   "tl": "Por quinientos… esto: una plaza de garaje. Muy tranquila.",
+   "rd": "뽀르 끼니엔또스… 에스또: 우나 쁠라싸 데 가라헤. 무이 뜨란낄라.",
+   "ko": "500유로면… 이거요. 주차 자리 한 칸. 아주 조용해요.",
+   "note": "plaza de garaje = 주차 자리 한 칸.",
    "tags": [],
    "new": [],
-   "emotion": "neutral"
+   "emotion": "deadpan"
   },
   {
    "num": 14,
    "speaker": "A",
-   "tl": "¿Tiene ventana?",
-   "rd": "띠에네 벤따나?",
-   "ko": "창문은 있어요?",
-   "note": "",
+   "tl": "Me la quedo. ¿Dónde está la ventana?",
+   "rd": "메 라 께도. 돈데 에스따 라 벤따나?",
+   "ko": "이걸로 할게요. 창문은 어디 있어요?",
+   "note": "Me lo/la quedo = 이걸로 할게요(사거나 빌리기로 정할 때).",
    "tags": [],
    "new": [],
-   "emotion": "neutral"
+   "emotion": "resigned"
   }
  ]
 }

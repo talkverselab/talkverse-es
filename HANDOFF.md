@@ -3,6 +3,7 @@
 ## 지금 상태 (2026-12-14, 토크버스 필수 회화 — uk 전달 TV_ESSENTIAL_ROLLOUT_20261214)
 
 - **빌드 89**(커밋 9f53a55) Zealot https://apps.talkverse.uk/CFaiv/1439 , PC 백업, BUILD_DONE. 서버 원고 rev 24.
+- **12-14 오전 Fable 재작성(사용자 지시)**: 대사를 Fable 하위 에이전트가 다시 씀(컷 구성은 그림 요청서 그대로), 제미나이 검수는 Opus 하위 에이전트(5곳 반영 — 전화번호는 실제 번호 위험이라 910 000 012), 서버 원고 rev 25(빌드 안 함). 옛 Opus 원고 검수 답 `gemini_review_20261214.txt` 는 기록으로 남김.
 - 5편 `tv_01~05`(숫자·시간·요일·돈·큰 숫자, 마드리드 생활, 끝줄 반전) — 원고 `data/newdlg/TV/`, 앱 자리 `assets/data/dialogues/R1/{life,friends}/tv_0*.json`(무료, `series: 토크버스 필수 회화`). 제미나이 검수 1회 반영(8곳, 답 `data/newdlg/TV/gemini_review_20261214.txt` — 답 속 드라마 제목은 지움).
 - 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 빼면 목록에서 내려감, `test/essential_test.dart`), 회화 목록 「오늘의 컷」 바로 아래 「★ 필수 · 토크버스 필수 회화」 줄. 컷 `READY/shots/es/essential/50_필수회화_목록_ko.jpg`.
 - 뱃지 두 문구는 vi 묶음 것 그대로. 편 제목 5개는 번역 중지 공지 전에 20개 언어로 끝나 있었음. **번역 남음**: 5편의 장면 설명·한국어 뜻·메모(20개 언어) — 사용자가 말할 때까지 하지 않음.

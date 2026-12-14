@@ -36,8 +36,8 @@
 "dialogues/R1/friends/r1_s02_friends.json": "5877b35dd82f",
 "dialogues/R1/friends/r1_s04_friends.json": "bf0d57867ed8",
 "dialogues/R1/friends/r1_s10_friends.json": "6a88d7278051",
-"dialogues/R1/friends/tv_02.json": "a6da3047a9e0",
-"dialogues/R1/friends/tv_03.json": "d55afda0bd78",
+"dialogues/R1/friends/tv_02.json": "5b24937bb396",
+"dialogues/R1/friends/tv_03.json": "b3955184f0a3",
 "dialogues/R1/life/l1_shop_01.json": "82b912773972",
 "dialogues/R1/life/l1_shop_02.json": "cc3ea48b2dff",
 "dialogues/R1/life/l1_shop_03.json": "fe06b2cb7496",
@@ -46,9 +46,9 @@
 "dialogues/R1/life/l1_shop_06.json": "cf2f84d5e441",
 "dialogues/R1/life/r1_s01_life.json": "d02bf1582716",
 "dialogues/R1/life/r1_s07_life.json": "5639e0f62ed7",
-"dialogues/R1/life/tv_01.json": "7f35fe9a11dc",
-"dialogues/R1/life/tv_04.json": "e0b2cca303cb",
-"dialogues/R1/life/tv_05.json": "6a66755e4bf2",
+"dialogues/R1/life/tv_01.json": "db1f0be34852",
+"dialogues/R1/life/tv_04.json": "184229e3dd55",
+"dialogues/R1/life/tv_05.json": "24e590fcc5a1",
 "dialogues/R1/love/l1_love_01.json": "8aea0293db4e",
 "dialogues/R1/love/l1_love_02.json": "c03127e766d9",
 "dialogues/R1/love/l1_love_03.json": "0e873695c3fe",
@@ -224,5 +224,5 @@
 "sentences/es_l0_bundles.json": "0db1ddc8f321",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 24
+"rev": 25
 }
