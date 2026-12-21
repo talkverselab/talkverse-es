@@ -30,7 +30,7 @@ def peak(f):
 
 
 def sig(f, text):
-    h = hashlib.sha1(open(f, 'rb').read()); h.update(text.encode('utf-8'))
+    h = hashlib.sha1(open(f, 'rb').read()); h.update(text.encode('utf-8') + b'num2')   # num2 = 숫자 읽기 후보 판(12-21) — 옛 점수 다시 매김
     return h.hexdigest()[:16]
 
 
@@ -42,8 +42,58 @@ def score(f, text):
         return 0.0, d
     if n <= 4:                            # 낱말 하나는 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='es', condition_on_previous_text=False)['text'])
-    return difflib.SequenceMatcher(None, norm(text), g).ratio(), d
+    raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='es', condition_on_previous_text=False)['text']
+    w = norm(text)
+    # 받아쓰기는 숫자를 아라비아 숫자로 쓴다(nueve, uno, cero → 9, 1, 0 · mil doscientos euros → 1200 €) — 읽기 후보로 바꿔 가장 가까운 것(12-21, id cefa0c9 와 같은 방식)
+    return max(difflib.SequenceMatcher(None, w, norm(g)).ratio() for g in num_variants(raw)), d
+
+
+_U = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split()
+_T = 'treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split()
+_H = 'ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split()
+
+
+def say(n):
+    """스페인어 수 읽기(0 ~ 999,999,999)."""
+    if n < 30:
+        return _U[n]
+    if n < 100:
+        return _T[n // 10 - 3] + ('' if n % 10 == 0 else ' y ' + _U[n % 10])
+    if n < 1000:
+        return 'cien' if n == 100 else _H[n // 100 - 1] + ('' if n % 100 == 0 else ' ' + say(n % 100))
+    if n < 1000000:
+        k = n // 1000
+        return ('mil' if k == 1 else say(k) + ' mil') + ('' if n % 1000 == 0 else ' ' + say(n % 1000))
+    m = n // 1000000
+    return ('un millón' if m == 1 else say(m) + ' millones') + ('' if n % 1000000 == 0 else ' ' + say(n % 1000000))
+
+
+def num_reads(s):
+    """숫자 덩어리 하나 → 읽기 후보(숫자 하나씩 · 수 전체 · 앞/뒤 두 자리로 나눈 시각·값)."""
+    c = {' '.join(_U[int(x)] for x in s)}
+    if len(s) <= 9:
+        c.add(say(int(s)))
+        if len(s) in (3, 4):
+            a, b = say(int(s[:-2])), say(int(s[-2:]))
+            c.update({a + ' ' + b, a + ' y ' + b, a + ' con ' + b})
+    return sorted(c)
+
+
+def num_variants(raw):
+    import itertools
+    t = re.sub(r'[€$]\s*(\d(?:[\d.,:]*\d)?)', r'\1 euros', raw).replace('€', ' euros ').replace('%', ' por ciento ')
+    t = re.sub(r'(?<=\d)[.,:](?=\d)', '', t)
+    parts = re.split(r'(\d+)', t)
+    nums = [i for i, x in enumerate(parts) if x.isdigit()]
+    if not nums:
+        return [raw]
+    out = []   # 전화번호처럼 한 자리 숫자가 여럿이면 후보가 하나씩이라 곱이 작다 — 256 개에서 끊는다
+    for combo in itertools.islice(itertools.product(*[num_reads(parts[i]) for i in nums]), 256):
+        q = list(parts)
+        for i, r in zip(nums, combo):
+            q[i] = ' ' + r + ' '
+        out.append(''.join(q))
+    return out[:256] + [raw]
 
 
 def main():
