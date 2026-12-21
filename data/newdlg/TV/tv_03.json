@@ -1,0 +1,177 @@
+{
+ "id": "tv_03",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "요일 · 무슨 요일에 시간 돼?",
+ "emoji": "📅",
+ "scene": "학습자가 마르타에게 이번 주에 만나자고 전화하지만, 마르타는 요일마다 핑계가 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "goal": "요일 lunes~domingo 와 el lunes(이번 월요일)·los lunes(월요일마다)",
+ "by": "fable 2026-12-14 · 제미나이 검수 반영(Opus 하위 에이전트)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Marta, ¿quedamos esta semana?",
+   "rd": "마르따, 께다모스 에스따 세마나?",
+   "ko": "마르타, 이번 주에 만날까?",
+   "note": "quedar = (친구와) 만나기로 하다. 스페인에서 매일 쓰는 말.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vale. ¿Qué día?",
+   "rd": "발레. 께 디아?",
+   "ko": "좋아. 무슨 요일?",
+   "note": "¿Qué día? = 무슨 요일?/며칠?",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿El lunes?",
+   "rd": "엘 루네스?",
+   "ko": "월요일?",
+   "note": "요일은 소문자로 쓰고, 「~요일에」는 전치사 없이 el 만 붙인다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "El lunes no puedo. Los lunes tengo inglés.",
+   "rd": "엘 루네스 노 뿌에도. 로스 루네스 뗀고 인글레스.",
+   "ko": "월요일은 안 돼. 월요일마다 영어 수업이야.",
+   "note": "el lunes = 이번 월요일, los lunes = 월요일마다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Y el martes?",
+   "rd": "이 엘 마르떼스?",
+   "ko": "그럼 화요일은?",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿El martes? Es martes y trece. Ese día no salgo de casa.",
+   "rd": "엘 마르떼스? 에스 마르떼스 이 뜨레쎄. 에세 디아 노 살고 데 까사.",
+   "ko": "화요일? 13일 화요일이잖아. 그날은 집 밖에 안 나가.",
+   "note": "스페인에서 불길한 날은 13일의 금요일이 아니라 13일의 화요일(martes y trece).",
+   "tags": [],
+   "new": [],
+   "emotion": "serious"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale… ¿el miércoles? ¿El jueves?",
+   "rd": "발레… 엘 미에르꼴레스? 엘 후에베스?",
+   "ko": "알았어… 수요일? 목요일?",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "patient"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "El miércoles trabajo. Y el jueves voy al gimnasio. Voy una vez al año, y es este jueves.",
+   "rd": "엘 미에르꼴레스 뜨라바호. 이 엘 후에베스 보이 알 힘나시오. 보이 우나 베쓰 알 아뇨, 이 에스 에스떼 후에베스.",
+   "ko": "수요일엔 일해. 목요일엔 헬스장 가. 일 년에 한 번 가는데, 그게 이번 목요일이야.",
+   "note": "una vez al año = 일 년에 한 번. este jueves = 이번 목요일.",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Y el viernes?",
+   "rd": "이 엘 비에르네스?",
+   "ko": "그럼 금요일은?",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "hopeful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "El viernes ceno con mi familia. Mi abuela cocina para veinte.",
+   "rd": "엘 비에르네스 쎄노 꼰 미 파밀리아. 미 아부엘라 꼬씨나 빠라 베인떼.",
+   "ko": "금요일엔 가족이랑 저녁 먹어. 우리 할머니는 스무 명분을 요리하셔.",
+   "note": "abuela = 할머니. para veinte = 스무 명이 먹을 만큼.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¿El sábado? ¿El domingo?",
+   "rd": "엘 사바도? 엘 도민고?",
+   "ko": "토요일? 일요일?",
+   "note": "sábado·domingo 는 복수에 -s 를 붙인다(los sábados). lunes~viernes 는 모양이 그대로.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "El sábado duermo. Y el domingo descanso del sábado.",
+   "rd": "엘 사바도 두에르모. 이 엘 도민고 데스깐소 델 사바도.",
+   "ko": "토요일엔 자. 그리고 일요일엔 토요일에 쌓인 피로를 풀어.",
+   "note": "descansar de… = ~의 피로를 풀다, ~에서 벗어나 쉬다.",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Lunes, martes, miércoles, jueves, viernes, sábado, domingo… ¡No puedes ningún día!",
+   "rd": "루네스, 마르떼스, 미에르꼴레스, 후에베스, 비에르네스, 사바도, 도민고… 노 뿌에데스 닌군 디아!",
+   "ko": "월, 화, 수, 목, 금, 토, 일… 되는 날이 하루도 없잖아!",
+   "note": "ningún día = 어느 날도 (~않다).",
+   "tags": [],
+   "new": [],
+   "emotion": "frustrated"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Sí puedo: hoy. Abre, que estoy en tu puerta.",
+   "rd": "시 뿌에도: 오이. 아브레, 께 에스또이 엔 뚜 뿌에르따.",
+   "ko": "되는 날 있어. 오늘. 문 열어, 나 너희 집 문 앞이야.",
+   "note": "hoy = 오늘. abre = 열어(abrir). que = ~니까(말을 잇는 que).",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

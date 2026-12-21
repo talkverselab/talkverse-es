@@ -12,6 +12,7 @@ import '../services/curriculum_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/dialogue_service.dart';
 import '../core/tr_text.dart';
+import '../widgets/confirm_leave.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
 /// 레벨 고르기 → 다이얼로그 고르기(3·5·10) → 편마다 듣기·확인 문제 → 코스 시험(80% 이상 통과) → 다음 코스. 하루 분량·복습.
@@ -644,7 +645,9 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final done = _i >= qs.length;
-    return Scaffold(
+    return ConfirmLeave(
+      active: !done && _i > 0,
+      child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(widget.title, style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
       body: Padding(
@@ -654,6 +657,7 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
             : done
                 ? _end(trf('{0}문제 중 {1}개 맞힘 · {2}점', [qs.length, _correct, scorePercent(_correct, qs.length)]))
                 : _question(qs[_i]),
+      ),
       ),
     );
   }

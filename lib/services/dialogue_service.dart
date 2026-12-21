@@ -78,6 +78,10 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free` — 서버 원고로 바꿀 수 있다).
   final bool free;
+
+  /// 묶음 이름(편 파일의 `series`, 예 「토크버스 필수 회화」) — 서버 원고에서 오므로 빌드 없이 더하고 뺀다(12-14).
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -91,6 +95,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.free = false,
+    this.series = '',
   });
   factory Dialogue.fromJson(Map<String, dynamic> j, {bool female = false}) {
     final sp = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v'));
@@ -111,6 +116,7 @@ class Dialogue {
       turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>, female: female)).toList(),
       art: j['art'] as String?,
       free: j['free'] == true,
+      series: (j['series'] as String?)?.trim() ?? '',
     );
   }
 
@@ -244,6 +250,9 @@ class DialogueService {
     out.sort((a, b) => a.region != b.region ? a.region.compareTo(b.region) : a.orderKey.compareTo(b.orderKey));
     return out;
   }
+
+  /// 묶음 표시(`series`)가 있는 편 — 회화 목록 맨 위 줄(「★ 필수」). 편 id 를 코드에 두지 않는다.
+  List<Dialogue> get essentials => _byId.values.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   /// 편이 있는 레벨(고정 순서).
   List<String> get regions => levels.where((r) => _byId.values.any((d) => d.region == r)).toList();

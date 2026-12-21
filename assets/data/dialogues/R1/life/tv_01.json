@@ -1,0 +1,179 @@
+{
+ "id": "tv_01",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "숫자 · 번호 좀 줄래요?",
+ "emoji": "🔢",
+ "scene": "마드리드 동네 카페 계산대, 손님들이 차례로 직원 루시아에게 번호를 달라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía",
+  "C": "Javi",
+  "D": "Pablo"
+ },
+ "genders": {
+  "B": "female",
+  "C": "male",
+  "D": "male"
+ },
+ "register": "polite",
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "tl": "Un café con leche… y tu número, por favor.",
+   "rd": "운 까페 꼰 레체… 이 뚜 누메로, 뽀르 파보르.",
+   "ko": "카페라테 하나… 그리고 네 번호도 줘.",
+   "note": "café con leche = 우유를 넣은 커피. 스페인에서 가장 흔한 아침 커피.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Mi número? Apunta: uno, uno, dos.",
+   "rd": "미 누메로? 아뿐따: 우노, 우노, 도스.",
+   "ko": "내 번호? 받아 적어. 일, 일, 이.",
+   "note": "apunta = 받아 적어(apuntar). 전화번호는 한 자리씩 읽는다.",
+   "tags": [],
+   "new": [],
+   "emotion": "playful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "tl": "Uno, uno, dos… ¡Eso es emergencias!",
+   "rd": "우노, 우노, 도스… 에소 에스 에메르헨씨아스!",
+   "ko": "일, 일, 이… 그거 긴급 전화잖아!",
+   "note": "112 = 스페인(유럽)의 긴급 전화. 번호를 안 주겠다는 농담이다.",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Exacto. Y vienen muy rápido. ¡Siguiente!",
+   "rd": "엑사끄또. 이 비에넨 무이 라삐도. 시기엔떼!",
+   "ko": "맞아. 엄청 빨리 와. 다음 손님!",
+   "note": "¡Siguiente! = 다음 분!",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "tl": "Dos cafés solos. Y yo quiero un número de teléfono de verdad.",
+   "rd": "도스 까페스 솔로스. 이 요 끼에로 운 누메로 데 뗄레포노 데 베르다드.",
+   "ko": "에스프레소 두 잔요. 그리고 저는 진짜 전화번호를 받고 싶습니다.",
+   "note": "café solo = 우유 없는 커피(에스프레소). de verdad = 진짜.",
+   "tags": [],
+   "new": [],
+   "emotion": "serious"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Muy bien. Tome: su número es el ocho.",
+   "rd": "무이 비엔. 또메: 수 누메로 에스 엘 오초.",
+   "ko": "좋아요. 받으세요, 손님 번호는 8번이에요.",
+   "note": "번호를 가리킬 때는 el 을 붙인다: el ocho = 8번.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "D",
+   "tl": "¿El ocho? ¿Solo uno? ¡Faltan ocho números más!",
+   "rd": "엘 오초? 솔로 우노? 팔딴 오초 누메로스 마스!",
+   "ko": "8번요? 하나뿐이에요? 숫자가 여덟 개나 모자라잖아요!",
+   "note": "스페인 전화번호는 아홉 자리 — 하나를 받았으니 여덟 개가 모자란다. faltar = 모자라다.",
+   "tags": [],
+   "new": [],
+   "emotion": "confused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Es el número de su pedido. Siéntese allí, en la mesa tres.",
+   "rd": "에스 엘 누메로 데 수 뻬디도. 시엔떼세 아이, 엔 라 메사 뜨레스.",
+   "ko": "주문 번호예요. 저기 3번 테이블에 앉으세요.",
+   "note": "pedido = 주문. siéntese = 앉으세요(usted).",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Hola, Lucía. Mira: ¡mi tarjeta está llena!",
+   "rd": "올라, 루씨아. 미라: 미 따르헤따 에스따 예나!",
+   "ko": "안녕, 루시아. 봐, 쿠폰 다 찼어!",
+   "note": "tarjeta = 카드(여기서는 도장 쿠폰). llena = 가득 찬.",
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve y… ¡diez!",
+   "rd": "아 베르… 우노, 도스, 뜨레스, 꾸아뜨로, 씬꼬, 세이스, 시에떼, 오초, 누에베 이… 디에쓰!",
+   "ko": "어디 보자… 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 그리고… 열!",
+   "note": "uno~diez = 1~10. 스페인어는 물건을 셀 때와 번호를 읽을 때 같은 수를 쓴다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¡Diez sellos! Entonces… ¿me das tu teléfono?",
+   "rd": "디에쓰 세요스! 엔똔쎄스… 메 다스 뚜 뗄레포노?",
+   "ko": "도장 열 개! 그럼… 전화번호 줄래?",
+   "note": "sello = 도장. ¿Me das tu teléfono? = 전화번호 줄래?(teléfono 만으로 「전화번호」)",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero, uno, dos.",
+   "rd": "발레! 아뿐따: 누에베, 우노, 쎄로, 쎄로, 쎄로, 쎄로, 쎄로, 우노, 도스.",
+   "ko": "좋아! 받아 적어. 구, 일, 공, 공, 공, 공, 공, 일, 이.",
+   "note": "cero = 0. 휴대폰은 6·7로, 마드리드 유선 전화는 91로 시작한다 — 눈치챘다면 고수.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¡Guardado! Te llamo esta noche, a las diez.",
+   "rd": "구아르다도! 떼 야모 에스따 노체, 아 라스 디에쓰.",
+   "ko": "저장했어! 오늘 밤 10시에 전화할게.",
+   "note": "guardado = 저장했음. te llamo = 너한테 전화할게.",
+   "tags": [],
+   "new": [],
+   "emotion": "happy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Perfecto. Es el teléfono de la cafetería. Cerramos a las ocho.",
+   "rd": "뻬르페끄또. 에스 엘 뗄레포노 데 라 까페떼리아. 쎄라모스 아 라스 오초.",
+   "ko": "완벽해. 그거 카페 전화번호야. 우리 8시에 문 닫아.",
+   "note": "cerramos = 우리는 문을 닫는다(cerrar).",
+   "tags": [],
+   "new": [],
+   "emotion": "playful"
+  }
+ ]
+}

@@ -1,6 +1,24 @@
 # HANDOFF — talkverse-es (스페인어유니버스)
 
-## 지금 상태 (2026-12-10, 세션 닫음 — uk 전달 사용자 지시: 화면 리뷰가 끝난 세션은 닫기)
+## 지금 상태 (2026-12-14, 토크버스 필수 회화 — uk 전달 TV_ESSENTIAL_ROLLOUT_20261214)
+
+- **빌드 89**(커밋 9f53a55) Zealot https://apps.talkverse.uk/CFaiv/1439 , PC 백업, BUILD_DONE. 서버 원고 rev 24.
+- **12-14 오전 Fable 재작성(사용자 지시)**: 대사를 Fable 하위 에이전트가 다시 씀(컷 구성은 그림 요청서 그대로), 제미나이 검수는 Opus 하위 에이전트(5곳 반영 — 전화번호는 실제 번호 위험이라 910 000 012), 서버 원고 rev 25(빌드 안 함). 옛 Opus 원고 검수 답 `gemini_review_20261214.txt` 는 기록으로 남김.
+- 5편 `tv_01~05`(숫자·시간·요일·돈·큰 숫자, 마드리드 생활, 끝줄 반전) — 원고 `data/newdlg/TV/`, 앱 자리 `assets/data/dialogues/R1/{life,friends}/tv_0*.json`(무료, `series: 토크버스 필수 회화`). 제미나이 검수 1회 반영(8곳, 답 `data/newdlg/TV/gemini_review_20261214.txt` — 답 속 드라마 제목은 지움).
+- 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 빼면 목록에서 내려감, `test/essential_test.dart`), 회화 목록 「오늘의 컷」 바로 아래 「★ 필수 · 토크버스 필수 회화」 줄. 컷 `READY/shots/es/essential/50_필수회화_목록_ko.jpg`.
+- 뱃지 두 문구는 vi 묶음 것 그대로. 편 제목 5개는 번역 중지 공지 전에 20개 언어로 끝나 있었음. **번역 남음**: 5편의 장면 설명·한국어 뜻·메모(20개 언어) — 사용자가 말할 때까지 하지 않음.
+- 그림 요청서 `~/talkverse/READY/es_tv_scene_request_20261214.md`(5편 35컷). 음성은 GPU 차례 때(지금 안 걺) — 지금은 기기 음성.
+
+## 지금 상태 (2026-12-13, 외부 리뷰 수정 + L0 동네 지도 — uk 전달 RELAY_from_uk_20261213)
+
+- **커밋 794ceb8**, 서버 원고 **rev 22**(화면 문구 20개 언어 716/716, 장소·묶음 이름 포함 — `extract_ui.py` 가 `map_places.json`·`es_l0_bundles.json` 의 이름도 뽑음). 빌드 **87**(커밋 3c0ef01 — 86 뒤 지도 이름표 대소문자 고침: 단어 뜻풀이가 화면 문구를 덮던 것을 화면 문구 우선으로) Zealot https://apps.talkverse.uk/CFaiv/1390 , PC 백업, BUILD_DONE. 컷 `READY/shots/es/review1213/`(L0 지도 ko·en, 이용권 창). 좁은 폰에서는 지도가 520 폭으로 그려져 옆으로 밀어야 회사·병원 핀이 보인다(이름표 겹침 방지).
+- **고친 것(high·mid)**: 구매·복원 예외(복원 30초)·안드로이드 구독 바꾸기 값·영수증 400 만 버림·기한 남은 것만 「복원됨」·종합 이용권 칸 합치기 / 결제창 X·「설정 →」 해지 안내·풀어 쓴 혜택·「스페인어유니버스 이용권」·가격 없는 상품 못 고름·상품 없을 땐 「연결 중」만·실패 화면 복원 결과·환불은 스토어 정책 / 프로필 복원 알림·「스페인 스페인어 기준」·탈퇴 창 구독 해지 안내·로그인·탈퇴 20초 / `usage_log.dart` 공용 원본(로그인 때만, 로그아웃·탈퇴 때 `UsageLog.clear()`) / 시작: 단계별 실패 무시·원고 4초·그림 목록 6초 / 내려받기 먼저 묻기·실패 개수·본문 90초·「나중에」 정말 멈춤 / 뒤로 가면 소리 멈춤 / 듀오 여백(`display_feature_inset.dart`, vi 판) / 퀴즈·코스 시험 뒤로 가기 확인(`confirm_leave.dart`) / 홈 L0·感·F·「절벽 단어」·L0~L3 → 쉬운 말 / 「이메일로 로그인」→「심사용 계정으로 로그인」 / 설치 권한·FileProvider·설치 통로·업데이트 화면 삭제, Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0, 키 없으면 릴리스 빌드 멈춤 / iOS 마이크·음성 인식 설명 삭제 / 스토어 문서(상품 6개·화면 열람 기록).
+- **L0 동네 지도**: `lib/screens/l0_map.dart`, 그림 `assets/images/map/l0_town.jpg`(서버 es 판), 장소 10(ko 자리 그대로, 편의점 → 「동네 가게」), 묶음 22(원래 262문장 한 줄이라 상황별 12문장 안팎으로 새로 나눔, 문장·음성 그대로). 옛 일차 기록 → 문장 절반 이상 본 묶음만 끝낸 것으로(`l0_bundle_mig_v1`, 한 번).
+- **해당 없음**: 홈 연속 칩 늘 1(es 의 `StreakChip` 은 안 쓰임, 커리큘럼 연속 일수는 바르게 셈) · 영상 멈춤(video_player 가 스스로) · 마이크 멈춤(마이크 기능 없음).
+- **남김**: PrivacyInfo.xcprivacy(통합 앱 쪽) · 구독 기한 기기 계산(서버 확인 필요) · 권한 창 언어별(low).
+- 옛 12-10 상태: 영상 한국어 자막 결정은 아직 사용자 몫.
+
+## 이전 상태 (2026-12-10, 세션 닫음 — uk 전달 사용자 지시: 화면 리뷰가 끝난 세션은 닫기)
 
 - **최종 빌드 85**(커밋 c05a3bb, 12-10 영어 화면 확인) — Zealot https://apps.talkverse.uk/CFaiv/1262 , `~/talkverse/BUILD_DONE.tsv` 기록. PC 백업은 PC 이전 중이라 미룸(82 까지는 PC `D:\OneDrive\app project\talkverse-es\` 에 있음).
 - **영어 화면 네 곳(12-10, `READY/EN_SCREEN_CHECK.md`)**: 언어감각 묶음·회차 제목과 💡 설명을 번역에 넘김, 「Session 1」 줄바꿈 고침, 영어 단수 「1 episode」(`trf`), 커리큘럼·동사 활용·글자 설명은 이미 영어. 컷 `READY/shots/es/en_check/`(찍기 `integration_test/en_check_test.dart`). **사용자 결정 필요**: 언어감각 영상(서버 `video/es/sense_L*.mp4`)은 한국어 음성·한국어 자막이 그림에 박혀 있어 영어 화면에서도 한국어 — 언어별 영상을 만들지, 영어 화면에서 영상을 숨길지. iOS(TestFlight)는 올리지 않음(단독 iOS 빌드는 멈춘 상태 그대로).

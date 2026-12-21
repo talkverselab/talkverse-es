@@ -12,6 +12,7 @@ import '../core/theme.dart';
 import '../embed.dart' show appDb;
 import '../services/tts_service.dart';
 import '../core/tr_text.dart';
+import '../widgets/confirm_leave.dart';
 
 /// 단어 퀴즈 복습 — 일본어앱 「외국어 단어 퀴즈」(빌드 110) 꼴을 스페인어 빈도 단어에 씀(2026-11-18).
 /// 3단계(핵심 → 중급까지 → 전체) 중 하나를 골라 10문제. 두 꼴을 번갈아 — 스페인어 → 뜻, 뜻 → 스페인어. 보기 1~4.
@@ -120,7 +121,9 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final qs = _qs;
-    return Scaffold(
+    return ConfirmLeave(
+      active: qs != null && _i > 0 && _i < qs.length,
+      child: Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(title: Text(tr('단어 퀴즈'))),
       body: _all == null
@@ -130,6 +133,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               : _i >= qs.length
                   ? _summary(qs.length)
                   : _question(qs[_i], qs.length),
+      ),
     );
   }
 

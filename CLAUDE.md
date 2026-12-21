@@ -60,14 +60,9 @@ adb -s R3CY20HDN2K install --user 0 -r <apk>
   앱은 자기 빌드 번호와 `latest.json`의 `build`를 견주어 새 빌드를 판단한다.
   로컬 `flutter build apk`로 만든 APK는 pubspec의 작은 번호를 써서 앱이 늘 "새 빌드 있음"으로 보인다 — 정상.
 - `**.md`만 고친 푸시는 빌드하지 않는다(`paths-ignore`). 헛된 업데이트 알림 방지.
-- **폰 업데이트**: 앱 → 설정(프로필) 화면 → **「앱 업데이트」** → 내려받아 설치. 케이블·adb 불필요.
-  첫 설치 때 「출처를 알 수 없는 앱 설치」 허용이 한 번 필요하다(안드로이드 강제).
+- **앱 안 업데이트는 2026-12-13 에 뺐다**(외부 리뷰 — Play 정책): `REQUEST_INSTALL_PACKAGES`(묶음이 넣는 것도 `tools:node="remove"`), FileProvider·`file_paths.xml`, MainActivity 설치 통로, `update_screen.dart`·`update_service.dart` 삭제.
+  폰 설치·업데이트는 Zealot(§8)·스토어로만. CI 의 `latest` 릴리스 APK 는 내려받기 허브용으로 남아 있다.
 
-관련 파일: `lib/services/update_service.dart`, `lib/screens/update_screen.dart`,
-`android/app/src/main/kotlin/**/MainActivity.kt`(설치 메서드 채널),
-`android/app/src/main/res/xml/file_paths.xml`, `.github/workflows/release.yml`
-
-구현 안내서: https://github.com/talkverselab/talkverse-th/blob/master/docs/in-app-update-via-github.md
 
 ## 3. 리포
 

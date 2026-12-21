@@ -239,8 +239,8 @@ class _LearnTabState extends State<LearnTab> {
         _section(tr('토크버스 커리큘럼')),
         const CurriculumHomeCard(),
         _section(tr('정규과정')),
-        _NavRow(badge: 'L0', color: AppColors.matcha, title: tr('자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
-        _NavRow(badge: '感', color: AppColors.ai, title: tr('언어감각 익히기'), subtitle: tr('스텝마다 대화 통째로 외우기'), onTap: () => openPane(context, (_) => const SenseCourseScreen())),
+        _NavRow(badge: '🏘', color: AppColors.matcha, title: tr('자주 쓰는 문장'), subtitle: tr('동네 지도에서 상황별로'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
+        _NavRow(badge: '🎧', color: AppColors.ai, title: tr('언어감각 익히기'), subtitle: tr('스텝마다 대화 통째로 외우기'), onTap: () => openPane(context, (_) => const SenseCourseScreen())),
         _section(tr('기초')),
         _NavRow(badge: 'Ñ', color: AppColors.er, title: tr('알파벳과 발음'), subtitle: tr('글자 27 · 겹글자 · θ·x·rr · 강세'), onTap: () => openPane(context, (_) => const AlphabetChartScreen())),
         _section(tr('문법')),
@@ -257,7 +257,7 @@ class _LearnTabState extends State<LearnTab> {
         // AI 회화 작성(맞춤 회화) — 일본어앱과 같게, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
         if (kCustomScriptLive) _NavRow(badge: '✨', color: AppColors.rojoDeep, title: tr('맞춤 회화 만들기'), subtitle: 'AI', onTap: () => openPane(context, (_) => const CustomScriptScreen())),
         _section(tr('단어')),
-        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'L0~L3', onTap: () => openPane(context, (_) => const WordFreqScreen())),
+        _NavRow(badge: '📊', color: AppColors.muted, title: tr('자주 쓰는 단어'), subtitle: tr('많이 쓰는 순서로 단계별'), onTap: () => openPane(context, (_) => const WordFreqScreen())),
         // 주제별 단어·표현 — 저작권 정리(2026-11-02)로 비어 있어 숨김. 자체 제작으로 채우면 kTopicVocabReady = true.
         if (kTopicVocabReady) ...[
         _NavRow(badge: 'W', color: AppColors.oliva, title: tr('주제별 단어'), subtitle: 'Vocabulario', onTap: () => openPane(context, (_) => const TopicVocabScreen())),
@@ -343,7 +343,7 @@ class ExploreTab extends StatelessWidget {
   @override
   Widget build(BuildContext context) => _tabList(context, [
         _section(tr('단어')),
-        _NavRow(badge: 'F', color: AppColors.muted, title: tr('절벽 단어'), subtitle: 'L0~L3', onTap: () => openPane(context, (_) => const WordFreqScreen())),
+        _NavRow(badge: '📊', color: AppColors.muted, title: tr('자주 쓰는 단어'), subtitle: tr('많이 쓰는 순서로 단계별'), onTap: () => openPane(context, (_) => const WordFreqScreen())),
         // 주제별 단어·표현 — 저작권 정리(2026-11-02)로 비어 있어 숨김. 자체 제작으로 채우면 kTopicVocabReady = true.
         if (kTopicVocabReady) ...[
         _NavRow(badge: 'W', color: AppColors.oliva, title: tr('주제별 단어'), subtitle: 'Vocabulario', onTap: () => openPane(context, (_) => const TopicVocabScreen())),

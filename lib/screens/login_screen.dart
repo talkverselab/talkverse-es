@@ -35,7 +35,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   Future<void> _go(String p) async {
     if (!_ready(p)) {
-      setState(() => error = trf('{0} 로그인은 준비 중입니다. 지금은 Apple 로그인이나 이메일 로그인을 써 주세요.', [_name(p)]));
+      setState(() => error = trf('{0} 로그인은 준비 중입니다. 다른 로그인 방법을 써 주세요.', [_name(p)]));
       return;
     }
     setState(() { busy = p; error = null; });
@@ -105,7 +105,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   Center(
                     child: TextButton(
                       onPressed: () => setState(() => emailOpen = !emailOpen),
-                      child: Text(tr('이메일로 로그인'), style: const TextStyle(fontSize: 12.5, color: AppColors.tintaLight)),
+                      child: Text(tr('심사용 계정으로 로그인'), style: const TextStyle(fontSize: 12.5, color: AppColors.tintaLight)),
                     ),
                   ),
                   if (emailOpen) ...[
