@@ -170,8 +170,12 @@ class SpanishUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
             // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13)
-            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+            child: Directionality(
+              textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+              child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+            ),
           );
         },
         // 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).

@@ -2,7 +2,7 @@ import 'ui_lang.dart';
 
 export 'ui_lang.dart';
 
-/// 화면 문구 — 고른 화면 언어([UiLang], 21개)의 묶음에서 찾고, 없으면 한국어 그대로.
+/// 화면 문구 — 고른 화면 언어([UiLang], 29개)의 묶음에서 찾고, 없으면 한국어 그대로.
 /// 화면 문구(메뉴·버튼·안내)만 바뀐다. 회화·단어 콘텐츠는 그대로.
 String tr(String ko) => UiLang.tr(ko);
 
@@ -19,3 +19,6 @@ String trf(String template, List<Object?> args) {
 }
 
 final _enOne = RegExp(r'(?<![\d.,])(1 )(episode|item|session|word|sentence|day|minute|card|line|stage|lesson|verb|time|question)s\b');
+
+/// 두 항목 사이에 놓는 화살표 — 오른쪽에서 왼쪽으로 쓰는 화면(아랍어·페르시아어)에서는 ←.
+String get arrowFwd => UiLang.rtl ? '←' : '→';
