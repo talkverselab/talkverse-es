@@ -1,0 +1,120 @@
+{
+ "ep": "tv_04",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Buenos días! ¿Qué le pongo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hola. ¿Cuánto cuestan las naranjas?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "A un euro con cincuenta el kilo. ¡Muy dulces!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y las fresas? ¿Cuánto cuesta la caja?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tres euros con cincuenta la caja."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Uf… ¿Me la deja en dos euros?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "¿Dos euros? Por dos euros solo le dejo mirarlas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Vale, vale. Un kilo de naranjas y una caja de fresas."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Uno cincuenta y tres cincuenta… cinco euros justos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Tome. Solo tengo un billete de cincuenta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "¿De cincuenta? ¿Para cinco euros? ¡No tengo tanto cambio!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Perdón. ¿Puedo pagar con tarjeta?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "No hace falta. Le doy el cambio en naranjas: cuarenta y cinco euros… ¡treinta kilos!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "¿Treinta kilos? ¡Vivo en un cuarto sin ascensor!"
+    ]
+   ]
+  }
+ }
+}

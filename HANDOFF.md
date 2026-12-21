@@ -177,3 +177,4 @@ _2026-11-03 새벽 전체 다시 씀. 규칙은 `CLAUDE.md`, 인물은 `CHARACTE
 
 
 > **(2026-12-11 00:10) 새 회화 130편 음성 — 문법 세션이 2060 VoxCPM2 로 돌리는 중**(사용자 문법 창 「VoxCPM 회화 음성 맡아서 스페인어부터 해」; 이 저장소에서는 음성 파일만 건드림). 감정 계획 130편(`data/tts/plan/l[123]_*.json`, `make_plan.py` CAST 에 조연 29명 — 공용 목소리 man_y·man_m·woman_y·woman_m), `run_all.py` 에 `TTS_ENGINE=vox`·`TTS_EPS`(zh 18ba39a 와 같음). 작업 폴더 `~/tts_work/es/run_1211`(`go.sh`, 로그 `run.log`, 끝난 편 `done.txt`, 멈춤 `touch PAUSE`). 끝나면 `data/tts/audio_es.json` 을 커밋. **이번에 안 하는 것**: L0 문장 262줄·언어감각 95줄(이 진행기에 그 묶음이 없음), 지난번 미달 11줄.
+- 12-21 19:35 문법 세션(3090 MOSS, 사용자 「모두 진행해」 12-21): 필수 회화 5/5편 음성 만들어 서버에 올림(후처리 2단계). 작업 폴더 ~/tts_work/_moss3090_1221/es

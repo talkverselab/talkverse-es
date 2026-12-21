@@ -1,0 +1,120 @@
+{
+ "ep": "tv_03",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Marta, ¿quedamos esta semana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Vale. ¿Qué día?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "¿El lunes?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "El lunes no puedo. Los lunes tengo inglés."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "¿Y el martes?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "¿El martes? Es martes y trece. Ese día no salgo de casa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Vale… ¿el miércoles? ¿El jueves?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "El miércoles trabajo. Y el jueves voy al gimnasio. Voy una vez al año, y es este jueves."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "¿Y el viernes?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "El viernes ceno con mi familia. Mi abuela cocina para veinte."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "¿El sábado? ¿El domingo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "El sábado duermo. Y el domingo descanso del sábado."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Lunes, martes, miércoles, jueves, viernes, sábado, domingo… ¡No puedes ningún día!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Sí puedo: hoy. Abre, que estoy en tu puerta."
+    ]
+   ]
+  }
+ }
+}

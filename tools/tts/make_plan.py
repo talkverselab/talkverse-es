@@ -16,7 +16,7 @@ CAST = {'Lucía': 'lucia', 'Marta': 'marta', 'Javi': 'javi', 'Diego': 'diego', '
         'Carmen': 'woman_m', 'Recepcionista': 'woman_y', 'Farmacéutica': 'woman_m', 'Dependienta': 'woman_y', 'Profesora': 'woman_m',
         'Operadora': 'woman_y', 'Señora': 'woman_m', 'Conductora': 'woman_m', 'Madre': 'woman_m', 'Bibliotecaria': 'woman_m',
         'Vendedora': 'woman_m', 'Elena': 'woman_y', 'Peluquera': 'woman_y',
-        'Vecino': 'man_m', 'Alguien': 'man_y', 'Padre': 'man_m', 'Vendedor': 'man_m', 'Don Luis': 'man_m', 'Señor': 'man_m',
+        'Vecino': 'man_m', 'Pablo': 'man_m', 'Paco': 'man_m', 'Alguien': 'man_y', 'Padre': 'man_m', 'Vendedor': 'man_m', 'Don Luis': 'man_m', 'Señor': 'man_m',
         'Mecánico': 'man_m', 'Casero': 'man_m', 'Desconocido': 'man_y', 'Tío': 'man_m', 'Empleado': 'man_y', 'Taxista': 'man_m',
         'Turista': 'man_y', 'Monitor': 'man_y', 'Chef': 'man_m', 'Guardia': 'man_m'}
 clean = lambda s: s.replace('«', '').replace('»', '')  # 인용 부호는 읽지 않는다

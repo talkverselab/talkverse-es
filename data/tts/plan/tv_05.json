@@ -1,0 +1,120 @@
+{
+ "ep": "tv_05",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pase, pase. Treinta metros: dormitorio, cocina y baño. ¡Una joya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Es muy pequeño… ¿Cuánto es el alquiler?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Solo mil doscientos euros al mes."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿Mil doscientos? ¿Al mes?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Y un mes de fianza. Para entrar, dos mil cuatrocientos."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Dos mil cuatrocientos… ¿Y si lo compro?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Trescientos mil euros. Es una oportunidad."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "¡Trescientos mil! ¡Son diez mil euros el metro!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Es el centro de Madrid. Mire el piso de al lado: un millón de euros."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "¿Un millón? ¿Y qué tiene?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Cien metros, terraza y vistas al Retiro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Ya… ¿Y por quinientos euros al mes? ¿Qué tiene?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Por quinientos… esto: una plaza de garaje. Muy tranquila."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "sad",
+     "Me la quedo. ¿Dónde está la ventana?"
+    ]
+   ]
+  }
+ }
+}

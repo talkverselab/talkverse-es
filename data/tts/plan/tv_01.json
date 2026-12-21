@@ -1,0 +1,122 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "lucia",
+  "C": "javi",
+  "D": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Un café con leche… y tu número, por favor."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "¿Mi número? Apunta: uno, uno, dos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Uno, uno, dos… ¡Eso es emergencias!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Exacto. Y vienen muy rápido. ¡Siguiente!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Dos cafés solos. Y yo quiero un número de teléfono de verdad."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Muy bien. Tome: su número es el ocho."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "¿El ocho? ¿Solo uno? ¡Faltan ocho números más!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Es el número de su pedido. Siéntese allí, en la mesa tres."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Hola, Lucía. Mira: ¡mi tarjeta está llena!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve y… ¡diez!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "¡Diez sellos! Entonces… ¿me das tu teléfono?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero, uno, dos."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Guardado! Te llamo esta noche, a las diez."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Perfecto. Es el teléfono de la cafetería. Cerramos a las ocho."
+    ]
+   ]
+  }
+ }
+}

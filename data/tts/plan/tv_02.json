@@ -1,0 +1,129 @@
+{
+ "ep": "tv_02",
+ "cast": {
+  "B": "diego",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "¿Cenamos fuera esta noche?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Vale! ¿A qué hora?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "A las diez."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "¿A las diez… de la mañana?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "¡De la noche, hombre! Bueno, por ti… a las nueve y media."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "A las nueve y media yo duermo. ¿A las ocho?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "¿A las ocho? ¡A las ocho meriendo! A las nueve y cuarto, y no bajo más."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Buenas noches. ¿Mesa para dos?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sí. Mi amigo viene a las nueve y cuarto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ya son las nueve y veinte."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Las nueve y media… las diez menos veinte… Perdone, ¿qué hora es?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Las diez menos cuarto. ¿Un poco de agua… para esperar?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "¡Hola! Las diez en punto. ¡Qué pronto llego!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "annoyed",
+     "¿Pronto? ¡Quedamos a las nueve y cuarto!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Tranquilo. En España, las nueve y cuarto son las diez."
+    ]
+   ]
+  }
+ }
+}
