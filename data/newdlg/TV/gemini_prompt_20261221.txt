@@ -1,0 +1,92 @@
+당신은 스페인(마드리드) 표준 스페인어 원어민 편집자입니다. 아래는 한국인 초급(A1) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(명사의 성·관사 / tú·usted / ser·estar / 시제1: he -ado · -é · voy a / 시제2: indefinido·imperfecto)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「A」는 학습자 본인(스페인어를 배우는 외국인)입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 스페인 사람이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 스페인 현실과 안 맞는 것(관행·호칭·말장난·문법 설명)이 있으면 지적해 주세요. 특히
+ - 6편 1·5·9번 줄(una café, una problema, el mano)은 학습자가 **일부러 틀리게** 말하는 줄입니다. 고치지 말고, 그 틀림과 바로 뒤 루시아의 고침이 자연스러운지만 봐 주세요. 4번 줄 「Si termina en o, el … Si termina en a, la …」 표현이 원어민이 규칙을 설명하는 말로 자연스러운지, 끝줄 농담이 괜찮은지.
+ - 7편 7번 줄 「Tutéame, cariño, que no soy tan mayor」가 스페인 할머니 말투로 자연스러운지, 12·14번 줄 고양이에게 usted·don 을 쓰는 농담이 스페인에서 통하는지.
+ - 8편 「Ser es siempre. Estar es ahora.」(초급용 단순화)가 원어민이 보기에 받아들일 만한지, 2번 줄 「¿Que soy aburrida?」, 12번 줄 「estás como un tomate」가 자연스러운지.
+ - 9편 4번 줄 「¿Has esperado en casa?」, 7번 줄 「¿Voy a recibir algo hoy?」가 자연스러운지, 스페인에서 hoy/ayer 와 현재완료(he llamado)·단순과거(llamé) 쓰임이 모두 맞는지.
+ - 10편 4번 줄 「los dibujos de los cuentos」, 12번 줄 「Compraste el mismo tres veces」가 자연스러운지, 과거 두 시제(indefinido·imperfecto) 선택이 줄마다 모두 맞는지.
+ - 5편 전체에서 실존 작품·상표·유명 인물과 겹치는 이름이나 문구가 없는지.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 스페인 사람에게도 웃긴지(또는 10편은 설레는지) 편마다 별점(★ 5개 만점)과 함께 짧게 평가해 주세요.
+고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(스페인어만, 줄 번호 유지).
+
+
+## 6편 성 · 문제는 남자예요?  (장면: 루시아가 일하는 동네 카페. 학습자가 주문하다가 el 과 la 를 틀리고, 루시아가 쉬운 규칙과 그 규칙을 깨는 낱말을 알려 준다. 등장인물: A=학습자, B=Lucía)
+1. A: Hola, Lucía. Una café con leche, por favor. (안녕, 루시아. 카페라테 하나(una) 줘.)
+2. B: Un café. Café es masculino: el café, un café. (Un café 야. café 는 남성이거든. el café, un café.)
+3. A: ¿Masculino? ¿Y cómo lo sé? (남성? 그걸 어떻게 알아?)
+4. B: Fácil. Si termina en o, el: el vaso, el plato. Si termina en a, la: la mesa, la taza. (쉬워. o 로 끝나면 el. el vaso(컵), el plato(접시). a 로 끝나면 la. la mesa(탁자), la taza(잔).)
+5. A: ¡Qué fácil! Pero tengo una problema. (진짜 쉽네! 근데 나 문제가 하나(una) 있어.)
+6. B: Un problema. El problema. (Un problema 야. El problema.)
+7. A: ¡Pero termina en a! (a 로 끝나잖아!)
+8. B: Ya. Pero es el problema. Y el día. Y el idioma. (알아. 그래도 el problema 야. el día(날)도. el idioma(언어)도.)
+9. A: Vale… El problema, el día. ¡Ay! Tengo café en el mano. (알았어… el problema, el día. 앗! 손(el mano)에 커피 묻었어.)
+10. B: La mano. (La mano 야.)
+11. A: ¡Pero termina en o! (o 로 끝나잖아!)
+12. B: Ya. Pero es la mano. Y la foto. Y la moto. (알아. 그래도 la mano 야. la foto(사진)도. la moto(오토바이)도.)
+13. A: ¡El español es un problema! (스페인어는 진짜 문제(un problema)야!)
+14. B: ¡Muy bien! Un problema. Masculino. (잘했어! Un problema. 남성.)
+15. A: ¿Y por qué es masculino? (근데 그게 왜 남성이야?)
+16. B: Porque la solución es femenina. Como en la vida. (해결책(la solución)이 여성이니까. 인생이 원래 그래.)
+
+## 7편 tú 와 usted · 돈 라몬이 누구예요?  (장면: 디에고가 학습자를 할머니 댁 점심에 데려간다. 문 앞에서 누구에게 tú, 누구에게 usted 를 쓰는지 일러 준다. 등장인물: A=학습자, B=Diego, C=Pilar)
+1. B: Hoy comemos en casa de mi abuela. A ella, háblale de usted. (오늘은 우리 할머니 댁에서 점심 먹어. 할머니께는 usted 로 말씀드려.)
+2. A: ¿De usted? ¿Y a ti? (usted 로? 그럼 너한테는?)
+3. B: A mí, de tú. Con los amigos, tú. Con la gente mayor, usted. (나한테는 tú 로. 친구끼리는 tú. 나이 드신 분께는 usted.)
+4. A: Vale. Amigos: ¿cómo estás? Gente mayor: ¿cómo está usted? (알았어. 친구한테는 ¿cómo estás? 어르신께는 ¿cómo está usted?)
+5. B: ¡Perfecto! Abuela, ya estamos aquí. (완벽해! 할머니, 저희 왔어요.)
+6. A: Buenas tardes, señora. ¿Cómo está usted? (안녕하세요, 부인. 어떻게 지내십니까?)
+7. C: ¿Señora? ¿Usted? ¡Ay, no! Tutéame, cariño, que no soy tan mayor. (부인? usted? 아이고, 아니야! 말 놓으렴, 얘야. 나 그렇게 안 늙었어.)
+8. A: Perdón. Hola… ¿Cómo estás? (죄송해요. 안녕… 어떻게 지내?)
+9. C: ¡Muy bien! Pasa, pasa. ¿Tienes hambre? (아주 좋지! 들어와, 들어와. 배고프니?)
+10. A: Sí, mucha. Diego, entonces… ¿a quién hablo de usted? (네, 엄청요. 디에고, 그럼… usted 는 누구한테 써?)
+11. B: Al médico, a tu jefe, a un señor muy mayor… (의사 선생님, 네 상사, 아주 나이 많은 어르신…)
+12. C: ¡Don Ramón! ¿Quiere usted bajar de la mesa, por favor? (돈 라몬! 식탁에서 좀 내려와 주시겠어요?)
+13. A: ¿Don Ramón? ¿Quién es ese señor? (돈 라몬? 그 어르신이 누구셔?)
+14. B: El gato. En esta casa manda él: solo a él le hablamos de usted. (고양이야. 이 집 대장은 쟤거든. 쟤한테만 usted 를 써.)
+
+## 8편 ser·estar · 오늘만 예뻐?  (장면: 손님이 없는 헌책방. 학습자가 계산대의 마르타에게 말을 걸다가 ser 와 estar 를 헷갈려 실수로 욕을 한다. 등장인물: A=학습자, B=Marta)
+1. A: Hola, Marta. Hoy no hay clientes… Eres aburrida, ¿no? (안녕, 마르타. 오늘 손님이 없네… 너 재미없는 사람이지?)
+2. B: ¿Perdona? ¿Que soy aburrida? (뭐라고? 내가 재미없는 사람이라고?)
+3. A: Sí… ¿No? Hoy no hay nadie en la librería. (응… 아니야? 오늘 책방에 아무도 없잖아.)
+4. B: Entonces estoy aburrida: hoy. «Eres aburrida» es siempre. Y es un insulto. (그럼 estoy aburrida 지. 오늘 심심한 거니까. «Eres aburrida» 는 늘 그렇다는 말이야. 그리고 욕이고.)
+5. A: ¡Ay, perdón! Estás aburrida. Solo hoy. (앗, 미안! 심심한 거구나. 오늘만.)
+6. B: Eso. Ser es siempre. Estar es ahora. (그렇지. ser 는 늘. estar 는 지금.)
+7. A: Vale. Soy estudiante: siempre. Estoy en la librería: ahora. (알았어. 나는 학생이야(soy), 늘. 나는 책방에 있어(estoy), 지금.)
+8. B: Muy bien. Otra frase. (잘했어. 한 문장 더.)
+9. A: A ver… Marta, hoy estás muy guapa. (어디 보자… 마르타, 오늘 정말 예쁘다.)
+10. B: ¿Hoy? ¿Solo hoy? (오늘? 오늘만?)
+11. A: ¡No, no! Eres guapa. Siempre. Y hoy estás muy guapa. (아니, 아니! 넌 예뻐(eres). 늘. 그리고 오늘은 특히 예뻐(estás).)
+12. B: Aprendes rápido. Y estás como un tomate. (빨리 배우네. 그리고 너 지금 토마토 같아.)
+13. A: ¿Soy un tomate? (내가 토마토라고(soy)?)
+14. B: No. Estás como un tomate: ahora. Y yo… ya no estoy aburrida. (아니. 토마토 같은 거지(estás), 지금. 그리고 나… 이제 안 심심해.)
+
+## 9편 시제 1 · 결제는 했어?  (장면: 학습자의 택배가 며칠째 오지 않는다. 하비가 전화해 봤냐, 기다려 봤냐, 문자는 받았냐 차례로 묻는다. 등장인물: A=학습자, B=Javi)
+1. A: Javi, mi paquete no llega. (하비, 내 택배가 안 와.)
+2. B: ¿Has llamado a la tienda? (가게에 전화해 봤어?)
+3. A: He llamado. Ayer llamé cinco veces. Y hoy voy a llamar otra vez. (전화해 봤어. 어제 다섯 번 전화했어. 오늘 또 전화할 거야.)
+4. B: ¿Has esperado en casa? (집에서 기다려 봤어?)
+5. A: He esperado. Ayer esperé todo el día. Y hoy voy a esperar más. (기다려 봤어. 어제 하루 종일 기다렸어. 오늘 더 기다릴 거야.)
+6. B: ¿Has recibido algún mensaje? (문자는 받아 봤어?)
+7. A: No he recibido nada. Ayer no recibí nada. ¿Voy a recibir algo hoy? (아무것도 못 받았어. 어제도 아무것도 안 받았어. 오늘은 뭐라도 받게 될까?)
+8. B: Qué raro… Oye, ¿has pagado? (이상하네… 야, 결제는 했어?)
+9. A: ¿Pagar? …Voy a pagar ahora mismo. (결제? …지금 당장 할게.)
+
+## 10편 시제 2 · 책 때문이 아니야  (장면: 문 닫을 무렵의 헌책방. 마르타가 낡은 그림책 한 권을 들고 있고, 학습자가 왜 책방에서 일하는지 묻는다. 등장인물: A=학습자, B=Marta)
+1. A: Marta, ¿por qué trabajas en una librería? (마르타, 왜 책방에서 일해?)
+2. B: Porque de pequeña venía aquí todos los sábados con mi abuelo. (어릴 때 토요일마다 할아버지랑 여기 왔었거든.)
+3. A: ¿Todos los sábados? ¿Y qué hacías aquí? (토요일마다? 여기서 뭐 했는데?)
+4. B: Él leía el periódico y yo miraba los dibujos de los cuentos. (할아버지는 신문을 읽으시고 나는 동화책 그림을 봤어.)
+5. A: ¿Y ese libro? (그 책은?)
+6. B: Un sábado mi abuelo me compró este libro. Mi primer libro. (어느 토요일에 할아버지가 이 책을 사 주셨어. 내 첫 책.)
+7. A: Qué bonito. Yo antes no leía nada. (예쁜 얘기다. 난 예전엔 책을 전혀 안 읽었어.)
+8. B: ¿Nada? ¿Y qué pasó? (전혀? 그런데 무슨 일이 있었어?)
+9. A: Un día entré en esta librería y compré un libro. (어느 날 이 책방에 들어와서 책을 한 권 샀어.)
+10. B: Uno no. Compraste doce. Y venías todos los días. (한 권이 아니지. 열두 권 샀어. 그리고 매일 왔고.)
+11. A: Es que… me gustaban mucho los libros. (그게… 책이 정말 좋았거든.)
+12. B: ¿Los libros? Compraste el mismo tres veces. (책이? 너 같은 책을 세 번 샀어.)
+13. A: …Vale. No venía por los libros. Venía por ti. (…그래. 책 때문에 온 게 아니야. 너 때문에 왔어.)
+14. B: Lo sabía. Yo antes solo leía novelas de amor. Y un día… entraste tú. (알고 있었어. 난 예전엔 연애 소설만 읽었어. 그런데 어느 날… 네가 들어왔지.)

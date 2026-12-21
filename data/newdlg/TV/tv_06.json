@@ -1,0 +1,201 @@
+{
+ "id": "tv_06",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "성 · 문제는 남자예요?",
+ "emoji": "🚻",
+ "scene": "루시아가 일하는 동네 카페. 학습자가 주문하다가 el 과 la 를 틀리고, 루시아가 쉬운 규칙과 그 규칙을 깨는 낱말을 알려 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lucía"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "goal": "명사의 성과 관사: -o 는 el/un, -a 는 la/una — 그리고 함정 el problema·el día·la mano·la foto",
+ "why": "스페인어는 모든 명사에 성이 있어 첫 주문부터 un/una 가 걸린다.",
+ "by": "fable 2026-12-21 · 제미나이 검수(고칠 줄 없음)",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Lucía. Una café con leche, por favor.",
+   "rd": "올라, 루씨아. 우나 까페 꼰 레체, 뽀르 파보르.",
+   "ko": "안녕, 루시아. 카페라테 하나(una) 줘.",
+   "note": "학습자의 실수: café 는 남성이라 una 가 아니라 un 이다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Un café. Café es masculino: el café, un café.",
+   "rd": "운 까페. 까페 에스 마스꿀리노: 엘 까페, 운 까페.",
+   "ko": "Un café 야. café 는 남성이거든. el café, un café.",
+   "note": "masculino = 남성. 남성 명사에는 el(그)·un(하나)을 붙인다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Masculino? ¿Y cómo lo sé?",
+   "rd": "마스꿀리노? 이 꼬모 로 세?",
+   "ko": "남성? 그걸 어떻게 알아?",
+   "note": "¿Cómo lo sé? = 그걸 내가 어떻게 알아?(saber)",
+   "tags": [],
+   "new": [],
+   "emotion": "confused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Fácil. Si termina en o, el: el vaso, el plato. Si termina en a, la: la mesa, la taza.",
+   "rd": "파씰. 시 떼르미나 엔 오, 엘: 엘 바소, 엘 쁠라또. 시 떼르미나 엔 아, 라: 라 메사, 라 따싸.",
+   "ko": "쉬워. o 로 끝나면 el. el vaso(컵), el plato(접시). a 로 끝나면 la. la mesa(탁자), la taza(잔).",
+   "note": "기본 규칙: -o 로 끝나면 남성(el/un), -a 로 끝나면 여성(la/una). terminar en = ~로 끝나다.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¡Qué fácil! Pero tengo una problema.",
+   "rd": "께 파씰! 뻬로 뗀고 우나 쁘로블레마.",
+   "ko": "진짜 쉽네! 근데 나 문제가 하나(una) 있어.",
+   "note": "problema 가 -a 로 끝나니까 규칙대로 una 를 붙였다 — 함정이다.",
+   "tags": [],
+   "new": [],
+   "emotion": "happy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Un problema. El problema.",
+   "rd": "운 쁘로블레마. 엘 쁘로블레마.",
+   "ko": "Un problema 야. El problema.",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "¡Pero termina en a!",
+   "rd": "뻬로 떼르미나 엔 아!",
+   "ko": "a 로 끝나잖아!",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ya. Pero es el problema. Y el día. Y el idioma.",
+   "rd": "야. 뻬로 에스 엘 쁘로블레마. 이 엘 디아. 이 엘 이디오마.",
+   "ko": "알아. 그래도 el problema 야. el día(날)도. el idioma(언어)도.",
+   "note": "-a 로 끝나지만 남성인 낱말: el problema, el día, el idioma. -ma 로 끝나는 말에 많다.",
+   "tags": [],
+   "new": [],
+   "emotion": "calm"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Vale… El problema, el día. ¡Ay! Tengo café en el mano.",
+   "rd": "발레… 엘 쁘로블레마, 엘 디아. 아이! 뗀고 까페 엔 엘 마노.",
+   "ko": "알았어… el problema, el día. 앗! 손(el mano)에 커피 묻었어.",
+   "note": "mano 가 -o 로 끝나니까 el 을 붙였다 — 또 함정.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "La mano.",
+   "rd": "라 마노.",
+   "ko": "La mano 야.",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¡Pero termina en o!",
+   "rd": "뻬로 떼르미나 엔 오!",
+   "ko": "o 로 끝나잖아!",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "frustrated"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ya. Pero es la mano. Y la foto. Y la moto.",
+   "rd": "야. 뻬로 에스 라 마노. 이 라 포또. 이 라 모또.",
+   "ko": "알아. 그래도 la mano 야. la foto(사진)도. la moto(오토바이)도.",
+   "note": "-o 로 끝나지만 여성인 낱말: la mano, la foto(= fotografía), la moto(= motocicleta).",
+   "tags": [],
+   "new": [],
+   "emotion": "calm"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¡El español es un problema!",
+   "rd": "엘 에스빠뇰 에스 운 쁘로블레마!",
+   "ko": "스페인어는 진짜 문제(un problema)야!",
+   "note": "이번에는 un problema — 맞게 말했다.",
+   "tags": [],
+   "new": [],
+   "emotion": "frustrated"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "¡Muy bien! Un problema. Masculino.",
+   "rd": "무이 비엔! 운 쁘로블레마. 마스꿀리노.",
+   "ko": "잘했어! Un problema. 남성.",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "¿Y por qué es masculino?",
+   "rd": "이 뽀르 께 에스 마스꿀리노?",
+   "ko": "근데 그게 왜 남성이야?",
+   "note": "¿Por qué? = 왜? 대답은 porque(왜냐하면).",
+   "tags": [],
+   "new": [],
+   "emotion": "doubtful"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "tl": "Porque la solución es femenina. Como en la vida.",
+   "rd": "뽀르께 라 솔루씨온 에스 페메니나. 꼬모 엔 라 비다.",
+   "ko": "해결책(la solución)이 여성이니까. 인생이 원래 그래.",
+   "note": "-ción 으로 끝나는 말은 모두 여성: la solución, la canción. femenina = 여성의.",
+   "tags": [],
+   "new": [],
+   "emotion": "playful"
+  }
+ ]
+}

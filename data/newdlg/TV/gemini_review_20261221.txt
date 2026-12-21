@@ -1,0 +1,113 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+전반적으로 5편 모두 마드리드 표준 스페인어 감각이 매우 뛰어나고, A1 문법 포인트를 자연스러운 웃음과 설렘으로 잘 녹여냈습니다. 요청하신 항목별로 검수 결과를 정리했습니다.
+1. 어색하거나 다듬으면 좋은 줄
+9편 4번: ¿Has estado en casa esperando? (기존: ¿Has esperado en casa?)
+문법적으로 틀리진 않지만, 스페인어에서 택배를 기다리며 집에 있었는지 물을 때는 현재완료(has esperado)만 쓰기보다 has estado en casa esperando처럼 쓰는 것이 훨씬 자연스럽습니다.
+9편 7번: No he recibido nada. Ayer no recibí nada. ¿Me llegará algo hoy? (또는 기존 드릴 유지 시 ¿Voy a recibir algo hoy?)
+¿Voy a recibir algo hoy?는 학습용 패턴 연습으로는 괜찮지만, 실제 일상 대화에서는 ¿Me llegará hoy?(오늘 올까?)나 ¿Va a llegar hoy?가 훨씬 자연스럽습니다.
+2. 스페인 현실·문화·문법 설명 및 중복 이름 점검
+6편 (성·관사)
+1·5·9번(의도된 오류) 및 루시아의 교정: una café, una problema, el mano는 실제 스페인어 학습자들이 가장 많이 하는 대표적인 실수이며, 루시아가 짧고 명쾌하게 교정해 주는 흐름(Un café. Café es masculino..., Un problema., La mano.)도 매우 자연스럽습니다.
+4번 규칙 설명: Si termina en o, el… Si termina en a, la…는 원어민이 외국인에게 성 규칙을 쉽게 설명할 때 실제로 쓰는 자연스러운 표현입니다(마드리드에서는 termina 대신 acaba를 쓰기도 하지만 둘 다 완전히 자연스럽습니다).
+끝줄 농담(16번): "문제는 남성이고 해결책은 여성이니까"라는 말장난은 스페인 사람들도 가볍게 웃으며 넘길 수 있는 재치 있는 농담입니다.
+7편 (tú 와 usted)
+7번 할머니 말투: Tutéame, cariño, que no soy tan mayor.는 마드리드 할머니 특유의 다정하고 생동감 있는 말투(cariño, 이유를 덧붙이는 que)가 완벽하게 살아 있습니다.
+12·14번 고양이 농담: 집안 서열 1위인 고양이에게 Don Ramón이라는 격식 있는 이름을 붙이고 usted로 대하는 농담은 스페인에서도 매우 잘 통하는 유머입니다.
+8편 (ser·estar)
+Ser es siempre. Estar es ahora.: 학술적으로는 예외가 있지만, A1 입문자에게 직관적인 개념을 잡아주기 위한 단순화로는 원어민 눈에도 충분히 받아들일 만합니다.
+2번 ¿Que soy aburrida? / 12번 estás como un tomate: 둘 다 마드리드 일상에서 흔히 쓰는 매우 자연스러운 표현입니다.
+9편 (시제 1)
+스페인 hoy/ayer 시제 규칙: 오늘이나 최근의 끝난 일에 현재완료(he llamado, he esperado, he recibido, has pagado), 어제 일에 단순과거(llamé, esperé, recibí)를 쓴 것은 스페인 본토(마드리드) 표준 용법에 100% 맞습니다.
+(참고) 4번과 7번은 위 1번 항목의 자연스러운 대안과 패턴 학습 목적 사이에서 취사선택하시면 됩니다.
+10편 (시제 2)
+4번 los dibujos de los cuentos / 12번 Compraste el mismo tres veces: 두 문장 모두 아주 자연스럽습니다. 특히 12번에서 libro를 생략하고 el mismo만 쓴 것이 실제 회화 리듬에 잘 맞습니다.
+과거 두 시제(indefinido·imperfecto) 점검: 2번(venía), 3번(hacías), 4번(leía, miraba), 6번(compró), 7번(leía), 8번(pasó), 9번(entré, compré), 10번(Compraste, venías), 11번(me gustaban), 12번(Compraste), 13번(venía), 14번(sabía, leía, entraste)까지 모든 줄의 시제 선택이 완벽하게 맞습니다.
+실존 작품·상표·유명 인물 중복 여부
+5편 전체에 상표나 실존 작품과 겹치는 요소는 없습니다.
+다만 7편의 Don Ramón은 스페인에서는 평범한 고전풍 이름·호칭 조합이지만, 중남미(특히 멕시코) 출신 화자에게는 유명 코미디 시트콤(제목 지움)의 대표 캐릭터가 바로 떠오르는 이름입니다. 스페인(마드리드) 타깃이라면 그대로 쓰셔도 무방합니다.
+3. 초급(A1) 학습자에게 다소 어려울 수 있는 낱말과 쉬운 대안
+7편 7번 Tutéame (tutear 동사): A1에게는 낯설 수 있으나 문맥으로 추측 가능합니다. 아주 쉽게 바꾸고 싶다면 Háblame de tú, cariño.로 써도 자연스럽습니다.
+8편 4번 insulto: 영어의 insult와 비슷해 이해하기 어렵진 않지만, 더 쉽게 풀고 싶다면 y suena mal(듣기 나빠)로 바꿀 수 있습니다.
+10편 4번 cuentos / 14번 novelas de amor: cuentos는 A1에게 적당하며, novelas de amor는 쉬운 표현으로 libros de amor 정도로 낮출 수 있습니다.
+4. 반전(끝줄) 평가
+6편: ★★★★☆ — 성 규칙의 예외를 유머러스한 일상 농담으로 깔끔하게 마무리했습니다.
+7편: ★★★★★ — 할머니의 반전(tú 요구)에 이어 집안 대장 고양이에게만 usted를 쓴다는 2단 반전이 스페인에서도 확실히 웃깁니다.
+8편: ★★★★☆ — "토마토처럼 빨개졌네"와 "이제 안 심심해"가 이어지는 풋풋하고 재치 있는 결말입니다.
+9편: ★★★★☆ — 택배 안 오는 이유를 길게 고민하다가 결국 결제 안 했다는 반전이 공감되고 웃깁니다.
+10편: ★★★★★ — 마지막 줄에서 불완료과거(sabía, leía)와 단순과거(entraste)가 감정선과 정확히 맞물리며 설레는 여운을 줍니다.
+최종 수정본 (스페인어)
+6편
+A: Hola, Lucía. Una café con leche, por favor.
+B: Un café. Café es masculino: el café, un café.
+A: ¿Masculino? ¿Y cómo lo sé?
+B: Fácil. Si termina en o, el: el vaso, el plato. Si termina en a, la: la mesa, la taza.
+A: ¡Qué fácil! Pero tengo una problema.
+B: Un problema. El problema.
+A: ¡Pero termina en a!
+B: Ya. Pero es el problema. Y el día. Y el idioma.
+A: Vale… El problema, el día. ¡Ay! Tengo café en el mano.
+B: La mano.
+A: ¡Pero termina en o!
+B: Ya. Pero es la mano. Y la foto. Y la moto.
+A: ¡El español es un problema!
+B: ¡Muy bien! Un problema. Masculino.
+A: ¿Y por qué es masculino?
+B: Porque la solución es femenina. Como en la vida.
+7편
+B: Hoy comemos en casa de mi abuela. A ella, háblale de usted.
+A: ¿De usted? ¿Y a ti?
+B: A mí, de tú. Con los amigos, tú. Con la gente mayor, usted.
+A: Vale. Amigos: ¿cómo estás? Gente mayor: ¿cómo está usted?
+B: ¡Perfecto! Abuela, ya estamos aquí.
+A: Buenas tardes, señora. ¿Cómo está usted?
+C: ¿Señora? ¿Usted? ¡Ay, no! Tutéame, cariño, que no soy tan mayor.
+A: Perdón. Hola… ¿Cómo estás?
+C: ¡Muy bien! Pasa, pasa. ¿Tienes hambre?
+A: Sí, mucha. Diego, entonces… ¿a quién hablo de usted?
+B: Al médico, a tu jefe, a un señor muy mayor…
+C: ¡Don Ramón! ¿Quiere usted bajar de la mesa, por favor?
+A: ¿Don Ramón? ¿Quién es ese señor?
+B: El gato. En esta casa manda él: solo a él le hablamos de usted.
+8편
+A: Hola, Marta. Hoy no hay clientes… Eres aburrida, ¿no?
+B: ¿Perdona? ¿Que soy aburrida?
+A: Sí… ¿No? Hoy no hay nadie en la librería.
+B: Entonces estoy aburrida: hoy. «Eres aburrida» es siempre. Y es un insulto.
+A: ¡Ay, perdón! Estás aburrida. Solo hoy.
+B: Eso. Ser es siempre. Estar es ahora.
+A: Vale. Soy estudiante: siempre. Estoy en la librería: ahora.
+B: Muy bien. Otra frase.
+A: A ver… Marta, hoy estás muy guapa.
+B: ¿Hoy? ¿Solo hoy?
+A: ¡No, no! Eres guapa. Siempre. Y hoy estás muy guapa.
+B: Aprendes rápido. Y estás como un tomate.
+A: ¿Soy un tomate?
+B: No. Estás como un tomate: ahora. Y yo… ya no estoy aburrida.
+9편
+A: Javi, mi paquete no llega.
+B: ¿Has llamado a la tienda?
+A: He llamado. Ayer llamé cinco veces. Y hoy voy a llamar otra vez.
+B: ¿Has estado en casa esperando?
+A: He esperado. Ayer esperé todo el día. Y hoy voy a esperar más.
+B: ¿Has recibido algún mensaje?
+A: No he recibido nada. Ayer no recibí nada. ¿Me llegará algo hoy?
+B: Qué raro… Oye, ¿has pagado?
+A: ¿Pagar? …Voy a pagar ahora mismo.
+10편
+A: Marta, ¿por qué trabajas en una librería?
+B: Porque de pequeña venía aquí todos los sábados con mi abuelo.
+A: ¿Todos los sábados? ¿Y qué hacías aquí?
+B: Él leía el periódico y yo miraba los dibujos de los cuentos.
+A: ¿Y ese libro?
+B: Un sábado mi abuelo me compró este libro. Mi primer libro.
+A: Qué bonito. Yo antes no leía nada.
+B: ¿Nada? ¿Y qué pasó?
+A: Un día entré en esta librería y compré un libro.
+B: Uno no. Compraste doce. Y venías todos los días.
+A: Es que… me gustaban mucho los libros.
+B: ¿Los libros? Compraste el mismo tres veces.
+A: …Vale. No venía por los libros. Venía por ti.
+B: Lo sabía. Yo antes solo leía novelas de amor. Y un día… entraste tú.
+
+[es 세션 12-21] 위 지적에 따라 고양이 이름을 Don Anselmo 로 바꿈(멕시코·남미 출시). 그 밖에 고친 대사 없음.

@@ -1,0 +1,179 @@
+{
+ "id": "tv_10",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "시제 2 · 책 때문이 아니야",
+ "emoji": "📚",
+ "scene": "문 닫을 무렵의 헌책방. 마르타가 낡은 그림책 한 권을 들고 있고, 학습자가 왜 책방에서 일하는지 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "goal": "두 가지 과거: 불완료과거 -aba/-ía(그때 늘 그랬던 것 — venía, leía, miraba)와 단순과거 -é/-ó/-aste(한 번 일어난 일 — compró, entré, compraste)",
+ "why": "스페인어 과거는 둘로 나뉘어, 옛이야기를 한 줄만 해도 어느 쪽인지 골라야 한다.",
+ "by": "fable 2026-12-21 · 제미나이 검수(고칠 줄 없음)",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Marta, ¿por qué trabajas en una librería?",
+   "rd": "마르따, 뽀르 께 뜨라바하스 엔 우나 리브레리아?",
+   "ko": "마르타, 왜 책방에서 일해?",
+   "note": "trabajar en = ~에서 일하다.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Porque de pequeña venía aquí todos los sábados con mi abuelo.",
+   "rd": "뽀르께 데 뻬께냐 베니아 아끼 또도스 로스 사바도스 꼰 미 아부엘로.",
+   "ko": "어릴 때 토요일마다 할아버지랑 여기 왔었거든.",
+   "note": "venía = 오곤 했다(venir 의 불완료과거). todos los sábados 처럼 되풀이된 일에 쓴다. de pequeña = 어릴 때.",
+   "tags": [],
+   "new": [],
+   "emotion": "calm"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "¿Todos los sábados? ¿Y qué hacías aquí?",
+   "rd": "또도스 로스 사바도스? 이 께 아씨아스 아끼?",
+   "ko": "토요일마다? 여기서 뭐 했는데?",
+   "note": "hacías = (늘) 하곤 했니(hacer). -er·-ir 동사의 불완료과거는 -ía.",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Él leía el periódico y yo miraba los dibujos de los cuentos.",
+   "rd": "엘 레이아 엘 뻬리오디꼬 이 요 미라바 로스 디부호스 데 로스 꾸엔또스.",
+   "ko": "할아버지는 신문을 읽으시고 나는 동화책 그림을 봤어.",
+   "note": "leía(leer)·miraba(mirar) — -ar 동사는 -aba. 그때 늘 그랬던 장면을 그린다. cuento = 동화.",
+   "tags": [],
+   "new": [],
+   "emotion": "calm"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¿Y ese libro?",
+   "rd": "이 에세 리브로?",
+   "ko": "그 책은?",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Un sábado mi abuelo me compró este libro. Mi primer libro.",
+   "rd": "운 사바도 미 아부엘로 메 꼼쁘로 에스떼 리브로. 미 쁘리메르 리브로.",
+   "ko": "어느 토요일에 할아버지가 이 책을 사 주셨어. 내 첫 책.",
+   "note": "compró = 샀다(comprar 의 단순과거). un sábado — 한 번 일어난 일은 단순과거.",
+   "tags": [],
+   "new": [],
+   "emotion": "happy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qué bonito. Yo antes no leía nada.",
+   "rd": "께 보니또. 요 안떼스 노 레이아 나다.",
+   "ko": "예쁜 얘기다. 난 예전엔 책을 전혀 안 읽었어.",
+   "note": "antes + 불완료과거 = 예전에는 (늘) ~했다/안 했다.",
+   "tags": [],
+   "new": [],
+   "emotion": "sympathetic"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "¿Nada? ¿Y qué pasó?",
+   "rd": "나다? 이 께 빠소?",
+   "ko": "전혀? 그런데 무슨 일이 있었어?",
+   "note": "¿Qué pasó? = 무슨 일이 있었어?(pasar 의 단순과거)",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Un día entré en esta librería y compré un libro.",
+   "rd": "운 디아 엔뜨레 엔 에스따 리브레리아 이 꼼쁘레 운 리브로.",
+   "ko": "어느 날 이 책방에 들어와서 책을 한 권 샀어.",
+   "note": "entré·compré = 들어왔다·샀다(-ar → -é). un día + 단순과거.",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Uno no. Compraste doce. Y venías todos los días.",
+   "rd": "우노 노. 꼼쁘라스떼 도쎄. 이 베니아스 또도스 로스 디아스.",
+   "ko": "한 권이 아니지. 열두 권 샀어. 그리고 매일 왔고.",
+   "note": "compraste = 네가 샀다(한 일의 결과, 단순과거). venías = 네가 오곤 했다(되풀이, 불완료과거).",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Es que… me gustaban mucho los libros.",
+   "rd": "에스 께… 메 구스따반 무초 로스 리브로스.",
+   "ko": "그게… 책이 정말 좋았거든.",
+   "note": "me gustaban = (그때 계속) 좋아했다. es que… = 그게 말이지…(변명을 꺼낼 때)",
+   "tags": [],
+   "new": [],
+   "emotion": "embarrassed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "¿Los libros? Compraste el mismo tres veces.",
+   "rd": "로스 리브로스? 꼼쁘라스떼 엘 미스모 뜨레스 베쎄스.",
+   "ko": "책이? 너 같은 책을 세 번 샀어.",
+   "note": "el mismo = 같은 것. tres veces = 세 번 — 횟수가 정해진 일은 단순과거.",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "…Vale. No venía por los libros. Venía por ti.",
+   "rd": "…발레. 노 베니아 뽀르 로스 리브로스. 베니아 뽀르 띠.",
+   "ko": "…그래. 책 때문에 온 게 아니야. 너 때문에 왔어.",
+   "note": "venir por = ~ 때문에 오다. 매일 그랬으니 불완료과거 venía.",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Lo sabía. Yo antes solo leía novelas de amor. Y un día… entraste tú.",
+   "rd": "로 사비아. 요 안떼스 솔로 레이아 노벨라스 데 아모르. 이 운 디아… 엔뜨라스떼 뚜.",
+   "ko": "알고 있었어. 난 예전엔 연애 소설만 읽었어. 그런데 어느 날… 네가 들어왔지.",
+   "note": "한 줄에 둘 다: leía(늘 그랬던 것) + entraste(어느 날 한 번). lo sabía = 알고 있었어.",
+   "tags": [],
+   "new": [],
+   "emotion": "playful"
+  }
+ ]
+}

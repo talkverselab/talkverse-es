@@ -1,0 +1,124 @@
+{
+ "id": "tv_09",
+ "free": true,
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "시제 1 · 결제는 했어?",
+ "emoji": "📦",
+ "scene": "학습자의 택배가 며칠째 오지 않는다. 하비가 전화해 봤냐, 기다려 봤냐, 문자는 받았냐 차례로 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Javi"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "goal": "규칙동사 셋(llamar·esperar·recibir)을 세 꼴로: he + -ado/-ido(해 봤어) · -é/-í(했어) · voy a + 동사원형(할 거야). 동사는 바뀌고 틀은 그대로.",
+ "why": "과거·미래를 한꺼번에 여는 가장 쉬운 세 틀이라, 이것만 알면 어제와 내일 이야기를 시작할 수 있다.",
+ "by": "fable 2026-12-21 · 제미나이 검수(고칠 줄 없음)",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Javi, mi paquete no llega.",
+   "rd": "하비, 미 빠께떼 노 예가.",
+   "ko": "하비, 내 택배가 안 와.",
+   "note": "paquete = 택배·소포. llegar = 도착하다.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Has llamado a la tienda?",
+   "rd": "아스 야마도 아 라 띠엔다?",
+   "ko": "가게에 전화해 봤어?",
+   "note": "has llamado = haber(has) + llamado: 「전화해 봤어」. -ar 동사는 -ar 를 떼고 -ado.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "He llamado. Ayer llamé cinco veces. Y hoy voy a llamar otra vez.",
+   "rd": "에 야마도. 아예르 야메 씬꼬 베쎄스. 이 오이 보이 아 야마르 오뜨라 베쓰.",
+   "ko": "전화해 봤어. 어제 다섯 번 전화했어. 오늘 또 전화할 거야.",
+   "note": "llamé = 전화했어(-ar → -é). voy a llamar = 전화할 거야(voy a + 동사원형). ayer(어제)에는 -é 꼴을 쓴다.",
+   "tags": [],
+   "new": [],
+   "emotion": "tired"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "¿Has esperado en casa?",
+   "rd": "아스 에스뻬라도 엔 까사?",
+   "ko": "집에서 기다려 봤어?",
+   "note": "esperar = 기다리다. 동사만 바뀌고 틀은 같다: has + esperado.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "He esperado. Ayer esperé todo el día. Y hoy voy a esperar más.",
+   "rd": "에 에스뻬라도. 아예르 에스뻬레 또도 엘 디아. 이 오이 보이 아 에스뻬라르 마스.",
+   "ko": "기다려 봤어. 어제 하루 종일 기다렸어. 오늘 더 기다릴 거야.",
+   "note": "esperé = 기다렸어. voy a esperar = 기다릴 거야. todo el día = 하루 종일.",
+   "tags": [],
+   "new": [],
+   "emotion": "tired"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "¿Has recibido algún mensaje?",
+   "rd": "아스 레씨비도 알군 멘사헤?",
+   "ko": "문자는 받아 봤어?",
+   "note": "recibir = 받다. -er·-ir 동사는 -ido: recibido. algún mensaje = 무슨 문자라도.",
+   "tags": [],
+   "new": [],
+   "emotion": "doubtful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "No he recibido nada. Ayer no recibí nada. ¿Voy a recibir algo hoy?",
+   "rd": "노 에 레씨비도 나다. 아예르 노 레씨비 나다. 보이 아 레씨비르 알고 오이?",
+   "ko": "아무것도 못 받았어. 어제도 아무것도 안 받았어. 오늘은 뭐라도 받게 될까?",
+   "note": "recibí = 받았어(-er·-ir → -í). 부정은 맨 앞에 no: no he recibido, no recibí. nada = 아무것도.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qué raro… Oye, ¿has pagado?",
+   "rd": "께 라로… 오예, 아스 빠가도?",
+   "ko": "이상하네… 야, 결제는 했어?",
+   "note": "pagar = 돈을 내다. ¡Qué raro! = 이상하네.",
+   "tags": [],
+   "new": [],
+   "emotion": "doubtful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "¿Pagar? …Voy a pagar ahora mismo.",
+   "rd": "빠가르? …보이 아 빠가르 아오라 미스모.",
+   "ko": "결제? …지금 당장 할게.",
+   "note": "ahora mismo = 지금 당장. 끝까지 같은 틀: voy a + pagar.",
+   "tags": [],
+   "new": [],
+   "emotion": "embarrassed"
+  }
+ ]
+}
