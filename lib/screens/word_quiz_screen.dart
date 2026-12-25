@@ -20,6 +20,16 @@ import '../widgets/confirm_leave.dart';
 const int kWordQuizSize = 10;
 final String _kWrong = pk('word_quiz_wrong');
 
+/// 틀린 낱말 기록 — 소문자로 맞춰 읽고 쓴다. 단어표의 대소문자가 바뀌어도(españa → España, 12-25) 기록이 이어지게.
+Set<String> wrongWords(SharedPreferences p) => {for (final w in p.getStringList(_kWrong) ?? const <String>[]) w.toLowerCase()};
+
+Future<void> recordWrong(String es, bool ok) async {
+  final p = await SharedPreferences.getInstance();
+  final s = wrongWords(p);
+  ok ? s.remove(es.toLowerCase()) : s.add(es.toLowerCase());
+  await p.setStringList(_kWrong, s.toList());
+}
+
 class QuizWord {
   final String es, ko;
   final int rank;
@@ -84,9 +94,9 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _build() async {
     final p = await SharedPreferences.getInstance();
-    final wrong = (p.getStringList(_kWrong) ?? const []).toSet();
+    final wrong = wrongWords(p);
     final pool = _all!.where((w) => w.rank <= kQuizSteps[_step].maxRank).toList()..shuffle(_rnd);
-    pool.sort((a, b) => (wrong.contains(b.es) ? 1 : 0) - (wrong.contains(a.es) ? 1 : 0));
+    pool.sort((a, b) => (wrong.contains(b.es.toLowerCase()) ? 1 : 0) - (wrong.contains(a.es.toLowerCase()) ? 1 : 0));
     final picked = pool.take(kWordQuizSize).toList()..shuffle(_rnd);
     final qs = <_Q>[];
     for (var k = 0; k < picked.length; k++) {
@@ -109,13 +119,6 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         _missed.clear();
       });
     }
-  }
-
-  Future<void> _record(String es, bool ok) async {
-    final p = await SharedPreferences.getInstance();
-    final s = (p.getStringList(_kWrong) ?? const []).toSet();
-    ok ? s.remove(es) : s.add(es);
-    await p.setStringList(_kWrong, s.toList());
   }
 
   @override
@@ -222,7 +225,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
                   : () {
                       final ok = q.options[k] == q.answer;
                       TtsService.instance.speak(w.es);
-                      _record(w.es, ok);
+                      recordWrong(w.es, ok);
                       setState(() {
                         _picked = q.options[k];
                         ok ? _right++ : _missed.add(w);
