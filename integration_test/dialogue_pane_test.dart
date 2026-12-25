@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart' show ListView, NavigationRail;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:spanish_universe/core/l10n.dart';
+import 'package:spanish_universe/core/ui_lang.dart';
 import 'package:spanish_universe/data/db/app_database.dart';
 import 'package:spanish_universe/data/db/seed_loader.dart';
 import 'package:spanish_universe/main.dart';
@@ -37,7 +37,7 @@ void main() {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
     await KoReadingPrefs.load();
-    await AppLangPrefs.load();
+    await UiLang.init();
     await LearnerPrefs.load();
     await AchievementService.instance.load();
     await t.pumpWidget(const SpanishUniverseApp());
