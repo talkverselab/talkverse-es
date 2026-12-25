@@ -1,0 +1,17 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 1·2·5·11·12번 줄 자연스러움 검수
+5번 줄: Dos cafés solos. Y yo quiero el número de un taxi, pero de verdad. → 수정안: Dos cafés solos. Y yo quiero el teléfono de un taxi, pero de verdad. — 마드리드 회화에서 택시 호출용 번호는 el número de un taxi보다 el teléfono de un taxi가 훨씬 자연스럽고, pero de verdad는 앞의 농담을 받는 말로 무난하다.
+11번 줄: ¡Diez sellos! Oye, Lucía… ¿me das tu teléfono? Solo si quieres. → 수정안: ¡Diez sellos! Oye, Lucía… ¿me pasas tu teléfono? Si no te importa. — Solo si quieres는 직역투라 부담을 줄 수 있고, 친근한 단골 관계에서는 ¿me pasas...?와 Si no te importa가 자연스럽다.
+12번 줄: ¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero… y el final está en tu tarjeta. → 수정안: ¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero… y lo que falta está en tu tarjeta. — el final은 문장 끝부분 느낌이라 뒷자리를 가리킬 때 lo que falta나 los dos últimos 쪽이 자연스럽다.
+2. 앞뒤 연결 검수
+2→3→4: uno, uno, dos를 112(긴급번호)로 받아치는 흐름이 자연스럽고, 4번의 ¡Siguiente!도 계산대 템포와 잘 맞는다.
+5→6→7→8: el teléfono de un taxi로 고치면 5번의 택시 요구를 6번의 번호표(el ocho)로 비트는 농담이 7·8번의 주문 번호 반전으로 깔끔하게 이어진다.
+11→12→13→14: 11번의 부탁을 12번이 받아 적게 하고, 13번에서 밤 10시에 걸겠다고 선언한 뒤 14번에서 카페 영업시간(8시 마감)으로 꺾는 연결이 매끄럽다.
+3. 직원 부담·성희롱 소지 검수
+11번 줄: ¿me das tu teléfono?는 계산대 단골이 직원에게 개인 연락처를 요구하는 모양새라 Solo si quieres를 붙여도 부담이 남는다. 11번을 ¿me pasas tu teléfono? Si no te importa.로 바꾸고, 14번에서 카페 번호임이 드러나기 전까지 tu teléfono가 개인 번호처럼 들리는 점만 감안하면 된다.
+4. 전화번호 자릿수 검수
+12번 줄: 구술된 숫자가 일곱 개(nueve, uno, cero, cero, cero, cero, cero)라 스페인 고정전화 기준 자릿수가 모자라므로 완전한 전화번호가 되지 않는다.
+5. 끝줄 반전 평가
+별점: ★★★★☆ (4/5)
+평가: 112·주문번호·영업시간으로 이어지는 삼단 코미디의 뼈대는 살아 있으나, 12번의 cero 반복이 길어 A1 학습자 기준 숫자 0~10의 고른 노출과 청취 리듬이 살짝 처진다.

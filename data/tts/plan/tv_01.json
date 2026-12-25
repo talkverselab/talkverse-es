@@ -10,7 +10,7 @@
    "segs": [
     [
      "cheerful",
-     "Un café con leche… y tu número, por favor."
+     "Un café con leche… y el número de un taxi, por favor."
     ]
    ]
   },
@@ -18,7 +18,7 @@
    "segs": [
     [
      "teasing",
-     "¿Mi número? Apunta: uno, uno, dos."
+     "¿Un taxi? Apunta: uno, uno, dos."
     ]
    ]
   },
@@ -42,7 +42,7 @@
    "segs": [
     [
      "neutral",
-     "Dos cafés solos. Y yo quiero un número de teléfono de verdad."
+     "Dos cafés solos. Y yo quiero el teléfono de un taxi, pero de verdad."
     ]
    ]
   },
@@ -90,7 +90,7 @@
    "segs": [
     [
      "shy",
-     "¡Diez sellos! Entonces… ¿me das tu teléfono?"
+     "¡Diez sellos! Oye, Lucía… ¿me das tu teléfono? Solo si quieres."
     ]
    ]
   },
@@ -98,7 +98,7 @@
    "segs": [
     [
      "cheerful",
-     "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero, uno, dos."
+     "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero… y lo que falta está en tu tarjeta."
     ]
    ]
   },

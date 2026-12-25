@@ -49,7 +49,7 @@
 "dialogues/R1/life/l1_shop_06.json": "01454cf97198",
 "dialogues/R1/life/r1_s01_life.json": "d02bf1582716",
 "dialogues/R1/life/r1_s07_life.json": "5639e0f62ed7",
-"dialogues/R1/life/tv_01.json": "db1f0be34852",
+"dialogues/R1/life/tv_01.json": "d54fb23ce986",
 "dialogues/R1/life/tv_04.json": "184229e3dd55",
 "dialogues/R1/life/tv_05.json": "24e590fcc5a1",
 "dialogues/R1/life/tv_06.json": "66cd0cac55f7",
@@ -229,5 +229,5 @@
 "sentences/es_l0_bundles.json": "0db1ddc8f321",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 29
+"rev": 30
 }

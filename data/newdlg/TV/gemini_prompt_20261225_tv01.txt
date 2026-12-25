@@ -1,0 +1,28 @@
+당신은 스페인(마드리드) 표준 스페인어 원어민 편집자입니다. 아래는 한국인 초급(A1) 학습 앱의 짧은 회화 1편입니다. 숫자 0~10을 웃기는 장면으로 외우게 하는 것이 목적이고, 마지막 줄에 반전이 있습니다. 「A」는 학습자 본인(카페 단골)입니다. 괄호 안은 한국어 뜻입니다.
+
+이번에 1·2·5·11·12번 줄만 새로 썼습니다. 손님들이 여자 직원에게 개인 번호를 조르지 않게 하고, 실제로 걸릴 수 있는 완전한 전화번호를 말하지 않게 하려는 것입니다. 나머지 줄은 이미 녹음돼 있어 꼭 틀린 것이 아니면 바꾸지 않습니다.
+
+검수해 주세요:
+1. 1·2·5·11·12번 줄이 실제 스페인 사람이 그 상황에서 쓰는 자연스러운 말인지. 특히 「el número de un taxi」, 「pero de verdad」, 「Solo si quieres」, 「y el final está en tu tarjeta」. 어색하면 고친 문장과 이유를 한국어로 한 줄.
+2. 앞뒤 줄(2→3→4, 5→6→7→8, 11→12→13→14)이 자연스럽게 이어지는지.
+3. 직원에게 부담을 주거나 성희롱으로 읽힐 부분이 아직 남아 있는지.
+4. 12번 줄에서 완전한 전화번호가 되지 않는지(스페인은 아홉 자리, 여기서는 일곱 자리만 말함).
+5. 끝줄 반전이 여전히 통하는지 별점(★ 5개 만점)과 짧은 평가.
+완전한 전화번호를 예로 들지 마세요. 고칠 것이 없는 줄은 적지 마세요.
+
+장면: 마드리드 동네 카페 계산대, 손님들이 차례로 직원 루시아에게 번호를 묻는다 — 택시 번호, 그리고 단골의 조심스러운 부탁.
+등장인물: A=학습자, B=Lucía(카페 직원), C=Javi(손님), D=Pablo(손님)
+1. C: Un café con leche… y el número de un taxi, por favor. (카페라테 하나… 그리고 택시 번호 좀 알려 줘.)
+2. B: ¿Un taxi? Apunta: uno, uno, dos. (택시? 받아 적어. 일, 일, 이.)
+3. C: Uno, uno, dos… ¡Eso es emergencias! (일, 일, 이… 그거 긴급 전화잖아!)
+4. B: Exacto. Y vienen muy rápido. ¡Siguiente! (맞아. 엄청 빨리 와. 다음 손님!)
+5. D: Dos cafés solos. Y yo quiero el número de un taxi, pero de verdad. (에스프레소 두 잔요. 그리고 저는 택시 번호를 주세요, 진짜로요.)
+6. B: Muy bien. Tome: su número es el ocho. (좋아요. 받으세요, 손님 번호는 8번이에요.)
+7. D: ¿El ocho? ¿Solo uno? ¡Faltan ocho números más! (8번요? 하나뿐이에요? 숫자가 여덟 개나 모자라잖아요!)
+8. B: Es el número de su pedido. Siéntese allí, en la mesa tres. (주문 번호예요. 저기 3번 테이블에 앉으세요.)
+9. A: Hola, Lucía. Mira: ¡mi tarjeta está llena! (안녕, 루시아. 봐, 쿠폰 다 찼어!)
+10. B: A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve y… ¡diez! (어디 보자… 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 그리고… 열!)
+11. A: ¡Diez sellos! Oye, Lucía… ¿me das tu teléfono? Solo si quieres. (도장 열 개! 저기, 루시아… 전화번호 줄래? 괜찮으면.)
+12. B: ¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero… y el final está en tu tarjeta. (좋아! 받아 적어. 구, 일, 공, 공, 공, 공, 공… 끝자리는 네 쿠폰에 있어.)
+13. A: ¡Guardado! Te llamo esta noche, a las diez. (저장했어! 오늘 밤 10시에 전화할게.)
+14. B: Perfecto. Es el teléfono de la cafetería. Cerramos a las ocho. (완벽해. 그거 카페 전화번호야. 우리 8시에 문 닫아.)
