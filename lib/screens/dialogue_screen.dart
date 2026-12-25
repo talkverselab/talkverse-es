@@ -246,7 +246,7 @@ class DialogueListScreen extends StatelessWidget {
                 onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
                 title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                subtitle: Text('${d.isChat ? '💬 ' : ''}${d.sceneShown}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
+                subtitle: Text('${d.isChat ? '💬 ' : ''}${tr(d.sceneShown)}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: Entitlement.dialogueLocked(d)
                     ? const Icon(Icons.lock_outline, size: 18, color: AppColors.muted)
                     : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),

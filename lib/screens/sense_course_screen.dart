@@ -413,7 +413,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);

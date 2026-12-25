@@ -252,7 +252,7 @@ class _ThemeDetailScreenState extends State<_ThemeDetailScreen> {
         title: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text('${t.emoji} ${t.title}',
+            Text('${t.emoji} ${tr(t.title)}',
                 style: const TextStyle(
                     color: AppColors.tinta,
                     fontSize: 16,

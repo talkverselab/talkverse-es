@@ -137,7 +137,7 @@ class _AlphabetSoundSheetState extends State<_AlphabetSoundSheet> {
             _section(tr('🔊 예시 낱말'), color, [for (final e in u.examples) _exampleRow(e, color)]),
             const SizedBox(height: 14),
             _section(tr('🇰🇷 한국어와 비교'), color, [
-              Text(trf('비슷한 소리: {0}', [u.korSim]), style: _body.copyWith(fontWeight: FontWeight.w700)),
+              Text(trf('비슷한 소리: {0}', [tr(u.korSim)]), style: _body.copyWith(fontWeight: FontWeight.w700)),
               const SizedBox(height: 6),
               Text(u.compare, style: _body),
             ]),

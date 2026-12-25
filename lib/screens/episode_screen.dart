@@ -162,7 +162,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text('${widget.meta.level} · ${widget.meta.title}'),
+        title: Text('${widget.meta.level} · ${tr(widget.meta.title)}'),
         actions: [
           IconButton(
             tooltip: tr('한국어 번역 토글'),
@@ -312,7 +312,7 @@ class _EpisodeBubble extends StatelessWidget {
                           borderRadius: BorderRadius.circular(4),
                         ),
                         child: Text(
-                          '✎ ${turn.note}',
+                          '✎ ${tr(turn.note!)}',
                           style: const TextStyle(fontSize: 11, color: AppColors.tinta),
                         ),
                       ),
