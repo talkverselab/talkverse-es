@@ -45,10 +45,7 @@
     "expr:menos mal",
     "form:quedar"
    ],
-   "new": [
-    "quedar",
-    "aparecer"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
@@ -98,10 +95,7 @@
    "tags": [
     "form:si"
    ],
-   "new": [
-    "mentir",
-    "enterarse"
-   ],
+   "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
@@ -141,9 +135,7 @@
    "tags": [
     "expr:tío"
    ],
-   "new": [
-    "medianoche"
-   ],
+   "new": [],
    "emotion": "teasing",
    "lemmas": [
     [
@@ -183,10 +175,7 @@
    "tags": [
     "form:condicional"
    ],
-   "new": [
-    "lugar",
-    "cruel"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
@@ -217,9 +206,7 @@
     "expr:ya verás",
     "form:subjuntivo"
    ],
-   "new": [
-    "excusa"
-   ],
+   "new": [],
    "emotion": "cheerful",
    "lemmas": [
     [
@@ -254,9 +241,7 @@
    "tags": [
     "expr:por cierto"
    ],
-   "new": [
-    "enfrente"
-   ],
+   "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
@@ -317,9 +302,7 @@
    "tags": [
     "expr:vaya"
    ],
-   "new": [
-    "pillar"
-   ],
+   "new": [],
    "emotion": "cheerful",
    "tl_f": "¡Hola, tías! Llego puntual por fin. ¡Venga!",
    "rd_f": "올라, 띠아스! 예고 뿐뚜알 뽀르 핀. 벤가!",
@@ -586,9 +569,7 @@
    "tags": [
     "expr:madre mía"
    ],
-   "new": [
-    "sobrar"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
@@ -623,9 +604,7 @@
    "tags": [
     "form:imperativo"
    ],
-   "new": [
-    "tontería"
-   ],
+   "new": [],
    "emotion": "amused",
    "lemmas": [
     [
@@ -670,9 +649,7 @@
    "tags": [
     "expr:claro"
    ],
-   "new": [
-    "frío"
-   ],
+   "new": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [

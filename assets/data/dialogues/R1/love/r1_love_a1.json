@@ -79,9 +79,7 @@
    "tags": [
     "expr:mira"
    ],
-   "new": [
-    "bonito"
-   ],
+   "new": [],
    "emotion": "cheerful",
    "tl_f": "Vale, tía. Este es fácil.",
    "rd_f": "발레, 띠아. 에스떼 에스 파씰.",
@@ -168,9 +166,7 @@
    "tags": [
     "expr:hombre"
    ],
-   "new": [
-    "preguntar"
-   ],
+   "new": [],
    "emotion": "gentle",
    "lemmas": [
     [
@@ -195,9 +191,7 @@
    "tags": [
     "form:querer"
    ],
-   "new": [
-    "querer"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
@@ -227,10 +221,7 @@
    "tags": [
     "expr:por favor"
    ],
-   "new": [
-    "otro",
-    "vez"
-   ],
+   "new": [],
    "emotion": "amused",
    "lemmas": [
     [
@@ -293,9 +284,7 @@
    "tags": [
     "expr:es que"
    ],
-   "new": [
-    "decir"
-   ],
+   "new": [],
    "emotion": "cheerful",
    "lemmas": [
     [

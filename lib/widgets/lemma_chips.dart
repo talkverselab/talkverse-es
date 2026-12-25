@@ -44,6 +44,9 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 보일 짧은 뜻 — 옮긴 뜻의 첫 갈래만. 괄호 안의 쉼표에서는 자르지 않는다(12-26).
+String shortGloss(String gloss) => gloss.split(RegExp(r'[,;·/](?![^(（]*[)）])')).first.trim();
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -67,7 +70,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            Text(shortGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
           ],
         ]),
       ),

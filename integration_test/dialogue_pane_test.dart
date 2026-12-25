@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 // 아이패드 두 화면·회화 리더 확인 스크린샷 흐름 — 일본어앱 dialogue_pane_test.dart 를 옮긴 것(2026-11-02).
 // 실행: python3 tools/pane_shots.py <아이패드 UDID> <스크래치 폴더> integration_test/dialogue_pane_test.dart
 import 'package:flutter/material.dart' show ListView, NavigationRail;
@@ -40,7 +41,7 @@ void main() {
     await UiLang.init();
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    await t.pumpWidget(const SpanishUniverseApp());
+    await t.pumpWidget(SpanishUniverseApp(startup: ValueNotifier<bool?>(true)));
     await wait(t, 1500);
     await shot(t, '10_home_learn');
 

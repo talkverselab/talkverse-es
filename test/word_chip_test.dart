@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:spanish_universe/data/db/app_database.dart';
 import 'package:spanish_universe/services/dialogue_service.dart';
 import 'package:spanish_universe/services/word_service.dart';
+import 'package:spanish_universe/widgets/lemma_chips.dart';
 
 /// 회화 낱말 칩 — 문장에 있는 낱말만, 기본형은 손으로 고친 것이 남아 있고, 뜻은 정확히 같은 낱말에서만(12-26).
 void main() {
@@ -64,5 +65,32 @@ void main() {
     expect(f['españa']?.word, 'España');
     expect([f['tu']!.word, f['tú']!.word, f['si']!.word, f['sí']!.word], ['tu', 'tú', 'si', 'sí']);
     expect(f['vestir'], isNull);
+  });
+
+  test('짧은 뜻은 괄호 안에서 잘리지 않는다', () {
+    expect(shortGloss('그 ~(가리키는 말, 남성)'), '그 ~(가리키는 말, 남성)');
+    expect(shortGloss('삼촌, 아저씨/야, 친구(입말)'), '삼촌');
+    expect(shortGloss('키우다(아이·동물), 기르다'), '키우다(아이·동물)');
+  });
+
+  // 「새 단어」는 회화 그림을 고를 때 쓴다 — 고쳐 쓴 문장에 없는 옛 낱말이 남으면 엉뚱한 그림이 붙는다.
+  // 활용형까지 가리지는 못하므로, 앞 세 글자조차 문장·메모에 없는 낱말만 잡는다.
+  test('새 단어는 그 줄의 문장이나 메모에 나온다', () {
+    String plain(String s) {
+      const a = 'áéíóúüñ', b = 'aeiouun';
+      return s.toLowerCase().split('').map((c) => a.contains(c) ? b[a.indexOf(c)] : c).join();
+    }
+    const irregular = {'ser', 'ir', 'decir', 'haber', 'poder', 'querer', 'tener', 'hacer', 'dormirse', 'romperse'};
+    final bad = <String>[];
+    for (final e in eps) {
+      for (final t in (e['turns'] as List).cast<Map<String, dynamic>>()) {
+        final text = plain('${t['tl']} ${t['tl_f'] ?? ''} ${t['note'] ?? ''} ${t['lemmas'] ?? ''}');
+        for (final w in ((t['new'] as List?) ?? const []).cast<String>()) {
+          final p = plain(w.split(' ').first);
+          if (!irregular.contains(w) && !text.contains(p.length > 3 ? p.substring(0, 3) : p)) bad.add('${e['id']} ${t['num']} $w');
+        }
+      }
+    }
+    expect(bad, isEmpty);
   });
 }

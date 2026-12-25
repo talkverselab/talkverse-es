@@ -74,9 +74,7 @@
    "tags": [
     "form:condicional_perfecto"
    ],
-   "new": [
-    "informe"
-   ],
+   "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
@@ -136,9 +134,7 @@
    "tags": [
     "form:subjuntivo_imperfecto"
    ],
-   "new": [
-    "echar una mano"
-   ],
+   "new": [],
    "emotion": "flustered",
    "lemmas": [
     [
@@ -178,9 +174,7 @@
    "tags": [
     "expr:ya"
    ],
-   "new": [
-    "responder"
-   ],
+   "new": [],
    "emotion": "neutral",
    "lemmas": [
     [
@@ -235,10 +229,7 @@
    "tags": [
     "form:relativo"
    ],
-   "new": [
-    "impresora",
-    "comparar"
-   ],
+   "new": [],
    "emotion": "gentle",
    "lemmas": [
     [
@@ -273,9 +264,7 @@
    "tags": [
     "form:usted"
    ],
-   "new": [
-    "disculparse"
-   ],
+   "new": [],
    "emotion": "flustered",
    "lemmas": [
     [
@@ -345,9 +334,7 @@
    "tags": [
     "form:perifrasis"
    ],
-   "new": [
-    "recoger"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
@@ -378,9 +365,7 @@
     "expr:al contrario",
     "form:subjuntivo"
    ],
-   "new": [
-    "comité"
-   ],
+   "new": [],
    "emotion": "annoyed",
    "lemmas": [
     [
@@ -470,9 +455,7 @@
    "ko": "상사까지 물어봤어요.",
    "note": "hasta = …까지도 · ha preguntado por ello = 그 일을 물었어요",
    "tags": [],
-   "new": [
-    "reducir"
-   ],
+   "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
