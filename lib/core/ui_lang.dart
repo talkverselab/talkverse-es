@@ -136,6 +136,9 @@ class UiLang {
         (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) c[k] = v;
         });
+        // 틀은 먼저 맞는 것을 쓴다 — 나중 묶음(고른 언어 · 화면 문구)이 이기게 앞에 끼운다.
+        // 뒤에 붙이면 영어 뜻풀이의 틀이 먼저 맞아, 이름이 든 회화 문장이 모든 언어에서 영어로 나온다(12-26).
+        final ts = <(RegExp, String)>[];
         for (final e in (j['t'] as List? ?? const [])) {
           final ko = e[0] as String, tr = e[1] as String;
           if (tr.isEmpty) continue;
@@ -147,8 +150,9 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          ts.add((re, out));
         }
+        t.insertAll(0, ts);
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
     if (code != lang) return; // 읽는 사이에 언어를 바꿨으면 새 언어 것을 쓴다

@@ -56,6 +56,13 @@ def main():
                 v = us.get(ko) or s.get(ko)
                 if not v: sys.exit(f'{d.name}: 「{ko}」 번역이 없어 영어로 나온다')
                 c[ko] = v
+        if d.name == 'en':
+            # 영어 이름 틀은 영어 화면 문구 묶음(assets/data/i18n/en.json → 서버 i18n/en.json, 영어를 고른 사람만 읽음)에 싣는다.
+            # 빌드 90 까지는 모든 언어가 영어 뜻풀이의 틀을 먼저 써서, 여기 두면 이름이 든 회화 문장이 영어로 나온다(12-26).
+            up = ROOT / 'assets/data/i18n/en.json'
+            u = json.loads(up.read_text(encoding='utf-8')); u['t'] = t
+            up.write_text(json.dumps(u, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+            print(f'en: 이름 틀 {len(t)}개는 화면 문구 묶음에 — script_publish.py 를 먼저 올린 뒤 --upload'); t = []
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

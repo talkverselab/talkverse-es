@@ -206,7 +206,7 @@
 "grammar/sense_course.json": "7196cfeed8dd",
 "grammar/verbs_core.json": "eb5abf122011",
 "i18n/de.json": "c2fcefd4c363",
-"i18n/en.json": "8daae88a39b1",
+"i18n/en.json": "c57c9673d214",
 "i18n/fil.json": "f9482d456d73",
 "i18n/fr.json": "50136440e6ba",
 "i18n/hi.json": "11604ad0b82c",
@@ -229,5 +229,5 @@
 "sentences/es_l0_bundles.json": "0db1ddc8f321",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 32
+"rev": 33
 }

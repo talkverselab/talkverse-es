@@ -21,7 +21,9 @@ def main():
             if sorted(PH.findall(k)) != sorted(PH.findall(v)): bad += 1; continue
             if HAN.search(v) and k not in KEEP: han += 1; continue
             s[k] = v
-        (out / f'{code}.json').write_text(json.dumps({'s': s}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        old = out / f'{code}.json'  # 이름 틀(t)은 pack_content.py 가 넣은 것이라 그대로 둔다
+        t = json.loads(old.read_text(encoding='utf-8')).get('t') if old.exists() else None
+        old.write_text(json.dumps({'s': s, **({'t': t} if t else {})}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{code}: 문장 {len(s)}/{len(S)} · 자리표 달라 뺌 {bad} · 한글 남아 뺌 {han}')
 
 
