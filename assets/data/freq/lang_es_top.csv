@@ -1,5 +1,5 @@
 rank,word,pos,gender,ko,freq,cum_pct,region,cefr
-1,el,det,,그(남성),,,R1,A1
+1,el,det,,정관사(남성),,,R1,A1
 2,que,conj,,~라는 것/무엇,,,R1,A1
 3,no,adv,,아니/~않다,,,R1,A1
 4,él,pron,,그,,,R1,A1
@@ -20,7 +20,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 19,con,prep,,~와 함께,,,R1,A1
 20,hacer,verb,,하다/만들다,,,R1,A1
 21,este,det,,이(남성),,,R1,A1
-22,ese,det,,그(남성),,,R1,A1
+22,ese,det,,"그 ~(가리키는 말, 남성)",,,R1,A1
 23,poder,verb,,할 수 있다/힘,,,R1,A1
 24,sí,intj,,네/예,,,R1,A1
 25,pero,conj,,하지만,,,R1,A1
@@ -125,7 +125,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 124,valer,verb,,가치가 있다,,,R3,
 125,conocer,verb,,알다/만나다,,,R3,
 126,nadie,pron,,아무도,,,R3,
-127,ah,intj,,아!,,,R3,
+127,ah,intj,,아(깨달음·놀람),,,R3,
 128,seguir,verb,,따르다/계속하다,,,R3,
 129,primero,adv,,첫째로,,,R3,
 130,antes,adv,,전에,,,R3,A1
@@ -399,7 +399,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 400,significar,verb,,의미하다,,,R4,
 401,médico,noun,,의사,,,R4,
 402,raro,adj,,"드문, 이상한",,,R4,
-404,encima,adv,,위에,,,R4,
+404,encima,adv,,바로 위에,,,R4,
 405,negocio,noun,,사업,,,R4,
 406,cabrón,noun,,나쁜 놈,,,R4,
 407,película,noun,,영화,,,R4,
@@ -620,7 +620,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 625,capaz,adj,,할 수 있는,,,R5,
 626,acompañar,verb,,동행하다,,,R5,
 627,huevo,noun,,달걀,,,R5,
-628,atención,noun,,주의,,,R5,
+628,atención,noun,,"주의, 관심",,,R5,
 629,estúpido,adj,,멍청한,,,R5,
 630,disparo,noun,,발사,,,R5,
 631,banco,noun,,은행/벤치,,,R5,
@@ -683,7 +683,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 692,traje,noun,,정장,,,R5,
 693,público,noun,,대중/공공의,,,R5,
 694,preparar,verb,,준비하다,,,R5,
-695,convertir,verb,,바꾸다,,,R5,
+695,convertir,verb,,다른 것으로 바꾸다,,,R5,
 696,estrella,noun,,별,,,R5,
 697,ocho,num,,여덟,,,R5,
 699,cumpleaños,noun,,생일,,,R5,
@@ -901,7 +901,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 923,unido,adj,,연합된,,,R5,
 924,demostrar,verb,,증명하다,,,R5,
 925,valor,noun,,가치/용기,,,R5,
-926,probablemente,adv,,아마도,,,R5,
+926,probablemente,adv,,"아마, 십중팔구",,,R5,
 927,sistema,noun,,시스템,,,R5,
 928,luca,noun,,천 페소(남미 입말),,,R5,
 929,escrito,adj,,쓴/글,,,R5,
@@ -928,7 +928,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 953,condición,noun,,조건,,,R5,
 954,orgulloso,adj,,자랑스러운,,,R5,
 955,vacío,adj,,빈,,,R5,
-956,tonta,adj,,멍청한,,,R5,
+956,tonta,adj,,멍청한(여성),,,R5,
 957,encargar,verb,,주문하다,,,R5,
 958,repente,noun,,갑작스러움,,,R5,
 959,amenazar,verb,,위협하다,,,R5,
@@ -958,7 +958,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 986,sos,verb,,"~이다(너는, 중남미)",,,R5,
 987,pago,noun,,지불,,,R5,
 988,colega,noun,,동료,,,R5,
-989,so,prep,,아래에,,,R5,
+989,so,prep,,~의 아래에(옛말),,,R5,
 990,montar,verb,,타다,,,R5,
 991,roto,adj,,부서진,,,R5,
 992,playa,noun,,해변,,,R5,
@@ -1077,7 +1077,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1117,mina,noun,,광산,,,R5,
 1118,reloj,noun,,시계,,,R5,
 1119,caliente,adj,,뜨거운,,,R5,
-1120,debajo,adv,,아래에,,,R5,
+1120,debajo,adv,,바로 아래에,,,R5,
 1121,restaurante,noun,,식당,,,R5,
 1122,solamente,adv,,오직,,,R5,
 1124,regalar,verb,,선물하다,,,R5,
@@ -1183,7 +1183,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1235,vuelo,noun,,비행,,,R5,
 1236,Europa,propn,,유럽,,,R5,
 1237,moto,noun,,오토바이,,,R5,
-1238,seguramente,adv,,아마도,,,R5,
+1238,seguramente,adv,,"틀림없이, 아마",,,R5,
 1239,escena,noun,,장면,,,R5,
 1240,banda,noun,,밴드,,,R5,
 1241,nivel,noun,,수준,,,R5,
@@ -1252,7 +1252,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1311,letra,noun,,"글자, 가사",,,R5,
 1312,serie,noun,,시리즈,,,R5,
 1313,mono,noun,,원숭이,,,R5,
-1314,permanecer,verb,,머무르다,,,R5,
+1314,permanecer,verb,,계속 머무르다,,,R5,
 1315,caro,adj,,비싼,,,R5,
 1316,sirena,noun,,사이렌,,,R5,
 1317,despacio,adv,,천천히,,,R5,
@@ -1280,7 +1280,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1344,teniente,noun,,중위,,,R5,
 1345,revista,noun,,잡지,,,R5,
 1346,oferta,noun,,"제안, 할인",,,R5,
-1348,lucha,noun,,싸움,,,R5,
+1348,lucha,noun,,"투쟁, 싸움",,,R5,
 1349,ordenar,verb,,정리하다,,,R5,
 1350,visitar,verb,,방문하다,,,R5,
 1351,naturaleza,noun,,자연,,,R5,
@@ -1518,7 +1518,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1608,Israel,propn,,이스라엘,,,R5,
 1609,máximo,adj,,최대의,,,R5,
 1611,emoción,noun,,감정,,,R5,
-1612,atrapar,verb,,잡다,,,R5,
+1612,atrapar,verb,,붙잡다,,,R5,
 1613,toro,noun,,황소,,,R5,
 1614,cadena,noun,,사슬,,,R5,
 1615,sofá,noun,,소파,,,R5,
@@ -1533,7 +1533,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1626,caber,verb,,들어갈 자리가 있다,,,R5,
 1627,presencia,noun,,존재,,,R5,
 1628,nervio,noun,,신경,,,R5,
-1629,patrón,noun,,주인,,,R5,
+1629,patrón,noun,,"주인, 고용주",,,R5,
 1630,fortuna,noun,,재산,,,R5,
 1631,cortado,adj,,잘린,,,R5,
 1632,jefa,noun,,여자 상사,,,R5,
@@ -1657,7 +1657,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1765,sonreír,verb,,미소 짓다,,,R5,
 1766,monte,noun,,산,,,R5,
 1767,vencer,verb,,이기다,,,R5,
-1768,compañera,noun,,동료,,,R5,
+1768,compañera,noun,,동료(여자),,,R5,
 1769,labio,noun,,입술,,,R5,
 1770,ave,noun,,새,,,R5,
 1771,convertido,verb,,바뀐,,,R5,
@@ -1700,7 +1700,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1811,fino,adj,,섬세한,,,R5,
 1812,guitarra,noun,,기타,,,R5,
 1813,acusado,noun,,피고인,,,R5,
-1814,archivar,verb,,보관하다,,,R5,
+1814,archivar,verb,,서류로 보관하다,,,R5,
 1815,u,conj,,또는(o의 변형),,,R5,
 1817,despierto,adj,,깨어 있는,,,R5,
 1819,rehén,noun,,인질,,,R5,
@@ -1815,7 +1815,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1942,sombrero,noun,,모자,,,R5,
 1943,Inglaterra,propn,,잉글랜드,,,R5,
 1944,agencia,noun,,대행사,,,R5,
-1945,comprobar,verb,,확인하다,,,R5,
+1945,comprobar,verb,,맞는지 확인하다,,,R5,
 1946,obligado,adj,,강제된,,,R5,
 1947,violento,adj,,폭력적인,,,R5,
 1948,favorito,adj,,좋아하는,,,R5,
@@ -1857,7 +1857,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1990,magia,noun,,마법,,,R5,
 1991,típico,adj,,전형적인,,,R5,
 1992,igualmente,adv,,마찬가지로,,,R5,
-1993,saga,noun,,시리즈,,,R5,
+1993,saga,noun,,"연작, 시리즈",,,R5,
 1994,tarta,noun,,케이크,,,R5,
 1995,liberar,verb,,해방하다,,,R5,
 1996,monja,noun,,수녀,,,R5,

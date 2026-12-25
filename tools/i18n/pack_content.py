@@ -30,8 +30,8 @@ def main():
     words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_es_top.csv').open(encoding='utf-8')) if int(r['rank']) <= 2000}
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
-    for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
-        if not d.is_dir(): continue
+    en_c = {}  # 영어 낱말 뜻(c) — 앱은 영어 c 를 먼저 깔고 고른 언어 c 를 얹으므로, 영어에만 있는 열쇠는 다른 언어 화면에 영어로 나온다
+    for d in sorted((p for p in (ROOT / 'data/i18n/content_tr').iterdir() if p.is_dir()), key=lambda p: (p.name != 'en', p.name)):
         s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
@@ -46,6 +46,16 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        # 낱말 뜻만 따로 고친 것(data/i18n/word_fix) — 낱말 화면에서만 이기고 회화·화면 문구는 그대로
+        fx = ROOT / f'data/i18n/word_fix/{d.name}.json'
+        if fx.exists(): c.update(json.loads(fx.read_text(encoding='utf-8')))
+        if d.name == 'en': en_c = c
+        else:
+            us = json.loads((ROOT / f'assets/data/i18n/{d.name}.json').read_text(encoding='utf-8'))['s']
+            for ko in en_c.keys() - c.keys():
+                v = us.get(ko) or s.get(ko)
+                if not v: sys.exit(f'{d.name}: 「{ko}」 번역이 없어 영어로 나온다')
+                c[ko] = v
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

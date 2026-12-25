@@ -64,4 +64,12 @@ void main() {
     await recordWrong('Marte', false);
     expect(wrongWords(p), {'casa', 'marte'});
   });
+
+  test('퀴즈 보기 — 뜻이 일부라도 겹치면 같이 내지 않는다', () {
+    expect(sharesMeaning('잡다', '마시다/잡다'), isTrue);
+    expect(sharesMeaning('to see', 'to look at, to see'), isTrue);
+    expect(sharesMeaning('権利・法', '法'), isTrue);
+    expect(sharesMeaning('친구(여자)', '친구'), isTrue);
+    expect(sharesMeaning('눈', '눈길'), isFalse);
+  });
 }

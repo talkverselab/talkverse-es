@@ -195,7 +195,7 @@ class _AlphabetSoundSheetState extends State<_AlphabetSoundSheet> {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(e.es, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 KoReadingText(e.rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
-                Text(e.ko, style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight)),
+                Text(UiLang.trWord(e.ko), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight)),
               ]),
             ),
             if (e.rank != null)

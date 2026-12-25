@@ -74,7 +74,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_es.json'))) as Map<String, dynamic>;
       var n = 0;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
-        conv.add(_Tile(++n, w['word'] as String, (w['ko'] as String?) ?? '', 'C'));
+        conv.add(_Tile(++n, w['word'] as String, UiLang.trWord((w['ko'] as String?) ?? ''), 'C'));
       }
     } catch (_) {}
     if (!mounted) return;

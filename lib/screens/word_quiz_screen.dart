@@ -20,6 +20,15 @@ import '../widgets/confirm_leave.dart';
 const int kWordQuizSize = 10;
 final String _kWrong = pk('word_quiz_wrong');
 
+/// 뜻이 하나라도 겹치는가(「잡다」와 「마시다/잡다」) — 한 문제의 보기에 같이 나오면 답이 둘이 된다. 괄호 풀이는 떼고 견준다.
+bool sharesMeaning(String a, String b) {
+  Set<String> parts(String s) => {
+        for (final p in s.toLowerCase().replaceAll(RegExp(r'[(（][^)）]*[)）]'), '').split(RegExp(r'[/／,，、;·・]')))
+          if (p.trim().isNotEmpty) p.trim()
+      };
+  return a == b || parts(a).intersection(parts(b)).isNotEmpty;
+}
+
 /// 틀린 낱말 기록 — 소문자로 맞춰 읽고 쓴다. 단어표의 대소문자가 바뀌어도(españa → España, 12-25) 기록이 이어지게.
 Set<String> wrongWords(SharedPreferences p) => {for (final w in p.getStringList(_kWrong) ?? const <String>[]) w.toLowerCase()};
 
@@ -104,7 +113,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
       final toEs = k.isOdd;
       final others = ({
         for (final o in pool)
-          if (o.es != w.es && o.ko != w.ko) toEs ? o.es : o.ko
+          if (o.es != w.es && !sharesMeaning(o.ko, w.ko)) toEs ? o.es : o.ko
       }.toList()
             ..shuffle(_rnd))
           .take(3);

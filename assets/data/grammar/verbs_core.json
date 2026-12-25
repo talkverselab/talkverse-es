@@ -10,7 +10,7 @@
     {"inf": "ir", "group": "irregular", "ko": "가다", "rank": 5, "present": ["voy", "vas", "va", "vamos", "vais", "van"], "preterite": ["fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"]},
     {"inf": "poder", "group": "irregular", "ko": "할 수 있다", "rank": 6, "present": ["puedo", "puedes", "puede", "podemos", "podéis", "pueden"], "preterite": ["pude", "pudiste", "pudo", "pudimos", "pudisteis", "pudieron"]},
     {"inf": "querer", "group": "irregular", "ko": "원하다", "rank": 7, "present": ["quiero", "quieres", "quiere", "queremos", "queréis", "quieren"], "preterite": ["quise", "quisiste", "quiso", "quisimos", "quisisteis", "quisieron"]},
-    {"inf": "decir", "group": "irregular", "ko": "말하다", "rank": 8, "present": ["digo", "dices", "dice", "decimos", "decís", "dicen"], "preterite": ["dije", "dijiste", "dijo", "dijimos", "dijisteis", "dijeron"]},
+    {"inf": "decir", "group": "irregular", "ko": "~라고 말하다", "rank": 8, "present": ["digo", "dices", "dice", "decimos", "decís", "dicen"], "preterite": ["dije", "dijiste", "dijo", "dijimos", "dijisteis", "dijeron"]},
     {"inf": "saber", "group": "irregular", "ko": "알다(지식)", "rank": 9, "present": ["sé", "sabes", "sabe", "sabemos", "sabéis", "saben"], "preterite": ["supe", "supiste", "supo", "supimos", "supisteis", "supieron"]},
     {"inf": "ver", "group": "irregular", "ko": "보다", "rank": 10, "present": ["veo", "ves", "ve", "vemos", "veis", "ven"], "preterite": ["vi", "viste", "vio", "vimos", "visteis", "vieron"]},
     {"inf": "dar", "group": "irregular", "ko": "주다", "rank": 11, "present": ["doy", "das", "da", "damos", "dais", "dan"], "preterite": ["di", "diste", "dio", "dimos", "disteis", "dieron"]},

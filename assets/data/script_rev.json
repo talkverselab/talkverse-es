@@ -204,7 +204,7 @@
 "dialogues/R5/work/r5_t02_work.json": "179f5547b4f7",
 "grammar/alphabet_es.json": "7fa5ce7b12d1",
 "grammar/sense_course.json": "7196cfeed8dd",
-"grammar/verbs_core.json": "7dd0c7a9d08f",
+"grammar/verbs_core.json": "eb5abf122011",
 "i18n/de.json": "c2fcefd4c363",
 "i18n/en.json": "8daae88a39b1",
 "i18n/fil.json": "f9482d456d73",
@@ -229,5 +229,5 @@
 "sentences/es_l0_bundles.json": "0db1ddc8f321",
 "sentences/es_l0_sentences.json": "00d36790991c"
 },
-"rev": 31
+"rev": 32
 }
