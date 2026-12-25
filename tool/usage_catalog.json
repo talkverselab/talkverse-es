@@ -181,6 +181,31 @@
    "title": "어제 경기"
   },
   {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 · 몇 시에 만나?"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 · 무슨 요일에 시간 돼?"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "tú 와 usted · 돈 안셀모가 누구예요?"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "ser·estar · 오늘만 예뻐?"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "시제 2 · 책 때문이 아니야"
+  },
+  {
    "page": "l1_shop_01",
    "tier": "free",
    "title": "옷 바꾸러 가기"
@@ -219,6 +244,31 @@
    "page": "r1_s07_life",
    "tier": "pro",
    "title": "분홍색 하루"
+  },
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 · 번호 좀 줄래요?"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 · 오렌지 얼마예요?"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 · 마드리드 월세"
+  },
+  {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "성 · problema 는 왜 남성?"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "시제 1 · 결제는 했어?"
   },
   {
    "page": "l1_love_01",
@@ -1063,72 +1113,112 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "자주 쓰는 문장 1일차"
+   "title": "자주 쓰는 문장 1 · 첫 인사"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "자주 쓰는 문장 2일차"
+   "title": "자주 쓰는 문장 2 · 정중하게 인사하기"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "자주 쓰는 문장 3일차"
+   "title": "자주 쓰는 문장 3 · 짧은 대답"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "자주 쓰는 문장 4일차"
+   "title": "자주 쓰는 문장 4 · 안다·모른다"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "자주 쓰는 문장 5일차"
+   "title": "자주 쓰는 문장 5 · 이게 뭐예요?"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "자주 쓰는 문장 6일차"
+   "title": "자주 쓰는 문장 6 · 주문하기"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "자주 쓰는 문장 7일차"
+   "title": "자주 쓰는 문장 7 · 어디 있어?"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "자주 쓰는 문장 8일차"
+   "title": "자주 쓰는 문장 8 · 집에 놀러 가기"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "자주 쓰는 문장 9일차"
+   "title": "자주 쓰는 문장 9 · 같이 가자"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "자주 쓰는 문장 10일차"
+   "title": "자주 쓰는 문장 10 · 헤어질 때"
   },
   {
    "page": "l0/day11",
    "tier": "free",
-   "title": "자주 쓰는 문장 11일차"
+   "title": "자주 쓰는 문장 11 · 봐 봐"
   },
   {
    "page": "l0/day12",
    "tier": "free",
-   "title": "자주 쓰는 문장 12일차"
+   "title": "자주 쓰는 문장 12 · 괜찮아?"
   },
   {
    "page": "l0/day13",
    "tier": "free",
-   "title": "자주 쓰는 문장 13일차"
+   "title": "자주 쓰는 문장 13 · 뭐 해?"
   },
   {
    "page": "l0/day14",
    "tier": "free",
-   "title": "자주 쓰는 문장 14일차"
+   "title": "자주 쓰는 문장 14 · 시간 있어?"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "자주 쓰는 문장 15 · 얘기 좀 해"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "자주 쓰는 문장 16 · 내가 말했잖아"
+  },
+  {
+   "page": "l0/day17",
+   "tier": "free",
+   "title": "자주 쓰는 문장 17 · 생각 말하기"
+  },
+  {
+   "page": "l0/day18",
+   "tier": "free",
+   "title": "자주 쓰는 문장 18 · 왜?"
+  },
+  {
+   "page": "l0/day19",
+   "tier": "free",
+   "title": "자주 쓰는 문장 19 · 마음 전하기"
+  },
+  {
+   "page": "l0/day20",
+   "tier": "free",
+   "title": "자주 쓰는 문장 20 · 사람 이야기"
+  },
+  {
+   "page": "l0/day21",
+   "tier": "free",
+   "title": "자주 쓰는 문장 21 · 거절할 때"
+  },
+  {
+   "page": "l0/day22",
+   "tier": "free",
+   "title": "자주 쓰는 문장 22 · 있었던 일"
   }
  ]
 }
