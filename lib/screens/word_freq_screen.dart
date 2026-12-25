@@ -271,7 +271,7 @@ class _WordTile extends StatelessWidget {
                     child: Text(w.region == 'C' ? tr('회화') : '#${w.rank}', style: TextStyle(fontSize: 9, color: color, fontWeight: FontWeight.w600)),
                   ),
                   const SizedBox(height: 2),
-                  WordArtThumb(word: w.word, rank: w.region == 'C' ? null : w.rank, size: art),
+                  WordArtThumb(word: w.word, size: art),
                   const SizedBox(height: 4),
                   FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.sumi))),
                   if (w.ko.isNotEmpty)
