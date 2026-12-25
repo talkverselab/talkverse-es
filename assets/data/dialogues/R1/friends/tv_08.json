@@ -1,0 +1,175 @@
+{
+ "id": "tv_08",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "ser·estar · 오늘만 예뻐?",
+ "emoji": "🍅",
+ "scene": "손님이 없는 헌책방. 학습자가 계산대의 마르타에게 말을 걸다가 ser 와 estar 를 헷갈려 실수로 욕을 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Hola, Marta. Hoy no hay clientes… Eres aburrida, ¿no?",
+   "rd": "올라, 마르따. 오이 노 아이 끌리엔떼스… 에레스 아부리다, 노?",
+   "ko": "안녕, 마르타. 오늘 손님이 없네… 너 재미없는 사람이지?",
+   "note": "학습자의 실수: 「심심하지?」라고 하려면 estás aburrida. eres aburrida 는 「넌 재미없는 사람이야」.",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "¿Perdona? ¿Que soy aburrida?",
+   "rd": "뻬르도나? 께 소이 아부리다?",
+   "ko": "뭐라고? 내가 재미없는 사람이라고?",
+   "note": "¿Perdona? = 뭐라고?(되물을 때) soy = ser 의 「나」 꼴.",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sí… ¿No? Hoy no hay nadie en la librería.",
+   "rd": "시… 노? 오이 노 아이 나디에 엔 라 리브레리아.",
+   "ko": "응… 아니야? 오늘 책방에 아무도 없잖아.",
+   "note": "no hay nadie = 아무도 없다. librería = 책방(도서관은 biblioteca).",
+   "tags": [],
+   "new": [],
+   "emotion": "confused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Entonces estoy aburrida: hoy. «Eres aburrida» es siempre. Y es un insulto.",
+   "rd": "엔똔쎄스 에스또이 아부리다: 오이. «에레스 아부리다» 에스 시엠쁘레. 이 에스 운 인술또.",
+   "ko": "그럼 estoy aburrida 지. 오늘 심심한 거니까. «Eres aburrida» 는 늘 그렇다는 말이야. 그리고 욕이고.",
+   "note": "estar aburrido = 심심하다(지금), ser aburrido = 재미없는 사람이다(늘). insulto = 욕.",
+   "tags": [],
+   "new": [],
+   "emotion": "serious"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "¡Ay, perdón! Estás aburrida. Solo hoy.",
+   "rd": "아이, 뻬르돈! 에스따스 아부리다. 솔로 오이.",
+   "ko": "앗, 미안! 심심한 거구나. 오늘만.",
+   "note": "estás = estar 의 「너」 꼴.",
+   "tags": [],
+   "new": [],
+   "emotion": "apologetic"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Eso. Ser es siempre. Estar es ahora.",
+   "rd": "에소. 세르 에스 시엠쁘레. 에스따르 에스 아오라.",
+   "ko": "그렇지. ser 는 늘. estar 는 지금.",
+   "note": "외우는 첫 규칙: ser = 누구·무엇·어떤 사람인지, estar = 지금 상태와 있는 곳.",
+   "tags": [],
+   "new": [],
+   "emotion": "calm"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Vale. Soy estudiante: siempre. Estoy en la librería: ahora.",
+   "rd": "발레. 소이 에스뚜디안떼: 시엠쁘레. 에스또이 엔 라 리브레리아: 아오라.",
+   "ko": "알았어. 나는 학생이야(soy), 늘. 나는 책방에 있어(estoy), 지금.",
+   "note": "직업·신분은 ser(soy estudiante), 있는 곳은 estar(estoy en…).",
+   "tags": [],
+   "new": [],
+   "emotion": "proud"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Muy bien. Otra frase.",
+   "rd": "무이 비엔. 오뜨라 프라세.",
+   "ko": "잘했어. 한 문장 더.",
+   "note": "frase = 문장.",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "A ver… Marta, hoy estás muy guapa.",
+   "rd": "아 베르… 마르따, 오이 에스따스 무이 구아빠.",
+   "ko": "어디 보자… 마르타, 오늘 정말 예쁘다.",
+   "note": "estás guapa = (오늘·지금) 예쁘다 — 꾸민 날 듣는 칭찬.",
+   "tags": [],
+   "new": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "¿Hoy? ¿Solo hoy?",
+   "rd": "오이? 솔로 오이?",
+   "ko": "오늘? 오늘만?",
+   "note": "방금 배운 규칙으로 되받아친다: estar 는 「지금만」이니까.",
+   "tags": [],
+   "new": [],
+   "emotion": "deadpan"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "¡No, no! Eres guapa. Siempre. Y hoy estás muy guapa.",
+   "rd": "노, 노! 에레스 구아빠. 시엠쁘레. 이 오이 에스따스 무이 구아빠.",
+   "ko": "아니, 아니! 넌 예뻐(eres). 늘. 그리고 오늘은 특히 예뻐(estás).",
+   "note": "eres guapa = 원래 예쁜 사람이다. 둘을 같이 쓰면 가장 안전한 칭찬.",
+   "tags": [],
+   "new": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Aprendes rápido. Y estás como un tomate.",
+   "rd": "아쁘렌데스 라삐도. 이 에스따스 꼬모 운 또마떼.",
+   "ko": "빨리 배우네. 그리고 너 지금 토마토 같아.",
+   "note": "estar como un tomate = 얼굴이 토마토처럼 새빨갛다(부끄러워서).",
+   "tags": [],
+   "new": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "¿Soy un tomate?",
+   "rd": "소이 운 또마떼?",
+   "ko": "내가 토마토라고(soy)?",
+   "note": null,
+   "tags": [],
+   "new": [],
+   "emotion": "confused"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "No. Estás como un tomate: ahora. Y yo… ya no estoy aburrida.",
+   "rd": "노. 에스따스 꼬모 운 또마떼: 아오라. 이 요… 야 노 에스또이 아부리다.",
+   "ko": "아니. 토마토 같은 거지(estás), 지금. 그리고 나… 이제 안 심심해.",
+   "note": "ya no = 이제는 ~않다. 첫 줄의 aburrida 가 estar 로 돌아왔다.",
+   "tags": [],
+   "new": [],
+   "emotion": "playful"
+  }
+ ]
+}

@@ -2507,6 +2507,567 @@
 "vi": "Menos mal que comí con mi abuela."
 },
 {
+"ko": "시간 · 몇 시에 만나?"
+},
+{
+"ko": "디에고가 저녁을 먹자고 하고, 학습자는 약속 시간에 식당에서 혼자 기다린다."
+},
+{
+"ko": "토크버스 필수 회화"
+},
+{
+"ko": "오늘 밤 나가서 저녁 먹을까?",
+"vi": "¿Cenamos fuera esta noche?"
+},
+{
+"ko": "cenar = 저녁을 먹다. fuera = 밖에서.",
+"vi": "¿Cenamos fuera esta noche?"
+},
+{
+"ko": "좋아! 몇 시에?",
+"vi": "¡Vale! ¿A qué hora?"
+},
+{
+"ko": "¿A qué hora? = 몇 시에? 대답은 a las + 시.",
+"vi": "¡Vale! ¿A qué hora?"
+},
+{
+"ko": "10시에.",
+"vi": "A las diez."
+},
+{
+"ko": "10시… 아침 10시?",
+"vi": "¿A las diez… de la mañana?"
+},
+{
+"ko": "de la mañana = 오전, de la tarde = 오후, de la noche = 밤.",
+"vi": "¿A las diez… de la mañana?"
+},
+{
+"ko": "밤이지, 이 친구야! 좋아, 널 봐서… 9시 반.",
+"vi": "¡De la noche, hombre! Bueno, por ti… a las nueve y media."
+},
+{
+"ko": "y media = 30분(반). 스페인은 저녁을 보통 밤 9~10시에 먹는다.",
+"vi": "¡De la noche, hombre! Bueno, por ti… a las nueve y media."
+},
+{
+"ko": "9시 반이면 난 자. 8시는?",
+"vi": "A las nueve y media yo duermo. ¿A las ocho?"
+},
+{
+"ko": "8시? 8시엔 난 간식 먹어! 9시 15분, 더는 못 깎아.",
+"vi": "¿A las ocho? ¡A las ocho meriendo! A las nueve y cuarto, y no bajo más."
+},
+{
+"ko": "y cuarto = 15분. merendar = 오후 간식을 먹다. no bajo más = (흥정에서) 더는 못 내려.",
+"vi": "¿A las ocho? ¡A las ocho meriendo! A las nueve y cuarto, y no bajo más."
+},
+{
+"ko": "안녕하세요. 두 분 자리요?",
+"vi": "Buenas noches. ¿Mesa para dos?"
+},
+{
+"ko": "식당에 들어서면 듣는 말. para dos = 두 사람용.",
+"vi": "Buenas noches. ¿Mesa para dos?"
+},
+{
+"ko": "네. 친구가 9시 15분에 와요.",
+"vi": "Sí. Mi amigo viene a las nueve y cuarto."
+},
+{
+"ko": "벌써 9시 20분인데요.",
+"vi": "Ya son las nueve y veinte."
+},
+{
+"ko": "Son las + 시 = 지금 ~시다. y veinte = 20분.",
+"vi": "Ya son las nueve y veinte."
+},
+{
+"ko": "9시 반… 10시 20분 전… 저기요, 지금 몇 시예요?",
+"vi": "Las nueve y media… las diez menos veinte… Perdone, ¿qué hora es?"
+},
+{
+"ko": "30분이 넘으면 다음 시에서 뺀다: las diez menos veinte = 9시 40분.",
+"vi": "Las nueve y media… las diez menos veinte… Perdone, ¿qué hora es?"
+},
+{
+"ko": "10시 15분 전이에요. 물 좀 드릴까요… 기다리시는 동안?",
+"vi": "Las diez menos cuarto. ¿Un poco de agua… para esperar?"
+},
+{
+"ko": "menos cuarto = 15분 전. las diez menos cuarto = 9시 45분.",
+"vi": "Las diez menos cuarto. ¿Un poco de agua… para esperar?"
+},
+{
+"ko": "안녕! 10시 정각. 나 진짜 일찍 왔다!",
+"vi": "¡Hola! Las diez en punto. ¡Qué pronto llego!"
+},
+{
+"ko": "en punto = 정각. pronto = 일찍.",
+"vi": "¡Hola! Las diez en punto. ¡Qué pronto llego!"
+},
+{
+"ko": "일찍? 우리 9시 15분에 만나기로 했잖아!",
+"vi": "¿Pronto? ¡Quedamos a las nueve y cuarto!"
+},
+{
+"ko": "quedar a las… = ~시에 만나기로 하다.",
+"vi": "¿Pronto? ¡Quedamos a las nueve y cuarto!"
+},
+{
+"ko": "진정해. 스페인에서 9시 15분은 10시야.",
+"vi": "Tranquilo. En España, las nueve y cuarto son las diez."
+},
+{
+"ko": "요일 · 무슨 요일에 시간 돼?"
+},
+{
+"ko": "학습자가 마르타에게 이번 주에 만나자고 전화하지만, 마르타는 요일마다 핑계가 있다."
+},
+{
+"ko": "마르타, 이번 주에 만날까?",
+"vi": "Marta, ¿quedamos esta semana?"
+},
+{
+"ko": "quedar = (친구와) 만나기로 하다. 스페인에서 매일 쓰는 말.",
+"vi": "Marta, ¿quedamos esta semana?"
+},
+{
+"ko": "좋아. 무슨 요일?",
+"vi": "Vale. ¿Qué día?"
+},
+{
+"ko": "¿Qué día? = 무슨 요일?/며칠?",
+"vi": "Vale. ¿Qué día?"
+},
+{
+"ko": "월요일?",
+"vi": "¿El lunes?"
+},
+{
+"ko": "요일은 소문자로 쓰고, 「~요일에」는 전치사 없이 el 만 붙인다.",
+"vi": "¿El lunes?"
+},
+{
+"ko": "월요일은 안 돼. 월요일마다 영어 수업이야.",
+"vi": "El lunes no puedo. Los lunes tengo inglés."
+},
+{
+"ko": "el lunes = 이번 월요일, los lunes = 월요일마다.",
+"vi": "El lunes no puedo. Los lunes tengo inglés."
+},
+{
+"ko": "그럼 화요일은?",
+"vi": "¿Y el martes?"
+},
+{
+"ko": "화요일? 13일 화요일이잖아. 그날은 집 밖에 안 나가.",
+"vi": "¿El martes? Es martes y trece. Ese día no salgo de casa."
+},
+{
+"ko": "스페인에서 불길한 날은 13일의 금요일이 아니라 13일의 화요일(martes y trece).",
+"vi": "¿El martes? Es martes y trece. Ese día no salgo de casa."
+},
+{
+"ko": "알았어… 수요일? 목요일?",
+"vi": "Vale… ¿el miércoles? ¿El jueves?"
+},
+{
+"ko": "수요일엔 일해. 목요일엔 헬스장 가. 일 년에 한 번 가는데, 그게 이번 목요일이야.",
+"vi": "El miércoles trabajo. Y el jueves voy al gimnasio. Voy una vez al año, y es este jueves."
+},
+{
+"ko": "una vez al año = 일 년에 한 번. este jueves = 이번 목요일.",
+"vi": "El miércoles trabajo. Y el jueves voy al gimnasio. Voy una vez al año, y es este jueves."
+},
+{
+"ko": "그럼 금요일은?",
+"vi": "¿Y el viernes?"
+},
+{
+"ko": "금요일엔 가족이랑 저녁 먹어. 우리 할머니는 스무 명분을 요리하셔.",
+"vi": "El viernes ceno con mi familia. Mi abuela cocina para veinte."
+},
+{
+"ko": "abuela = 할머니. para veinte = 스무 명이 먹을 만큼.",
+"vi": "El viernes ceno con mi familia. Mi abuela cocina para veinte."
+},
+{
+"ko": "토요일? 일요일?",
+"vi": "¿El sábado? ¿El domingo?"
+},
+{
+"ko": "sábado·domingo 는 복수에 -s 를 붙인다(los sábados). lunes~viernes 는 모양이 그대로.",
+"vi": "¿El sábado? ¿El domingo?"
+},
+{
+"ko": "토요일엔 자. 그리고 일요일엔 토요일에 쌓인 피로를 풀어.",
+"vi": "El sábado duermo. Y el domingo descanso del sábado."
+},
+{
+"ko": "descansar de… = ~의 피로를 풀다, ~에서 벗어나 쉬다.",
+"vi": "El sábado duermo. Y el domingo descanso del sábado."
+},
+{
+"ko": "월, 화, 수, 목, 금, 토, 일… 되는 날이 하루도 없잖아!",
+"vi": "Lunes, martes, miércoles, jueves, viernes, sábado, domingo… ¡No puedes ningún día!"
+},
+{
+"ko": "ningún día = 어느 날도 (~않다).",
+"vi": "Lunes, martes, miércoles, jueves, viernes, sábado, domingo… ¡No puedes ningún día!"
+},
+{
+"ko": "되는 날 있어. 오늘. 문 열어, 나 너희 집 문 앞이야.",
+"vi": "Sí puedo: hoy. Abre, que estoy en tu puerta."
+},
+{
+"ko": "hoy = 오늘. abre = 열어(abrir). que = ~니까(말을 잇는 que).",
+"vi": "Sí puedo: hoy. Abre, que estoy en tu puerta."
+},
+{
+"ko": "tú 와 usted · 돈 안셀모가 누구예요?"
+},
+{
+"ko": "디에고가 학습자를 할머니 댁 점심에 데려간다. 문 앞에서 누구에게 tú, 누구에게 usted 를 쓰는지 일러 준다."
+},
+{
+"ko": "오늘은 우리 할머니 댁에서 점심 먹어. 할머니께는 usted 로 말씀드려.",
+"vi": "Hoy comemos en casa de mi abuela. A ella, háblale de usted."
+},
+{
+"ko": "hablar de usted = usted 로(존댓말로) 말하다. abuela = 할머니.",
+"vi": "Hoy comemos en casa de mi abuela. A ella, háblale de usted."
+},
+{
+"ko": "usted 로? 그럼 너한테는?",
+"vi": "¿De usted? ¿Y a ti?"
+},
+{
+"ko": "a ti = 너에게.",
+"vi": "¿De usted? ¿Y a ti?"
+},
+{
+"ko": "나한테는 tú 로. 친구끼리는 tú. 나이 드신 분께는 usted.",
+"vi": "A mí, de tú. Con los amigos, tú. Con la gente mayor, usted."
+},
+{
+"ko": "tú = 친구·가족·또래. usted = 어른·처음 보는 사람. gente mayor = 나이 드신 분들.",
+"vi": "A mí, de tú. Con los amigos, tú. Con la gente mayor, usted."
+},
+{
+"ko": "알았어. 친구한테는 ¿cómo estás? 어르신께는 ¿cómo está usted?",
+"vi": "Vale. Amigos: ¿cómo estás? Gente mayor: ¿cómo está usted?"
+},
+{
+"ko": "tú 는 estás, usted 는 está — usted 의 동사는 él/ella 와 같은 꼴이다.",
+"vi": "Vale. Amigos: ¿cómo estás? Gente mayor: ¿cómo está usted?"
+},
+{
+"ko": "완벽해! 할머니, 저희 왔어요.",
+"vi": "¡Perfecto! Abuela, ya estamos aquí."
+},
+{
+"ko": "ya estamos aquí = 우리 왔어요.",
+"vi": "¡Perfecto! Abuela, ya estamos aquí."
+},
+{
+"ko": "안녕하세요, 부인. 어떻게 지내십니까?",
+"vi": "Buenas tardes, señora. ¿Cómo está usted?"
+},
+{
+"ko": "señora = 부인(어른 여성을 높여 부르는 말). 스페인은 점심 전후부터 Buenas tardes.",
+"vi": "Buenas tardes, señora. ¿Cómo está usted?"
+},
+{
+"ko": "부인? usted? 아이고, 아니야! 말 놓으렴, 얘야. 나 그렇게 안 늙었어.",
+"vi": "¿Señora? ¿Usted? ¡Ay, no! Tutéame, cariño, que no soy tan mayor."
+},
+{
+"ko": "tutéame = 나한테 tú 로 말해(tutear). 스페인에서 정말 자주 듣는 말. cariño = 얘야(다정하게 부르는 말).",
+"vi": "¿Señora? ¿Usted? ¡Ay, no! Tutéame, cariño, que no soy tan mayor."
+},
+{
+"ko": "죄송해요. 안녕… 어떻게 지내?",
+"vi": "Perdón. Hola… ¿Cómo estás?"
+},
+{
+"ko": "같은 인사를 tú 로 바꿨다: está usted → estás.",
+"vi": "Perdón. Hola… ¿Cómo estás?"
+},
+{
+"ko": "아주 좋지! 들어와, 들어와. 배고프니?",
+"vi": "¡Muy bien! Pasa, pasa. ¿Tienes hambre?"
+},
+{
+"ko": "pasa = 들어와(tú). usted 에게는 pase. tener hambre = 배고프다.",
+"vi": "¡Muy bien! Pasa, pasa. ¿Tienes hambre?"
+},
+{
+"ko": "네, 엄청요. 디에고, 그럼… usted 는 누구한테 써?",
+"vi": "Sí, mucha. Diego, entonces… ¿a quién hablo de usted?"
+},
+{
+"ko": "¿A quién? = 누구에게?",
+"vi": "Sí, mucha. Diego, entonces… ¿a quién hablo de usted?"
+},
+{
+"ko": "의사 선생님, 네 상사, 아주 나이 많은 어르신…",
+"vi": "Al médico, a tu jefe, a un señor muy mayor…"
+},
+{
+"ko": "스페인에서 usted 는 병원·관공서·직장 윗사람·모르는 어르신 정도에만 쓴다.",
+"vi": "Al médico, a tu jefe, a un señor muy mayor…"
+},
+{
+"ko": "돈 안셀모! 식탁에서 좀 내려와 주시겠어요?",
+"vi": "¡Don Anselmo! ¿Quiere usted bajar de la mesa, por favor?"
+},
+{
+"ko": "don + 이름 = 어른 남성을 높이는 말. quiere usted = usted 꼴(tú 라면 quieres).",
+"vi": "¡Don Anselmo! ¿Quiere usted bajar de la mesa, por favor?"
+},
+{
+"ko": "돈 안셀모? 그 어르신이 누구셔?",
+"vi": "¿Don Anselmo? ¿Quién es ese señor?"
+},
+{
+"ko": "고양이야. 이 집 대장은 쟤거든. 쟤한테만 usted 를 써.",
+"vi": "El gato. En esta casa manda él: solo a él le hablamos de usted."
+},
+{
+"ko": "mandar = 대장 노릇을 하다. 스페인에서는 반려동물이나 아이를 혼낼 때 장난으로 usted 를 쓰기도 한다.",
+"vi": "El gato. En esta casa manda él: solo a él le hablamos de usted."
+},
+{
+"ko": "ser·estar · 오늘만 예뻐?"
+},
+{
+"ko": "손님이 없는 헌책방. 학습자가 계산대의 마르타에게 말을 걸다가 ser 와 estar 를 헷갈려 실수로 욕을 한다."
+},
+{
+"ko": "안녕, 마르타. 오늘 손님이 없네… 너 재미없는 사람이지?",
+"vi": "Hola, Marta. Hoy no hay clientes… Eres aburrida, ¿no?"
+},
+{
+"ko": "학습자의 실수: 「심심하지?」라고 하려면 estás aburrida. eres aburrida 는 「넌 재미없는 사람이야」.",
+"vi": "Hola, Marta. Hoy no hay clientes… Eres aburrida, ¿no?"
+},
+{
+"ko": "뭐라고? 내가 재미없는 사람이라고?",
+"vi": "¿Perdona? ¿Que soy aburrida?"
+},
+{
+"ko": "¿Perdona? = 뭐라고?(되물을 때) soy = ser 의 「나」 꼴.",
+"vi": "¿Perdona? ¿Que soy aburrida?"
+},
+{
+"ko": "응… 아니야? 오늘 책방에 아무도 없잖아.",
+"vi": "Sí… ¿No? Hoy no hay nadie en la librería."
+},
+{
+"ko": "no hay nadie = 아무도 없다. librería = 책방(도서관은 biblioteca).",
+"vi": "Sí… ¿No? Hoy no hay nadie en la librería."
+},
+{
+"ko": "그럼 estoy aburrida 지. 오늘 심심한 거니까. «Eres aburrida» 는 늘 그렇다는 말이야. 그리고 욕이고.",
+"vi": "Entonces estoy aburrida: hoy. «Eres aburrida» es siempre. Y es un insulto."
+},
+{
+"ko": "estar aburrido = 심심하다(지금), ser aburrido = 재미없는 사람이다(늘). insulto = 욕.",
+"vi": "Entonces estoy aburrida: hoy. «Eres aburrida» es siempre. Y es un insulto."
+},
+{
+"ko": "앗, 미안! 심심한 거구나. 오늘만.",
+"vi": "¡Ay, perdón! Estás aburrida. Solo hoy."
+},
+{
+"ko": "estás = estar 의 「너」 꼴.",
+"vi": "¡Ay, perdón! Estás aburrida. Solo hoy."
+},
+{
+"ko": "그렇지. ser 는 늘. estar 는 지금.",
+"vi": "Eso. Ser es siempre. Estar es ahora."
+},
+{
+"ko": "외우는 첫 규칙: ser = 누구·무엇·어떤 사람인지, estar = 지금 상태와 있는 곳.",
+"vi": "Eso. Ser es siempre. Estar es ahora."
+},
+{
+"ko": "알았어. 나는 학생이야(soy), 늘. 나는 책방에 있어(estoy), 지금.",
+"vi": "Vale. Soy estudiante: siempre. Estoy en la librería: ahora."
+},
+{
+"ko": "직업·신분은 ser(soy estudiante), 있는 곳은 estar(estoy en…).",
+"vi": "Vale. Soy estudiante: siempre. Estoy en la librería: ahora."
+},
+{
+"ko": "잘했어. 한 문장 더.",
+"vi": "Muy bien. Otra frase."
+},
+{
+"ko": "frase = 문장.",
+"vi": "Muy bien. Otra frase."
+},
+{
+"ko": "어디 보자… 마르타, 오늘 정말 예쁘다.",
+"vi": "A ver… Marta, hoy estás muy guapa."
+},
+{
+"ko": "estás guapa = (오늘·지금) 예쁘다 — 꾸민 날 듣는 칭찬.",
+"vi": "A ver… Marta, hoy estás muy guapa."
+},
+{
+"ko": "오늘? 오늘만?",
+"vi": "¿Hoy? ¿Solo hoy?"
+},
+{
+"ko": "방금 배운 규칙으로 되받아친다: estar 는 「지금만」이니까.",
+"vi": "¿Hoy? ¿Solo hoy?"
+},
+{
+"ko": "아니, 아니! 넌 예뻐(eres). 늘. 그리고 오늘은 특히 예뻐(estás).",
+"vi": "¡No, no! Eres guapa. Siempre. Y hoy estás muy guapa."
+},
+{
+"ko": "eres guapa = 원래 예쁜 사람이다. 둘을 같이 쓰면 가장 안전한 칭찬.",
+"vi": "¡No, no! Eres guapa. Siempre. Y hoy estás muy guapa."
+},
+{
+"ko": "빨리 배우네. 그리고 너 지금 토마토 같아.",
+"vi": "Aprendes rápido. Y estás como un tomate."
+},
+{
+"ko": "estar como un tomate = 얼굴이 토마토처럼 새빨갛다(부끄러워서).",
+"vi": "Aprendes rápido. Y estás como un tomate."
+},
+{
+"ko": "내가 토마토라고(soy)?",
+"vi": "¿Soy un tomate?"
+},
+{
+"ko": "아니. 토마토 같은 거지(estás), 지금. 그리고 나… 이제 안 심심해.",
+"vi": "No. Estás como un tomate: ahora. Y yo… ya no estoy aburrida."
+},
+{
+"ko": "ya no = 이제는 ~않다. 첫 줄의 aburrida 가 estar 로 돌아왔다.",
+"vi": "No. Estás como un tomate: ahora. Y yo… ya no estoy aburrida."
+},
+{
+"ko": "시제 2 · 책 때문이 아니야"
+},
+{
+"ko": "문 닫을 무렵의 헌책방. 마르타가 낡은 그림책 한 권을 들고 있고, 학습자가 왜 책방에서 일하는지 묻는다."
+},
+{
+"ko": "마르타, 왜 책방에서 일해?",
+"vi": "Marta, ¿por qué trabajas en una librería?"
+},
+{
+"ko": "trabajar en = ~에서 일하다.",
+"vi": "Marta, ¿por qué trabajas en una librería?"
+},
+{
+"ko": "어릴 때 토요일마다 할아버지랑 여기 왔었거든.",
+"vi": "Porque de pequeña venía aquí todos los sábados con mi abuelo."
+},
+{
+"ko": "venía = 오곤 했다(venir 의 불완료과거). todos los sábados 처럼 되풀이된 일에 쓴다. de pequeña = 어릴 때.",
+"vi": "Porque de pequeña venía aquí todos los sábados con mi abuelo."
+},
+{
+"ko": "토요일마다? 여기서 뭐 했는데?",
+"vi": "¿Todos los sábados? ¿Y qué hacías aquí?"
+},
+{
+"ko": "hacías = (늘) 하곤 했니(hacer). -er·-ir 동사의 불완료과거는 -ía.",
+"vi": "¿Todos los sábados? ¿Y qué hacías aquí?"
+},
+{
+"ko": "할아버지는 신문을 읽으시고 나는 동화책 그림을 봤어.",
+"vi": "Él leía el periódico y yo miraba los dibujos de los cuentos."
+},
+{
+"ko": "leía(leer)·miraba(mirar) — -ar 동사는 -aba. 그때 늘 그랬던 장면을 그린다. cuento = 동화.",
+"vi": "Él leía el periódico y yo miraba los dibujos de los cuentos."
+},
+{
+"ko": "그 책은?",
+"vi": "¿Y ese libro?"
+},
+{
+"ko": "어느 토요일에 할아버지가 이 책을 사 주셨어. 내 첫 책.",
+"vi": "Un sábado mi abuelo me compró este libro. Mi primer libro."
+},
+{
+"ko": "compró = 샀다(comprar 의 단순과거). un sábado — 한 번 일어난 일은 단순과거.",
+"vi": "Un sábado mi abuelo me compró este libro. Mi primer libro."
+},
+{
+"ko": "예쁜 얘기다. 난 예전엔 책을 전혀 안 읽었어.",
+"vi": "Qué bonito. Yo antes no leía nada."
+},
+{
+"ko": "antes + 불완료과거 = 예전에는 (늘) ~했다/안 했다.",
+"vi": "Qué bonito. Yo antes no leía nada."
+},
+{
+"ko": "전혀? 그런데 무슨 일이 있었어?",
+"vi": "¿Nada? ¿Y qué pasó?"
+},
+{
+"ko": "¿Qué pasó? = 무슨 일이 있었어?(pasar 의 단순과거)",
+"vi": "¿Nada? ¿Y qué pasó?"
+},
+{
+"ko": "어느 날 이 책방에 들어와서 책을 한 권 샀어.",
+"vi": "Un día entré en esta librería y compré un libro."
+},
+{
+"ko": "entré·compré = 들어왔다·샀다(-ar → -é). un día + 단순과거.",
+"vi": "Un día entré en esta librería y compré un libro."
+},
+{
+"ko": "한 권이 아니지. 열두 권 샀어. 그리고 매일 왔고.",
+"vi": "Uno no. Compraste doce. Y venías todos los días."
+},
+{
+"ko": "compraste = 네가 샀다(한 일의 결과, 단순과거). venías = 네가 오곤 했다(되풀이, 불완료과거).",
+"vi": "Uno no. Compraste doce. Y venías todos los días."
+},
+{
+"ko": "그게… 책이 정말 좋았거든.",
+"vi": "Es que… me gustaban mucho los libros."
+},
+{
+"ko": "me gustaban = (그때 계속) 좋아했다. es que… = 그게 말이지…(변명을 꺼낼 때)",
+"vi": "Es que… me gustaban mucho los libros."
+},
+{
+"ko": "책이? 너 같은 책을 세 번 샀어.",
+"vi": "¿Los libros? Compraste el mismo tres veces."
+},
+{
+"ko": "el mismo = 같은 것. tres veces = 세 번 — 횟수가 정해진 일은 단순과거.",
+"vi": "¿Los libros? Compraste el mismo tres veces."
+},
+{
+"ko": "…그래. 책 때문에 온 게 아니야. 너 때문에 왔어.",
+"vi": "…Vale. No venía por los libros. Venía por ti."
+},
+{
+"ko": "venir por = ~ 때문에 오다. 매일 그랬으니 불완료과거 venía.",
+"vi": "…Vale. No venía por los libros. Venía por ti."
+},
+{
+"ko": "알고 있었어. 난 예전엔 연애 소설만 읽었어. 그런데 어느 날… 네가 들어왔지.",
+"vi": "Lo sabía. Yo antes solo leía novelas de amor. Y un día… entraste tú."
+},
+{
+"ko": "한 줄에 둘 다: leía(늘 그랬던 것) + entraste(어느 날 한 번). lo sabía = 알고 있었어.",
+"vi": "Lo sabía. Yo antes solo leía novelas de amor. Y un día… entraste tú."
+},
+{
 "ko": "옷 바꾸러 가기"
 },
 {
@@ -3011,6 +3572,540 @@
 {
 "ko": "me queda bien = 나한테 잘 어울린다",
 "vi": "Madre mía. Pues… el rosa me queda bien."
+},
+{
+"ko": "숫자 · 번호 좀 줄래요?"
+},
+{
+"ko": "마드리드 동네 카페 계산대, 손님들이 차례로 직원 루시아에게 번호를 달라고 한다."
+},
+{
+"ko": "카페라테 하나… 그리고 네 번호도 줘.",
+"vi": "Un café con leche… y tu número, por favor."
+},
+{
+"ko": "café con leche = 우유를 넣은 커피. 스페인에서 가장 흔한 아침 커피.",
+"vi": "Un café con leche… y tu número, por favor."
+},
+{
+"ko": "내 번호? 받아 적어. 일, 일, 이.",
+"vi": "¿Mi número? Apunta: uno, uno, dos."
+},
+{
+"ko": "apunta = 받아 적어(apuntar). 전화번호는 한 자리씩 읽는다.",
+"vi": "¿Mi número? Apunta: uno, uno, dos."
+},
+{
+"ko": "일, 일, 이… 그거 긴급 전화잖아!",
+"vi": "Uno, uno, dos… ¡Eso es emergencias!"
+},
+{
+"ko": "112 = 스페인(유럽)의 긴급 전화. 번호를 안 주겠다는 농담이다.",
+"vi": "Uno, uno, dos… ¡Eso es emergencias!"
+},
+{
+"ko": "맞아. 엄청 빨리 와. 다음 손님!",
+"vi": "Exacto. Y vienen muy rápido. ¡Siguiente!"
+},
+{
+"ko": "¡Siguiente! = 다음 분!",
+"vi": "Exacto. Y vienen muy rápido. ¡Siguiente!"
+},
+{
+"ko": "에스프레소 두 잔요. 그리고 저는 진짜 전화번호를 받고 싶습니다.",
+"vi": "Dos cafés solos. Y yo quiero un número de teléfono de verdad."
+},
+{
+"ko": "café solo = 우유 없는 커피(에스프레소). de verdad = 진짜.",
+"vi": "Dos cafés solos. Y yo quiero un número de teléfono de verdad."
+},
+{
+"ko": "좋아요. 받으세요, 손님 번호는 8번이에요.",
+"vi": "Muy bien. Tome: su número es el ocho."
+},
+{
+"ko": "번호를 가리킬 때는 el 을 붙인다: el ocho = 8번.",
+"vi": "Muy bien. Tome: su número es el ocho."
+},
+{
+"ko": "8번요? 하나뿐이에요? 숫자가 여덟 개나 모자라잖아요!",
+"vi": "¿El ocho? ¿Solo uno? ¡Faltan ocho números más!"
+},
+{
+"ko": "스페인 전화번호는 아홉 자리 — 하나를 받았으니 여덟 개가 모자란다. faltar = 모자라다.",
+"vi": "¿El ocho? ¿Solo uno? ¡Faltan ocho números más!"
+},
+{
+"ko": "주문 번호예요. 저기 3번 테이블에 앉으세요.",
+"vi": "Es el número de su pedido. Siéntese allí, en la mesa tres."
+},
+{
+"ko": "pedido = 주문. siéntese = 앉으세요(usted).",
+"vi": "Es el número de su pedido. Siéntese allí, en la mesa tres."
+},
+{
+"ko": "안녕, 루시아. 봐, 쿠폰 다 찼어!",
+"vi": "Hola, Lucía. Mira: ¡mi tarjeta está llena!"
+},
+{
+"ko": "tarjeta = 카드(여기서는 도장 쿠폰). llena = 가득 찬.",
+"vi": "Hola, Lucía. Mira: ¡mi tarjeta está llena!"
+},
+{
+"ko": "어디 보자… 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 그리고… 열!",
+"vi": "A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve y… ¡diez!"
+},
+{
+"ko": "uno~diez = 1~10. 스페인어는 물건을 셀 때와 번호를 읽을 때 같은 수를 쓴다.",
+"vi": "A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve y… ¡diez!"
+},
+{
+"ko": "도장 열 개! 그럼… 전화번호 줄래?",
+"vi": "¡Diez sellos! Entonces… ¿me das tu teléfono?"
+},
+{
+"ko": "sello = 도장. ¿Me das tu teléfono? = 전화번호 줄래?(teléfono 만으로 「전화번호」)",
+"vi": "¡Diez sellos! Entonces… ¿me das tu teléfono?"
+},
+{
+"ko": "좋아! 받아 적어. 구, 일, 공, 공, 공, 공, 공, 일, 이.",
+"vi": "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero, uno, dos."
+},
+{
+"ko": "cero = 0. 휴대폰은 6·7로, 마드리드 유선 전화는 91로 시작한다 — 눈치챘다면 고수.",
+"vi": "¡Vale! Apunta: nueve, uno, cero, cero, cero, cero, cero, uno, dos."
+},
+{
+"ko": "저장했어! 오늘 밤 10시에 전화할게.",
+"vi": "¡Guardado! Te llamo esta noche, a las diez."
+},
+{
+"ko": "guardado = 저장했음. te llamo = 너한테 전화할게.",
+"vi": "¡Guardado! Te llamo esta noche, a las diez."
+},
+{
+"ko": "완벽해. 그거 카페 전화번호야. 우리 8시에 문 닫아.",
+"vi": "Perfecto. Es el teléfono de la cafetería. Cerramos a las ocho."
+},
+{
+"ko": "cerramos = 우리는 문을 닫는다(cerrar).",
+"vi": "Perfecto. Es el teléfono de la cafetería. Cerramos a las ocho."
+},
+{
+"ko": "돈 · 오렌지 얼마예요?"
+},
+{
+"ko": "마드리드 동네 과일 가게에서 학습자가 오렌지와 딸기를 사고 큰 지폐를 낸다."
+},
+{
+"ko": "안녕하세요! 뭐 드릴까요?",
+"vi": "¡Buenos días! ¿Qué le pongo?"
+},
+{
+"ko": "¿Qué le pongo? = 가게·바에서 「뭐 드릴까요?」",
+"vi": "¡Buenos días! ¿Qué le pongo?"
+},
+{
+"ko": "안녕하세요. 오렌지 얼마예요?",
+"vi": "Hola. ¿Cuánto cuestan las naranjas?"
+},
+{
+"ko": "하나면 ¿Cuánto cuesta?, 여럿이면 ¿Cuánto cuestan?",
+"vi": "Hola. ¿Cuánto cuestan las naranjas?"
+},
+{
+"ko": "1킬로에 1유로 50센트요. 엄청 달아요!",
+"vi": "A un euro con cincuenta el kilo. ¡Muy dulces!"
+},
+{
+"ko": "1,50 € = un euro con cincuenta. 센트(céntimos)는 보통 말하지 않는다.",
+"vi": "A un euro con cincuenta el kilo. ¡Muy dulces!"
+},
+{
+"ko": "딸기는요? 한 상자에 얼마예요?",
+"vi": "¿Y las fresas? ¿Cuánto cuesta la caja?"
+},
+{
+"ko": "fresa = 딸기. caja = 상자.",
+"vi": "¿Y las fresas? ¿Cuánto cuesta la caja?"
+},
+{
+"ko": "한 상자에 3유로 50센트요.",
+"vi": "Tres euros con cincuenta la caja."
+},
+{
+"ko": "으… 2유로에 주시면 안 돼요?",
+"vi": "Uf… ¿Me la deja en dos euros?"
+},
+{
+"ko": "¿Me lo/la deja en…? = ~에 해 주실래요?(값을 깎을 때)",
+"vi": "Uf… ¿Me la deja en dos euros?"
+},
+{
+"ko": "2유로요? 2유로면 구경은 시켜 드리죠.",
+"vi": "¿Dos euros? Por dos euros solo le dejo mirarlas."
+},
+{
+"ko": "스페인 가게에서는 값을 깎지 않는다. mirar = 보다.",
+"vi": "¿Dos euros? Por dos euros solo le dejo mirarlas."
+},
+{
+"ko": "네, 네. 오렌지 1킬로랑 딸기 한 상자 주세요.",
+"vi": "Vale, vale. Un kilo de naranjas y una caja de fresas."
+},
+{
+"ko": "un kilo de… = ~ 1킬로.",
+"vi": "Vale, vale. Un kilo de naranjas y una caja de fresas."
+},
+{
+"ko": "1.50에 3.50… 딱 5유로네요.",
+"vi": "Uno cincuenta y tres cincuenta… cinco euros justos."
+},
+{
+"ko": "가게에서는 euros·con 을 빼고 uno cincuenta 처럼 줄여 말한다. justos = 딱.",
+"vi": "Uno cincuenta y tres cincuenta… cinco euros justos."
+},
+{
+"ko": "여기요. 50유로짜리 지폐밖에 없어요.",
+"vi": "Tome. Solo tengo un billete de cincuenta."
+},
+{
+"ko": "billete = 지폐, moneda = 동전.",
+"vi": "Tome. Solo tengo un billete de cincuenta."
+},
+{
+"ko": "50유로짜리요? 5유로 내는데? 거스름돈이 그만큼 없어요!",
+"vi": "¿De cincuenta? ¿Para cinco euros? ¡No tengo tanto cambio!"
+},
+{
+"ko": "cambio = 거스름돈·잔돈. tanto = 그만큼. cinco(5)와 cincuenta(50)를 잘 구별하자.",
+"vi": "¿De cincuenta? ¿Para cinco euros? ¡No tengo tanto cambio!"
+},
+{
+"ko": "죄송해요. 카드로 내도 돼요?",
+"vi": "Perdón. ¿Puedo pagar con tarjeta?"
+},
+{
+"ko": "pagar con tarjeta = 카드로 내다, en efectivo = 현금으로.",
+"vi": "Perdón. ¿Puedo pagar con tarjeta?"
+},
+{
+"ko": "그럴 필요 없어요. 거스름돈은 오렌지로 드릴게요. 45유로면… 30킬로!",
+"vi": "No hace falta. Le doy el cambio en naranjas: cuarenta y cinco euros… ¡treinta kilos!"
+},
+{
+"ko": "no hace falta = 그럴 필요 없다. 45 ÷ 1,50 = 30.",
+"vi": "No hace falta. Le doy el cambio en naranjas: cuarenta y cinco euros… ¡treinta kilos!"
+},
+{
+"ko": "30킬로요? 저 엘리베이터 없는 4층에 살아요!",
+"vi": "¿Treinta kilos? ¡Vivo en un cuarto sin ascensor!"
+},
+{
+"ko": "un cuarto = 4층(cuarto piso). 마드리드 옛 건물에는 엘리베이터 없는 집이 많다.",
+"vi": "¿Treinta kilos? ¡Vivo en un cuarto sin ascensor!"
+},
+{
+"ko": "큰 숫자 · 마드리드 월세"
+},
+{
+"ko": "마드리드 중심가에서 부동산 중개인 카르멘이 학습자에게 아주 작은 집을 보여 준다."
+},
+{
+"ko": "들어오세요, 들어오세요. 30제곱미터에 침실, 부엌, 욕실. 보석 같은 집이에요!",
+"vi": "Pase, pase. Treinta metros: dormitorio, cocina y baño. ¡Una joya!"
+},
+{
+"ko": "집 크기는 metros(제곱미터)로 말한다. 30 m² 는 9평쯤. joya = 보석.",
+"vi": "Pase, pase. Treinta metros: dormitorio, cocina y baño. ¡Una joya!"
+},
+{
+"ko": "엄청 작은데요… 월세가 얼마예요?",
+"vi": "Es muy pequeño… ¿Cuánto es el alquiler?"
+},
+{
+"ko": "alquiler = 월세·임대.",
+"vi": "Es muy pequeño… ¿Cuánto es el alquiler?"
+},
+{
+"ko": "한 달에 겨우 1,200유로예요.",
+"vi": "Solo mil doscientos euros al mes."
+},
+{
+"ko": "mil = 1,000(un 을 붙이지 않는다). doscientos = 200. al mes = 한 달에.",
+"vi": "Solo mil doscientos euros al mes."
+},
+{
+"ko": "1,200이요? 한 달에요?",
+"vi": "¿Mil doscientos? ¿Al mes?"
+},
+{
+"ko": "그리고 보증금 한 달 치요. 들어오실 때 2,400이에요.",
+"vi": "Y un mes de fianza. Para entrar, dos mil cuatrocientos."
+},
+{
+"ko": "fianza = 보증금(보통 월세 한 달 치). 1.200 + 1.200 = 2.400.",
+"vi": "Y un mes de fianza. Para entrar, dos mil cuatrocientos."
+},
+{
+"ko": "2,400… 그럼 사면요?",
+"vi": "Dos mil cuatrocientos… ¿Y si lo compro?"
+},
+{
+"ko": "comprar = 사다, alquilar = 빌리다.",
+"vi": "Dos mil cuatrocientos… ¿Y si lo compro?"
+},
+{
+"ko": "30만 유로예요. 좋은 기회죠.",
+"vi": "Trescientos mil euros. Es una oportunidad."
+},
+{
+"ko": "trescientos mil = 300,000. 스페인어는 천(mil) 단위로 끊어 읽는다.",
+"vi": "Trescientos mil euros. Es una oportunidad."
+},
+{
+"ko": "30만이요! 1제곱미터에 만 유로잖아요!",
+"vi": "¡Trescientos mil! ¡Son diez mil euros el metro!"
+},
+{
+"ko": "diez mil = 10,000 — 「만」을 따로 부르는 말이 없어 「십 천」이라고 한다.",
+"vi": "¡Trescientos mil! ¡Son diez mil euros el metro!"
+},
+{
+"ko": "마드리드 중심가잖아요. 옆집 보세요. 100만 유로예요.",
+"vi": "Es el centro de Madrid. Mire el piso de al lado: un millón de euros."
+},
+{
+"ko": "un millón de euros — millón 뒤에는 de 를 붙인다. piso = 아파트 한 채.",
+"vi": "Es el centro de Madrid. Mire el piso de al lado: un millón de euros."
+},
+{
+"ko": "100만이요? 뭐가 있는데요?",
+"vi": "¿Un millón? ¿Y qué tiene?"
+},
+{
+"ko": "100제곱미터에 테라스, 그리고 레티로 공원 전망이요.",
+"vi": "Cien metros, terraza y vistas al Retiro."
+},
+{
+"ko": "cien = 100. el Retiro = 마드리드 한가운데 있는 큰 공원.",
+"vi": "Cien metros, terraza y vistas al Retiro."
+},
+{
+"ko": "네… 그럼 한 달에 500유로로는요? 뭐가 있어요?",
+"vi": "Ya… ¿Y por quinientos euros al mes? ¿Qué tiene?"
+},
+{
+"ko": "quinientos = 500(cincocientos 가 아니다).",
+"vi": "Ya… ¿Y por quinientos euros al mes? ¿Qué tiene?"
+},
+{
+"ko": "500유로면… 이거요. 주차 자리 한 칸. 아주 조용해요.",
+"vi": "Por quinientos… esto: una plaza de garaje. Muy tranquila."
+},
+{
+"ko": "plaza de garaje = 주차 자리 한 칸.",
+"vi": "Por quinientos… esto: una plaza de garaje. Muy tranquila."
+},
+{
+"ko": "이걸로 할게요. 창문은 어디 있어요?",
+"vi": "Me la quedo. ¿Dónde está la ventana?"
+},
+{
+"ko": "Me lo/la quedo = 이걸로 할게요(사거나 빌리기로 정할 때).",
+"vi": "Me la quedo. ¿Dónde está la ventana?"
+},
+{
+"ko": "성 · 문제는 남자예요?"
+},
+{
+"ko": "루시아가 일하는 동네 카페. 학습자가 주문하다가 el 과 la 를 틀리고, 루시아가 쉬운 규칙과 그 규칙을 깨는 낱말을 알려 준다."
+},
+{
+"ko": "안녕, 루시아. 카페라테 하나(una) 줘.",
+"vi": "Hola, Lucía. Una café con leche, por favor."
+},
+{
+"ko": "학습자의 실수: café 는 남성이라 una 가 아니라 un 이다.",
+"vi": "Hola, Lucía. Una café con leche, por favor."
+},
+{
+"ko": "Un café 야. café 는 남성이거든. el café, un café.",
+"vi": "Un café. Café es masculino: el café, un café."
+},
+{
+"ko": "masculino = 남성. 남성 명사에는 el(그)·un(하나)을 붙인다.",
+"vi": "Un café. Café es masculino: el café, un café."
+},
+{
+"ko": "남성? 그걸 어떻게 알아?",
+"vi": "¿Masculino? ¿Y cómo lo sé?"
+},
+{
+"ko": "¿Cómo lo sé? = 그걸 내가 어떻게 알아?(saber)",
+"vi": "¿Masculino? ¿Y cómo lo sé?"
+},
+{
+"ko": "쉬워. o 로 끝나면 el. el vaso(컵), el plato(접시). a 로 끝나면 la. la mesa(탁자), la taza(잔).",
+"vi": "Fácil. Si termina en o, el: el vaso, el plato. Si termina en a, la: la mesa, la taza."
+},
+{
+"ko": "기본 규칙: -o 로 끝나면 남성(el/un), -a 로 끝나면 여성(la/una). terminar en = ~로 끝나다.",
+"vi": "Fácil. Si termina en o, el: el vaso, el plato. Si termina en a, la: la mesa, la taza."
+},
+{
+"ko": "진짜 쉽네! 근데 나 문제가 하나(una) 있어.",
+"vi": "¡Qué fácil! Pero tengo una problema."
+},
+{
+"ko": "problema 가 -a 로 끝나니까 규칙대로 una 를 붙였다 — 함정이다.",
+"vi": "¡Qué fácil! Pero tengo una problema."
+},
+{
+"ko": "Un problema 야. El problema.",
+"vi": "Un problema. El problema."
+},
+{
+"ko": "a 로 끝나잖아!",
+"vi": "¡Pero termina en a!"
+},
+{
+"ko": "알아. 그래도 el problema 야. el día(날)도. el idioma(언어)도.",
+"vi": "Ya. Pero es el problema. Y el día. Y el idioma."
+},
+{
+"ko": "-a 로 끝나지만 남성인 낱말: el problema, el día, el idioma. -ma 로 끝나는 말에 많다.",
+"vi": "Ya. Pero es el problema. Y el día. Y el idioma."
+},
+{
+"ko": "알았어… el problema, el día. 앗! 손(el mano)에 커피 묻었어.",
+"vi": "Vale… El problema, el día. ¡Ay! Tengo café en el mano."
+},
+{
+"ko": "mano 가 -o 로 끝나니까 el 을 붙였다 — 또 함정.",
+"vi": "Vale… El problema, el día. ¡Ay! Tengo café en el mano."
+},
+{
+"ko": "La mano 야.",
+"vi": "La mano."
+},
+{
+"ko": "o 로 끝나잖아!",
+"vi": "¡Pero termina en o!"
+},
+{
+"ko": "알아. 그래도 la mano 야. la foto(사진)도. la moto(오토바이)도.",
+"vi": "Ya. Pero es la mano. Y la foto. Y la moto."
+},
+{
+"ko": "-o 로 끝나지만 여성인 낱말: la mano, la foto(= fotografía), la moto(= motocicleta).",
+"vi": "Ya. Pero es la mano. Y la foto. Y la moto."
+},
+{
+"ko": "스페인어는 진짜 문제(un problema)야!",
+"vi": "¡El español es un problema!"
+},
+{
+"ko": "이번에는 un problema — 맞게 말했다.",
+"vi": "¡El español es un problema!"
+},
+{
+"ko": "잘했어! Un problema. 남성.",
+"vi": "¡Muy bien! Un problema. Masculino."
+},
+{
+"ko": "근데 그게 왜 남성이야?",
+"vi": "¿Y por qué es masculino?"
+},
+{
+"ko": "¿Por qué? = 왜? 대답은 porque(왜냐하면).",
+"vi": "¿Y por qué es masculino?"
+},
+{
+"ko": "해결책(la solución)이 여성이니까. 인생이 원래 그래.",
+"vi": "Porque la solución es femenina. Como en la vida."
+},
+{
+"ko": "-ción 으로 끝나는 말은 모두 여성: la solución, la canción. femenina = 여성의.",
+"vi": "Porque la solución es femenina. Como en la vida."
+},
+{
+"ko": "시제 1 · 결제는 했어?"
+},
+{
+"ko": "학습자의 택배가 며칠째 오지 않는다. 하비가 전화해 봤냐, 기다려 봤냐, 문자는 받았냐 차례로 묻는다."
+},
+{
+"ko": "하비, 내 택배가 안 와.",
+"vi": "Javi, mi paquete no llega."
+},
+{
+"ko": "paquete = 택배·소포. llegar = 도착하다.",
+"vi": "Javi, mi paquete no llega."
+},
+{
+"ko": "가게에 전화해 봤어?",
+"vi": "¿Has llamado a la tienda?"
+},
+{
+"ko": "has llamado = haber(has) + llamado: 「전화해 봤어」. -ar 동사는 -ar 를 떼고 -ado.",
+"vi": "¿Has llamado a la tienda?"
+},
+{
+"ko": "전화해 봤어. 어제 다섯 번 전화했어. 오늘 또 전화할 거야.",
+"vi": "He llamado. Ayer llamé cinco veces. Y hoy voy a llamar otra vez."
+},
+{
+"ko": "llamé = 전화했어(-ar → -é). voy a llamar = 전화할 거야(voy a + 동사원형). ayer(어제)에는 -é 꼴을 쓴다.",
+"vi": "He llamado. Ayer llamé cinco veces. Y hoy voy a llamar otra vez."
+},
+{
+"ko": "집에서 기다려 봤어?",
+"vi": "¿Has esperado en casa?"
+},
+{
+"ko": "esperar = 기다리다. 동사만 바뀌고 틀은 같다: has + esperado.",
+"vi": "¿Has esperado en casa?"
+},
+{
+"ko": "기다려 봤어. 어제 하루 종일 기다렸어. 오늘 더 기다릴 거야.",
+"vi": "He esperado. Ayer esperé todo el día. Y hoy voy a esperar más."
+},
+{
+"ko": "esperé = 기다렸어. voy a esperar = 기다릴 거야. todo el día = 하루 종일.",
+"vi": "He esperado. Ayer esperé todo el día. Y hoy voy a esperar más."
+},
+{
+"ko": "문자는 받아 봤어?",
+"vi": "¿Has recibido algún mensaje?"
+},
+{
+"ko": "recibir = 받다. -er·-ir 동사는 -ido: recibido. algún mensaje = 무슨 문자라도.",
+"vi": "¿Has recibido algún mensaje?"
+},
+{
+"ko": "아무것도 못 받았어. 어제도 아무것도 안 받았어. 오늘은 뭐라도 받게 될까?",
+"vi": "No he recibido nada. Ayer no recibí nada. ¿Voy a recibir algo hoy?"
+},
+{
+"ko": "recibí = 받았어(-er·-ir → -í). 부정은 맨 앞에 no: no he recibido, no recibí. nada = 아무것도.",
+"vi": "No he recibido nada. Ayer no recibí nada. ¿Voy a recibir algo hoy?"
+},
+{
+"ko": "이상하네… 야, 결제는 했어?",
+"vi": "Qué raro… Oye, ¿has pagado?"
+},
+{
+"ko": "pagar = 돈을 내다. ¡Qué raro! = 이상하네.",
+"vi": "Qué raro… Oye, ¿has pagado?"
+},
+{
+"ko": "결제? …지금 당장 할게.",
+"vi": "¿Pagar? …Voy a pagar ahora mismo."
+},
+{
+"ko": "ahora mismo = 지금 당장. 끝까지 같은 틀: voy a + pagar.",
+"vi": "¿Pagar? …Voy a pagar ahora mismo."
 },
 {
 "ko": "커피 한잔 청하기"
@@ -4482,10 +5577,6 @@
 {
 "ko": "정말 멋지다",
 "vi": "qué maravilla"
-},
-{
-"ko": "내가 말했잖아",
-"vi": "te lo dije"
 },
 {
 "ko": "그리워지기 시작했어",

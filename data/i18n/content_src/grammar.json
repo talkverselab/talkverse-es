@@ -643,8 +643,8 @@
 "ko": "일부러 ser·estar 를 설명하지 않았어요. 대화를 통째로 외우면 저절로 익히게 돼요."
 },
 {
-"ko": "안녕, 난 한국 사람{이야|1}. 휴가로 마드리드에 {와 있어|2}.",
-"vi": "Hola, {soy|1} de Corea. {Estoy|2} en Madrid de vacaciones."
+"ko": "안녕, 난 학생{이야|1}. 휴가로 마드리드에 {와 있어|2}.",
+"vi": "Hola, {soy|1} estudiante. {Estoy|2} en Madrid de vacaciones."
 },
 {
 "ko": "루시아",
@@ -1070,8 +1070,8 @@
 "vi": "¡Ja! {A mi madre|5} también {le|1} {gustan|2}. Se come diez cada domingo."
 },
 {
-"ko": "그럼 {너희 엄마는|5} 한국을 {엄청 좋아하시겠다|3}.",
-"vi": "Entonces {a tu madre|5} {le|1} va a {encantar|3} Corea."
+"ko": "그럼 {너희 엄마는|5} 우리나라를 {엄청 좋아하시겠다|3}.",
+"vi": "Entonces {a tu madre|5} {le|1} va a {encantar|3} mi país."
 },
 {
 "ko": "gustar 는 「좋아하다」보다 「(나에게) 마음에 들다」 — 좋은 물건이 주어라서, 물건이 여럿이면 gustan."
@@ -1167,8 +1167,8 @@
 "vi": "Treinta años. Y nada de «ustedes», ¿eh? {Tutéanos|1}."
 },
 {
-"ko": "죄송해요. 한국에서는 친구 부모님께는 늘 높임말을 써요.",
-"vi": "Perdón. En Corea, a los padres de un amigo siempre les hablamos con respeto."
+"ko": "죄송해요. 우리나라에서는 친구 부모님께는 늘 높임말을 써요.",
+"vi": "Perdón. En mi país, a los padres de un amigo siempre les hablamos con respeto."
 },
 {
 "ko": "여기도 가끔은 그래. 근데 이 집에서 {넌|1} 가족이야.",
@@ -1192,10 +1192,6 @@
 },
 {
 "ko": "tú 는 2인칭 꼴, usted 는 3인칭 꼴. ¿Cómo estás? ↔ ¿Cómo está?"
-},
-{
-"ko": "시간 있어?",
-"vi": "¿Tienes tiempo?"
 },
 {
 "ko": "시간 있으세요?",
@@ -1529,8 +1525,8 @@
 "ko": "일부러 접속법을 설명하지 않았어요. 대화를 통째로 외우면 저절로 익히게 돼요."
 },
 {
-"ko": "내일 한국 돌아가지?",
-"vi": "Mañana vuelves a Corea, ¿no?"
+"ko": "내일 너희 나라로 돌아가지?",
+"vi": "Mañana vuelves a tu país, ¿no?"
 },
 {
 "ko": "응. 비가 안 {오면|1} {좋겠다|2}.",
@@ -1545,8 +1541,8 @@
 "vi": "Vale. Y cuando {vengas|1} a Seúl, te lo enseño todo."
 },
 {
-"ko": "한국식 고기구이 먹으러 데려가 줄 거야?",
-"vi": "¿Me llevas a comer barbacoa coreana?"
+"ko": "너희 나라 음식 먹으러 데려가 줄 거야?",
+"vi": "¿Me llevas a comer comida de tu país?"
 },
 {
 "ko": "당연하지. 매운 거 {좋아했으면|1} {좋겠다|2}.",
