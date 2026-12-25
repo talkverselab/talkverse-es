@@ -13,7 +13,8 @@ import '../core/embed_env.dart';
 /// - 시작 때 매니페스트 둘(단어 그림 `/art/es/manifest`, 장면 컷 `/art/es/scene/manifest`)을 받아
 ///   기기에 맞는 크기(폰 584·512, 태블릿 1168·512)의 파일 목록을 만들고, 그 목록의 `?v=` 해시로 **그림 버전**을 계산한다.
 /// - 저장된 버전과 다르면(처음 설치 포함) 로딩 화면(`SyncScreen`)에서 바뀐 파일만 내려받는다(같은 `?v=` 는 건너뜀).
-///   「나중에」를 누르면 앱을 먼저 열고 뒤에서 계속 받는다 — 아직 없는 그림은 네트워크로 바로 보인다.
+///   「지금 받기」를 누른 뒤에만 받는다. 「나중에」 = 받지 않는다(받던 중이면 멈춘다) — 같은 버전은 켤 때 다시 묻지 않고
+///   프로필 → 설정에서 이어 받는다(사용자 12-25). 아직 없는 그림·음성은 볼 때 네트워크로 나온다.
 /// - 파일은 앱 지원 폴더 `es/art/<키>` 에 두고, 색인 `es/art/index.json`(키 → v) 으로 관리한다(2026-11-09 통합 앱 대비 언어 폴더).
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 회화·단어 DB 버전은 번들 `assets/data/version.json` 의 `db` 번호(SeedLoader 가 비교).
@@ -43,6 +44,7 @@ class ContentSync {
   static const audioManifestUrl = 'https://auth.talkverse.uk/art/es/audio/manifest';
   static final _prefVersion = pk('art_version_v1');
   static final _prefScene = pk('art_scene_manifest_v1');
+  static final _prefLater = pk('art_later_v1'); // 「나중에」를 누른 버전
   static const _concurrency = 6;
 
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
@@ -85,10 +87,30 @@ class ContentSync {
     }
     final missing = _wanted.entries.where((e) => _index[e.key] != e.value).length;
     final stored = prefs.getString(_prefVersion);
-    final need = missing > 0 && stored != _wantedVersion;
-    progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
-    if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
+    final need = missing > 0 && stored != _wantedVersion && prefs.getString(_prefLater) != _wantedVersion;
+    progress.value = SyncProgress(missing > 0 ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
+    if (missing == 0 && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
     return need;
+  }
+
+  /// 목록을 받아 두었나(없으면 남은 것이 몇 개인지 모른다).
+  bool get listed => _wantedVersion != null;
+
+  /// 설정에서 열 때 — 목록을 새로 받아 남은 것을 센다(파일은 받지 않는다). 목록을 못 받으면 false.
+  Future<bool> check({bool? female}) async {
+    if (_running != null) return true;
+    if (female != null) _female = female;
+    final ok = _dir != null && await _fetchManifests(await SharedPreferences.getInstance());
+    final n = missing;
+    progress.value = SyncProgress(!ok ? 'offline' : n > 0 ? 'download' : 'done', _wanted.length - n, _wanted.length, false);
+    return ok;
+  }
+
+  /// 「나중에」 — 받던 것을 바로 멈추고, 이 버전은 켤 때 다시 묻지 않는다.
+  Future<void> later() async {
+    cancel();
+    final v = _wantedVersion;
+    if (v != null) await (await SharedPreferences.getInstance()).setString(_prefLater, v);
   }
 
   Future<bool> _fetchManifests(SharedPreferences prefs) async {
@@ -171,7 +193,11 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
-  Future<void> download() => _running ??= _download().whenComplete(() => _running = null);
+  Future<void> download() {
+    final r = _running;
+    if (r != null && _cancel) return r.then((_) => download()); // 멈추는 중이면 다 멈춘 다음 새로 시작
+    return _running ??= _download().whenComplete(() => _running = null);
+  }
 
   Future<void> _download() async {
     _cancel = false;
@@ -186,8 +212,8 @@ class ContentSync {
         if (await _fetchFile(e.key, e.value)) {
           _index[e.key] = e.value;
           since++;
+          done++;
         }
-        done++;
         progress.value = SyncProgress('download', done, _wanted.length, true);
         if (since >= 20) {
           since = 0;
@@ -204,7 +230,16 @@ class ContentSync {
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  /// 받기를 멈춘다 — 받던 연결도 바로 끊는다.
+  void cancel() {
+    if (_running == null) return;
+    _cancel = true;
+    for (final c in _active.toList()) {
+      c.close(force: true);
+    }
+  }
+
+  final Set<HttpClient> _active = {};
 
   /// 받아야 하는데 아직 못 받은 파일 수(받기가 끝난 뒤 실패 개수 안내용).
   int get missing => _wanted.entries.where((e) => _index[e.key] != e.value).length;
@@ -214,6 +249,7 @@ class ContentSync {
       final f = File('${_dir!.path}/$key');
       await f.parent.create(recursive: true);
       final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
+      _active.add(client);
       try {
         final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
         req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-es/0.1');
@@ -232,6 +268,7 @@ class ContentSync {
         await tmp.rename(f.path);
         return true;
       } finally {
+        _active.remove(client);
         client.close(force: true);
       }
     } catch (e) {
@@ -278,12 +315,21 @@ class ContentSync {
     }
   }
 
-  /// 이번 버전 그림 수·대략 크기(MB) — 로딩 화면 안내용.
-  (int, int) get estimate {
-    final n = _wanted.length;
-    final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (n - cuts) * 27) ~/ 1024;
-    return (n, mb);
+  /// 아직 받지 않은 그림 수·음성 수·대략 크기(MB) — 한 개 평균은 2026-12-25 서버 파일을 종류마다 150개씩 재서 정했다.
+  ({int pics, int sounds, int mb}) get remaining {
+    var cuts = 0, words = 0, sounds = 0;
+    for (final e in _wanted.entries) {
+      if (_index[e.key] == e.value) continue;
+      if (e.key.startsWith('scene/')) {
+        cuts++;
+      } else if (e.key.startsWith('audio/')) {
+        sounds++;
+      } else {
+        words++;
+      }
+    }
+    final kb = cuts * (_large ? 186 : 43) + words * 18 + sounds * 29;
+    return (pics: cuts + words, sounds: sounds, mb: (kb / 1024).ceil());
   }
 }
 

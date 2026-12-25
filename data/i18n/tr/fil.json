@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Panahunan 1 · Nagbayad ka na ba?",
 "시제 2 · 책 때문이 아니야": "Panahunan 2 · Hindi dahil sa mga libro",
 "성 · problema 는 왜 남성?": "Kasarian · Bakit panlalaki ang problema?",
-"언어를 골라 주세요": "Pumili ng wika"
+"언어를 골라 주세요": "Pumili ng wika",
+"그림과 소리 내려받기": "I-download ang mga larawan at audio",
+"아직 받지 않은 것을 이어 받아요": "Itutuloy ang pag-download ng mga hindi pa nada-download",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Mga larawan: {0} · Mga audio: {1} · Mga {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Hindi ma-load ang listahan. Pakisuri ang iyong koneksyon sa internet.",
+"그림과 소리를 모두 받았어요.": "Na-download na ang lahat ng larawan at audio.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Kung ida-download mo muna, lalabas agad ang mga larawan at audio nang walang paghihintay.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "Kung pipiliin mo ang “Mamaya na”, magbubukas ang app nang hindi nagda-download. Puwede kang mag-download anumang oras sa Settings ng iyong Profile.",
+"{0}개를 받지 못했어요.": "Hindi na-download: {0}.",
+"그림과 소리를 받는 중": "Dina-download ang mga larawan at audio"
 }
 }

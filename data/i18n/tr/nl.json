@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Tijden 1 · Heb je al betaald?",
 "시제 2 · 책 때문이 아니야": "Tijden 2 · Het was niet om de boeken",
 "성 · problema 는 왜 남성?": "Geslacht · Waarom is problema mannelijk?",
-"언어를 골라 주세요": "Kies een taal"
+"언어를 골라 주세요": "Kies een taal",
+"그림과 소리 내려받기": "Afbeeldingen en audio downloaden",
+"아직 받지 않은 것을 이어 받아요": "Downloadt alleen wat nog ontbreekt",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Afbeeldingen: {0} · Audio: {1} · ca. {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "De lijst kon niet worden geladen. Controleer je internetverbinding.",
+"그림과 소리를 모두 받았어요.": "Alle afbeeldingen en audio zijn gedownload.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Als je ze vooraf downloadt, zijn afbeeldingen en audio meteen beschikbaar, zonder wachten.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "Als je ‘Later’ kiest, wordt de app geopend zonder te downloaden. Je kunt altijd downloaden via Instellingen in je Profiel.",
+"{0}개를 받지 못했어요.": "Niet gedownload: {0}.",
+"그림과 소리를 받는 중": "Afbeeldingen en audio worden gedownload"
 }
 }

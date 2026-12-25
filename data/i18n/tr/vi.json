@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Thì 1 · Cậu trả tiền chưa?",
 "시제 2 · 책 때문이 아니야": "Thì 2 · Không phải vì sách",
 "성 · problema 는 왜 남성?": "Giống · Vì sao problema là giống đực?",
-"언어를 골라 주세요": "Vui lòng chọn ngôn ngữ"
+"언어를 골라 주세요": "Vui lòng chọn ngôn ngữ",
+"그림과 소리 내려받기": "Tải hình ảnh và âm thanh",
+"아직 받지 않은 것을 이어 받아요": "Tải tiếp những mục chưa tải",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "{0} hình ảnh · {1} âm thanh · khoảng {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Không tải được danh sách. Vui lòng kiểm tra kết nối internet.",
+"그림과 소리를 모두 받았어요.": "Đã tải xong tất cả hình ảnh và âm thanh.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Tải trước để hình ảnh và âm thanh hiện ra ngay, không phải chờ.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "Nếu chọn “Để sau”, ứng dụng sẽ mở mà không tải xuống. Bạn có thể tải bất cứ lúc nào trong Cài đặt ở Hồ sơ.",
+"{0}개를 받지 못했어요.": "Không tải được {0} mục.",
+"그림과 소리를 받는 중": "Đang tải hình ảnh và âm thanh"
 }
 }

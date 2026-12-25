@@ -172,7 +172,6 @@ class SpanishUniverseApp extends StatelessWidget {
   final void Function(double shortest)? onOrientation;
   const SpanishUniverseApp({super.key, required this.startup, this.onOrientation});
 
-  Widget _home() => (startup.value ?? false) && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen();
 
   @override
   Widget build(BuildContext context) {
@@ -196,13 +195,19 @@ class SpanishUniverseApp extends StatelessWidget {
             child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
           );
         },
-        // 시작 일이 끝날 때까지는 시작 화면. 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).
+        // 시작 일이 끝날 때까지는 시작 화면. 그다음은 _first.
         home: ValueListenableBuilder<bool?>(valueListenable: startup, builder: (_, done, _) => done == null ? const StartingScreen() : _first()),
       ),
     );
   }
 
-  Widget _first() => UiLang.chosen ? _home() : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => _home()))));
+  /// 첫 실행 차례 = 내려받기 묻기 → 화면 언어 → 홈(전 언어 통일, uk 12-08). 언어를 고르면 앱이 다시 그려지므로 한 번 지난 내려받기는 건너뛴다.
+  Widget _first() {
+    final Widget after = UiLang.chosen
+        ? const MainScreen()
+        : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => const MainScreen()))));
+    return (startup.value ?? false) && !SyncScreen.passed ? SyncScreen(next: after) : after;
+  }
 }
 
 /// 시작 일을 하는 동안 바로 보이는 화면. 화면 언어를 아직 모르므로 글자는 언어 이름(스페인어)만.

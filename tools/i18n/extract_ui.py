@@ -20,8 +20,12 @@ def dicts():
     return out
 
 
+# 지금 코드에는 없지만 빌드 90 까지의 내려받기 화면이 쓰는 문구 — 서버 묶음에서 빠지면 옛 앱에 한국어로 나온다
+OLD_BUILDS = {'나중에 — 그림 없이 먼저 열기', '그림 {0}장을 받지 못했어요. 인터넷 연결을 확인해 주세요.'}
+
+
 def literals():
-    lit = set()
+    lit = set(OLD_BUILDS)
     for f in glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True):
         if f.endswith('l10n_dict.dart'): continue
         t = Path(f).read_text(encoding='utf-8')

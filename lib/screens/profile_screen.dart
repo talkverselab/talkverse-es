@@ -12,8 +12,10 @@ import '../core/embed_env.dart';
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
+import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/usage_rate_tile.dart';
+import 'sync_screen.dart';
 import 'ui_lang_select_screen.dart';
 import '../core/tr_text.dart';
 
@@ -95,6 +97,14 @@ class ProfileScreen extends StatelessWidget {
             // 어떤 스페인어를 가르치는지 밝힌다(외부 리뷰 12-13) — 회화·음성은 스페인 스페인어(vosotros)
             _SettingItem(icon: Icons.record_voice_over_outlined, title: tr('스페인 스페인어 기준'), subtitle: tr('회화·발음·활용(vosotros 포함)은 스페인에서 쓰는 말로')),
           ]),
+          const SizedBox(height: 8),
+          // 그림·음성 내려받기 — 남은 것을 보이고 이어 받는다(12-25)
+          ValueListenableBuilder<SyncProgress>(
+            valueListenable: ContentSync.instance.progress,
+            builder: (context, _, _) => _SettingsGroup(items: [
+              _SettingItem(icon: Icons.download_outlined, title: tr('그림과 소리 내려받기'), subtitle: SyncScreen.summary(), onTap: () => openPane(context, (_) => const SyncScreen())),
+            ]),
+          ),
           const SizedBox(height: 8),
           if (UiLang.code == 'ko') // 번역 언어에서는 한글 독음을 숨긴다
           ValueListenableBuilder<bool>(

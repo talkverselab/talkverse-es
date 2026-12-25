@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Zeiten 1 · Hast du bezahlt?",
 "시제 2 · 책 때문이 아니야": "Zeiten 2 · Nicht wegen der Bücher",
 "성 · problema 는 왜 남성?": "Genus · Warum ist problema männlich?",
-"언어를 골라 주세요": "Bitte wähle eine Sprache"
+"언어를 골라 주세요": "Bitte wähle eine Sprache",
+"그림과 소리 내려받기": "Bilder und Audios herunterladen",
+"아직 받지 않은 것을 이어 받아요": "Lädt nur herunter, was noch fehlt",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Bilder: {0} · Audios: {1} · ca. {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Die Liste konnte nicht geladen werden. Bitte prüfe deine Internetverbindung.",
+"그림과 소리를 모두 받았어요.": "Alle Bilder und Audios wurden heruntergeladen.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Wenn du sie vorab herunterlädst, sind Bilder und Audios sofort ohne Wartezeit da.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "Wenn du „Später“ wählst, öffnet sich die App ohne Download. Du kannst ihn jederzeit im Profil unter „Einstellungen“ nachholen.",
+"{0}개를 받지 못했어요.": "Nicht heruntergeladen: {0}.",
+"그림과 소리를 받는 중": "Bilder und Audios werden heruntergeladen"
 }
 }

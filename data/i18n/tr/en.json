@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Tenses 1 · Did you pay?",
 "시제 2 · 책 때문이 아니야": "Tenses 2 · It's not because of the books",
 "성 · problema 는 왜 남성?": "Gender · Why is problema masculine?",
-"언어를 골라 주세요": "Please choose a language"
+"언어를 골라 주세요": "Please choose a language",
+"그림과 소리 내려받기": "Download pictures and sounds",
+"아직 받지 않은 것을 이어 받아요": "Continue with what hasn’t been downloaded yet",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Pictures: {0} · Sounds: {1} · About {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Couldn’t load the list. Please check your internet connection.",
+"그림과 소리를 모두 받았어요.": "All pictures and sounds are downloaded.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Download now, and pictures and sounds will appear right away with no waiting.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "If you choose “Later”, the app opens without downloading. You can download anytime from Settings in your Profile.",
+"{0}개를 받지 못했어요.": "Items not downloaded: {0}",
+"그림과 소리를 받는 중": "Downloading pictures and sounds"
 }
 }

@@ -71,10 +71,12 @@ class AlphabetData {
   AlphabetData._();
 
   static List<AlphabetUnit>? _cache;
+  static int _rev = -1;
 
   static Future<List<AlphabetUnit>> load() async {
-    if (_cache != null) return _cache!;
+    if (_cache != null && _rev == ScriptSync.instance.shownRev) return _cache!; // 서버 원고가 늦게 왔으면 다시 읽는다
     final raw = await ScriptSync.instance.load('grammar/alphabet_es.json');
+    _rev = ScriptSync.instance.shownRev;
     final j = jsonDecode(raw) as Map<String, dynamic>;
     _cache = (j['units'] as List).map((e) => AlphabetUnit.fromJson(e as Map<String, dynamic>)).toList();
     return _cache!;

@@ -22,8 +22,14 @@ class L0Place {
       ];
 
   static Future<List<L0Place>>? _f;
+  static int _rev = -1;
   static void clear() => _f = null;
-  static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
+  static Future<List<L0Place>> load() {
+    final rev = ScriptSync.instance.shownRev;
+    if (rev != _rev) _f = null; // 서버 원고가 늦게 왔으면 다시 읽는다
+    _rev = rev;
+    return _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
+  }
 }
 
 /// 지도 비율 3:2(서버 그림 1512×1008).

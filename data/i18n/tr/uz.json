@@ -729,6 +729,15 @@
 "시제 1 · 결제는 했어?": "Zamonlar 1 · To‘lov qildingmi?",
 "시제 2 · 책 때문이 아니야": "Zamonlar 2 · Kitoblar uchun emas",
 "성 · problema 는 왜 남성?": "Jins · problema nega erkak jinsida?",
-"언어를 골라 주세요": "Tilni tanlang"
+"언어를 골라 주세요": "Tilni tanlang",
+"그림과 소리 내려받기": "Rasm va audiolarni yuklab olish",
+"아직 받지 않은 것을 이어 받아요": "Hali yuklab olinmaganlarini yuklashda davom etish",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Rasmlar: {0} · Audio: {1} · Taxminan {2} MB",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "Ro‘yxatni yuklab bo‘lmadi. Internet aloqasini tekshiring.",
+"그림과 소리를 모두 받았어요.": "Barcha rasm va audiolar yuklab olindi.",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Oldindan yuklab olsangiz, rasm va audiolar kutmasdan darhol ochiladi.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "“Keyinroq” tanlansa, ilova yuklab olmasdan ochiladi. Profildagi Sozlamalar orqali istalgan vaqtda yuklab olishingiz mumkin.",
+"{0}개를 받지 못했어요.": "Yuklab olinmadi: {0}.",
+"그림과 소리를 받는 중": "Rasm va audiolar yuklab olinmoqda"
 }
 }

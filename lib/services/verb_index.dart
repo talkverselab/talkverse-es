@@ -29,11 +29,19 @@ class VerbIndex {
   final Map<String, List<(VerbInfo, int, String)>> _byForm = {};
   Future<void>? _loading;
 
-  Future<void> ensureLoaded() => _loading ??= _load();
+  int _rev = -1;
+  Future<void> ensureLoaded() {
+    final rev = ScriptSync.instance.shownRev;
+    if (rev != _rev) _loading = null; // 서버 원고가 늦게 왔으면 다시 읽는다
+    _rev = rev;
+    return _loading ??= _load();
+  }
 
   Future<void> _load() async {
     try {
       final j = json.decode(await ScriptSync.instance.load('grammar/verbs_core.json')) as Map<String, dynamic>;
+      verbs.clear();
+      _byForm.clear();
       persons = (j['persons'] as List?)?.cast<String>() ?? persons;
       for (final v in (j['verbs'] as List? ?? const [])) {
         final m = v as Map<String, dynamic>;
