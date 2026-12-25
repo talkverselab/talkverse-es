@@ -98,12 +98,19 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
+  /// 서버 원고를 늦게 받은 뒤 번역 묶음을 다시 읽는다.
+  static Future<void> reload() => _load0(fetch: false);
+
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _t = const [];
-    _c = const {};
-    if (code == 'ko') return;
+    final lang = code;
+    if (lang == 'ko') {
+      _memo.clear();
+      _s = const {};
+      _t = const [];
+      _c = const {};
+      return;
+    }
+    // 다 읽은 뒤에 한꺼번에 바꾼다 — 다시 읽는 동안 화면이 한국어로 나오지 않게
     final c = <String, String>{};
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
@@ -144,6 +151,8 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
+    if (code != lang) return; // 읽는 사이에 언어를 바꿨으면 새 언어 것을 쓴다
+    _memo.clear();
     _s = s;
     _t = t;
     _c = c;

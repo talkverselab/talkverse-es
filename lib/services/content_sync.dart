@@ -93,8 +93,9 @@ class ContentSync {
 
   Future<bool> _fetchManifests(SharedPreferences prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      // 셋을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
+      final audio = _get(audioManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -106,7 +107,7 @@ class ContentSync {
       _applyScene(s);
       await prefs.setString(_prefScene, s);
       // 음성 목록은 없어도 그림은 받는다(없으면 저장본으로)
-      final a = await _get(audioManifestUrl);
+      final a = await audio;
       if (a != null && a != _audioBody) {
         _audioBody = a;
         try {

@@ -32,7 +32,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/es';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 4); // 느린 망에서 시작 화면이 오래 멈추지 않게(외부 리뷰 12-13, 15→4초) — 나머지는 뒤에서
+  static const startupWait = Duration(seconds: 3); // 느린 망에서 시작 화면이 오래 멈추지 않게(15→4초 12-13, 3초 12-25) — 나머지는 뒤에서
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
@@ -103,9 +103,14 @@ class ScriptSync {
   /// 서버 판을 확인하고 바뀐 파일을 받는다. 무엇이든 바뀌었으면 true(읽어 둔 원고를 다시 읽을 것).
   /// 동시에 두 번 불러도 한 번만 돈다(앱 시작 때 기다리는 호출 + 회화를 읽은 뒤의 호출).
   /// 이번 실행에서 서버 목록을 한 번 확인했으면 다시 묻지 않는다.
-  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refresh().whenComplete(() => _running = null));
+  Future<bool> refresh() => _checked ? Future.value(false) : (_running ??= _refresh().whenComplete(() {
+        _running = null;
+        _client?.close(force: true);
+        _client = null;
+      }));
   bool _checked = false;
   Future<bool>? _running;
+  HttpClient? _client; // 한 번 받는 동안 같이 쓰는 연결(파일마다 새로 연결하지 않는다)
 
   Future<bool> _refresh() async {
     await init();
@@ -169,15 +174,14 @@ class ScriptSync {
   }
 
   Future<String?> _get(String url) async {
-    final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
-    try {
-      final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-es/0.1');
-      final res = await req.close().timeout(const Duration(seconds: 12));
-      if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
-    } finally {
-      client.close(force: true);
+    final client = _client ??= HttpClient()..connectionTimeout = const Duration(seconds: 8);
+    final req = await client.getUrl(Uri.parse(url));
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-es/0.1');
+    final res = await req.close().timeout(const Duration(seconds: 12));
+    if (res.statusCode != 200) {
+      await res.drain<void>();
+      return null;
     }
+    return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 20));
   }
 }

@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -32,7 +33,9 @@ export 'core/embed_env.dart' show Embed;
 /// 통합 앱: `await embedInit(embedded: true)` → 이 언어 화면을 열 때 `embedApp(onSwitchLanguage: …)`.
 late final AppDatabase appDb;
 bool _inited = false;
-bool _syncFirst = false;
+
+/// 시작 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 그림 내려받기 화면을 띄울지.
+final ValueNotifier<bool?> _startup = ValueNotifier(null);
 
 /// 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09, 평생은 11-28 올림) — 앱 할인가(30%)·앱 정가.
 const plans = [
@@ -44,7 +47,7 @@ const plans = [
   Plan('all_life', 0, 329000, listKrw: 469000, bundle: true),
 ];
 
-/// 초기화 전부(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다.
+/// 초기화(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다. 오래 걸리는 일은 [_startupWork] 로 넘기고 바로 돌아온다.
 Future<void> embedInit({bool embedded = false}) async {
   if (_inited) return;
   _inited = true;
@@ -61,7 +64,6 @@ Future<void> embedInit({bool embedded = false}) async {
 
   if (!embedded) await step('migrate', migrateStorage); // 옛 이름은 단독 앱에만 있다
   appDb = AppDatabase();
-  await step('seed', () => SeedLoader(appDb).seedIfNeeded());
   await step('koReading', KoReadingPrefs.load);
   await step('learner', LearnerPrefs.load);
   await step('achieve', AchievementService.instance.load);
@@ -69,28 +71,40 @@ Future<void> embedInit({bool embedded = false}) async {
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Purchase.configure(Embed.code, plans);
+  _startupWork(step).then((v) => _startup.value = v); // 기다리지 않는다 — 시작 화면을 먼저 그린다(uk 12-25)
+}
+
+/// 시간이 걸리는 시작 일(낱말 저장·서버 원고·그림 목록) — 시작 화면을 그린 뒤 함께 한다. 하나가 실패해도 앱은 열린다.
+/// 돌려주는 값 = 그림 내려받기 화면을 띄울지.
+Future<bool> _startupWork(Future<void> Function(String name, Future<void> Function() f) step) async {
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(일본어앱 114, 2026-11-18).
-  // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
-  try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
-  } catch (_) {}
-  await step('uiLang', UiLang.init); // 화면 언어 묶음(서버 원고가 있으면 그것)
-  // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
-  final v = WidgetsBinding.instance.platformDispatcher.views.first;
-  final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  // 그림 목록 확인도 6초까지만 — 넘으면 묻지 않고 앱을 연다(다음 실행에 다시 확인)
-  try {
-    _syncFirst = await ContentSync.instance.init(large: wide, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 6), onTimeout: () => false);
-  } catch (_) {
-    _syncFirst = false;
+  // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록과 번역 묶음을 다시 읽는다).
+  Future<void> script() async {
+    final got = ScriptSync.instance.refresh();
+    var late = false;
+    await step('script', () => got.timeout(ScriptSync.startupWait, onTimeout: () => late = true));
+    await step('uiLang', UiLang.init); // 화면 언어 묶음(서버 원고가 있으면 그것)
+    if (late) got.then<void>((changed) => changed ? UiLang.reload() : null).ignore();
   }
+
+  // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
+  // 그림 목록 확인도 6초까지만 — 넘으면 묻지 않고 앱을 연다(다음 실행에 다시 확인)
+  var sync = false;
+  Future<void> art() async {
+    final v = WidgetsBinding.instance.platformDispatcher.views.first;
+    final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
+    sync = await ContentSync.instance.init(large: wide, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 6), onTimeout: () => false);
+  }
+
+  await Future.wait([step('seed', () => SeedLoader(appDb).seedIfNeeded()), script(), step('art', art)]);
+  return sync;
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
 /// [onOrientation] = 단독 앱이 화면 방향을 다시 계산할 때(통합 앱은 넘기지 않는다).
 Widget embedApp({VoidCallback? onSwitchLanguage, void Function(double shortest)? onOrientation}) {
   Embed.onSwitchLanguage = onSwitchLanguage;
-  return SpanishUniverseApp(syncFirst: _syncFirst, onOrientation: onOrientation);
+  return SpanishUniverseApp(startup: _startup, onOrientation: onOrientation);
 }
 
 /// 옛 저장 이름(접두 없음) → `es_` 접두로 한 번 옮긴다(단독 앱만). 순서: DB 파일 → 키 → 그림 폴더.
@@ -146,11 +160,12 @@ Future<void> migrateStorage() async {
 }
 
 class SpanishUniverseApp extends StatelessWidget {
-  final bool syncFirst;
+  /// 시작 일의 결과(null = 하는 중 → 시작 화면, true = 그림 내려받기 화면부터).
+  final ValueListenable<bool?> startup;
   final void Function(double shortest)? onOrientation;
-  const SpanishUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
+  const SpanishUniverseApp({super.key, required this.startup, this.onOrientation});
 
-  Widget _home() => syncFirst && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen();
+  Widget _home() => (startup.value ?? false) && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen();
 
   @override
   Widget build(BuildContext context) {
@@ -174,11 +189,29 @@ class SpanishUniverseApp extends StatelessWidget {
             child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
           );
         },
-        // 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).
-        home: UiLang.chosen ? _home() : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => _home())))),
+        // 시작 일이 끝날 때까지는 시작 화면. 처음 한 번은 화면 언어부터 고른다(그 뒤에는 프로필 설정에서).
+        home: ValueListenableBuilder<bool?>(valueListenable: startup, builder: (_, done, _) => done == null ? const StartingScreen() : _first()),
       ),
     );
   }
+
+  Widget _first() => UiLang.chosen ? _home() : Builder(builder: (c) => UiLangSelectScreen(onDone: () => Navigator.of(c).pushReplacement(MaterialPageRoute(builder: (_) => _home()))));
+}
+
+/// 시작 일을 하는 동안 바로 보이는 화면. 화면 언어를 아직 모르므로 글자는 언어 이름(스페인어)만.
+class StartingScreen extends StatelessWidget {
+  const StartingScreen({super.key});
+  @override
+  Widget build(BuildContext context) => const Scaffold(
+        backgroundColor: AppColors.cal,
+        body: Center(
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text('Español', style: TextStyle(fontSize: 40, fontWeight: FontWeight.w800, color: AppColors.tinta)),
+            SizedBox(height: 24),
+            SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3, color: AppColors.gualdaDeep)),
+          ]),
+        ),
+      );
 }
 
 /// 앱이 뒤로 가면(홈 단추·전화·화면 끔) 재생 중인 회화 음성·효과음·기기 음성을 멈춘다(영상은 플레이어가 스스로 멈춤).
