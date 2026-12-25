@@ -18,7 +18,17 @@ CAST = {'Lucía': 'lucia', 'Marta': 'marta', 'Javi': 'javi', 'Diego': 'diego', '
         'Vendedora': 'woman_m', 'Elena': 'woman_y', 'Peluquera': 'woman_y',
         'Vecino': 'man_m', 'Pablo': 'man_m', 'Paco': 'man_m', 'Alguien': 'man_y', 'Padre': 'man_m', 'Vendedor': 'man_m', 'Don Luis': 'man_m', 'Señor': 'man_m',
         'Mecánico': 'man_m', 'Casero': 'man_m', 'Desconocido': 'man_y', 'Tío': 'man_m', 'Empleado': 'man_y', 'Taxista': 'man_m',
-        'Turista': 'man_y', 'Monitor': 'man_y', 'Chef': 'man_m', 'Guardia': 'man_m'}
+        'Turista': 'man_y', 'Monitor': 'man_y', 'Chef': 'man_m', 'Guardia': 'man_m',
+        # 역할 이름표에 지어 준 이름(2026-12-25, tools/name_extras_20261225.py) — 목소리는 그 역할과 같음
+        'Sergio': 'man_y', 'Ramiro': 'man_m', 'Julián': 'man_m', 'Laura': 'woman_y', 'Vicente': 'man_m', 'Álvaro': 'man_y', 'Paula': 'woman_y',
+        'Mercedes': 'woman_m', 'Iván': 'man_y', 'Andrés': 'man_m', 'Silvia': 'woman_m', 'Ana': 'woman_m', 'Fernando': 'man_m', 'Vanesa': 'woman_y',
+        'Irene': 'woman_y', 'Sara': 'woman_y', 'Tomás': 'man_m', 'Isabel': 'woman_m', 'Hugo': 'man_y', 'Rosa': 'vecina', 'Cristina': 'woman_y',
+        'Mónica': 'woman_m', 'Adrián': 'man_y', 'Joaquín': 'man_m', 'Amparo': 'woman_m', 'Manolo': 'man_m', 'Encarna': 'woman_m', 'Rubén': 'man_y',
+        'Emilio': 'man_m', 'Teresa': 'woman_m', 'Julien': 'man_y', 'Inés': 'woman_m', 'Óscar': 'man_y', 'Raquel': 'woman_m', 'Pepa': 'woman_m',
+        'Ricardo': 'man_m', 'Alba': 'woman_y', 'Patricia': 'woman_y', 'Ernesto': 'man_m', 'Natalia': 'woman_y', 'Rafa': 'man_m', 'Consuelo': 'woman_m',
+        'Beatriz': 'directora', 'Gonzalo': 'man_m', 'Eduardo': 'man_m', 'Noelia': 'woman_y', 'Marcos': 'man_y', 'Gloria': 'woman_m', 'Eva': 'woman_y',
+        'Alberto': 'man_m', 'Dolores': 'woman_o', 'Nacho': 'man_y', 'Roberto': 'man_m', 'Elvira': 'woman_m', 'Claudia': 'woman_y', 'Lorena': 'woman_m',
+        'Víctor': 'man_y', 'Dani': 'man_y'}
 clean = lambda s: s.replace('«', '').replace('»', '')  # 인용 부호는 읽지 않는다
 
 

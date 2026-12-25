@@ -8,7 +8,7 @@
  "scene": "아침, 동네 병원",
  "speakers": {
   "A": "{name}",
-  "B": "Doctora"
+  "B": "Isabel"
  },
  "genders": {
   "B": "female"

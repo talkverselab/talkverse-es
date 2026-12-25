@@ -10,8 +10,8 @@
  "scene": "A 가 부장에게 금요일 휴가를 말하기 전에 옆자리 동료와 연습한다 — 문법 3 「조건법: 공손한 부탁·yo que tú」",
  "speakers": {
   "A": "{name}",
-  "B": "Compañera",
-  "C": "Jefe"
+  "B": "Eva",
+  "C": "Alberto"
  },
  "register": "mixed",
  "twist": 12,
