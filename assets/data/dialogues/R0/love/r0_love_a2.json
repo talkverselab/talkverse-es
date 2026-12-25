@@ -70,6 +70,23 @@
      "amigo",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Ey",
+     "ey",
+     ""
+    ],
+    [
+     "Eres",
+     "ser",
+     ""
+    ],
+    [
+     "amiga",
+     "amiga",
+     ""
+    ]
    ]
   },
   {
@@ -189,6 +206,23 @@
     ],
     [
      "gracioso",
+     "gracioso",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "eres",
+     "ser",
+     ""
+    ],
+    [
+     "muy",
+     "muy",
+     ""
+    ],
+    [
+     "graciosa",
      "gracioso",
      ""
     ]

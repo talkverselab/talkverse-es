@@ -2,6 +2,51 @@
 "_meta": "회화 레마 중 절벽 단어(2,000위) 밖이면서 단어장에 있는 것 · tools/conv_words.py",
 "words": [
 {
+"word": "vale",
+"ko": "좋아 · 알았어",
+"n": 48
+},
+{
+"word": "tía",
+"ko": "이모, 고모/야, 친구(입말, 여자)",
+"n": 10
+},
+{
+"word": "patata",
+"ko": "감자",
+"n": 3
+},
+{
+"word": "museo",
+"ko": "박물관",
+"n": 3
+},
+{
+"word": "jamón",
+"ko": "햄",
+"n": 3
+},
+{
+"word": "miércoles",
+"ko": "수요일",
+"n": 2
+},
+{
+"word": "camiseta",
+"ko": "티셔츠",
+"n": 2
+},
+{
+"word": "martes",
+"ko": "화요일",
+"n": 2
+},
+{
+"word": "autor",
+"ko": "저자",
+"n": 2
+},
+{
 "word": "tecnología",
 "ko": "기술",
 "n": 1
@@ -27,8 +72,63 @@
 "n": 1
 },
 {
-"word": "vale",
-"ko": "좋아 · 알았어",
+"word": "practicar",
+"ko": "연습하다",
+"n": 1
+},
+{
+"word": "uf",
+"ko": "휴",
+"n": 1
+},
+{
+"word": "quemado",
+"ko": "탄",
+"n": 1
+},
+{
+"word": "solucionar",
+"ko": "해결하다",
+"n": 1
+},
+{
+"word": "mía",
+"ko": "내 것(여성)",
+"n": 1
+},
+{
+"word": "firmado",
+"ko": "서명된",
+"n": 1
+},
+{
+"word": "factura",
+"ko": "청구서",
+"n": 1
+},
+{
+"word": "lujo",
+"ko": "사치",
+"n": 1
+},
+{
+"word": "alquiler",
+"ko": "임대료",
+"n": 1
+},
+{
+"word": "portero",
+"ko": "골키퍼, 문지기",
+"n": 1
+},
+{
+"word": "retraso",
+"ko": "지연",
+"n": 1
+},
+{
+"word": "almacén",
+"ko": "창고",
 "n": 1
 }
 ]

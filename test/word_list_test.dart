@@ -16,17 +16,17 @@ void main() {
     expect({for (final r in rows) if (r[2] == 'propn') r[1]}, places);
     final words = {for (final r in rows) '${r[1]}'.toLowerCase()};
     expect(words.intersection({'john', 'santi', 'simón', 'álvaro', 'maría', 'antonio', 'fidel'}), isEmpty);
-    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(8)); // 깔린 앱이 단어표를 다시 채우게
+    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(9)); // 깔린 앱이 단어표를 다시 채우게
   });
 
-  test('단어표 — 다른 언어 낱말·틀린 철자는 없고, 화면에 나오는 뜻은 20개 언어 번역이 모두 있다', () {
+  test('단어표 — 다른 언어 낱말·틀린 철자는 없고, 뜻은 20개 언어 번역이 모두 있다', () {
     final rows = const CsvToListConverter(eol: '\n').convert(File('assets/data/freq/lang_es_top.csv').readAsStringSync()).skip(1).toList();
     expect({for (final r in rows) r[1]}.intersection({'to', 'the', 'you', 'and', 'in', 'of', 'mm', 'co', 'aqui', 'asi', 'ahi', 'vera'}), isEmpty);
     final langs = Directory('data/i18n/content_tr').listSync().whereType<Directory>().toList();
     expect(langs.length, 20);
     for (final d in langs) {
       final tr = <String, dynamic>{for (final f in d.listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) ...json.decode(f.readAsStringSync()) as Map<String, dynamic>};
-      expect([for (final r in rows) if (r[0] <= 2000 && '${tr[r[4]] ?? ''}'.isEmpty) r[1]], isEmpty, reason: d.path);
+      expect([for (final r in rows) if ('${tr[r[4]] ?? ''}'.isEmpty) r[1]], isEmpty, reason: d.path);
     }
   });
 

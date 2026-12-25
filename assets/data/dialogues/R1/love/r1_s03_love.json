@@ -304,6 +304,28 @@
      "mucho",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "espero",
+     "esperar",
+     ""
+    ],
+    [
+     "chica",
+     "chica",
+     ""
+    ],
+    [
+     "lee",
+     "leer",
+     ""
+    ],
+    [
+     "mucho",
+     "mucho",
+     ""
+    ]
    ]
   },
   {
@@ -328,6 +350,28 @@
     [
      "chico",
      "chico",
+     ""
+    ],
+    [
+     "hoy",
+     "hoy",
+     ""
+    ],
+    [
+     "compra",
+     "comprar",
+     ""
+    ],
+    [
+     "libro",
+     "libro",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "chica",
+     "chica",
      ""
     ],
     [

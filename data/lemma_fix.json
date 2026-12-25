@@ -1,0 +1,178 @@
+{
+"r0_culture_a1:1": {
+"cenas": "cenar"
+},
+"r0_culture_a1:4": {
+"cena": "cenar"
+},
+"r0_culture_a1:6": {
+"merienda": "merienda"
+},
+"r0_culture_a1:8": {
+"cenas": "cenar"
+},
+"r0_life_a2:1": {
+"buenos": "bueno"
+},
+"r0_life_a3:4": {
+"cocinas": "cocinar"
+},
+"r1_s09_love:4": {
+"visto": "vestir"
+},
+"r1_s09_love:5": {
+"visto": "vestir"
+},
+"r2_s01_love:6": {
+"fui": "ser"
+},
+"r2_s02_travel:2": {
+"envidia": "envidia"
+},
+"r2_s02_travel:4": {
+"sales": "salir"
+},
+"r2_s03_life:1": {
+"cenas": "cenar"
+},
+"r2_s04_friends:4": {
+"bajo": "bajar"
+},
+"r2_s04_friends:5": {
+"Bajas": "bajar"
+},
+"r2_s04_friends:7": {
+"sales": "salir"
+},
+"r2_s05_friends:1": {
+"fue": "ir"
+},
+"r2_s05_friends:3": {
+"cumple": "cumple"
+},
+"r2_s05_friends:6": {
+"cumple": "cumple"
+},
+"r2_s06_work:3": {
+"liado": "liado"
+},
+"r2_s06_work:6": {
+"liado": "liado"
+},
+"r2_s07_friends:6": {
+"contentísimo": "contento"
+},
+"r2_s08_love:4": {
+"buenas": "bueno"
+},
+"r2_s09_life:7": {
+"preferida": "preferido"
+},
+"r2_s09_life:8": {
+"friegas": "fregar"
+},
+"r2_s10_love:4": {
+"liada": "liado"
+},
+"r2_s10_love:5": {
+"curras": "currar"
+},
+"r2_s10_love:6": {
+"curro": "currar"
+},
+"r3_friends_b1:1": {
+"enfrente": "enfrente"
+},
+"r3_friends_b1:9": {
+"enfrente": "enfrente"
+},
+"r3_s09_love:5": {
+"visto": "vestir"
+},
+"r4_g02_travel:3": {
+"bajo": "bajar"
+},
+"r4_g06_life:11": {
+"toques": "tocar"
+},
+"r4_g06_life:3": {
+"cortes": "cortar",
+"Córtalas": "cortar"
+},
+"r4_g06_life:5": {
+"pregunta": "pregunta"
+},
+"r4_g06_life:9": {
+"toques": "tocar"
+},
+"r4_g07_love:1": {
+"lucía": null
+},
+"r4_g07_love:4": {
+"pasada": "pasado"
+},
+"r4_g07_love:9": {
+"mancha": "mancha"
+},
+"r4_g08_study:1": {
+"buenos": "bueno"
+},
+"r4_g08_study:12": {
+"cita": "cita"
+},
+"r4_g08_study:16": {
+"planta": "planta"
+},
+"r4_g09_love:16": {
+"cuenta": "cuenta"
+},
+"r4_g09_love:6": {
+"pata": "pata"
+},
+"r4_g09_love:8": {
+"Trato": "trato"
+},
+"r5_t02_work:12": {
+"buenos": "bueno"
+},
+"r5_t02_work:4": {
+"pasado": "pasado"
+},
+"r5_t03_life:6": {
+"buenos": "bueno"
+},
+"r5_t04_love:9": {
+"lucía": null
+},
+"r5_t05_friends:1": {
+"buen": "bueno"
+},
+"r5_t06_travel:15": {
+"envidia": "envidia"
+},
+"r5_t06_travel:5": {
+"buenos": "bueno"
+},
+"r5_t07_life:10": {
+"cuerdas": "cuerda"
+},
+"r5_t07_life:11": {
+"cumple": "cumple",
+"lista": "lista"
+},
+"r5_t07_life:12": {
+"lista": "lista"
+},
+"r5_t08_culture:16": {
+"Eso": null
+},
+"r5_t09_friends:13": {
+"Os": null
+},
+"r5_t10_study:4": {
+"buena": "bueno"
+},
+"r5_t10_study:5": {
+"sueltas": "soltar"
+}
+}

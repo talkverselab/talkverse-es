@@ -102,6 +102,28 @@
      "palabra",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "minutitos",
+     "minutito",
+     ""
+    ],
+    [
+     "llego",
+     "llegar",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ],
+    [
+     "Palabra",
+     "palabra",
+     ""
+    ]
    ]
   },
   {
@@ -169,7 +191,7 @@
     ],
     [
      "bajo",
-     "bajo",
+     "bajar",
      ""
     ],
     [
@@ -199,7 +221,7 @@
    "lemmas": [
     [
      "Bajas",
-     "bajo",
+     "bajar",
      ""
     ],
     [
@@ -302,7 +324,7 @@
     ],
     [
      "sales",
-     "sal",
+     "salir",
      ""
     ]
    ]

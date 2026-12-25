@@ -35,6 +35,9 @@ with open(ROOT / 'assets/data/freq/lang_es_top.csv', encoding='utf-8') as f:
     for r in csv.DictReader(f):
         db.add(r['word'].strip().lower())
 
+# 손으로 고친 기본형 {편:턴: {문장 속 형태: 기본형(null = 칩 뺌)}} — 다시 돌려도 남게(12-26)
+MANUAL = json.load(open(ROOT / 'data/lemma_fix.json', encoding='utf-8'))
+
 def lemmas_of(text, names=()):
     out = []
     doc = nlp(VAR.sub(' ', text))
@@ -77,9 +80,11 @@ def lemmas_of(text, names=()):
     return out
 
 miss, ex, tot, hit = Counter(), {}, 0, 0
-def add(t, names):
+def add(t, names, eid=''):
     global tot, hit
     out = lemmas_of(t.get('tl') or t.get('es', ''), names)
+    m = MANUAL.get(f"{eid}:{t.get('num')}", {})
+    out = [[s, m.get(s, b), r] for s, b, r in out if m.get(s, b)]
     for _, base, _ in out:
         tot += 1
         if base in db:
@@ -98,7 +103,7 @@ for fpath in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R[0-5]/*/*.json'
     names = {str(v).lower() for v in list((e.get('speakers') or {}).values()) + list((e.get('speakers_f') or {}).values())}
     changed = False
     for t in e.get('turns', []):
-        changed |= add(t, names)
+        changed |= add(t, names, e.get('id', ''))
     if changed:
         open(fpath, 'w', encoding='utf-8').write(json.dumps(e, ensure_ascii=False, indent=1) + '\n')
 # 옛 묶음 파일(assets/data/dialogues/*.json, episodes 칸)

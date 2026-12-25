@@ -57,11 +57,6 @@
      ""
     ],
     [
-     "lucía",
-     "lucir",
-     ""
-    ],
-    [
      "ha",
      "haber",
      ""
@@ -222,7 +217,7 @@
     ],
     [
      "pasada",
-     "pasar",
+     "pasado",
      ""
     ],
     [
@@ -445,7 +440,7 @@
     ],
     [
      "mancha",
-     "manchar",
+     "mancha",
      ""
     ],
     [
@@ -523,6 +518,43 @@
    "lemmas": [
     [
      "Tranquilo",
+     "tranquilo",
+     ""
+    ],
+    [
+     "Ya",
+     "ya",
+     ""
+    ],
+    [
+     "he",
+     "haber",
+     ""
+    ],
+    [
+     "dicho",
+     "decir",
+     ""
+    ],
+    [
+     "he",
+     "haber",
+     ""
+    ],
+    [
+     "dado",
+     "dar",
+     ""
+    ],
+    [
+     "gracias",
+     "gracias",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Tranquila",
      "tranquilo",
      ""
     ],

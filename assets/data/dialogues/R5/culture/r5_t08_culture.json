@@ -274,6 +274,43 @@
      "nieto",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Ay",
+     "ay",
+     ""
+    ],
+    [
+     "qué",
+     "qué",
+     ""
+    ],
+    [
+     "guapa",
+     "guapo",
+     ""
+    ],
+    [
+     "eres",
+     "ser",
+     ""
+    ],
+    [
+     "amiga",
+     "amiga",
+     ""
+    ],
+    [
+     "extranjera",
+     "extranjero",
+     ""
+    ],
+    [
+     "nieta",
+     "nieto",
+     ""
+    ]
    ]
   },
   {
@@ -334,6 +371,28 @@
    "lemmas": [
     [
      "suéltalo",
+     "soltar",
+     ""
+    ],
+    [
+     "brindis",
+     "brindis",
+     ""
+    ],
+    [
+     "va",
+     "ir",
+     ""
+    ],
+    [
+     "primero",
+     "primero",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "suéltala",
      "soltar",
      ""
     ],
@@ -496,6 +555,48 @@
      "discurso",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Eh",
+     "eh",
+     ""
+    ],
+    [
+     "perdón",
+     "perdón",
+     ""
+    ],
+    [
+     "estoy",
+     "estar",
+     ""
+    ],
+    [
+     "muy",
+     "muy",
+     ""
+    ],
+    [
+     "embarazada",
+     "embarazado",
+     ""
+    ],
+    [
+     "Es",
+     "ser",
+     ""
+    ],
+    [
+     "primer",
+     "primero",
+     ""
+    ],
+    [
+     "discurso",
+     "discurso",
+     ""
+    ]
    ]
   },
   {
@@ -517,6 +618,28 @@
    "lemmas": [
     [
      "Embarazado",
+     "embarazado",
+     ""
+    ],
+    [
+     "bisnieto",
+     "bisnieto",
+     ""
+    ],
+    [
+     "más",
+     "más",
+     ""
+    ],
+    [
+     "familia",
+     "familia",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Embarazada",
      "embarazado",
      ""
     ],
@@ -715,6 +838,28 @@
      "jamás",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Hija",
+     "hija",
+     ""
+    ],
+    [
+     "he",
+     "haber",
+     ""
+    ],
+    [
+     "oído",
+     "oír",
+     ""
+    ],
+    [
+     "jamás",
+     "jamás",
+     ""
+    ]
    ]
   },
   {
@@ -732,11 +877,6 @@
    ],
    "emotion": "gentle",
    "lemmas": [
-    [
-     "Eso",
-     "ese",
-     ""
-    ],
     [
      "sí",
      "sí",

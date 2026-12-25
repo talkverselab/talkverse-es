@@ -84,6 +84,38 @@
      "ordenador",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Bienvenida",
+     "bienvenido",
+     ""
+    ],
+    [
+     "empresa",
+     "empresa",
+     ""
+    ],
+    [
+     "Aquí",
+     "aquí",
+     ""
+    ],
+    [
+     "tienes",
+     "tener",
+     ""
+    ],
+    [
+     "mesa",
+     "mesa",
+     ""
+    ],
+    [
+     "ordenador",
+     "ordenador",
+     ""
+    ]
    ]
   },
   {
@@ -220,7 +252,49 @@
     ],
     [
      "pasado",
-     "pasar",
+     "pasado",
+     ""
+    ],
+    [
+     "llegó",
+     "llegar",
+     ""
+    ],
+    [
+     "helada",
+     "helado",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Ah",
+     "ah",
+     ""
+    ],
+    [
+     "misión",
+     "misión",
+     ""
+    ],
+    [
+     "novata",
+     "novato",
+     ""
+    ],
+    [
+     "pedí",
+     "pedir",
+     ""
+    ],
+    [
+     "año",
+     "año",
+     ""
+    ],
+    [
+     "pasado",
+     "pasado",
      ""
     ],
     [
@@ -604,7 +678,7 @@
    "lemmas": [
     [
      "buenos",
-     "buen",
+     "bueno",
      ""
     ],
     [

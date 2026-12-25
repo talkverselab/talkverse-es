@@ -27,7 +27,8 @@ def ph_key(x):
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     import csv
-    words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_es_top.csv').open(encoding='utf-8')) if int(r['rank']) <= 2000}
+    words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_es_top.csv').open(encoding='utf-8'))}  # 전부 — 2,000위 아래도 회화 낱말 칩에 나온다
+    now_words, words = words, words | set(json.loads((ROOT / 'data/i18n/word_ko_old.json').read_text(encoding='utf-8')))  # 옛 빌드가 쓰는 옛 뜻도 c 에 남긴다
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     en_c = {}  # 영어 낱말 뜻(c) — 앱은 영어 c 를 먼저 깔고 고른 언어 c 를 얹으므로, 영어에만 있는 열쇠는 다른 언어 화면에 영어로 나온다
@@ -63,6 +64,12 @@ def main():
             u = json.loads(up.read_text(encoding='utf-8')); u['t'] = t
             up.write_text(json.dumps(u, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
             print(f'en: 이름 틀 {len(t)}개는 화면 문구 묶음에 — script_publish.py 를 먼저 올린 뒤 --upload'); t = []
+        # 검사: 모든 낱말 뜻이 앱이 찾는 차례(c → 화면 문구 → 뜻풀이)로 낱말 번역 그대로 나오는가
+        us = json.loads((ROOT / f'assets/data/i18n/{d.name}.json').read_text(encoding='utf-8'))['s']
+        fixed = json.loads(fx.read_text(encoding='utf-8')) if fx.exists() else {}
+        src = {k: v for p in sorted(d.glob('*.json')) for k, v in json.loads(p.read_text(encoding='utf-8')).items() if v}
+        bad = [ko for ko in now_words if ko and (not (g := c.get(ko) or us.get(ko) or s.get(ko)) or g != (fixed.get(ko) or src.get(ko) or g))]
+        if bad: sys.exit(f'{d.name}: 낱말 뜻이 없거나 다른 번역으로 나옴 {len(bad)} {bad[:8]}')
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

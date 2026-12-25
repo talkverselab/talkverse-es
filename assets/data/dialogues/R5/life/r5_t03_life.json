@@ -86,6 +86,43 @@
      "tío",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Todavía",
+     "todavía",
+     ""
+    ],
+    [
+     "estás",
+     "estar",
+     ""
+    ],
+    [
+     "cama",
+     "cama",
+     ""
+    ],
+    [
+     "Tienes",
+     "tener",
+     ""
+    ],
+    [
+     "cara",
+     "cara",
+     ""
+    ],
+    [
+     "enferma",
+     "enfermo",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ]
    ]
   },
   {
@@ -114,6 +151,63 @@
     ],
     [
      "hecho",
+     "hecho",
+     ""
+    ],
+    [
+     "polvo",
+     "polvo",
+     ""
+    ],
+    [
+     "duele",
+     "doler",
+     ""
+    ],
+    [
+     "cabeza",
+     "cabeza",
+     ""
+    ],
+    [
+     "duelen",
+     "doler",
+     ""
+    ],
+    [
+     "espalda",
+     "espalda",
+     ""
+    ],
+    [
+     "estómago",
+     "estómago",
+     ""
+    ],
+    [
+     "Seguro",
+     "seguro",
+     ""
+    ],
+    [
+     "tengo",
+     "tener",
+     ""
+    ],
+    [
+     "fiebre",
+     "fiebre",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Estoy",
+     "estar",
+     ""
+    ],
+    [
+     "hecha",
      "hecho",
      ""
     ],
@@ -348,7 +442,7 @@
    "lemmas": [
     [
      "buenos",
-     "buen",
+     "bueno",
      ""
     ],
     [
@@ -713,6 +807,43 @@
     ],
     [
      "sano",
+     "sano",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Entonces",
+     "entonces",
+     ""
+    ],
+    [
+     "no",
+     "no",
+     ""
+    ],
+    [
+     "tiene",
+     "tener",
+     ""
+    ],
+    [
+     "fiebre",
+     "fiebre",
+     ""
+    ],
+    [
+     "Está",
+     "estar",
+     ""
+    ],
+    [
+     "completamente",
+     "completamente",
+     ""
+    ],
+    [
+     "sana",
      "sano",
      ""
     ]

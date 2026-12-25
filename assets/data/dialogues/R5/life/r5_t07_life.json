@@ -93,6 +93,43 @@
      "euros",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Oye",
+     "oír",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ],
+    [
+     "acaba",
+     "acabar",
+     ""
+    ],
+    [
+     "llegar",
+     "llegar",
+     ""
+    ],
+    [
+     "factura",
+     "factura",
+     ""
+    ],
+    [
+     "luz",
+     "luz",
+     ""
+    ],
+    [
+     "euros",
+     "euros",
+     ""
+    ]
    ]
   },
   {
@@ -514,7 +551,7 @@
     ],
     [
      "cuerdas",
-     "cuerdo",
+     "cuerda",
      ""
     ],
     [
@@ -524,7 +561,7 @@
     ],
     [
      "cuerdas",
-     "cuerdo",
+     "cuerda",
      ""
     ]
    ]
@@ -552,7 +589,7 @@
     ],
     [
      "cumple",
-     "cumplir",
+     "cumple",
      ""
     ],
     [
@@ -567,7 +604,7 @@
     ],
     [
      "lista",
-     "listo",
+     "lista",
      ""
     ],
     [
@@ -592,7 +629,7 @@
    "lemmas": [
     [
      "lista",
-     "listo",
+     "lista",
      ""
     ],
     [

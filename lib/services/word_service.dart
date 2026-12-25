@@ -22,10 +22,12 @@ class WordService {
   static final WordService instance = WordService._();
 
   /// 기본형으로 단어장 항목 찾기 — 문장 레마 칩용. 반환: 기본형 → 단어(같은 표제어가 여럿이면 순위 높은 것).
-  Future<Map<String, WordEntry>> byLemmas(Iterable<String> bases, {Map<String, String> readings = const {}}) async {
+  Future<Map<String, WordEntry>> byLemmas(Iterable<String> bases, {Map<String, String> readings = const {}, AppDatabase? db}) async {
+    db ??= appDb;
     final keys = bases.map((b) => b.toLowerCase()).toSet().where((b) => b.isNotEmpty).toList();
     if (keys.isEmpty) return const {};
-    final rows = await (appDb.select(appDb.words)..where((w) => w.word.lower().isIn(keys))).get();
+    final caps = [for (final k in keys) k[0].toUpperCase() + k.substring(1)]; // SQLite lower() 는 Á 를 못 바꾼다(África)
+    final rows = await (db.select(db.words)..where((w) => w.word.lower().isIn(keys) | w.word.isIn(caps))).get();
     final out = <String, WordEntry>{};
     for (final b in bases) {
       final hits = rows.where((r) => r.word.toLowerCase() == b.toLowerCase()).toList()..sort((a, c) => a.rank.compareTo(c.rank));

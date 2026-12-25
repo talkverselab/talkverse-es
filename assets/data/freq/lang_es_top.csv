@@ -18,7 +18,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 17,tener,verb,,가지다,,,R1,
 18,por,prep,,~때문에/~로,,,R1,A1
 19,con,prep,,~와 함께,,,R1,A1
-20,hacer,verb,,하다/만들다,,,R1,A1
+20,hacer,verb,,"하다, 만들다/날씨가 ~하다",,,R1,A1
 21,este,det,,이(남성),,,R1,A1
 22,ese,det,,"그 ~(가리키는 말, 남성)",,,R1,A1
 23,poder,verb,,할 수 있다/힘,,,R1,A1
@@ -28,35 +28,35 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 27,mi,det,,나의,,,R1,A1
 28,para,prep,,~을 위해,,,R1,A1
 29,decir,verb,,~라고 말하다,,,R1,A1
-30,querer,verb,,원하다,,,R1,
+30,querer,verb,,원하다/사랑하다,,,R1,
 31,saber,verb,,알다,,,R1,
 32,si,conj,,만약 ~라면,,,R1,A1
 33,todo,pron,,모든/전부,,,R1,A1
 34,mucho,adv,,많이/많은,,,R1,A1
 35,su,det,,그의/그녀의,,,R1,A1
-36,ya,adv,,이미/벌써,,,R1,A1
+36,ya,adv,,"이미/벌써/지금, 곧",,,R1,A1
 37,dar,verb,,주다,,,R1,
 38,bien,adv,,잘/좋은,,,R1,A1
 39,tu,det,,너의,,,R1,
 40,aquí,adv,,여기,,,R1,A1
 41,más,adv,,더/많이,,,R1,A1
-42,pasar,verb,,지나가다/보내다,,,R1,
+42,pasar,verb,,"지나가다, 보내다/일이 생기다",,,R1,
 43,al,prep,,~에(a+el),,,R1,A1
 44,del,prep,,~의(de+el),,,R1,A1
 45,como,conj,,~처럼/~로서,,,R1,A1
-46,venir,verb,,오다,,,R2,
+46,venir,verb,,"오다/자, 어서(감탄)",,,R2,
 47,nada,pron,,아무것도,,,R2,A1
 48,ahora,adv,,지금,,,R2,A1
 49,cómo,adv,,어떻게,,,R2,A1
 50,hablar,verb,,말하다,,,R2,
-51,bueno,adj,,좋은,,,R2,A1
-52,dejar,verb,,두다/그만두다,,,R2,
+51,bueno,adj,,"좋은/음, 글쎄(감탄)",,,R2,A1
+52,dejar,verb,,"두다, 그만두다/허락하다",,,R2,
 53,así,adv,,이렇게,,,R2,A1
 54,algo,pron,,무언가,,,R2,A1
 55,o,conj,,또는,,,R2,A1
 56,otro,det,,다른 하나,,,R2,A1
 57,cuando,conj,,~할 때,,,R2,A1
-58,deber,verb,,해야 한다,,,R2,
+58,deber,verb,,해야 한다/빚지다,,,R2,
 59,vez,noun,f,번/회,,,R2,A1
 60,porque,conj,,왜냐하면,,,R2,A1
 61,creer,verb,,믿다,,,R2,
@@ -68,25 +68,25 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 67,usted,pron,,당신(존칭),,,R2,
 68,cosa,noun,,것,,,R2,
 69,casa,noun,f,집,,,R2,A1
-70,esperar,verb,,기다리다,,,R3,
+70,esperar,verb,,기다리다/바라다,,,R3,
 71,pues,conj,,그러니까,,,R3,A2
 72,favor,noun,m,부탁,,,R3,A1
 73,quién,pron,,누구,,,R3,
-74,hombre,noun,m,남자,,,R3,A1
+74,hombre,noun,m,남자/이봐(감탄),,,R3,A1
 75,señor,noun,,~씨/신사,,,R3,
 76,dónde,adv,,어디,,,R3,
-77,quedar,verb,,머무르다,,,R3,
+77,quedar,verb,,머무르다/만나기로 하다,,,R3,
 78,hola,intj,,안녕,,,R3,A1
 79,ni,conj,,~도 아니,,,R3,A2
 80,verdad,noun,,진실,,,R3,
-81,poner,verb,,놓다,,,R3,
+81,poner,verb,,놓다/어떤 상태가 되다(재귀),,,R3,
 82,volver,verb,,돌아가다,,,R3,
 83,dos,num,,둘,,,R3,A1
 84,pensar,verb,,생각하다,,,R3,
 85,padre,noun,,아버지,,,R3,
 86,mejor,adj,,더 좋은,,,R3,A1
 87,ahí,adv,,거기,,,R3,
-88,llevar,verb,,가져가다,,,R3,
+88,llevar,verb,,가져가다/지내다(기간),,,R3,
 89,buen,adj,,좋은,,,R3,
 90,también,adv,,또한,,,R3,A1
 91,claro,adj,,분명한/물론,,,R3,
@@ -95,14 +95,14 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 94,trabajar,verb,,일하다,,,R3,
 95,eh,intj,,"어, 응?",,,R3,
 96,gustar,verb,,좋아하다,,,R3,
-97,llamar,verb,,부르다,,,R3,
+97,llamar,verb,,부르다/전화하다,,,R3,
 98,hijo,noun,,아들,,,R3,
-99,sentir,verb,,느끼다,,,R3,
+99,sentir,verb,,"느끼다/미안하다, 유감이다(lo와 함께)",,,R3,
 100,necesitar,verb,,필요하다,,,R3,
-101,oír,verb,,듣다,,,R3,
+101,oír,verb,,듣다/이봐(감탄),,,R3,
 102,tiempo,noun,m,시간/날씨,,,R3,A1
 103,año,noun,m,해/년,,,R3,A1
-104,salir,verb,,나가다,,,R3,
+104,salir,verb,,나가다/나오다,,,R3,
 105,sin,prep,,~없이,,,R3,A1
 106,nunca,adv,,결코 ~않다,,,R3,A1
 107,hasta,prep,,~까지,,,R3,A1
@@ -112,7 +112,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 111,encontrar,verb,,"찾아내다, 발견하다",,,R3,
 112,llegar,verb,,도착하다,,,R3,
 113,mujer,noun,f,여자,,,R3,A1
-114,mismo,adj,,같은,,,R3,A2
+114,mismo,adj,,같은/바로 그,,,R3,A2
 115,parecer,verb,,~처럼 보이다,,,R3,
 116,tomar,verb,,마시다/잡다,,,R3,
 117,noche,noun,f,밤,,,R3,A1
@@ -144,7 +144,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 143,gente,noun,,사람들,,,R3,
 144,nuevo,adj,,새로운,,,R3,A1
 145,escuchar,verb,,귀 기울여 듣다,,,R3,
-146,acabar,verb,,끝내다,,,R3,
+146,acabar,verb,,끝내다/방금 ~하다(de와 함께),,,R3,
 147,luego,adv,,그 다음에,,,R3,A1
 148,hora,noun,,"시각, 한 시간",,,R3,
 149,matar,verb,,죽이다,,,R3,
@@ -203,10 +203,10 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 202,reír,verb,,웃다,,,R4,
 203,comer,verb,,먹다,,,R4,A1
 204,recordar,verb,,기억하다,,,R4,
-205,junto,adj,,함께,,,R4,
+205,junto,adj,,함께/~ 옆에(a와 함께),,,R4,
 206,parte,noun,f,부분,,,R4,A2
 207,pagar,verb,,지불하다,,,R4,
-208,faltar,verb,,부족하다,,,R4,
+208,faltar,verb,,"부족하다/빠지다, 결석하다",,,R4,
 209,buena,adj,,좋은(여성),,,R4,
 210,único,adj,,유일한,,,R4,
 211,último,adj,,마지막의,,,R4,
@@ -214,7 +214,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 213,loco,adj,,미친,,,R4,
 214,cada,det,,각각의,,,R4,A1
 215,adiós,intj,,안녕(작별),,,R4,A1
-216,tío,noun,,"삼촌, 아저씨",,,R4,
+216,tío,noun,,"삼촌, 아저씨/야, 친구(입말)",,,R4,
 217,oh,intj,,오!,,,R4,
 218,idea,noun,,생각,,,R4,
 219,entre,prep,,~사이에,,,R4,A1
@@ -223,7 +223,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 222,quien,pron,,~하는 사람,,,R4,A1
 223,cuánto,pron,,얼마나,,,R4,
 224,caer,verb,,떨어지다,,,R4,
-225,razón,noun,,이유,,,R4,
+225,razón,noun,,이유/옳음(tener와 함께),,,R4,
 226,perdonar,verb,,용서하다,,,R4,
 227,abrir,verb,,열다,,,R4,
 228,preocupar,verb,,걱정시키다,,,R4,
@@ -235,8 +235,8 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 234,pequeño,adj,,작은,,,R4,
 235,cabeza,noun,,머리,,,R4,
 236,serio,adj,,진지한,,,R4,
-237,tocar,verb,,"만지다, 연주하다",,,R4,
-238,echar,verb,,던지다,,,R4,
+237,tocar,verb,,"만지다, 연주하다/차례가 되다",,,R4,
+238,echar,verb,,"던지다/붓다, 넣다",,,R4,
 239,listo,adj,,"준비된, 영리한",,,R4,
 240,miedo,noun,,두려움,,,R4,
 241,demasiado,adv,,너무,,,R4,
@@ -244,7 +244,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 243,semana,noun,f,주,,,R4,A1
 244,lado,noun,,옆/쪽,,,R4,
 245,perdón,intj,,실례합니다,,,R4,
-246,cara,noun,,얼굴,,,R4,
+246,cara,noun,,얼굴/뻔뻔함(입말),,,R4,
 247,niña,noun,,여자아이,,,R4,
 248,ojo,noun,,눈,,,R4,
 249,todavía,adv,,아직도,,,R4,
@@ -255,7 +255,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 254,cualquiera,pron,,아무나,,,R4,
 255,agua,noun,f,물,,,R4,A1
 256,viejo,adj,,늙은,,,R4,
-257,cierto,adj,,확실한,,,R4,
+257,cierto,adj,,확실한/그런데(por와 함께),,,R4,
 258,mes,noun,,달(월),,,R4,
 259,sacar,verb,,꺼내다,,,R4,
 260,cariño,noun,,"애정, 자기야",,,R4,
@@ -266,11 +266,11 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 265,minuto,noun,,분,,,R4,
 266,medio,noun,m,중간/수단,,,R4,A2
 267,dentro,adv,,안에,,,R4,
-268,quitar,verb,,치우다,,,R4,
+268,quitar,verb,,치우다/빼앗다,,,R4,
 269,coño,intj,,젠장,,,R4,
 270,leer,verb,,읽다,,,R4,
 271,teléfono,noun,,전화기,,,R4,
-272,ocurrir,verb,,일어나다,,,R4,
+272,ocurrir,verb,,일어나다/생각이 떠오르다(재귀),,,R4,
 273,coger,verb,,잡다,,,R4,
 274,bajo,prep,,~아래/낮은,,,R4,
 275,don,noun,,~님(남성 존칭),,,R4,
@@ -291,7 +291,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 290,casi,adv,,거의,,,R4,A1
 291,suerte,noun,,행운,,,R4,
 292,culpar,verb,,탓하다,,,R4,
-293,palabra,noun,,단어,,,R4,
+293,palabra,noun,,단어/약속,,,R4,
 294,segundo,adj,,두 번째/초,,,R4,
 295,muerte,noun,,죽음,,,R4,
 296,maldito,adj,,저주받은,,,R4,
@@ -299,7 +299,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 298,cuál,pron,,어느 것,,,R4,
 299,contra,prep,,~에 반대하여,,,R4,A2
 300,tuyo,pron,,네 것,,,R4,
-301,fuerte,adj,,강한,,,R4,
+301,fuerte,adj,,강한/대단한(입말),,,R4,
 302,terminar,verb,,끝내다,,,R4,
 303,paz,noun,,평화,,,R4,
 304,querido,adj,,사랑하는,,,R4,
@@ -324,7 +324,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 323,corazón,noun,,심장/마음,,,R4,
 324,alto,adj,,높은/키 큰,,,R4,
 325,derecho,noun,,권리/곧은,,,R4,
-326,subir,verb,,오르다,,,R4,
+326,subir,verb,,오르다/올리다,,,R4,
 327,allá,adv,,저쪽,,,R4,
 328,suponer,verb,,가정하다,,,R4,
 329,sonar,verb,,소리나다,,,R4,
@@ -338,7 +338,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 337,final,noun,,끝/마지막,,,R4,
 338,cama,noun,,침대,,,R4,
 339,vuelta,noun,,돌아옴/한 바퀴,,,R4,
-340,luz,noun,,빛,,,R4,
+340,luz,noun,,빛/전기,,,R4,
 341,difícil,adj,,어려운,,,R4,
 342,adelante,adv,,앞으로,,,R4,
 343,jefe,noun,,상사,,,R4,
@@ -372,7 +372,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 371,cuanto,adv,,~만큼,,,R4,
 373,funcionar,verb,,작동하다,,,R4,
 375,escribir,verb,,쓰다,,,R4,
-376,plan,noun,,계획,,,R4,
+376,plan,noun,,"계획/~ 식으로(입말, en과 함께)",,,R4,
 377,país,noun,m,나라,,,R4,A1
 378,ayer,adv,,어제,,,R4,A1
 379,blanco,adj,,흰색,,,R4,
@@ -404,7 +404,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 406,cabrón,noun,,나쁜 놈,,,R4,
 407,película,noun,,영화,,,R4,
 408,guapo,adj,,잘생긴,,,R4,
-409,bajar,verb,,내려가다,,,R4,
+409,bajar,verb,,"내려가다/내리다, 깎다",,,R4,
 410,café,noun,,커피,,,R4,
 411,par,noun,,한 쌍,,,R4,
 412,cambio,noun,,변화/잔돈,,,R4,
@@ -453,7 +453,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 456,asunto,noun,,사안,,,R4,
 457,España,propn,,스페인,,,R4,
 458,despertar,verb,,깨우다,,,R4,
-459,cuarto,noun,,방/넷째,,,R4,
+459,cuarto,noun,,방/넷째/15분,,,R4,
 460,demás,pron,,나머지,,,R4,
 461,julio,noun,,7월,,,R4,
 462,bienvenido,adj,,환영받는,,,R4,
@@ -524,7 +524,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 527,piso,noun,,"층, 아파트",,,R4,
 528,mantener,verb,,유지하다,,,R4,
 529,sino,conj,,~가 아니라,,,R4,A2
-530,acordar,verb,,합의하다,,,R4,
+530,acordar,verb,,합의하다/기억하다(재귀),,,R4,
 531,rojo,adj,,빨강,,,R4,
 532,vestido,noun,,"원피스, 옷",,,R4,
 533,imposible,adj,,불가능한,,,R4,
@@ -633,7 +633,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 638,rosa,noun,,장미/분홍색,,,R5,
 640,mas,conj,,그러나,,,R5,
 641,ruido,noun,,소음,,,R5,
-642,levantar,verb,,들어 올리다,,,R5,
+642,levantar,verb,,들어 올리다/일어나다(재귀),,,R5,
 643,risa,noun,,웃음,,,R5,
 644,aguantar,verb,,견디다,,,R5,
 646,guardia,noun,,"경비, 근무",,,R5,
@@ -688,7 +688,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 697,ocho,num,,여덟,,,R5,
 699,cumpleaños,noun,,생일,,,R5,
 700,político,adj,,정치적인,,,R5,
-701,recoger,verb,,줍다,,,R5,
+701,recoger,verb,,줍다/데리러 가다,,,R5,
 702,colegio,noun,,학교,,,R5,
 703,timbre,noun,,초인종,,,R5,
 704,empresa,noun,,회사,,,R5,
@@ -734,7 +734,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 748,gordo,adj,,뚱뚱한,,,R5,
 749,varios,det,,여러,,,R5,
 750,libertad,noun,,자유,,,R5,
-751,felicidad,noun,,행복,,,R5,
+751,felicidad,noun,,행복/축하(복수),,,R5,
 752,oficial,adj,,공식의,,,R5,
 753,zona,noun,,지역,,,R5,
 754,placer,noun,,즐거움,,,R5,
@@ -780,7 +780,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 796,luchar,verb,,싸우다,,,R5,
 797,ejército,noun,,군대,,,R5,
 798,recuperar,verb,,되찾다,,,R5,
-799,invitar,verb,,초대하다,,,R5,
+799,invitar,verb,,초대하다/한턱내다,,,R5,
 800,ocupado,adj,,바쁜,,,R5,
 801,soltar,verb,,놓아주다,,,R5,
 802,locura,noun,,광기,,,R5,
@@ -868,7 +868,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 888,vengar,verb,,복수하다,,,R5,
 890,Francia,propn,,프랑스,,,R5,
 891,judío,adj,,유대인,,,R5,
-893,detalle,noun,,세부사항,,,R5,
+893,detalle,noun,,세부사항/배려,,,R5,
 894,misión,noun,,임무,,,R5,
 895,esconder,verb,,숨기다,,,R5,
 896,marcar,verb,,표시하다,,,R5,
@@ -929,7 +929,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 954,orgulloso,adj,,자랑스러운,,,R5,
 955,vacío,adj,,빈,,,R5,
 956,tonta,adj,,멍청한(여성),,,R5,
-957,encargar,verb,,주문하다,,,R5,
+957,encargar,verb,,주문하다/맡다(재귀),,,R5,
 958,repente,noun,,갑작스러움,,,R5,
 959,amenazar,verb,,위협하다,,,R5,
 960,decidido,adj,,결정된,,,R5,
@@ -1073,7 +1073,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1113,motor,noun,,엔진,,,R5,
 1114,pelota,noun,,공,,,R5,
 1115,meta,noun,,목표,,,R5,
-1116,pasta,noun,,파스타,,,R5,
+1116,pasta,noun,,파스타/돈(입말),,,R5,
 1117,mina,noun,,광산,,,R5,
 1118,reloj,noun,,시계,,,R5,
 1119,caliente,adj,,뜨거운,,,R5,
@@ -1090,7 +1090,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1132,responsable,adj,,책임 있는,,,R5,
 1133,civil,adj,,시민의,,,R5,
 1134,posibilidad,noun,,가능성,,,R5,
-1135,apuntar,verb,,가리키다,,,R5,
+1135,apuntar,verb,,가리키다/적어 두다,,,R5,
 1136,espacio,noun,,공간,,,R5,
 1137,siglo,noun,,세기,,,R5,
 1138,crear,verb,,만들다,,,R5,
@@ -1113,7 +1113,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1156,menor,adj,,더 어린/작은,,,R5,
 1157,enfermar,verb,,병나다,,,R5,
 1158,rito,noun,,의식,,,R5,
-1159,encargo,noun,,주문,,,R5,
+1159,encargo,noun,,주문/맡은 일,,,R5,
 1160,anillo,noun,,반지,,,R5,
 1161,base,noun,,기초,,,R5,
 1162,rezar,verb,,기도하다,,,R5,
@@ -1193,7 +1193,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1247,precisamente,adv,,정확히,,,R5,
 1248,inútil,adj,,쓸모없는,,,R5,
 1249,excelente,adj,,훌륭한,,,R5,
-1250,turno,noun,,차례,,,R5,
+1250,turno,noun,,차례/근무 시간,,,R5,
 1251,local,adj,,지역의,,,R5,
 1252,prisión,noun,,감옥,,,R5,
 1253,plato,noun,,접시,,,R5,
@@ -1251,7 +1251,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1310,durar,verb,,지속되다,,,R5,
 1311,letra,noun,,"글자, 가사",,,R5,
 1312,serie,noun,,시리즈,,,R5,
-1313,mono,noun,,원숭이,,,R5,
+1313,mono,noun,,원숭이/귀여운,,,R5,
 1314,permanecer,verb,,계속 머무르다,,,R5,
 1315,caro,adj,,비싼,,,R5,
 1316,sirena,noun,,사이렌,,,R5,
@@ -1356,7 +1356,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1426,piano,noun,,피아노,,,R5,
 1427,trago,noun,,한 모금,,,R5,
 1428,celoso,adj,,질투하는,,,R5,
-1429,rollo,noun,,두루마리,,,R5,
+1429,rollo,noun,,두루마리/귀찮은 일(입말),,,R5,
 1430,altura,noun,,높이,,,R5,
 1431,disco,noun,,"디스크, 음반",,,R5,
 1432,sobrar,verb,,남다,,,R5,
@@ -1410,7 +1410,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1484,firme,adj,,"단단한, 확고한",,,R5,
 1485,cristiano,noun,,기독교인,,,R5,
 1487,remedio,noun,,치료법,,,R5,
-1488,sombra,noun,,그림자,,,R5,
+1488,sombra,noun,,그림자/그늘,,,R5,
 1489,barato,adj,,싼,,,R5,
 1490,violencia,noun,,폭력,,,R5,
 1491,huella,noun,,발자국,,,R5,
@@ -1532,7 +1532,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1625,muchacha,noun,,소녀,,,R5,
 1626,caber,verb,,들어갈 자리가 있다,,,R5,
 1627,presencia,noun,,존재,,,R5,
-1628,nervio,noun,,신경,,,R5,
+1628,nervio,noun,,신경/긴장(복수),,,R5,
 1629,patrón,noun,,"주인, 고용주",,,R5,
 1630,fortuna,noun,,재산,,,R5,
 1631,cortado,adj,,잘린,,,R5,
@@ -1582,7 +1582,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1681,moral,noun,,"도덕, 의욕",,,R5,
 1682,sobrino,noun,,조카,,,R5,
 1683,encerrar,verb,,가두다,,,R5,
-1684,helado,noun,,아이스크림,,,R5,
+1684,helado,noun,,아이스크림/차갑게 언,,,R5,
 1685,uso,noun,,사용,,,R5,
 1687,ilegal,adj,,불법의,,,R5,
 1689,espectáculo,noun,,공연,,,R5,
@@ -1697,7 +1697,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1807,adecuado,adj,,적절한,,,R5,
 1809,moneda,noun,,"동전, 화폐",,,R5,
 1810,partida,noun,,출발,,,R5,
-1811,fino,adj,,섬세한,,,R5,
+1811,fino,adj,,섬세한/얇은,,,R5,
 1812,guitarra,noun,,기타,,,R5,
 1813,acusado,noun,,피고인,,,R5,
 1814,archivar,verb,,서류로 보관하다,,,R5,
@@ -1733,7 +1733,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1849,guay,adj,,멋진,,,R5,
 1851,pérdida,noun,,손실,,,R5,
 1852,operar,verb,,수술하다,,,R5,
-1853,pleno,adj,,가득한,,,R5,
+1853,pleno,adj,,가득한/한창인,,,R5,
 1854,separado,adj,,분리된,,,R5,
 1855,excepto,prep,,~을 제외하고,,,R5,
 1856,adorar,verb,,숭배하다,,,R5,
@@ -1742,7 +1742,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1859,empujar,verb,,밀다,,,R5,
 1861,súper,adj,,훌륭한,,,R5,
 1863,cagado,adj,,겁먹은,,,R5,
-1864,fiar,verb,,외상 주다,,,R5,
+1864,fiar,verb,,"외상 주다/믿다(재귀, de와 함께)",,,R5,
 1865,novedad,noun,,새로움,,,R5,
 1866,aspecto,noun,,모습,,,R5,
 1867,entrega,noun,,"배달, 제출",,,R5,
@@ -1801,7 +1801,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1928,cabello,noun,,머리카락,,,R5,
 1929,payaso,noun,,광대,,,R5,
 1930,pobrecito,adj,,불쌍한,,,R5,
-1931,grado,noun,,"정도, 학년",,,R5,
+1931,grado,noun,,"정도, 학년/온도의 도",,,R5,
 1932,cartel,noun,,포스터,,,R5,
 1933,hundir,verb,,가라앉히다,,,R5,
 1934,juegos,noun,,게임들,,,R5,
@@ -1833,7 +1833,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1964,fiebre,noun,,열(몸의),,,R5,
 1965,desconocido,adj,,낯선,,,R5,
 1966,enterrar,verb,,땅에 묻다,,,R5,
-1967,gigante,noun,,거인,,,R5,
+1967,gigante,noun,,거인/거대한,,,R5,
 1969,romano,adj,,로마의,,,R5,
 1970,zorra,noun,,여우,,,R5,
 1971,dios,noun,,신,,,R5,
@@ -1852,7 +1852,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 1985,suspense,noun,,서스펜스,,,R5,
 1986,marina,noun,,"해군, 해안",,,R5,
 1987,mear,verb,,오줌 누다,,,R5,
-1988,celo,noun,,"열의, 열성",,,R5,
+1988,celo,noun,,"열의, 열성/질투(복수)",,,R5,
 1989,abrigo,noun,,외투,,,R5,
 1990,magia,noun,,마법,,,R5,
 1991,típico,adj,,전형적인,,,R5,
@@ -2050,7 +2050,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 2206,treinta,num,,서른,,,R5,
 2207,organización,noun,,조직,,,R5,
 2208,sufrimiento,noun,,고통,,,R5,
-2209,tía,noun,,이모,,,R5,
+2209,tía,noun,,"이모, 고모/야, 친구(입말, 여자)",,,R5,
 2212,tiburón,noun,,상어,,,R5,
 2213,barba,noun,,수염,,,R5,
 2215,lanzar,verb,,던지다,,,R5,

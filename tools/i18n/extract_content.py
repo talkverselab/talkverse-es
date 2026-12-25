@@ -49,9 +49,9 @@ def main():
         out = []
         for p in files:
             walk(json.loads(p.read_text(encoding='utf-8')), out)
-        if a == 'freq':  # 절벽 단어 뜻(낱말표 csv, 2,000위까지 화면에 나옴) + 앱 안 커리큘럼 단계 설명
+        if a == 'freq':  # 낱말표 csv 의 뜻 전부 — 2,000위까지는 단어 화면, 그 아래는 회화 낱말 칩에 나온다 + 앱 안 커리큘럼 단계 설명
             import csv
-            out += [(r['ko'], r['word']) for r in csv.DictReader((DATA / 'freq/lang_es_top.csv').open(encoding='utf-8')) if int(r['rank']) <= 2000 and HAN.search(r.get('ko') or '')]
+            out += [(r['ko'], r['word']) for r in csv.DictReader((DATA / 'freq/lang_es_top.csv').open(encoding='utf-8')) if HAN.search(r.get('ko') or '')]
             walk(json.loads((ROOT / 'assets/curriculum_es.json').read_text(encoding='utf-8')), out)
         rows = []
         for ko, vi in out:

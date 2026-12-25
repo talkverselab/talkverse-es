@@ -45,10 +45,14 @@ class DialogueTurn {
     this.lemmas = const [],
   });
   /// [female] = 여성 학습자판(`tl_f`·`rd_f`·`ko_f` 가 있으면 그것).
-  factory DialogueTurn.fromJson(Map<String, dynamic> j, {bool female = false}) => DialogueTurn(
+  factory DialogueTurn.fromJson(Map<String, dynamic> j, {bool female = false}) {
+    final tl = ((female ? j['tl_f'] : null) ?? j['tl'] ?? j['es']) as String? ?? '';
+    // 낱말 칩은 지금 보이는 문장에 있는 낱말만(여성판은 `lemmas_f`) — 문장을 고친 뒤 남은 칩·남성판 낱말이 나오지 않게(12-26)
+    bool inText(String w) => RegExp('(?<![\\p{L}])${RegExp.escape(w)}(?![\\p{L}])', unicode: true, caseSensitive: false).hasMatch(tl);
+    return DialogueTurn(
         num: j['num'] as int? ?? 0,
         speaker: j['speaker'] as String? ?? 'A',
-        tl: ((female ? j['tl_f'] : null) ?? j['tl'] ?? j['es']) as String? ?? '',
+        tl: tl,
         reading: j['reading'] as String? ?? '',
         rd: ((female ? j['rd_f'] : null) ?? j['rd']) as String? ?? '',
         ko: ((female ? j['ko_f'] : null) ?? j['ko']) as String? ?? '',
@@ -56,8 +60,9 @@ class DialogueTurn {
         tags: (j['tags'] as List?)?.cast<String>() ?? const [],
         newWords: (j['new'] as List?)?.cast<String>() ?? const [],
         art: j['art'] as String?,
-        lemmas: [for (final l in (j['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
+        lemmas: [for (final l in ((female ? j['lemmas_f'] : null) ?? j['lemmas']) as List? ?? const []) if (l is List && l.length >= 2 && inText('${l[0]}')) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
       );
+  }
 
   /// 그림 조회용 단어 후보: new → 없음(문장 안 단어는 ArtService.urlInText 가 찾는다).
   List<String> get pictureWords => newWords;

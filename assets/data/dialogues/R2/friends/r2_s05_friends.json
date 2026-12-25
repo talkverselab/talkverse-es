@@ -51,7 +51,7 @@
    "lemmas": [
     [
      "fue",
-     "ser",
+     "ir",
      ""
     ],
     [
@@ -112,7 +112,7 @@
    "lemmas": [
     [
      "cumple",
-     "cumplir",
+     "cumple",
      ""
     ],
     [
@@ -242,7 +242,29 @@
     ],
     [
      "cumple",
-     "cumplir",
+     "cumple",
+     ""
+    ],
+    [
+     "es",
+     "ser",
+     ""
+    ],
+    [
+     "mañana",
+     "mañana",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "tía",
+     "tía",
+     ""
+    ],
+    [
+     "cumple",
+     "cumple",
      ""
     ],
     [

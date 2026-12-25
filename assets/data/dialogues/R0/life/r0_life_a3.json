@@ -149,6 +149,28 @@
      "tío",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Hoy",
+     "hoy",
+     ""
+    ],
+    [
+     "cocino",
+     "cocinar",
+     ""
+    ],
+    [
+     "Quieres",
+     "querer",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ]
    ]
   },
   {
@@ -169,7 +191,7 @@
    "lemmas": [
     [
      "cocinas",
-     "cocina",
+     "cocinar",
      ""
     ],
     [

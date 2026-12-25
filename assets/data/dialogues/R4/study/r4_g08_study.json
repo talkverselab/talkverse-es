@@ -51,7 +51,7 @@
    "lemmas": [
     [
      "buenos",
-     "buen",
+     "bueno",
      ""
     ],
     [
@@ -586,7 +586,7 @@
     ],
     [
      "cita",
-     "citar",
+     "cita",
      ""
     ],
     [
@@ -664,6 +664,43 @@
    "lemmas": [
     [
      "Bienvenido",
+     "bienvenido",
+     ""
+    ],
+    [
+     "universidad",
+     "universidad",
+     ""
+    ],
+    [
+     "Aquí",
+     "aquí",
+     ""
+    ],
+    [
+     "aprende",
+     "aprender",
+     ""
+    ],
+    [
+     "mucho",
+     "mucho",
+     ""
+    ],
+    [
+     "Especialmente",
+     "especialmente",
+     ""
+    ],
+    [
+     "paciencia",
+     "paciencia",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Bienvenida",
      "bienvenido",
      ""
     ],
@@ -782,7 +819,7 @@
     ],
     [
      "planta",
-     "plantar",
+     "planta",
      ""
     ],
     [

@@ -81,6 +81,38 @@
      "curso",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Tía",
+     "tía",
+     ""
+    ],
+    [
+     "tanto",
+     "tanto",
+     ""
+    ],
+    [
+     "papel",
+     "papel",
+     ""
+    ],
+    [
+     "has",
+     "haber",
+     ""
+    ],
+    [
+     "apuntado",
+     "apuntar",
+     ""
+    ],
+    [
+     "curso",
+     "curso",
+     ""
+    ]
    ]
   },
   {
@@ -218,7 +250,7 @@
     ],
     [
      "buena",
-     "buen",
+     "bueno",
      ""
     ],
     [
@@ -283,7 +315,7 @@
     ],
     [
      "sueltas",
-     "suelto",
+     "soltar",
      ""
     ],
     [
@@ -293,6 +325,53 @@
     ],
     [
      "embarazado",
+     "embarazado",
+     ""
+    ],
+    [
+     "vez",
+     "vez",
+     ""
+    ],
+    [
+     "da",
+     "dar",
+     ""
+    ],
+    [
+     "vergüenza",
+     "vergüenza",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Cierto",
+     "cierto",
+     ""
+    ],
+    [
+     "Ya",
+     "ya",
+     ""
+    ],
+    [
+     "no",
+     "no",
+     ""
+    ],
+    [
+     "sueltas",
+     "soltar",
+     ""
+    ],
+    [
+     "estoy",
+     "estar",
+     ""
+    ],
+    [
+     "embarazada",
      "embarazado",
      ""
     ],
@@ -534,6 +613,53 @@
      "gato",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Es",
+     "ser",
+     ""
+    ],
+    [
+     "sueño",
+     "sueño",
+     ""
+    ],
+    [
+     "sencillo",
+     "sencillo",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ],
+    [
+     "ya",
+     "ya",
+     ""
+    ],
+    [
+     "tiene",
+     "tener",
+     ""
+    ],
+    [
+     "agujero",
+     "agujero",
+     ""
+    ],
+    [
+     "forma",
+     "forma",
+     ""
+    ],
+    [
+     "gato",
+     "gato",
+     ""
+    ]
    ]
   },
   {
@@ -637,6 +763,38 @@
     ],
     [
      "cómodo",
+     "cómodo",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "Buscar",
+     "buscar",
+     ""
+    ],
+    [
+     "piso",
+     "piso",
+     ""
+    ],
+    [
+     "Aquí",
+     "aquí",
+     ""
+    ],
+    [
+     "no",
+     "no",
+     ""
+    ],
+    [
+     "estás",
+     "estar",
+     ""
+    ],
+    [
+     "cómoda",
      "cómodo",
      ""
     ]
@@ -838,6 +996,48 @@
     [
      "compañero",
      "compañero",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "ves",
+     "ver",
+     ""
+    ],
+    [
+     "no",
+     "no",
+     ""
+    ],
+    [
+     "sale",
+     "salir",
+     ""
+    ],
+    [
+     "anuncio",
+     "anuncio",
+     ""
+    ],
+    [
+     "Contrato",
+     "contrato",
+     ""
+    ],
+    [
+     "años",
+     "año",
+     ""
+    ],
+    [
+     "más",
+     "más",
+     ""
+    ],
+    [
+     "compañera",
+     "compañera",
      ""
     ]
    ]

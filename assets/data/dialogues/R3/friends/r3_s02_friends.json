@@ -105,6 +105,33 @@
      "lunes",
      ""
     ]
+   ],
+   "lemmas_f": [
+    [
+     "Estamos",
+     "estar",
+     ""
+    ],
+    [
+     "fatal",
+     "fatal",
+     ""
+    ],
+    [
+     "tía",
+     "tía",
+     ""
+    ],
+    [
+     "Es",
+     "ser",
+     ""
+    ],
+    [
+     "lunes",
+     "lunes",
+     ""
+    ]
    ]
   },
   {
@@ -135,6 +162,23 @@
     ],
     [
      "cansado",
+     "cansado",
+     ""
+    ]
+   ],
+   "lemmas_f": [
+    [
+     "no",
+     "no",
+     ""
+    ],
+    [
+     "estoy",
+     "estar",
+     ""
+    ],
+    [
+     "cansada",
      "cansado",
      ""
     ]
