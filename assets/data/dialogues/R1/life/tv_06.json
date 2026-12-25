@@ -4,7 +4,7 @@
  "region": "R1",
  "island": "life",
  "kind": "short",
- "title": "성 · 문제는 남자예요?",
+ "title": "성 · problema 는 왜 남성?",
  "emoji": "🚻",
  "scene": "루시아가 일하는 동네 카페. 학습자가 주문하다가 el 과 la 를 틀리고, 루시아가 쉬운 규칙과 그 규칙을 깨는 낱말을 알려 준다.",
  "speakers": {
@@ -185,9 +185,9 @@
   {
    "num": 16,
    "speaker": "B",
-   "tl": "Porque la solución es femenina. Como en la vida.",
-   "rd": "뽀르께 라 솔루씨온 에스 페메니나. 꼬모 엔 라 비다.",
-   "ko": "해결책(la solución)이 여성이니까. 인생이 원래 그래.",
+   "tl": "Porque la solución es femenina. ¡Son pareja!",
+   "rd": "뽀르께 라 솔루씨온 에스 페메니나. 손 빠레하!",
+   "ko": "해결책(la solución)이 여성이니까. 둘이 짝꿍이거든!",
    "note": "-ción 으로 끝나는 말은 모두 여성: la solución, la canción. femenina = 여성의.",
    "tags": [],
    "new": [],

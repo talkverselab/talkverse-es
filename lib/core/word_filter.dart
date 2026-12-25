@@ -7,6 +7,9 @@ const kBlockedWords = {
   // uk 공통 판정 12-08 ⑩ — 취함·클럽·몸매·성매매
   'borracho', 'borracha', 'borrachos', 'emborracharse', 'resaca', 'club', 'discoteca', 'teta', 'tetas', 'desnudo', 'desnuda',
   'prostituta', 'prostitutas', 'puticlub', 'chingado', 'chingada',
+  // 문화 점검 12-25 — 욕·성적인 말, 중남미에서 욕이 되는 말, 뜻풀이만으로 오해할 말
+  'perra', 'bastardo', 'boludo', 'joda', 'cagado', 'mear', 'pedo', 'coña', 'trasero', 'gemido', 'sexual', 'mama',
+  'pinche', 'papo', 'pico', 'concha', 'violar', 'indio',
 };
 
 bool isBlockedWord(String w) => kBlockedWords.contains(w.trim().toLowerCase());

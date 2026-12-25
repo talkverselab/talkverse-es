@@ -144,9 +144,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "tl": "Un jamón entero. Es para mi padre. Le hace mucha ilusión.",
-   "rd": "운 하몬 엔떼로. 에스 빠라 미 빠드레. 레 아쎄 무차 일루시온.",
-   "ko": "하몬 한 덩이요. 아버지 드릴 거예요. 엄청 기대하고 계세요.",
+   "tl": "¿Comida? Solo un libro de cocina enorme. Es para mi padre. Le hace mucha ilusión.",
+   "rd": "꼬미다? 솔로 운 리브로 데 꼬씨나 에노르메. 에스 빠라 미 빠드레. 레 아쎄 무차 일루시온.",
+   "ko": "음식이요? 엄청 큰 요리책 한 권뿐이에요. 아버지 드릴 거예요. 엄청 기대하고 계세요.",
    "note": "",
    "tags": [
     "expr:le hace mucha ilusión"
@@ -157,9 +157,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "tl": "El jamón puede ir. Pero tres kilos son tres kilos.",
-   "rd": "엘 하몬 뿌에데 이르. 뻬로 뜨레스 낄로스 손 뜨레스 낄로스.",
-   "ko": "하몬은 괜찮아요. 하지만 3킬로는 3킬로죠.",
+   "tl": "El libro puede ir. Pero tres kilos son tres kilos.",
+   "rd": "엘 리브로 뿌에데 이르. 뻬로 뜨레스 낄로스 손 뜨레스 낄로스.",
+   "ko": "책은 괜찮아요. 하지만 3킬로는 3킬로죠.",
    "note": "",
    "tags": [],
    "new": [],
