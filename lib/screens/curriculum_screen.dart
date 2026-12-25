@@ -40,6 +40,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   @override
   void dispose() {
     Entitlement.changed.removeListener(_onEntitlement);
+    DialogueService.instance.revision.removeListener(_onEntitlement);
     super.dispose();
   }
 
@@ -47,6 +48,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   void initState() {
     super.initState();
     Entitlement.changed.addListener(_onEntitlement);
+    DialogueService.instance.revision.addListener(_onEntitlement); // 서버 원고가 늦게 오면 목록을 다시 그린다
     _svc.ensureLoaded().then((_) {
       if (!mounted) return;
       setState(() {

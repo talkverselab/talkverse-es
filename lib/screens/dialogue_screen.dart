@@ -220,8 +220,11 @@ class DialogueListScreen extends StatelessWidget {
   final String island;
   const DialogueListScreen({super.key, required this.region, required this.island});
 
+  /// 서버 원고가 늦게 오면 열려 있는 목록도 다시 그린다.
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _page(context));
+
+  Widget _page(BuildContext context) {
     final list = DialogueService.instance.list(region: region, island: island);
     return Scaffold(
       backgroundColor: AppColors.washi,

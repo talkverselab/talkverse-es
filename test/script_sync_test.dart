@@ -82,4 +82,17 @@ void main() {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);
   });
+
+  test('기기 상태를 읽는 중에 서버 확인을 불러도 빠지지 않는다', () async {
+    Future<String?> fetch(String url) async => url.endsWith('/index.json')
+        ? json.encode({
+            'rev': 3,
+            'files': {a: sha(newA), b: 'same-b'},
+          })
+        : newA;
+    final s = ScriptSync.forTest(dir: dir, fetch: fetch, baseline: base(2));
+    s.init(); // 기다리지 않고
+    expect(await s.refresh(), isTrue);
+    expect(s.rev, 3);
+  });
 }

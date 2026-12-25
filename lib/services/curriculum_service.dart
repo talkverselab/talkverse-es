@@ -325,6 +325,7 @@ class CurriculumService {
     _migrateLevel();
     applyRules();
     _loaded = true;
+    DialogueService.instance.revision.addListener(() => changed.value++); // 서버 원고가 늦게 오면 홈 카드도 다시 그린다
     // 서버에 새 단계 목록이 있으면 뒤에서 받아 다시 그린다
     plan.refresh().then((changed) {
       if (changed) {

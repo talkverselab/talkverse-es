@@ -7,7 +7,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:spanish_universe/core/ui_lang.dart';
 import 'package:spanish_universe/embed.dart';
+import 'package:spanish_universe/screens/dialogue_screen.dart';
+import 'package:spanish_universe/screens/l0_map.dart';
 import 'package:spanish_universe/screens/ui_lang_select_screen.dart';
+import 'package:spanish_universe/services/dialogue_service.dart';
 import 'package:spanish_universe/services/script_sync.dart';
 
 /// 대답이 영영 오지 않는 망.
@@ -51,6 +54,7 @@ void main() {
     expect(find.byType(UiLangSelectScreen), findsOneWidget);
   });
 
+  // 원고 상태(ScriptSync)를 처음 읽는 시험이라 아래 둘보다 먼저 돈다
   testWidgets('통합 앱(embedded) — 망이 대답하지 않아도 embedInit 은 바로 돌아오고, 몇 초 뒤 앱이 열린다', (t) async {
     final dir = Directory.systemTemp.createTempSync('es_startup');
     final m = TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
@@ -68,6 +72,7 @@ void main() {
     final net = _DeadNet(), before = HttpOverrides.current;
     HttpOverrides.global = net;
     addTearDown(() {
+      Embed.embedded = false;
       HttpOverrides.global = before;
       m.setMockMessageHandler('flutter/assets', null);
       dir.deleteSync(recursive: true);
@@ -93,5 +98,25 @@ void main() {
     expect(packed, contains('assets/data/script_rev.json'));
     expect(packed, contains('assets/data/freq/lang_es_top.csv')); // 낱말 저장도 돌았다
     expect(t.takeException(), isNull);
+  });
+
+  testWidgets('늦게 읽힌 원고가 열려 있는 편 목록에 바로 보인다', (t) async {
+    SharedPreferences.setMockInitialValues({});
+    await t.pumpWidget(const MaterialApp(home: DialogueListScreen(region: 'R1', island: 'life')));
+    expect(find.byType(ListTile), findsNothing);
+    await t.runAsync(DialogueService.instance.ensureLoaded);
+    DialogueService.instance.revision.value++;
+    await t.pump();
+    expect(find.byType(ListTile), findsWidgets);
+  });
+
+  testWidgets('L0 동네 지도 그림 — 통합 앱에서는 패키지 경로로 읽는다', (t) async {
+    addTearDown(() => Embed.embedded = false);
+    for (final (on, want) in [(false, 'assets/images/map/l0_town.jpg'), (true, 'packages/spanish_universe/assets/images/map/l0_town.jpg')]) {
+      Embed.embedded = on;
+      await t.pumpWidget(MaterialApp(key: ValueKey(on), home: Scaffold(body: L0PlaceMap(places: const [], done: const {}, total: const {}, onTap: (_) {}))));
+      expect((t.widget<Image>(find.byType(Image)).image as AssetImage).assetName, want);
+    }
+    expect(File('assets/images/map/l0_town.jpg').existsSync(), isTrue);
   });
 }

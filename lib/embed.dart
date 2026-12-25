@@ -18,6 +18,7 @@ import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/audio_service.dart';
 import 'services/dialogue_audio.dart';
+import 'services/dialogue_service.dart';
 import 'services/tts_service.dart';
 import 'services/content_sync.dart';
 import 'services/script_sync.dart';
@@ -84,7 +85,13 @@ Future<bool> _startupWork(Future<void> Function(String name, Future<void> Functi
     var late = false;
     await step('script', () => got.timeout(ScriptSync.startupWait, onTimeout: () => late = true));
     await step('uiLang', UiLang.init); // 화면 언어 묶음(서버 원고가 있으면 그것)
-    if (late) got.then<void>((changed) => changed ? UiLang.reload() : null).ignore();
+    if (late) {
+      got.then((changed) async {
+        if (!changed) return;
+        await UiLang.reload();
+        DialogueService.instance.revision.value++; // 새 번역으로 열려 있는 목록을 다시 그린다
+      }).ignore();
+    }
   }
 
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)

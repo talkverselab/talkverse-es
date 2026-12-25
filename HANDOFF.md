@@ -7,6 +7,7 @@
 - 아이폰 **TestFlight 2612251802**(안드로이드 90 과 앱 내용 같음, 업로드 성공). 심사 제출 안 함. PC 백업(APK·IPA)은 못 함 — IPA 는 산출물과 함께 지웠으니 필요하면 다시 빌드.
 - **tv_01 고침 끝, 서버 rev 30**(사본 `~/server_backup/es_rev29_20261225`): 1·2·5·11·12번 줄 — 앞의 두 손님은 택시 번호, 전화번호는 일곱 자리에서 끊고 「나머지는 네 쿠폰에」. 대사 Fable, 제미나이 검수 `data/newdlg/TV/gemini_review_20261225_tv01.txt`(5·12번 반영, 11번은 안 받음), 번역 묶음 `tv01_1225`. 재녹음 5줄은 `READY/rerecord/es.tsv`.
 - **다음 빌드에 들어갈 것**(12-25 밤, 빌드 안 함): 켤 때 시작 화면(`StartingScreen`)을 먼저 그리고 낱말 저장·서버 원고(3초까지)·그림 목록(6초까지)은 뒤에서 함께(`embed.dart` `_startupWork`). 통합 앱 방식은 시험 `test/startup_gate_test.dart` 로만 확인, 기기에서 시간을 재 보지 않음 — 빌드 뒤 새로 설치해 볼 것.
+  이어서: 통합 앱에서 L0 동네 지도 그림 경로(`assetPath`), 늦게 온 원고가 열려 있는 편 목록·커리큘럼에 바로 보이게, `ScriptSync.init` 을 나란히 불러도 서버 확인이 빠지지 않게.
 - 커밋 안 한 것: `data/review/build90.sh.txt`, `data/review/tools_1225/translate_run.py`(번역 도구 사본). `data/tts/audio_es.json`·`data/review/grok/*` 의 변경은 내 것이 아니니 올리지 말 것.
 
 ## 지금 상태 (2026-12-25, 조연 이름·문화 점검·구독)
