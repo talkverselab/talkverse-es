@@ -17,7 +17,7 @@ void main() {
     expect({for (final r in rows) if (r[2] == 'propn') r[1]}, places);
     final words = {for (final r in rows) '${r[1]}'.toLowerCase()};
     expect(words.intersection({'john', 'santi', 'simón', 'álvaro', 'maría', 'antonio', 'fidel'}), isEmpty);
-    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(10)); // 깔린 앱이 단어표를 다시 채우게
+    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(11)); // 깔린 앱이 단어표를 다시 채우게
   });
 
   test('단어표 — 다른 언어 낱말·틀린 철자는 없고, 뜻은 20개 언어 번역이 모두 있다', () {

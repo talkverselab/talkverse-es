@@ -21,7 +21,7 @@ const kCardHiddenWords = {'sepa', 'tonta', 'sos', 'uh', 'ja', 'güey', 'luca'};
 bool isCardHidden(String w) => kCardHiddenWords.contains(w.trim().toLowerCase());
 
 /// 표제어를 바꾼 낱말(12-26): 옛 표제어 → 새 표제어. 회화 칩과 그림 목록에는 옛 말이 남아 있어 양쪽으로 잇는다.
-const kRenamedWords = {'euros': 'euro', 'dólares': 'dólar', 'repente': 'de repente', 'través': 'a través de'};
+const kRenamedWords = {'euros': 'euro', 'dólares': 'dólar', 'repente': 'de repente', 'través': 'a través de', 'pesos': 'peso'};
 
 String currentWord(String w) => kRenamedWords[w.toLowerCase()] ?? w;
 
