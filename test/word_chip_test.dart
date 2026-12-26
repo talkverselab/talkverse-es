@@ -60,11 +60,12 @@ void main() {
     addTearDown(db.close);
     final rows = const CsvToListConverter(eol: '\n').convert(File('assets/data/freq/lang_es_top.csv').readAsStringSync()).skip(1);
     await db.batch((b) => b.insertAll(db.words, [for (final r in rows) WordsCompanion.insert(rank: Value(r[0] as int), word: '${r[1]}', meaningKo: Value('${r[4]}'))]));
-    final f = await WordService.instance.byLemmas(['áfrica', 'españa', 'tu', 'tú', 'si', 'sí', 'vestir'], db: db);
+    final f = await WordService.instance.byLemmas(['áfrica', 'españa', 'tu', 'tú', 'si', 'sí', 'vestir', 'euros', 'repente', 'ja'], db: db);
     expect(f['áfrica']?.word, 'África');
     expect(f['españa']?.word, 'España');
     expect([f['tu']!.word, f['tú']!.word, f['si']!.word, f['sí']!.word], ['tu', 'tú', 'si', 'sí']);
     expect(f['vestir'], isNull);
+    expect([f['euros']?.word, f['repente']?.word, f['ja']?.word], ['euro', 'de repente', 'ja']); // 바꾼 표제어·카드에서 숨긴 말도 칩에서 뜻이 나온다
   });
 
   test('짧은 뜻은 괄호 안에서 잘리지 않는다', () {

@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:csv/csv.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:spanish_universe/core/word_filter.dart';
 import 'package:spanish_universe/services/art_service.dart';
 
 /// 단어표에 사람 이름이 낱말로 다시 들어오지 않게(uk 12-25). 고유명사는 나라·도시·천체만, 첫 글자는 대문자.
@@ -16,7 +17,7 @@ void main() {
     expect({for (final r in rows) if (r[2] == 'propn') r[1]}, places);
     final words = {for (final r in rows) '${r[1]}'.toLowerCase()};
     expect(words.intersection({'john', 'santi', 'simón', 'álvaro', 'maría', 'antonio', 'fidel'}), isEmpty);
-    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(9)); // 깔린 앱이 단어표를 다시 채우게
+    expect((json.decode(File('assets/data/version.json').readAsStringSync()) as Map)['db'], greaterThanOrEqualTo(10)); // 깔린 앱이 단어표를 다시 채우게
   });
 
   test('단어표 — 다른 언어 낱말·틀린 철자는 없고, 뜻은 20개 언어 번역이 모두 있다', () {
@@ -41,5 +42,22 @@ void main() {
       }));
     expect(await art.urlFor('París'), 'https://x/art/q.webp');
     expect(await art.urlFor('el'), isNull);
+  });
+
+  test('단어표 — 바꾼 표제어는 새 말만 있고, 카드에서 숨긴 말은 표에 남아 회화에서 뜻이 나온다', () async {
+    final rows = const CsvToListConverter(eol: '\n').convert(File('assets/data/freq/lang_es_top.csv').readAsStringSync()).skip(1).toList();
+    final words = {for (final r in rows) '${r[1]}'};
+    expect(words.intersection(kRenamedWords.keys.toSet()), isEmpty);
+    expect(words.containsAll(kRenamedWords.values), isTrue);
+    expect(words.containsAll(kCardHiddenWords), isTrue);
+    expect(kCardHiddenWords.any(isBlockedWord), isFalse);
+    final art = ArtService.instance
+      ..setForTest(json.encode({
+        'base': 'https://x/art/',
+        'items': [
+          {'word': 'dólares', 'rank': 839, 'key_512': 'd.webp'},
+        ],
+      }));
+    expect(await art.urlFor('dólar'), 'https://x/art/d.webp');
   });
 }

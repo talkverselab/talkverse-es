@@ -8,6 +8,7 @@ import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../core/word_filter.dart';
 import '../embed.dart' show appDb;
 import '../services/tts_service.dart';
 import '../widgets/word_art_thumb.dart';
@@ -68,7 +69,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           ..where((w) => w.rank.isBetweenValues(1, kWordCap))
           ..orderBy([(w) => OrderingTerm.asc(w.rank)]))
         .get();
-    final entries = [for (final w in rows) _Tile(w.rank, w.word, UiLang.trWord(w.meaningKo ?? ''), shownRegion(regionOf(w.rank)))];
+    final entries = [for (final w in rows) if (!isCardHidden(w.word)) _Tile(w.rank, w.word, UiLang.trWord(w.meaningKo ?? ''), shownRegion(regionOf(w.rank)))];
     final conv = <_Tile>[];
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_es.json'))) as Map<String, dynamic>;

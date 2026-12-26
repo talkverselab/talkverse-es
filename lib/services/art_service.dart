@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'content_sync.dart';
 import 'learner_prefs.dart';
 import '../core/embed_env.dart';
+import '../core/word_filter.dart';
 
 /// 단어 그림(talkverse.uk 공용 그림 저장소) — 2026-11-03.
 ///
@@ -39,7 +40,7 @@ class ArtService {
   /// 순위로는 찾지 않는다 — 그림 목록의 순위가 단어표와 달라 엉뚱한 그림이 붙는다(el → paella, 12-25).
   Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? _byWord[word.toLowerCase()];
+    final key = _byWord[word] ?? _byWord[word.toLowerCase()] ?? _byWord[formerWord(word)];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -110,7 +111,7 @@ class ArtService {
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
   String? urlForSync(String word) {
-    final key = _byWord[word] ?? _byWord[word.toLowerCase()];
+    final key = _byWord[word] ?? _byWord[word.toLowerCase()] ?? _byWord[formerWord(word)];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }

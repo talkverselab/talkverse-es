@@ -9,6 +9,7 @@ import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../core/word_filter.dart';
 import '../embed.dart' show appDb;
 import '../services/tts_service.dart';
 import '../core/tr_text.dart';
@@ -95,7 +96,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     final out = <QuizWord>[];
     for (final r in rows) {
       final ko = (r.meaningKo ?? '').trim();
-      if (ko.isEmpty || r.rank > kWordCap || !seen.add(r.word.toLowerCase())) continue;
+      if (ko.isEmpty || r.rank > kWordCap || isCardHidden(r.word) || !seen.add(r.word.toLowerCase())) continue;
       out.add(QuizWord(r.word, UiLang.trWord(ko), r.rank));
     }
     if (mounted) setState(() => _all = out);

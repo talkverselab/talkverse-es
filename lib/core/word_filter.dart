@@ -13,3 +13,21 @@ const kBlockedWords = {
 };
 
 bool isBlockedWord(String w) => kBlockedWords.contains(w.trim().toLowerCase());
+
+/// 단어 카드·퀴즈에서만 숨기는 낱말(12-26) — 기본형이 따로 있는 활용형(sepa·tonta·sos), 입말 조각(uh·ja), 지역 속어(güey·luca).
+/// DB 에는 남겨 회화에서 누르면 뜻이 나온다.
+const kCardHiddenWords = {'sepa', 'tonta', 'sos', 'uh', 'ja', 'güey', 'luca'};
+
+bool isCardHidden(String w) => kCardHiddenWords.contains(w.trim().toLowerCase());
+
+/// 표제어를 바꾼 낱말(12-26): 옛 표제어 → 새 표제어. 회화 칩과 그림 목록에는 옛 말이 남아 있어 양쪽으로 잇는다.
+const kRenamedWords = {'euros': 'euro', 'dólares': 'dólar', 'repente': 'de repente', 'través': 'a través de'};
+
+String currentWord(String w) => kRenamedWords[w.toLowerCase()] ?? w;
+
+String? formerWord(String w) {
+  for (final e in kRenamedWords.entries) {
+    if (e.value == w.toLowerCase()) return e.key;
+  }
+  return null;
+}
