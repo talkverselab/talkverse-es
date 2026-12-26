@@ -10,6 +10,8 @@ const kBlockedWords = {
   // 문화 점검 12-25 — 욕·성적인 말, 중남미에서 욕이 되는 말, 뜻풀이만으로 오해할 말
   'perra', 'bastardo', 'boludo', 'joda', 'cagado', 'mear', 'pedo', 'coña', 'trasero', 'gemido', 'sexual', 'mama',
   'pinche', 'papo', 'pico', 'concha', 'violar', 'indio',
+  // 낱말 점검 12-26 — 자살
+  'suicidio',
 };
 
 bool isBlockedWord(String w) => kBlockedWords.contains(w.trim().toLowerCase());

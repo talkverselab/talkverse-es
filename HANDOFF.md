@@ -1,8 +1,9 @@
 # HANDOFF — talkverse-es (스페인어유니버스)
 
 ## 지금 (2026-12-26, lab 계정으로 재개함)
-- **하던 일 없음 — 새 요청을 기다린다.** 서버 rev 36(사본 `~/server_backup/es_rev36_20261226`), 단어표 DB 11.
+- **하던 일 없음 — 새 요청을 기다린다.** 서버 rev 36(사본 `~/server_backup/es_rev36_20261226`), 단어표 DB 12.
 - WORDFIX3(단어장 이상한 낱말 11개, 사용자 「모두 고치기」): 표제어 바꿈 4(euros→euro, dólares→dólar, repente→de repente, través→a través de — 옛 말은 `kRenamedWords` 로 회화 칩·그림과 이음), 카드·퀴즈에서만 숨김 7(sepa·tonta·sos·uh·ja·güey·luca, `kCardHiddenWords`, DB 에는 남음). 새 뜻 4개 번역 `words_1226e` 는 서버에 올림(rev 그대로), 단어표·앱은 다음 빌드부터. 이어서 pesos 도 peso(「무게 · 페소(돈)」) 하나로 합침(uk).
+- WORDFIX4(L3·L4 힌트 지적 31개): 18개는 이미 `kBlockedWords` 로 빠져 있었음. suicidio 새로 뺌, 뜻 고침 3(amador 「사랑하는 사람, 애호가」, coca 「콜라」, santos 「성인(聖人)들」), 나머지 9개는 맞아서 둠. 번역 `words_1226f` 서버에 올림(rev 그대로, 사본 `~/server_backup/es_rev36c_20261226`), 단어표는 다음 빌드부터. zorra·concha·pinche·pico 는 12-25 문화 점검 때 뺀 채로 둠 — 되살릴지 uk 에 물음.
 - WORDCHECK2 에 뒤에 더해진 항목: 바(문장에 없는 옛 「새 단어」) 39개 뺌 — 고쳐 쓴 회화 r1_love_a1·r2_life_b1·r3_friends_b1·r4_work_b1 과 r2_s07_friends. 사(메모가 엉뚱한 줄) 0개. 아(칩의 짧은 뜻)는 차례는 맞고, 괄호 안 쉼표에서 잘리던 것만 고침(다음 빌드부터). 자(뜻으로 찾기)는 찾기 칸이 없어 해당 없음.
 - WORDCHECK2 차(이어 붙인 글): 회화 메모는 이미 괜찮음. 장면 설명 21개(이름 자리 「A」 11, 여성판 상대 이름 10)가 다른 화면 언어에서 한국어로 나오던 것 → 화면에 나오는 모양 그대로의 열쇠를 `content_tr/*/scene_1226.json` 에, 「💬 」「· 」 뒤의 글은 틀 `join_1226.json` 으로 서버에 올림(깔린 앱도 적용). 앱은 옮긴 뒤 붙이게 고침, 발음 「비슷한 소리」는 다음 빌드부터. 장면 설명이나 `speakers_f` 를 고치면 시험 `test/dialogue_i18n_test.dart` 가 빠진 번역을 알려 준다.
 - 회화 그림이 대사보다 앞서가던 것(133편, uk CUT_SPLIT): 줄을 컷 수로 고르게 나눔 `ArtService.cutNo`, 시험 `test/scene_cut_test.dart`. 다음 빌드부터. 앞 여덟 줄만 그린 편은 0(131편은 컷별 설명과 대사, 나머지 2편은 그림으로 견줌).
